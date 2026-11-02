@@ -1272,9 +1272,17 @@ Hooks.on("createChatMessage", message => {
     const bits = [c.tempo ? `${c.tempo} Tempo` : null, c.strain ? `+${c.strain} Strain` : null].filter(Boolean);
     enqueue(() => applyCost(scene, c, { actor, ship, label: `${c.action}${bits.length ? ` (${bits.join(", ")})` : ""}` }));
     // The Helmsman's Maneuver starts the pilot's turn: Speed refills to the ship's Speed.
+    // Every Maneuver moves the ship one hex forward at once (John, 2026-11-02); the crew chooses when in
+    // its turn the Helmsman uses it. The hex may be occupied: a ship only can't END its turn there.
     if ( c.action === "Maneuver" ) enqueue(async () => {
-      if ( ship ) await refillSpeed(ship);
-      else await syncSpeed(scene, { force: true });
+      if ( ship ) {
+        await refillSpeed(ship);
+        await request({ action: "steer", uuid: ship.uuid, move: "forward" });
+      }
+      else {
+        await syncSpeed(scene, { force: true });
+        await steerForward(scene);
+      }
     });
   }
 

@@ -11,7 +11,7 @@ import { SLOT_DEFS, FACINGS, GUNNER_FACINGS, LOCATIONS, LOCATION_KEYS, SYSTEM_RO
 import "./crew-stations.mjs";
 import "./ship-hud.mjs";
 import "./sector-map.mjs";
-import { crewBonus, crewQualitySet, usesOwnStats, fireContext, STATION_SKILLS, impairedReason, systemOfItem } from "./ship-state.mjs";
+import { crewBonus, crewQualitySet, usesOwnStats, fireContext, STATION_SKILLS, impairedReason, systemOfItem, stationSkill, stationBonusOf } from "./ship-state.mjs";
 import "./sector-hud.mjs";
 import "./radar-link.mjs";
 import "./ship-fire.mjs";
@@ -188,7 +188,7 @@ export async function askFacing(name, current = null, choices = FACINGS) {
 
 /** The Standard station added for each role when a system needs one. */
 const STATION_NAME = { helmsman: "Helm Station (Standard)", engineer: "Engineering Station (Standard)",
-  navigator: "Sensors Station (Standard)", commander: "Command & Control (Standard)", gunner: "Gunnery Station (Standard)" };
+  navigator: "Navigator Station (Standard)", commander: "Command & Control (Standard)", gunner: "Gunnery Station (Standard)" };
 
 /** Ask where a station is. Resolves to a location key, "none" (when allowed) or null (cancelled). */
 export async function askLocation(title, text, current, { allowNone = false, choices = null } = {}) {
@@ -371,31 +371,26 @@ function isShipWeapon(activity) {
   return actor.getFlag("core", "sheetClass") === `${MODULE_ID}.StarshipSheet` || !!item.flags[MODULE_ID];
 }
 
-// Attack roll (John, 2026-10-25: the Gunnery Station is a tool): the gunner's DEX (STR for melee) + PB + the
-// station bonus (the ship's PB). A ship's own crew, or one with a Crew item, uses crew quality for DEX + PB.
+// Attack roll (John, 2026-11-01): the gunner's best Gunner paired skill (Perception or Survival, the skill
+// modifier) + the station bonus + the ship's PB. A ship's own crew, or one with a Crew item, uses crew quality
+// in place of the skill modifier.
 Hooks.on("dnd5e.postBuildAttackRollConfig", (process, config) => {
   const activity = process.subject;
   if ( !isShipWeapon(activity) ) return;
-  if ( config.parts?.includes("@stationBonus") ) return;
-  const station = { stationBonus: shipProf(activity.actor) };
+  if ( config.parts?.includes("@shipBonus") ) return;
+  const station = { stationBonus: stationBonusOf(activity.actor, "gunner"), shipBonus: shipProf(activity.actor) };
   const g0 = getGunner(); const gunner = usesOwnStats(g0, activity.actor) ? g0 : null;
   if ( !gunner ) {
-    config.parts = [...(config.parts ?? []), "@crewGunner", "@stationBonus"];
+    config.parts = [...(config.parts ?? []), "@crewGunner", "@stationBonus", "@shipBonus"];
     config.data = { ...(config.data ?? {}), crewGunner: crewBonus(activity.actor, "gunner"), ...station };
     return;
   }
-  const ability = activity.attack?.type?.value === "melee" ? "str" : "dex";
-  config.parts = [...(config.parts ?? []), "@gunner.mod", "@gunner.prof", "@stationBonus"];
-  config.data = {
-    ...(config.data ?? {}), ...station,
-    gunner: { mod: gunner.system.abilities[ability]?.mod ?? 0, prof: gunner.system.attributes.prof ?? 0 }
-  };
+  config.parts = [...(config.parts ?? []), "@gunner.skill", "@stationBonus", "@shipBonus"];
+  config.data = { ...(config.data ?? {}), ...station, gunner: { skill: stationSkill(gunner, "gunner").total } };
 });
 
-/** Whether a character at the Gunnery Station has Advantage from a paired skill (Perception, Survival). */
-export function gunnerAdvantage(gunner) {
-  return !!gunner && (STATION_SKILLS.gunner ?? []).some(k => (Number(gunner.system?.skills?.[k]?.value) || 0) >= 1);
-}
+/** Paired skills no longer give Advantage at the Gunnery Station (John, 2026-11-01). Kept for callers. */
+export function gunnerAdvantage(gunner) { return false; }
 
 // Damage: add the ship's Proficiency Bonus once per hit (attacks) or per volley (racks, saves).
 Hooks.on("dnd5e.preRollDamageV2", (config) => {
@@ -412,11 +407,13 @@ Hooks.on("dnd5e.preRollAttackV2", (config, dialog, message) => {
   const activity = config.subject;
   if ( !isShipWeapon(activity) ) return;
   const g0 = getGunner(); const gunner = usesOwnStats(g0, activity.actor) ? g0 : null;
+  const sb = stationBonusOf(activity.actor, "gunner"), sbText = sb ? `, station ${sb >= 0 ? "+" : ""}${sb}` : "";
   if ( !gunner ) {
-    if ( message?.data ) message.data.flavor = `${message.data.flavor ?? activity.item.name} (Crew Gunner +${crewBonus(activity.actor, "gunner")}, ship +${shipProf(activity.actor)})`;
+    if ( message?.data ) message.data.flavor = `${message.data.flavor ?? activity.item.name} (Crew Gunner +${crewBonus(activity.actor, "gunner")}${sbText}, ship +${shipProf(activity.actor)})`;
     return;
   }
-  if ( message?.data ) message.data.flavor = `${message.data.flavor ?? activity.item.name} (Gunner: ${gunner.name})`;
+  const sk = stationSkill(gunner, "gunner");
+  if ( message?.data ) message.data.flavor = `${message.data.flavor ?? activity.item.name} (Gunner: ${gunner.name}, ${sk.label} ${sk.total >= 0 ? "+" : ""}${sk.total}${sbText}, ship +${shipProf(activity.actor)})`;
 });
 
 /* -------------------------------------------- */

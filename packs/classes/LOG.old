@@ -1,8 +1,21 @@
-2026/10/25-11:27:49.192 38980 Recovering log #309
-2026/10/25-11:27:49.300 38980 Delete type=0 #309
-2026/10/25-11:27:49.302 38980 Delete type=3 #308
-2026/10/25-11:38:19.467 43fa4 Level-0 table #313: started
-2026/10/25-11:38:19.483 43fa4 Level-0 table #313: 0 bytes OK
-2026/10/25-11:38:19.537 43fa4 Delete type=0 #311
-2026/10/25-11:38:19.590 43fa4 Manual compaction at level-0 from '!folders!1d197a49b3a77e37' @ 72057594037927935 : 1 .. '!items!fb582bb9d8f6305c' @ 0 : 0; will stop at (end)
-2026/10/25-11:38:19.660 43fa4 Manual compaction at level-1 from '!folders!1d197a49b3a77e37' @ 72057594037927935 : 1 .. '!items!fb582bb9d8f6305c' @ 0 : 0; will stop at (end)
+2026/11/01-11:01:00.848 6ff8 Recovering log #318
+2026/11/01-11:01:00.988 6ff8 Delete type=0 #318
+2026/11/01-11:01:00.988 6ff8 Delete type=3 #316
+2026/11/02-08:47:06.694 353c Level-0 table #322: started
+2026/11/02-08:47:06.694 353c Level-0 table #322: 0 bytes OK
+2026/11/02-08:47:06.709 353c Delete type=0 #320
+2026/11/02-08:47:06.746 353c Manual compaction at level-0 from '!folders!1d197a49b3a77e37' @ 72057594037927935 : 1 .. '!items!fb582bb9d8f6305c' @ 0 : 0; will stop at '!items!NOclsMachinist00' @ 183 : 1
+2026/11/02-08:47:06.746 353c Compacting 1@0 + 0@1 files
+2026/11/02-08:47:06.798 353c Generated table #323@0: 1 keys, 3949 bytes
+2026/11/02-08:47:06.798 353c Compacted 1@0 + 0@1 files => 3949 bytes
+2026/11/02-08:47:06.812 353c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/02-08:47:06.812 353c Delete type=2 #317
+2026/11/02-08:47:06.815 353c Manual compaction at level-0 from '!items!NOclsMachinist00' @ 183 : 1 .. '!items!fb582bb9d8f6305c' @ 0 : 0; will stop at (end)
+2026/11/02-08:47:06.815 353c Manual compaction at level-1 from '!folders!1d197a49b3a77e37' @ 72057594037927935 : 1 .. '!items!fb582bb9d8f6305c' @ 0 : 0; will stop at '!items!NOclsMachinist00' @ 184 : 1
+2026/11/02-08:47:06.815 353c Compacting 1@1 + 1@2 files
+2026/11/02-08:47:06.924 353c Generated table #324@1: 91 keys, 111767 bytes
+2026/11/02-08:47:06.924 353c Compacted 1@1 + 1@2 files => 111767 bytes
+2026/11/02-08:47:06.938 353c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/02-08:47:06.938 353c Delete type=2 #265
+2026/11/02-08:47:06.940 353c Delete type=2 #323
+2026/11/02-08:47:07.049 353c Manual compaction at level-1 from '!items!NOclsMachinist00' @ 184 : 1 .. '!items!fb582bb9d8f6305c' @ 0 : 0; will stop at (end)

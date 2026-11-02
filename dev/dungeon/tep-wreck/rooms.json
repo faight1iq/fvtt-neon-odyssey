@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "name": "Breach Lock",
+  "read": "Your helmet lamps find a hall torn open to the moon, its organic hatch buckled inward like a broken shell. Grey dust has drifted across the floor in silent dunes. Against the north wall lies an empty spacesuit, far too tall and far too thin, with four arms folded neatly across its chest.",
+  "notes": "<p>The way in. The Eleventh Hour sets down on the moon's surface outside the east hatch. The whole wreck is airless and in low gravity: crew wear the vacuum suits from the cargo hold, jump distances are doubled, and no sound carries except through touch and the suit radios. Rooms are dark unless noted; suit lamps shed bright light for 30 feet.</p><p>The empty suit was laid out with care, not dropped. Investigation DC 12: its owner climbed out and walked deeper inside.</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> the archway in the middle of the north wall opens onto a ramp up to the Survey Gallery (2). The archway in the middle of the south wall leads to a door into the Lower Concourse (3). The buckled hatch in the east wall leads out to the moon's surface and the ship.</p>"
+ },
+ {
+  "n": 2,
+  "name": "Survey Gallery",
+  "read": "Tall specimen cylinders line the walls in dim teal light, some cracked and empty, some holding things that are better left unnamed. Glyph panels flicker in slow patterns. Against the north wall a docking cradle shaped for a many-legged drone stands empty, and something above you chimes three clear notes through the deck plates.",
+  "notes": "<p>Teal light, dim. The caretaker drone still tends the specimens.</p><p><strong>Encounter:</strong> 1 <strong>Hymn Sentinel</strong>. It chimes three notes and waits. Answering with music (Performance DC 12, or any instrument) or Persuasion DC 13 with a peaceful gesture makes it stand down; it then escorts the crew and opens the gate to the Choir Chamber (11). Attacking it, or ignoring the chime twice, starts a fight. The crystal flute from the Rest Pods (5) gives Advantage on the Performance check.</p><p>Glyph panels (Intelligence with Data or tools, DC 13): the ship is the <em>Hymn of Distances</em>, a survey craft that went looking for \"the choir between the stars.\"</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> the ramp in the middle of the south wall leads down to the Breach Lock (1). The door in the middle of the west wall opens into the Rest Pods (5). The door in the middle of the east wall opens into the Star Chart Room (4).</p>"
+ },
+ {
+  "n": 3,
+  "name": "Lower Concourse",
+  "read": "A wide concourse lies half buried where two great ceiling ribs have fallen across it. Tall alien seats lie toppled like dominoes among scattered cargo pods. Dust hangs in the lamp beams and settles with dreamlike slowness.",
+  "notes": "<p>The fallen ribs make the west half of the room Difficult Terrain. A low-gravity jump clears a rib easily (Athletics DC 8). The cargo pods hold dried rations and spare suit seals, none of it useful to humans.</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> the door in the middle of the north wall leads back to the Breach Lock (1). The opening at the top of the west wall leads to the Conduit Hall (6). The opening at the top of the east wall leads to the Dead Garden (7).</p>"
+ },
+ {
+  "n": 4,
+  "name": "Star Chart Room",
+  "read": "A round holo-table glows faintly in the middle of the room, turning a dim map of stars that do not quite match any chart you know. Two tall seats face it. Data crystals lie scattered across the floor, each one flickering when your light touches it.",
+  "notes": "<p>The holo-table shows the Hymn's survey route. Intelligence with Data or tools, DC 13: the route ends at a ringed giant (Corona Regis, jump 10), and a cloud marked with the Hymn's word for \"choir\" drifts beyond it: the volt-weavers' path, and the Eleventh Hour's jump 11.</p><p>No encounter.</p><p><strong>Treasure:</strong> the <strong>Alien Star Chart</strong> (the data crystals, gathered in 1 minute; worth 300 credits to a buyer at Starbase Scratching Post or Grist).</p><p><strong>Exits:</strong> the door in the middle of the west wall leads back to the Survey Gallery (2). The opening in the middle of the east wall leads into the Engine Annex (8).</p>"
+ },
+ {
+  "n": 5,
+  "name": "Rest Pods",
+  "read": "Six sleep pods ring this small, quiet room. Two are occupied by tall, thin, four-armed figures, dried to leather and parchment, their hands still folded. A cup lies on its side on the floor where it fell long ago, and small trinkets sit arranged on a shelf as if someone meant to come back for them.",
+  "notes": "<p>The Hymn's crew. They died in their sleep when the ship lost power. Medicine DC 12: they starved slowly, not violently. The Choir Warden in room 11 is built in their image.</p><p>No encounter.</p><p><strong>Treasure:</strong> among the trinkets, a carved crystal flute. Played for the Hymn Sentinel or the Choir Warden, it gives Advantage on the Performance check.</p><p><strong>Exits:</strong> the door in the middle of the east wall leads back to the Survey Gallery (2).</p>"
+ },
+ {
+  "n": 6,
+  "name": "Conduit Hall",
+  "read": "Thick power conduits run the length of the west wall, split open like dry riverbeds. Pale blue arcs crawl along the cracks in total silence, and the scorch marks around them are fresh. A fallen maintenance frame leans against the east wall below a closed door.",
+  "notes": "<p>Pale blue light from the arcs. The conduits still carry the dregs of the Hymn's power to the beacon.</p><p><strong>Trap: Arc Discharge.</strong> The cracked conduits along the west wall spit a sheet of blue lightning at anyone who moves within 5 feet of them. Dexterity save DC 12; 2d8 Lightning damage on a failure, half on a success. Spot: Perception or Investigation DC 12 notices the arcs jump toward movement. Avoid by keeping to the east side; disarm by cutting the conduit feed (tools DC 12) or by throwing something metal at the wall to discharge it for 1 minute.</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> the opening at the right end of the south wall leads back to the Lower Concourse (3). The locked door in the middle of the east wall leads to the Vent Chamber (9): Athletics DC 14 or tools DC 13 to open, or it opens freely from the other side.</p>"
+ },
+ {
+  "n": 7,
+  "name": "Dead Garden",
+  "read": "Black dry tendrils hang from the plant beds like burnt hair, and seed pods crunch underfoot with no sound at all. Clusters of pale crystal sprout from the floor along the walls, glittering in your lamps. Something among the crystals shifts on six glassy legs.",
+  "notes": "<p>The Hymn's hydroponic garden, long dead. The crystal clusters are nests.</p><p><strong>Encounter:</strong> 2 <strong>Crystal Crawler</strong>s. They only defend their nests: they attack anyone within 10 feet of the crystal clusters along the walls and leave alone anyone who backs off. Food or a bright light tossed away from the nests (Animal Handling DC 12) draws them off. A crew that walks the middle of the room is never attacked.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> the opening at the left end of the south wall leads back to the Lower Concourse (3). The gate in the middle of the west wall opens into the Laboratory (10); it is stuck, Athletics DC 10 in the low gravity.</p>"
+ },
+ {
+  "n": 8,
+  "name": "Engine Annex",
+  "read": "Two ribbed engine housings curl against the walls like sleeping beasts, cold to the touch. Ribbed pipes run between them into the floor. A cracked control lectern still shows one frozen line of glyphs, glowing faintly red.",
+  "notes": "<p>The Hymn's engines are drained dry, not broken. Reading the lectern (Investigation DC 12, or Intelligence with Data DC 12): the last log says the choir came, fed on the engines and left; the crew sealed the Seed away and waited. A hint of what jump 11 brings.</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> the archway in the middle of the west wall leads back to the Star Chart Room (4). The gate at the left end of the south wall leads to the Choir Chamber (11): it opens for the Hymn Sentinel, or with tools DC 14 or Athletics DC 15.</p>"
+ },
+ {
+  "n": 9,
+  "name": "Vent Chamber",
+  "read": "Air scrubber towers stand around a huge round grille in the floor, and pressure gauges along the pipes still twitch. Warning glyphs are painted in bright red around the grille. Through your boots you feel a low, rising shudder, like a breath being held.",
+  "notes": "<p>Sealed behind the locked door, this chamber kept a pocket of pressure in its tanks.</p><p><strong>Trap: Vent Purge.</strong> When anyone crosses the middle of the floor, the vent blasts out the chamber's stale air and slams them to the deck. Strength save DC 12; 2d6 Bludgeoning damage and the Prone condition on a failure, half damage only on a success. Spot: Perception or Investigation DC 12 reads the twitching gauges and the warning glyphs. Avoid by walking along the walls; disarm by venting the tanks first at a scrubber tower (tools DC 12).</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> the archway in the middle of the north wall opens into the Beacon Room (12). The archway at the top of the west wall leads to the Conduit Hall (6) through the door that opens freely from this side.</p>"
+ },
+ {
+  "n": 10,
+  "name": "Laboratory",
+  "read": "Lab benches crowd the walls under racks of sample jars and strange instruments, all still where their owners set them down. Spilled crystals glitter on the floor beside a broken stool. On one bench a data slate glows softly, as if it has been waiting a very long time for someone to read it.",
+  "notes": "<p>The data slate is the Hymn's research log. Intelligence with Data or tools, DC 13 (Sparks can try): the Lantern Seed is a brood lantern. It calls \"the choir\" to it, and the choir eats power. The Hymn's scientists meant to study it and paid for it. Whether the crew takes the Seed anyway is their choice.</p><p>No encounter.</p><p><strong>Treasure:</strong> a <strong>Healing Stim</strong> in a sealed sample case on the bench.</p><p><strong>Exits:</strong> the archway in the middle of the north wall leads back through the stuck gate into the Dead Garden (7).</p>"
+ },
+ {
+  "n": 11,
+  "name": "Choir Chamber",
+  "read": "Four round crystal pillars stand around a small pedestal, and on it rests a lantern-shaped seed that glows like a held breath. Curved choir benches line the walls. Between the pillars a tall, four-armed figure of dark resin straightens, the reeds in its hollow chest humming a question you feel in your teeth.",
+  "notes": "<p>Teal light. The four pillars are the resonance pylons.</p><p><strong>Encounter:</strong> 1 <strong>Choir Warden</strong> (boss). It asks, in music and gesture, whether the crew will carry the Seed home to the choir. Agreeing convincingly (Deception or Persuasion DC 14, or Performance DC 13) makes it bow and hand over the Seed. Touching the Seed first starts the fight.</p><p><strong>Pylons:</strong> a creature next to one can silence it with an Action (Athletics DC 12, a tool check, or a hit vs AC 12 for 5 or more). Each silenced pylon deals 5 Thunder damage to the Warden and costs it its next Response. Two silenced: it loses Epic Boss Resistance. All four: Stunned until the end of its next turn.</p><p><strong>Treasure:</strong> <strong>The Lantern Seed</strong> (story item; worth 5,000 credits to the right buyer, and it draws the volt-weavers at jump 11).</p><p><strong>Exits:</strong> the gate in the middle of the north wall leads back to the Engine Annex (8).</p>"
+ },
+ {
+  "n": 12,
+  "name": "Beacon Room",
+  "read": "A tall spire against the north wall pulses teal light in a slow, patient rhythm: the distress call that brought you here. Relay consoles flicker under tangled cables. Behind you, the way you came drops away into a dark shaft.",
+  "notes": "<p>Bright teal light. The beacon has been calling for help for longer than human records go back.</p><p>Shutting the beacon off (Intelligence with Data or tools, DC 12) is a kindness: the Sentinel, if it is escorting the crew, chimes a soft chord of thanks. The relay log also shows the Hymn's last position and course, which K&amp;R will want at Grist.</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> the archway in the middle of the west wall opens onto a drop shaft down to the Vent Chamber (9) (Athletics DC 10 to climb in low gravity, or simply float down). The doorway in the middle of the east wall is a hull hatch, jammed shut.</p>"
+ }
+]

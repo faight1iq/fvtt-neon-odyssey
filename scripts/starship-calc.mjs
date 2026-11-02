@@ -396,7 +396,7 @@ export function checkShip(s, parts, { armor, maxDex } = {}) {
   const required = [
     ["Habitat", habitats.some(p => !isStation(p)), "crew quarters, life support or passenger space"],
     ["Command & Control", has("nexus") || has("comms") || habitats.some(p => p.c.hudSystem === "command"), "a bridge station, Nexus Core or Communications"],
-    ["Navigation", has("sensory") || habitats.some(p => p.c.hudSystem === "navigation"), "Sensory Gear or a sensors station"],
+    ["Navigation", has("sensory") || habitats.some(p => p.c.hudSystem === "navigation"), "Sensory Gear or a Navigator Station"],
     ["Power Systems", has("power"), "a Power Source"],
     ["Propulsion", has("propulsion"), "a Propulsion system"]
   ];

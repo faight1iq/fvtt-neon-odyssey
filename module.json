@@ -2,7 +2,7 @@
   "id": "fvtt-neon-odyssey",
   "title": "Foundry VTT Neon Odyssey -by Faight",
   "description": "A custom Foundry VTT Port for Neon Odyssey",
-  "version": "261026.13.36",
+  "version": "261102.08.45",
   "compatibility": {
     "minimum": "1",
     "verified": "13.351",
@@ -222,6 +222,18 @@
         "ASSISTANT": "OWNER"
       },
       "flags": {}
+    },
+    {
+      "name": "adventures",
+      "label": "Adventures",
+      "path": "packs/adventures",
+      "type": "Adventure",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     }
   ],
   "packFolders": [
@@ -240,7 +252,8 @@
         "actors",
         "monster-features",
         "starship-components",
-        "scenes"
+        "scenes",
+        "adventures"
       ]
     }
   ],
@@ -263,7 +276,8 @@
     "scripts/ship-hud.mjs",
     "scripts/ship-state.mjs",
     "scripts/sector-hud.mjs",
-    "scripts/radar-link.mjs"
+    "scripts/radar-link.mjs",
+    "scripts/party-cards.js"
   ],
   "styles": [
     "styles/starship-sheet.css",

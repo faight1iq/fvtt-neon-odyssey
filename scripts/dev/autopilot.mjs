@@ -269,7 +269,7 @@ async function bigShipTurn(tok) {
   // Helm: Maneuver, then the spot that brings the most damage onto the weakest targets.
   const helm = roles("helmsman")[0];
   if ( await act(ship, helm, "helmsman", "Maneuver") ) {
-    await waitFor(() => getState(ship).helm === 1 && getState(ship).speed > 0);
+    await waitFor(() => getState(ship).helm === 1 && getState(ship).bands >= 1);   // Maneuver's forward hex is done
     const foes = weakestFirst(enemiesOf(tok));
     let best = null;
     for ( const opt of reachable(tok) ) {
@@ -438,7 +438,7 @@ async function fighterTurn(tok) {
   const canPay = n => (tempo(ship) >= n) || (getState(ship).strain + 2 * (n - tempo(ship)) <= mt);
   let fired = false;
   if ( canPay(1) && await act(ship, null, "helmsman", "Maneuver") ) {
-    await waitFor(() => getState(ship).helm === 1 && getState(ship).speed > 0);
+    await waitFor(() => getState(ship).helm === 1 && getState(ship).bands >= 1);   // Maneuver's forward hex is done
     const bc = center(big), brot = big.rotation ?? 0;
     let best = null;
     for ( const opt of reachable(tok) ) {

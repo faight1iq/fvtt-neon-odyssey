@@ -489,10 +489,11 @@ export function crewBonus(actor, role) {
   return blank(b[roleKey]) ? quality : Number(b[roleKey]);
 }
 
-/* Stations are tools (John, 2026-10-25): at a station you are proficient with it. Station check = d20 + the
- * station's ability + your PB + the station bonus (the ship's PB). A paired skill you are also proficient in
- * gives Advantage (2024 rule). A ship's own crew (no characters, or a Crew item set) uses crew quality in place
- * of ability + PB. */
+/* Station checks (John, 2026-11-01; replaces "stations are tools"): d20 + the character's best paired skill
+ * for the station (the skill modifier: ability + proficiency/expertise) + the station bonus + the ship's PB.
+ * No Advantage from paired skills. A station with no paired skills (Deck Hand) uses its ability modifier.
+ * A ship's own crew (no characters, or a Crew item set) uses crew quality in place of the skill modifier.
+ * The station bonus is flags["fvtt-neon-odyssey"].stationBonus[role] on the ship (default 0). */
 export const STATION_ABILITY = { commander: "cha", helmsman: "dex", pilot: "dex", copilot: "dex", navigator: "wis",
   engineer: "int", gunner: "dex", deck: "con", medic: "wis", cook: "con" };
 export const STATION_SKILLS = { commander: ["per", "itm", "ins"], helmsman: ["slt", "acr"], pilot: ["slt", "acr"],
@@ -512,20 +513,37 @@ export function stationCheck(ship, crewActor, role) {
   out.dice = d20(out.advantage, out.disadvantage);
   return out;
 }
+/** The station bonus for a role (a +1 targeting computer, a +2 racing helm), from the ship's stationBonus flag. */
+export function stationBonusOf(ship, role) {
+  const b = baseActor(ship)?.flags?.[MODULE_ID]?.stationBonus ?? ship?.flags?.[MODULE_ID]?.stationBonus ?? {};
+  const key = (role === "pilot" || role === "copilot") ? "helmsman" : role;
+  return Number(b?.[key] ?? b?.[role]) || 0;
+}
+/** A character's best paired skill for a station: { key, label, total }. No paired skills: the station's ability. */
+export function stationSkill(actor, role) {
+  const keys = STATION_SKILLS[role] ?? [];
+  let best = null;
+  for ( const k of keys ) {
+    const sk = actor?.system?.skills?.[k];
+    if ( !sk ) continue;
+    const total = Number(sk.total ?? sk.mod) || 0;
+    if ( !best || (total > best.total) ) best = { key: k, label: CONFIG.DND5E.skills[k]?.label ?? k, total };
+  }
+  if ( best ) return best;
+  const ab = STATION_ABILITY[role] ?? "dex";
+  return { key: ab, label: ab.toUpperCase(), total: Number(actor?.system?.abilities?.[ab]?.mod) || 0 };
+}
 function stationCheckBase(ship, crewActor, role) {
   const spb = shipProf(ship);
+  const sb = stationBonusOf(ship, role);
+  const sbText = sb ? `, station ${sb >= 0 ? "+" : ""}${sb}` : "";
   if ( usesOwnStats(crewActor, ship) ) {
-    const ab = STATION_ABILITY[role] ?? "dex";
-    const mod = Number(crewActor.system?.abilities?.[ab]?.mod) || 0;
-    const prof = Number(crewActor.system?.attributes?.prof) || 0;
-    const skills = (STATION_SKILLS[role] ?? []).filter(k => (Number(crewActor.system?.skills?.[k]?.value) || 0) >= 1);
-    const advantage = skills.length > 0;
-    const names = skills.map(k => CONFIG.DND5E.skills[k]?.label ?? k);
-    return { bonus: mod + prof + spb, advantage,
-      label: `${ab.toUpperCase()} ${mod >= 0 ? "+" : ""}${mod}, PB +${prof}, ship +${spb}${advantage ? `; Advantage (${names.join(", ")})` : ""}` };
+    const sk = stationSkill(crewActor, role);
+    return { bonus: sk.total + sb + spb, advantage: false,
+      label: `${sk.label} ${sk.total >= 0 ? "+" : ""}${sk.total}${sbText}, ship +${spb}` };
   }
   const q = crewBonus(ship, role);
-  return { bonus: q + spb, advantage: false, label: `crew +${q}, ship +${spb}` };
+  return { bonus: q + sb + spb, advantage: false, label: `crew +${q}${sbText}, ship +${spb}` };
 }
 
 /** Set by ship-fire while it rolls a ship weapon: the character firing (null = the ship's own crew). */
@@ -1273,6 +1291,14 @@ export function canUse(ship, actor, role, activity) {
   // A disabled ship can't move, fire or jam; the rest of its crew's work goes on.
   if ( disabledReason(ship) && (["helmsman", "gunner", "pilot", "copilot"].includes(role) || DISABLED_BLOCKED.has(activity?.name)) ) {
     return { ok: false, why: `${ship.name} is disabled (${disabledReason(ship)})` };
+  }
+  // Maneuver gives the ship its Speed and moves it one hex forward (John, 2026-11-02): a ship with no Speed
+  // (Propulsion Offline, or a Speed of 0) can't use it.
+  if ( activity?.name === "Maneuver" ) {
+    const f = ship?.flags?.[MODULE_ID] ?? {};
+    const raw = Number.isFinite(Number(f.speed)) ? Number(f.speed) : Number(ship?.system?.attributes?.movement?.[f.movementKey ?? "fly"]);
+    if ( roleOffline(ship, "helmsman") ) return { ok: false, why: `${ship.name}: Propulsion is Offline` };
+    if ( Number.isFinite(raw) && raw < 1 ) return { ok: false, why: `${ship.name} has no Speed` };
   }
   if ( !inCombat(ship) ) return { ok: true };
   const used = econOf(ship)[crewKey(ship, actor, role)] ?? {};

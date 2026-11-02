@@ -340,7 +340,7 @@ async function crewBonusDialog(ship) {
   const field = (k, label, placeholder) => `<div class="form-group"><label>${label}</label>
     <input type="number" name="${k}" value="${b[k] ?? ""}" placeholder="${placeholder}"></div>`;
   const q = crewBonus(ship, "any");
-  const content = `<p>Crew quality stands in for a crew member's ability + PB; the ship's PB is added on station checks.
+  const content = `<p>Crew quality stands in for a crew member's skill modifier; the station bonus and the ship's PB are added on station checks.
     A Crew item on the ship (Green +2, Regular +4, Veteran +6, Elite +8) sets the quality. Leave a station blank to use it.</p>
     ${field("quality", "Crew quality (no Crew item)", 2)}
     ${["commander", "helmsman", "navigator", "engineer", "gunner"].map(r => field(r, ROLE_LABEL[r], q)).join("")}`;
