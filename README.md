@@ -27,6 +27,17 @@ The **Adventures** compendium (in the Neon Odyssey compendium folder) holds two 
 
 In the party version, encounters are written for 4 characters, with additions for each character beyond 4. The K&R crew Quill, Sparks and Gorsa can be hired to fill any station no player takes.
 
+## Asteroids on sector maps
+
+Sector maps can hold drifting asteroids. The party version's **Cinder Drift** sector map comes with 51 asteroids (36 Small, 6 Medium, 7 Large, 2 Whoa!) and the **Asteroid Belt** token.
+
+1. Put the **Eleventh Hour** and the **Asteroid Belt** token in the combat. Individual asteroids never join the turn order.
+2. On the Asteroid Belt's turn every asteroid moves one hex at a time along its facing, fastest first (Small 5, Medium 3, Large 2, Whoa! 1 hexes per round), and then the turn passes on.
+3. Asteroids that meet bounce off each other like billiard balls. A rock that hits a ship deals its Strain (the pilot may react, DC 14, to halve it). A ship that flies into a rock's hex also takes its Strain, but only while a combat is running on the scene.
+4. Asteroids that leave the map come back in on the opposite edge, and they always sit on hex centres.
+
+Turn an asteroid token to change its heading. The GM can script the belt through `game.modules.get("fvtt-neon-odyssey").api.asteroids`: `setup({ scene, count })`, `addBelt(scene)`, `spawn({ scene, x, y, rotation, speed, size })`, `spawnIncoming({ scene, ship })`, `stepAll(scene)`, `step(token)`, `setSpeed(token, n)`, `clear(scene)` and `migrate(scene)`.
+
 ## Credits
 
 - Module, engine, adaptation, maps and art: John Brown (Faight).

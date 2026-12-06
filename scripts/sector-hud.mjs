@@ -23,6 +23,7 @@ import { MODULE_ID, systemOffline, countsTowardOffline, getState, shipSpeed, nex
   useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey } from "./ship-state.mjs";
 import { ROLE_ITEMS } from "./crew-stations.mjs";
 import { blockRect } from "./ship-hud.mjs";
+import "./asteroids.mjs";
 
 const PACK_ID = `${MODULE_ID}.class-features`;
 const ROLE_ORDER = ["any", "commander", "helmsman", "navigator", "engineer", "gunner", "medic", "cook"];
