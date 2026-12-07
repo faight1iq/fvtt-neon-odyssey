@@ -23,11 +23,171 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactMachine0000": {
+        "_id": "NOactMachine0000",
+        "type": "utility",
+        "name": "Activate Protocols",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Bonus Action. For 10 minutes: Construct creature type; Cosmic Smite also Blinds and Deafens the target until the start of your next turn; Reaction ranged attack on another target in range after a ranged hit; enemies cannot gain Advantage against you and you ignore Disadvantage on your attack rolls and saving throws. Once per Long Rest, or restore it by expending a level 5 spell slot (no action required)."
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roles": [],
+        "effects": [
+          {
+            "_id": "NOeffMachine0000"
+          }
+        ]
+      },
+      "NOactMachineRest": {
+        "_id": "NOactMachineRest",
+        "type": "utility",
+        "name": "Restore Use (Level 5 Slot)",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Expend a level 5 spell slot (no action required) to restore your use of More Machine than Mortal."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roles": []
+      },
+      "NOactMachineMult": {
+        "_id": "NOactMachineMult",
+        "type": "utility",
+        "name": "Multi-Target Array",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Reaction, while the protocols are active: when you hit a target with a Ranged weapon, make one attack with a Ranged weapon against another target within range."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roles": []
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",
@@ -39,7 +199,36 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOeffMachine0000",
+      "name": "More Machine than Mortal",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "changes": [],
+      "duration": {
+        "seconds": 600
+      },
+      "description": "<p>Construct creature type; Disruptor Pulse; Multi-Target Array; Threat Simulator (no Advantage against you; you ignore Disadvantage on your attacks and saves).</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1790103997332,
+        "modifiedTime": 1790103997332,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!3884f505886bc734.NOeffMachine0000"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

@@ -23,11 +23,123 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactUrbanLegend": {
+        "_id": "NOactUrbanLegend",
+        "type": "utility",
+        "name": "Urban Legend",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Activate when you activate Rage of the Streets; lasts for its duration. Combo Breaker: two attacks with an Unarmed Strike or improvised weapon as a Bonus Action. Shrug It Off: Resistance to two damage types of your choice (add by hand). Street Runner: Speed doubled. Once per Long Rest, or restore it by expending a level 5 spell slot (no action required)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roles": [],
+        "effects": [
+          {
+            "_id": "NOeffUrban000000"
+          }
+        ]
+      },
+      "NOactUrbanRestor": {
+        "_id": "NOactUrbanRestor",
+        "type": "utility",
+        "name": "Restore Use (Level 5 Slot)",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Expend a level 5 spell slot (no action required) to restore your use of Urban Legend."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roles": []
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",
@@ -39,7 +151,43 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOeffUrban000000",
+      "name": "Urban Legend",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk",
+          "mode": 1,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "duration": {
+        "seconds": 60
+      },
+      "description": "<p>Street Runner: Speed doubled. Combo Breaker: two unarmed or improvised attacks as a Bonus Action. Shrug It Off: add Resistance to two damage types by hand.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1790103997332,
+        "modifiedTime": 1790103997332,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!e26563870e1df085.NOeffUrban000000"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

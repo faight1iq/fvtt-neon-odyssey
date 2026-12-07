@@ -23,7 +23,108 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactRage0000000": {
+        "_id": "NOactRage0000000",
+        "type": "utility",
+        "name": "Rage of the Streets",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Bonus Action: expend one use of Cosmic Conduit to fill yourself with fury for 1 minute. When you activate it, and as a Bonus Action on later turns, make one attack with an Unarmed Strike or improvised weapon."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roles": [],
+        "effects": [
+          {
+            "_id": "NOeffRage0000000"
+          }
+        ]
+      },
+      "NOactRageAttack0": {
+        "_id": "NOactRageAttack0",
+        "type": "utility",
+        "name": "Rage Attack",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Bonus Action on turns after activation, while the fury lasts: one attack with an Unarmed Strike or improvised weapon."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roles": []
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -39,7 +140,36 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOeffRage0000000",
+      "name": "Rage of the Streets",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "changes": [],
+      "duration": {
+        "seconds": 60
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1790103997332,
+        "modifiedTime": 1790103997332,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!9ee48491bca83c5b.NOeffRage0000000"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

@@ -23,7 +23,114 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactTacDash0000": {
+        "_id": "NOactTacDash0000",
+        "type": "utility",
+        "name": "Pursuit Chassis: Dash",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Bonus Action: take the Dash action and double your jump distance until the end of your turn. (Requires the Pursuit Chassis implant.)"
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roles": []
+      },
+      "NOactTacCommand0": {
+        "_id": "NOactTacCommand0",
+        "type": "utility",
+        "name": "Vox Amplifier: Command",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Cast Command once without a spell slot; regain this on a Long Rest. The target has Disadvantage on the saving throw. (Requires the Vox Amplifier implant.)"
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "max": "1",
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "roles": []
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -39,7 +146,41 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOeffOptical0000",
+      "name": "Optical Scanner",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "changes": [
+        {
+          "key": "system.attributes.senses.ranges.darkvision",
+          "mode": 4,
+          "value": "60",
+          "priority": null
+        }
+      ],
+      "duration": {},
+      "description": "<p>Darkvision 60 feet. Enable only if you chose the Optical Scanner implant. Advantage on Investigation and Perception checks is applied by hand.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1790103997332,
+        "modifiedTime": 1790103997332,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!366b2b9416144329.NOeffOptical0000"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

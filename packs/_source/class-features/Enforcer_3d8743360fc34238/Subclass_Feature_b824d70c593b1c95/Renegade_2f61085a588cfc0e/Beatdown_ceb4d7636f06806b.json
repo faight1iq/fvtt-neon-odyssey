@@ -23,7 +23,69 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactBeatdown000": {
+        "_id": "NOactBeatdown000",
+        "type": "save",
+        "name": "Beatdown",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Reaction when an enemy moves within 5 feet of you, or you move within 5 feet of an enemy. The target makes a Strength save or has the Prone condition."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.str.mod"
+          }
+        },
+        "effects": [
+          {
+            "_id": "NOeffProne000000",
+            "onSave": false
+          }
+        ]
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -39,7 +101,36 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOeffProne000000",
+      "name": "Prone (Beatdown)",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "changes": [],
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [
+        "prone"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1790103997332,
+        "modifiedTime": 1790103997332,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ceb4d7636f06806b.NOeffProne000000"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

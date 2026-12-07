@@ -23,7 +23,118 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactPeaceImbue0": {
+        "_id": "NOactPeaceImbue0",
+        "type": "utility",
+        "name": "Imbue Weapon",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "When you take the Attack action, expend one use of Cosmic Conduit to imbue one Ranged weapon you are holding for 10 minutes or until you use this feature again."
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roles": []
+      },
+      "NOactPeacekeeper": {
+        "_id": "NOactPeacekeeper",
+        "type": "save",
+        "name": "Subdue (Cosmic Smite)",
+        "img": "icons/svg/aura.svg",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Expend one use of Cosmic Conduit when you take the Attack action to imbue a Ranged weapon for 10 minutes: ignore Half Cover and cast Cosmic Smite as a Bonus Action after a ranged hit. The target makes a Constitution save or is Restrained for 1 minute, repeating the save at the end of each of its turns."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "_id": "NOeffRestrained0",
+            "onSave": false
+          }
+        ]
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -39,7 +150,38 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOeffRestrained0",
+      "name": "Restrained (Peacekeeper)",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "changes": [],
+      "duration": {
+        "seconds": 60
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [
+        "restrained"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1790103997332,
+        "modifiedTime": 1790103997332,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6b4b27ec38b82869.NOeffRestrained0"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0
