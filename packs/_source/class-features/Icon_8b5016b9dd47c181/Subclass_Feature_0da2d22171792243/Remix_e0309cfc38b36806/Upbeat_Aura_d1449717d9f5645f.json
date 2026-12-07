@@ -23,7 +23,128 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactUpbeatAura": {
+        "_id": "NOactUpbeatAura",
+        "type": "utility",
+        "name": "Upbeat Aura",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "magic",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "iconic-inspiration",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "30-foot Emanation from you. Heard up to 300 feet away. Lasts 1 minute, until you are Incapacitated, or until dismissed. May be part of a Magic action to cast a spell."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "count": "1",
+            "contiguous": false,
+            "type": "radius",
+            "size": "30",
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOeffUpbeatGlide"
+          }
+        ]
+      },
+      "NOactUpbeatTag0": {
+        "_id": "NOactUpbeatTag0",
+        "type": "utility",
+        "name": "Tempo Tag",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "",
+          "value": null,
+          "override": false,
+          "condition": "Once per turn, you move to a space within 5 feet of an enemy"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Tag the enemy until the end of your next turn: Speed reduced by 20 feet. If it takes damage, the tag ends and it takes Psychic damage equal to one roll of your Iconic Inspiration die."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "roll": {
+          "formula": "@scale.icon.inspiration",
+          "name": "Tempo Tag damage",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -39,7 +160,43 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOeffUpbeatGlide",
+      "name": "Upbeat Aura: Glide Roll",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.abilities.dex.save.roll.mode",
+          "mode": 5,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "duration": {
+        "seconds": 60
+      },
+      "description": "Advantage on Dexterity saving throws while in the aura.",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!d1449717d9f5645f.NOeffUpbeatGlide"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0
