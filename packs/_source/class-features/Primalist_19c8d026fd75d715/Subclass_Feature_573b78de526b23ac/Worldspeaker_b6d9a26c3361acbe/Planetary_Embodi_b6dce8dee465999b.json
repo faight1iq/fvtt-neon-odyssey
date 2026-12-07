@@ -23,11 +23,420 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactPlanEmbod01": {
+        "_id": "NOactPlanEmbod01",
+        "type": "utility",
+        "name": "Embody (Primal Channel)",
+        "img": "icons/magic/nature/leaf-glow-triple-green.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Bonus Action: expend a use of Primal Channel (spend it on the Primal Channel feature by hand) to embody the power of a world soul for 10 minutes. It ends early if you dismiss it, have the Incapacitated condition, or use this feature again. Choose an embodiment: Abundant, Defiled, Turbulent or Unforgiving."
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactPlanEmbod02": {
+        "_id": "NOactPlanEmbod02",
+        "type": "utility",
+        "name": "Embody (matching world, free use)",
+        "img": "icons/magic/nature/leaf-glow-triple-green.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Bonus Action: if you embody the bond that matches a world you are currently on, you can activate this feature without expending Primal Channel once; regained on a Long Rest. Duration 10 minutes, as Embody (Primal Channel)."
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactPlanEmbod03": {
+        "_id": "NOactPlanEmbod03",
+        "type": "heal",
+        "name": "Abundant",
+        "img": "icons/magic/nature/leaf-glow-triple-green.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "On activation, one creature you can see within 30 feet regains 1d8 Hit Points. For the duration, when you restore Hit Points to a creature you can add your Wisdom modifier (minimum +1) to the total, +2 more if your World Bond is Abundant."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "healing": {
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "number": 1,
+          "denomination": 8,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          }
+        },
+        "effects": []
+      },
+      "NOactPlanEmbod04": {
+        "_id": "NOactPlanEmbod04",
+        "type": "save",
+        "name": "Defiled",
+        "img": "icons/magic/nature/leaf-glow-triple-green.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "On activation, or as a Bonus Action on later turns: one creature you can see within 30 feet takes damage equal to your Wisdom modifier (minimum 1) of your World Bond damage type, and on a failed Constitution save has Disadvantage on attack rolls and ability checks until the start of your next turn. If your World Bond is Defiled, the target has Disadvantage on the save. Set the damage type and the damage formula by hand."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.wis.mod"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "max(1, @abilities.wis.mod)"
+              },
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [],
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "effects": []
+      },
+      "NOactPlanEmbod05": {
+        "_id": "NOactPlanEmbod05",
+        "type": "save",
+        "name": "Turbulent",
+        "img": "icons/magic/nature/leaf-glow-triple-green.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "On activation, or as a Bonus Action on later turns: a creature you can see within 30 feet has its Speed halved until the start of your next turn and, on a failed Strength save, is pushed up to 10 feet horizontally in a direction you choose (15 feet if your World Bond is Turbulent)."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.wis.mod"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "effects": []
+      },
+      "NOactPlanEmbod06": {
+        "_id": "NOactPlanEmbod06",
+        "type": "save",
+        "name": "Unforgiving",
+        "img": "icons/magic/nature/leaf-glow-triple-green.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "On activation, or as a Bonus Action on later turns: blast a creature you can see within 30 feet. On a failed Dexterity save it takes d6s equal to your Wisdom modifier (minimum 1d6) of your World Bond damage type and starts burning. If your World Bond is Unforgiving, a successful save halves the damage and nothing else. Set the damage type by hand."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.wis.mod"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "max(1, @abilities.wis.mod)d6"
+              },
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [],
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "effects": []
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",

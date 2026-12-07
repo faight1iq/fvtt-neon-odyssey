@@ -23,7 +23,64 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactBiomeSanc01": {
+        "_id": "NOactBiomeSanc01",
+        "type": "utility",
+        "name": "Sanctuary Recovery",
+        "img": "icons/magic/nature/leaf-glow-triple-green.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "While Planetary Embodiment is active, you project a 10-foot Emanation. Allies in it have Resistance to the damage type of your Worldly Resistance (apply by hand). When you or an ally takes damage of that type, the target can take a Reaction to expend and roll one Hit Point Die to regain Hit Points equal to the number rolled. Roll the Hit Die from the target's sheet; this activity only records the use."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "type": "radius",
+            "size": "10",
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
