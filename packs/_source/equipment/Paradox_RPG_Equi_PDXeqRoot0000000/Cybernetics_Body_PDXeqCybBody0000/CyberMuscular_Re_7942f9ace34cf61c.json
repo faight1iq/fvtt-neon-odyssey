@@ -1,0 +1,131 @@
+{
+  "_id": "7942f9ace34cf61c",
+  "name": "CyberMuscular Replacement III",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/cybermuscular-replacement-iii.webp",
+  "folder": "PDXeqCybBody0000",
+  "sort": 110000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790136701001,
+    "modifiedTime": 1790136701001,
+    "lastModifiedBy": null
+  },
+  "effects": [
+    {
+      "_id": "a988d74a482bea14",
+      "name": "Cyber Musculature",
+      "img": "icons/commodities/tech/metal-pistons.webp",
+      "origin": null,
+      "transfer": true,
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.str.value",
+          "mode": 4,
+          "value": "22",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!7942f9ace34cf61c.a988d74a482bea14"
+    }
+  ],
+  "type": "equipment",
+  "system": {
+    "description": {
+      "value": "<p><em>Your muscles are replaced with a more efficient cyber musculature (FerroCarb-Kevlar).</em></p><p><em>Procedure:</em> 60 days inpatient.</p><p><strong>Cyber Musculature.</strong> Your Strength score becomes 22 (no effect if already equal or higher). Doesn't stack with Muscle Enhancement.</p><p><strong>Machine Body.</strong> You regain only half the Hit Points from magical healing and from spending Hit Dice, unless <em>Mending</em> is cast on you during that rest.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox RPG (d20 conversion)",
+      "book": "Personal Resource Catalog",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "cybermuscular-replacement-iii",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1496600,
+      "denomination": "gp"
+    },
+    "rarity": "veryRare",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "properties": [],
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": null,
+    "proficient": null,
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "crew": {
+      "value": []
+    }
+  },
+  "_key": "!items!7942f9ace34cf61c"
+}

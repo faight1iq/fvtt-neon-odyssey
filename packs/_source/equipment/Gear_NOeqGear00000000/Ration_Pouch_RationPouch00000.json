@@ -1,0 +1,88 @@
+{
+  "_id": "RationPouch00000",
+  "name": "Ration Pouch",
+  "type": "consumable",
+  "folder": "NOeqGear00000000",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 62000,
+  "system": {
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "154",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "ration-pouch",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 2,
+      "units": "lb"
+    },
+    "price": {
+      "value": 25,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "description": {
+      "value": "<p>Ration Pouches consist of travel-ready food, including dried meat and fruit, dense bread, nuts, and shelf stable pouches or hard containers. See “Malnutrition” in the D&amp;D Beyond Basic Rules for the risks of not eating.</p>",
+      "chat": ""
+    },
+    "properties": [],
+    "type": {
+      "value": "food",
+      "subtype": ""
+    },
+    "uses": {
+      "spent": 0,
+      "max": "1",
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "activities": {},
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": {
+        "page": 154,
+        "book": "Outrunner's Handbook v0.1.1"
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!RationPouch00000"
+}

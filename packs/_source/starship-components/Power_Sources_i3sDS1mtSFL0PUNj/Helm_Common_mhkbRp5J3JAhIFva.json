@@ -1,0 +1,114 @@
+{
+  "_id": "mhkbRp5J3JAhIFva",
+  "name": "Helm (Common)",
+  "type": "equipment",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "description": {
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Power Source</th><td>Helm (Common)</td></tr><tr><th>Power</th><td>6</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>STR</th><td>12</td></tr><tr><th>Daily Burn Rate</th><td>1</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>60000</td></tr><tr><th>Fuel Size</th><td>1</td></tr><tr><th>Descriptive Name</th><td>spell</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>str</th><td>+12</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>+6</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>60000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "601-helm-common",
+    "quantity": 1,
+    "price": {
+      "value": 60000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Power Source",
+        "id": "601-Helm (Common)",
+        "slot": "power",
+        "stats": {
+          "mt": -1,
+          "str": 12,
+          "crew": 1,
+          "power": 6,
+          "compartments": -0.125,
+          "cost": 60000
+        },
+        "info": {
+          "Power Source": "Helm (Common)",
+          "Power": 6,
+          "Mishap": -3,
+          "STR": 12,
+          "Daily Burn Rate": 1,
+          "Crew": 1,
+          "Cost": 60000,
+          "Fuel Size": 1,
+          "Descriptive Name": "spell",
+          "Mishap List": "Crew-Injury,Loss-of-Control,Loss-of-Speed,Backlash,Wild-Magic",
+          "Compartment %": 0.15
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Loss-of-Control",
+          "Loss-of-Speed",
+          "Backlash",
+          "Wild-Magic"
+        ],
+        "hudSystem": "power",
+        "systemRole": "helmsman"
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "i3sDS1mtSFL0PUNj",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936565679,
+    "modifiedTime": 1791936565679,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!mhkbRp5J3JAhIFva"
+}

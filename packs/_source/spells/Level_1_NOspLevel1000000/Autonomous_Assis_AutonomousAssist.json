@@ -1,0 +1,154 @@
+{
+  "_id": "AutonomousAssist",
+  "name": "Autonomous Assistant",
+  "type": "spell",
+  "img": "icons/magic/air/air-burst-spiral-large-blue.webp",
+  "folder": "NOspLevel1000000",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>You gain the service of a special assistant, a digital spirit that appears in an unoccupied space within range and uses the Autonomous Assistant stat block. If you already have an assistant from this spell, the assistant is replaced by the new one. You determine the assistant’s appearance, such as a hardlight digital mascot or a robot helper. Telepathic Connection. While your assistant is within 100 feet of you, you can communicate with it telepathically. Additionally, as a Bonus Action, you can see through the assistant’s eyes and hear what it hears until the start of your next turn, gaining the benefits of any special senses it has. Combat. The assistant is an ally to you and your allies. It rolls its own Initiative and acts on its own turn. An assistant can’t attack, but it can take other actions as normal. Disappearance of the Assistant. When the assistant drops to 0 Hit Points, it disappears. It reappears after you cast this spell again. As a Magic action, you can temporarily dismiss the assistant to a pocket dimension. Alternatively, you can dismiss it forever. As a Magic action while it is temporarily dismissed, you can cause it to reappear in an unoccupied space within 30 feet of you. Whenever the assistant drops to 0 Hit Points or disappears into the pocket dimension, it leaves behind in its space anything it was wearing or carrying. One Assistant Only. You can’t have more than one assistant at a time.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activation": {
+      "type": "hour",
+      "condition": "",
+      "value": null
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "choice": false
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "type": "",
+        "stationary": false
+      }
+    },
+    "range": {
+      "value": "10",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 1,
+    "school": "con",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "activities": {
+      "AutonomousAsutl0": {
+        "_id": "AutonomousAsutl0",
+        "type": "utility",
+        "sort": 0,
+        "activation": {
+          "type": "hour",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "override": false,
+          "concentration": false
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "img": null,
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "identifier": "autonomous-assistant",
+    "method": "spell",
+    "prepared": 0,
+    "sourceClass": ""
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      },
+      "noClasses": [
+        "Gridrunner"
+      ]
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3"
+  },
+  "_key": "!items!AutonomousAssist"
+}

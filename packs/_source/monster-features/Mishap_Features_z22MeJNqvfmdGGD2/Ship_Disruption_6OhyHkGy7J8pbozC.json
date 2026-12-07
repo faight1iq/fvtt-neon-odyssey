@@ -1,0 +1,121 @@
+{
+  "_id": "6OhyHkGy7J8pbozC",
+  "name": "Ship Disruption",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "system": {
+    "description": {
+      "value": "<p>The GM chooses one effect that fits the afflicted system, lasting until the start of the next round: the ship’s Speed drops by 1 (minimum 1); the ship turns 1 facing; the ship’s AC drops by 1; the next action at the afflicted station costs 1 more Tempo; or the afflicted station has disadvantage on its next check.</p>",
+      "chat": ""
+    },
+    "activities": {
+      "gwZ4KphUBacOwK4p": {
+        "_id": "gwZ4KphUBacOwK4p",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0,
+        "name": "",
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "img": null,
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identifier": "disruption",
+    "source": {
+      "revision": 1,
+      "rules": "2024",
+      "custom": "Paradox 5E Starship Mishaps"
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "Starship Mishap",
+    "type": {
+      "value": "monster",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "mishapFeature": "disruption"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "folder": "z22MeJNqvfmdGGD2",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790602898422,
+    "modifiedTime": 1790602898422,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!6OhyHkGy7J8pbozC"
+}

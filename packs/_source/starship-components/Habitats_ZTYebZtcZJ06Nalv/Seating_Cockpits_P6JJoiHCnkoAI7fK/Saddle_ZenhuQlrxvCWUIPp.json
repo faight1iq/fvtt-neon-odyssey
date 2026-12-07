@@ -1,0 +1,106 @@
+{
+  "_id": "ZenhuQlrxvCWUIPp",
+  "name": "Saddle",
+  "type": "equipment",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": {
+      "value": "<p>A small single seat (that can hold a passenger for a short time)</p><table class=\"no-comp\"><tbody><tr><th>Crew</th><td>1</td></tr><tr><th>Passengers</th><td>1</td></tr><tr><th>Cost</th><td>100</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>passengers</th><td>+1</td></tr><tr><th>cost</th><td>100</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "101-saddle",
+    "quantity": 1,
+    "price": {
+      "value": 100,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Habitats",
+        "id": "101-Saddle",
+        "slot": "habitat",
+        "stats": {
+          "crew": 1,
+          "passengers": 1,
+          "cost": 100
+        },
+        "info": {
+          "ID": "101-Saddle",
+          "Name": "Saddle",
+          "Description": "A small single seat (that can hold a passenger for a short time)",
+          "Crew": 1,
+          "Passengers": 1,
+          "Cost": 100,
+          "Mishap List": "Crew-Injury",
+          "Compartments": 0
+        },
+        "mishaps": [
+          "Crew-Injury"
+        ],
+        "hudSystem": "command",
+        "stationRoles": [
+          "pilot"
+        ]
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "P6JJoiHCnkoAI7fK",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566150,
+    "modifiedTime": 1791936566150,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!ZenhuQlrxvCWUIPp"
+}

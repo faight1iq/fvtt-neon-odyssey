@@ -1,0 +1,164 @@
+{
+  "_id": "SpacetimeAnchor0",
+  "name": "Spacetime Anchor",
+  "type": "spell",
+  "img": "icons/magic/control/debuff-chains-blue.webp",
+  "folder": "NOspLevel5000000",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>One Large or smaller object that you touch can’t be altered in form or position for the duration of the spell, supporting up to 16,000 pounds of weight, even if it defies gravity. If the target object is in another creature’s possession, the creature can make an Intelligence saving throw. On a success, the spell has no effect. If the target object can’t be released without moving the object, such as an article of clothing it wears, a creature wearing it has the Restrained condition for the spell’s duration, but as the clothing or armor also can’t be pierced by any force, the target’s AC increases by 5 while Restrained in this way. Smaller objects, such as a glove or bracelet, only reduce the target’s Speed to 0.</p><p><strong>Using a Higher-Level Spell Slot.</strong> Your Concentration can last longer with a spell slot of up to level 6 (up to 10 minutes), 7 (up to 1 hour), or 8+ (up to 8 hours).</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": null
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "choice": false
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "type": "",
+        "stationary": false
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 5,
+    "school": "abj",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "an hourglass or wristwatch",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "activities": {
+      "SpacetimeAncsav0": {
+        "_id": "SpacetimeAncsav0",
+        "type": "save",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "override": false,
+          "concentration": false
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "img": null,
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "save": {
+          "ability": [
+            "int"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    },
+    "identifier": "spacetime-anchor",
+    "method": "spell",
+    "prepared": 0,
+    "sourceClass": ""
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      },
+      "noClasses": [
+        "Cryptist",
+        "Esper",
+        "Machinist",
+        "Gridrunner"
+      ]
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3"
+  },
+  "_key": "!items!SpacetimeAnchor0"
+}

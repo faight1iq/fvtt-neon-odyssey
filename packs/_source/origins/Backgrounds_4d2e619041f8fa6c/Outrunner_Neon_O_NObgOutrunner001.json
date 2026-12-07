@@ -1,0 +1,259 @@
+{
+  "name": "Outrunner (Neon Odyssey Background)",
+  "system": {
+    "description": {
+      "value": "<p>The Outrunner is the recommended build-your-own Neon Odyssey background. The book suggests creating your own background from the package below; customize the choices to fit your character’s history. (You may also use any background from the D&D 2024 rules.)</p><p><strong>Package:</strong> two skill proficiencies of your choice; one tool proficiency of your choice; proficiency with the Computer Interface or Technology Toolkit tool; two vehicle proficiencies (Light Planetary recommended); Common plus two other languages; $2,500 to spend on equipment; +2 to one ability score and +1 to another (or +1 to three), your choice; and one Origin feat of your choice.</p><p><em>Foundry note: ability scores, two skills, a tool, languages, and the Origin feat are selectable below. The Computers/Technology skill and vehicle proficiencies are listed here as text until those are added to the system.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "startingEquipment": [
+      {
+        "type": "AND",
+        "requiresProficiency": false,
+        "_id": "jBbYoNZtbWE8sFAK",
+        "group": "",
+        "sort": 100000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbtulCalligraph",
+        "requiresProficiency": false,
+        "_id": "SJ6L0ftgjWR0IHqf",
+        "group": "jBbYoNZtbWE8sFAK",
+        "sort": 200000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbagBook0000000",
+        "requiresProficiency": false,
+        "_id": "JyGC1bsbScRwmhwo",
+        "group": "jBbYoNZtbWE8sFAK",
+        "sort": 300000
+      },
+      {
+        "type": "focus",
+        "count": null,
+        "key": "holy",
+        "requiresProficiency": false,
+        "_id": "mqDqagje0Uupgti8",
+        "group": "jBbYoNZtbWE8sFAK",
+        "sort": 350000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbagRobe0000000",
+        "requiresProficiency": false,
+        "_id": "XjrKVdIBjZzoS9w2",
+        "group": "jBbYoNZtbWE8sFAK",
+        "sort": 600000
+      },
+      {
+        "type": "linked",
+        "count": 10,
+        "key": "Compendium.dnd5e.equipment24.Item.phbagParchment00",
+        "requiresProficiency": false,
+        "_id": "0MPEwCGayquuW846",
+        "group": "jBbYoNZtbWE8sFAK",
+        "sort": 475000
+      }
+    ],
+    "identifier": "outrunner",
+    "advancement": [
+      {
+        "_id": "5ba5992f035147e8",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 3
+        },
+        "value": {},
+        "level": 0,
+        "title": "Ability Scores",
+        "hint": "Increase one ability score by 2 and a different one by 1, or increase three different scores by 1 (max 20)."
+      },
+      {
+        "_id": "38c4a85649fc63ca",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:*"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "tool:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Background Proficiencies",
+        "hint": "Choose two skills and one tool proficiency."
+      },
+      {
+        "_id": "8522c82e9364e1b9",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Languages",
+        "hint": "You know Common and two other languages of your choice."
+      },
+      {
+        "_id": "c0e454d408b9c76b",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.2c9ff8ac5bf592cf"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.3fd2042e46798be5"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.413ab9334b4cc8de"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.5a2bd79ffa8d697e"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.5dcd464a2d3e3879"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.6ee479a288cf6d67"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.724ade27f3642e8c"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.7f69bed4bdd98396"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.8b4345fa4e105e26"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.afa49990bef31c34"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.b5cd5a911257410a"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.cb10de3ea76c9b1b"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.d43bdbb93e6e42dc"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.e3f84e0fd93021f8"
+            }
+          ],
+          "spell": null,
+          "restriction": {
+            "type": "feat",
+            "subtype": "origin"
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "title": "Origin Feat",
+        "hint": "Gain one Origin feat of your choice."
+      },
+      {
+        "_id": "87e1951dea4a2685",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:computerinterface",
+                "tool:technologytoolkit"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Tech Tool Proficiency",
+        "hint": "Proficiency with the Computer Interface or Technology Toolkit."
+      }
+    ],
+    "wealth": "2500"
+  },
+  "_id": "NObgOutrunner001",
+  "type": "background",
+  "img": "icons/tools/navigation/map-simple-tree.webp",
+  "effects": [],
+  "folder": "4d2e619041f8fa6c",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790121881321,
+    "modifiedTime": 1790121881321,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NObgOutrunner001"
+}

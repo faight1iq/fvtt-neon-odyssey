@@ -1,0 +1,179 @@
+{
+  "_id": "Vortex0000000000",
+  "name": "Vortex",
+  "type": "spell",
+  "img": "icons/magic/movement/chevrons-down-yellow.webp",
+  "folder": "NOspLevel4000000",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>You create a point of dark energy within range that generates a gravity vortex in a 30-foot Emanation originating from the point. The vortex is Difficult Terrain. A creature within the Emanation when it appears, or whenever a creature enters the Emanation for the first time during a turn or starts its turn there must make a Strength saving throw, taking [[/r 1d8]] Force damage and is pulled up to 20 feet closer to the center point on a failure, or takes half as much damage only on a success. When the spell ends, the vortex violently collapses. Each creature in the Emanation takes [[/r 4d8]] Force damage, and if it’s Huge or smaller it has the Prone condition.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The initial damage increases by [[/r 1d8]] for each spell slot level above 4.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": null
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "affects": {
+        "choice": false
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "type": "",
+        "stationary": false
+      }
+    },
+    "range": {
+      "value": "60",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 4,
+    "school": "evo",
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "activities": {
+      "Vortexsav0000000": {
+        "_id": "Vortexsav0000000",
+        "type": "save",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "override": false,
+          "concentration": false
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "img": null,
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 1,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    },
+    "identifier": "vortex",
+    "method": "spell",
+    "prepared": 0,
+    "sourceClass": ""
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      },
+      "noClasses": [
+        "Cryptist",
+        "Esper"
+      ]
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3"
+  },
+  "_key": "!items!Vortex0000000000"
+}

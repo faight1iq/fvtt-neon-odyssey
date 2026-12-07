@@ -1,0 +1,2492 @@
+{
+  "_id": "b0Go0Hl7CpD2Ln0F",
+  "name": "Critical Wild Magic",
+  "type": "npc",
+  "img": "icons/magic/defensive/shield-barrier-flaming-diamond-teal.webp",
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 18,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "dex": {
+        "value": 18,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "con": {
+        "value": 18,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "int": {
+        "value": 5,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "wis": {
+        "value": 16,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "cha": {
+        "value": 20,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      }
+    },
+    "attributes": {
+      "ac": {
+        "calc": "flat",
+        "flat": 14
+      },
+      "hp": {
+        "value": 75,
+        "max": 75,
+        "formula": "0",
+        "temp": 0,
+        "tempmax": 0
+      },
+      "spellcasting": "cha",
+      "init": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonus": ""
+      },
+      "movement": {
+        "units": null,
+        "hover": false,
+        "ignoredDifficultTerrain": []
+      },
+      "attunement": {
+        "max": 3
+      },
+      "senses": {
+        "ranges": {
+          "blindsight": null,
+          "darkvision": null,
+          "tremorsense": null,
+          "truesight": null
+        },
+        "units": null,
+        "special": ""
+      },
+      "exhaustion": 0,
+      "concentration": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "save": ""
+        },
+        "limit": 1
+      },
+      "loyalty": {},
+      "hd": {
+        "spent": 0
+      },
+      "death": {
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "success": 0,
+        "failure": 0,
+        "bonuses": {
+          "save": ""
+        }
+      },
+      "price": {
+        "value": null,
+        "denomination": "gp"
+      },
+      "spell": {
+        "level": 0
+      }
+    },
+    "details": {
+      "cr": 15,
+      "alignment": "Unaligned",
+      "type": {
+        "value": "custom",
+        "subtype": "Hazard",
+        "custom": "Mishap"
+      },
+      "biography": {
+        "value": "<p><em>Paradox 5E starship mishap (DRAFT). Features come from the shared Mishap Features library and scale with this actor’s CR and stats.</em></p><p><strong>Completion:</strong> Catastrophic Wild Magic (CR 20) or Critical Vulnerability (CR 15).</p><p><strong>Escalation mishap</strong> (Trigger Instability): Major Vulnerability (CR 10).</p><p><strong>Feeds on:</strong> force, radiant damage.</p>",
+        "public": ""
+      },
+      "ideal": "",
+      "bond": "",
+      "flaw": "",
+      "race": null,
+      "habitat": {
+        "value": [],
+        "custom": ""
+      },
+      "treasure": {
+        "value": []
+      }
+    },
+    "traits": {
+      "size": "huge",
+      "ci": {
+        "value": [
+          "charmed",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned",
+          "stunned"
+        ],
+        "custom": ""
+      },
+      "di": {
+        "value": [
+          "bludgeoning",
+          "piercing",
+          "poison",
+          "psychic",
+          "slashing"
+        ],
+        "bypasses": [],
+        "custom": "Feeds on force and radiant (see Energy Feed)"
+      },
+      "languages": {
+        "value": [],
+        "custom": "—",
+        "communication": {}
+      },
+      "dr": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dv": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dm": {
+        "amount": {},
+        "bypasses": []
+      },
+      "important": false
+    },
+    "skills": {
+      "arc": {
+        "value": 1,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "dec": {
+        "value": 1,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      }
+    },
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "bonuses": {
+      "mwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "msak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rsak": {
+        "attack": "",
+        "damage": ""
+      },
+      "abilities": {
+        "check": "",
+        "save": "",
+        "skill": ""
+      },
+      "spell": {
+        "dc": ""
+      }
+    },
+    "tools": {},
+    "spells": {
+      "spell1": {
+        "value": 0
+      },
+      "spell2": {
+        "value": 0
+      },
+      "spell3": {
+        "value": 0
+      },
+      "spell4": {
+        "value": 0
+      },
+      "spell5": {
+        "value": 0
+      },
+      "spell6": {
+        "value": 0
+      },
+      "spell7": {
+        "value": 0
+      },
+      "spell8": {
+        "value": 0
+      },
+      "spell9": {
+        "value": 0
+      },
+      "pact": {
+        "value": 0
+      }
+    },
+    "resources": {
+      "legact": {
+        "max": 0,
+        "spent": 0
+      },
+      "legres": {
+        "max": 0,
+        "spent": 0
+      },
+      "lair": {
+        "value": false,
+        "initiative": null,
+        "inside": false
+      }
+    },
+    "source": {
+      "revision": 1,
+      "rules": "2024"
+    }
+  },
+  "items": [
+    {
+      "_id": "litj0vrXAh7bu40N",
+      "name": "Mishap Nature",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p><strong>Actions.</strong> This mishap takes its turn on initiative count 20 (losing initiative ties) and takes [[@prof - 1]] different actions from its options. It can’t take an action it took on its previous turn.</p><p><strong>Reactions.</strong> It can take up to [[@prof - 1]] reactions per round and can’t take the same reaction it took most recently.</p><p><strong>Work Radius.</strong> Its actions and reactions affect only creatures within [[5 * (@prof - 1)]] feet of it: those close enough to work on the affected system.</p><p><strong>Countdown.</strong> It begins with [[@prof + 1]] countdown counters. At the end of each of its turns, if it still has at least 1 hit point, it loses 1 counter.</p>",
+          "chat": ""
+        },
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "nature",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "nature"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.F55RtmLHo1EtZq21",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.litj0vrXAh7bu40N"
+    },
+    {
+      "_id": "G8FFEZ2O2hyZNBAp",
+      "name": "Hidden Hazard",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>This mishap is immune to Correct actions until it has been Diagnosed. A creature can use an action to Diagnose it with an Intelligence (Investigation or Arcana) or Computers check contested by the mishap’s Deception. On a success, the immunity ends.</p>",
+          "chat": ""
+        },
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "hidden",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "hidden"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.iCZWZ3QBDIKGgEUR",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.G8FFEZ2O2hyZNBAp"
+    },
+    {
+      "_id": "lA4wxOO0wEDCpJp3",
+      "name": "Resists Repair (Arcana)",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>When a creature attempts to Correct this mishap, its ability check is contested by the mishap’s Arcana.</p>",
+          "chat": ""
+        },
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "contest-arc",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "contest-arc"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.5tgaLR4AAhPt6NXf",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.lA4wxOO0wEDCpJp3"
+    },
+    {
+      "_id": "Wd6MYGaNVi8l3Ccw",
+      "name": "Energy Feed",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>Whenever this mishap would take damage of a type it feeds on (listed with its damage immunities), it instead regains hit points equal to the damage dealt.</p>",
+          "chat": ""
+        },
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "feed",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "feed"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.iZuWSJNPy4loaNHj",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.Wd6MYGaNVi8l3Ccw"
+    },
+    {
+      "_id": "E3Mpw0bM28ZuIBRI",
+      "name": "Completion",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>When this mishap has no countdown counters remaining, it is removed and the ship immediately gains either the next-worse version of this mishap in the same location or its escalation mishap in the same or an adjacent location, determined by the GM. Both are listed in its description.</p>",
+          "chat": ""
+        },
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "completion",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "completion"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.yl1akQmfWCRNSe3y",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.E3Mpw0bM28ZuIBRI"
+    },
+    {
+      "_id": "rmkj82VHk2h37LM2",
+      "name": "Resist Correction (Force, Wis)",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p><strong>Action.</strong> One creature within the work radius must make a DC [[@attributes.spell.dc]] Wisdom saving throw, taking [[@prof]]d6 force damage on a failed save, or half as much on a successful one, and it has disadvantage on its next ability check before the end of its next turn.</p><p><strong>Backfire (Reaction).</strong> When a creature fails a Correct action against this mishap, the mishap uses Resist Correction against that creature.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "A4Fs8v3btvoCK9jL": {
+            "_id": "A4Fs8v3btvoCK9jL",
+            "type": "save",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "Resist Correction",
+            "save": {
+              "ability": [
+                "wis"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            },
+            "damage": {
+              "onSave": "half",
+              "parts": [
+                {
+                  "custom": {
+                    "enabled": true,
+                    "formula": "(@prof)d6"
+                  },
+                  "types": [
+                    "force"
+                  ],
+                  "scaling": {
+                    "number": 1
+                  }
+                }
+              ]
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          },
+          "zm5Duqf3DDT7P80w": {
+            "_id": "zm5Duqf3DDT7P80w",
+            "type": "save",
+            "activation": {
+              "type": "reaction",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 100000,
+            "name": "Backfire",
+            "save": {
+              "ability": [
+                "wis"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            },
+            "damage": {
+              "onSave": "half",
+              "parts": [
+                {
+                  "custom": {
+                    "enabled": true,
+                    "formula": "(@prof)d6"
+                  },
+                  "types": [
+                    "force"
+                  ],
+                  "scaling": {
+                    "number": 1
+                  }
+                }
+              ]
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "resist-force-wis",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "resist-force-wis"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.JfPquvJH32lMPl6E",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.rmkj82VHk2h37LM2"
+    },
+    {
+      "_id": "GqYtmxP1Dms9mpfH",
+      "name": "Worsen",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>This mishap regains [[5 * (@prof - 1)]] hit points.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "qRe1fKV1e5R8IVmd": {
+            "_id": "qRe1fKV1e5R8IVmd",
+            "type": "heal",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "healing": {
+              "custom": {
+                "enabled": true,
+                "formula": "5 * (@prof - 1)"
+              },
+              "types": [
+                "healing"
+              ],
+              "scaling": {
+                "number": 1
+              }
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "worsen",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "worsen"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.8ySwoj1DjJiNlOB2",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.GqYtmxP1Dms9mpfH"
+    },
+    {
+      "_id": "v1BCx6Zrixt6RPAp",
+      "name": "Hamper Correction",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>Until the start of the next round, creatures have disadvantage on Correct and Diagnose checks against this mishap, and the area within the work radius is lightly obscured.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "tvaZPQgKNaUXLK8h": {
+            "_id": "tvaZPQgKNaUXLK8h",
+            "type": "utility",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "hamper",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "hamper"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.KppqijpZH2ftFlkW",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.v1BCx6Zrixt6RPAp"
+    },
+    {
+      "_id": "ogI4tnBY179CWVrz",
+      "name": "System Lockout",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>The system this mishap afflicts (a weapon mount, station, engine, or ward) can’t be used until the start of the next round.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "QrGejPWbgQ050NPs": {
+            "_id": "QrGejPWbgQ050NPs",
+            "type": "utility",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "lockout",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "lockout"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.JMOrzVzrZANswgUo",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.ogI4tnBY179CWVrz"
+    },
+    {
+      "_id": "4LQxdVWDINwRIJpD",
+      "name": "Feedback",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p><strong>Reaction.</strong> When the ship uses the system this mishap afflicts (fires its weapon, reroutes its power, maneuvers, raises its ward, and so on), roll a d20. On 11 or higher, this mishap regains [[5 * (@prof - 1)]] hit points.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "qTpet0zBrzJy8qrC": {
+            "_id": "qTpet0zBrzJy8qrC",
+            "type": "heal",
+            "activation": {
+              "type": "reaction",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "healing": {
+              "custom": {
+                "enabled": true,
+                "formula": "5 * (@prof - 1)"
+              },
+              "types": [
+                "healing"
+              ],
+              "scaling": {
+                "number": 1
+              }
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "feedback",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "feedback"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.TO3BGocXeQwfK3kv",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.4LQxdVWDINwRIJpD"
+    },
+    {
+      "_id": "2qK6FZcAcYuGCHy4",
+      "name": "Ship Disruption",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>The GM chooses one effect that fits the afflicted system, lasting until the start of the next round: the ship’s Speed drops by 1 (minimum 1); the ship turns 1 facing; the ship’s AC drops by 1; the next action at the afflicted station costs 1 more Tempo; or the afflicted station has disadvantage on its next check.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "d88exqUTNIra0Uv6": {
+            "_id": "d88exqUTNIra0Uv6",
+            "type": "utility",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "disruption",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "disruption"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.6OhyHkGy7J8pbozC",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.2qK6FZcAcYuGCHy4"
+    },
+    {
+      "_id": "sCgbgEC5RILcG419",
+      "name": "Trigger Instability",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>The mishap destabilizes a neighboring system. The ship gains this mishap’s escalation mishap, one severity lower than this mishap (Minor for Minor and standard mishaps), in the same or an adjacent location (GM’s choice). It is listed in this mishap’s description.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "P1QrTXwxENn7hXBG": {
+            "_id": "P1QrTXwxENn7hXBG",
+            "type": "utility",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "instability",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "instability"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.z8wNGIpk0EyZfvTV",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.sCgbgEC5RILcG419"
+    },
+    {
+      "_id": "kH2wTpXQ0fNoIdW5",
+      "name": "Lurch",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p><strong>Reaction.</strong> When a creature succeeds on a Correct or Diagnose action against this mishap, that creature must succeed on a DC [[@attributes.spell.dc]] Strength saving throw or be pushed [[5 * (@prof - 2)]] feet and have disadvantage on its next ability check or attack roll before the end of its next turn.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "7PQ7eMfIsQDfuakg": {
+            "_id": "7PQ7eMfIsQDfuakg",
+            "type": "save",
+            "activation": {
+              "type": "reaction",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "save": {
+              "ability": [
+                "str"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            },
+            "damage": {
+              "onSave": "none",
+              "parts": []
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "lurch",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "lurch"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.gQbzg473z1uByUAK",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.kH2wTpXQ0fNoIdW5"
+    },
+    {
+      "_id": "TookNpFuShoPOfL2",
+      "name": "Hazard Burst (Force, Wis)",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p><strong>Action.</strong> Each creature within the work radius must make a DC [[@attributes.spell.dc]] Wisdom saving throw, taking [[@prof]]d6 force damage on a failed save, or half as much on a successful one.</p><p><strong>Hazard Zone (Reaction).</strong> When a creature ends its turn within the work radius, it must succeed on a DC [[@attributes.spell.dc]] Wisdom saving throw or take [[@prof - 2]]d6 force damage.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "sVBLPF4UWF2mLyLS": {
+            "_id": "sVBLPF4UWF2mLyLS",
+            "type": "save",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "Hazard Burst",
+            "save": {
+              "ability": [
+                "wis"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            },
+            "damage": {
+              "onSave": "half",
+              "parts": [
+                {
+                  "custom": {
+                    "enabled": true,
+                    "formula": "(@prof)d6"
+                  },
+                  "types": [
+                    "force"
+                  ],
+                  "scaling": {
+                    "number": 1
+                  }
+                }
+              ]
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          },
+          "kK8dZI5LC12qaFUU": {
+            "_id": "kK8dZI5LC12qaFUU",
+            "type": "save",
+            "activation": {
+              "type": "reaction",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 100000,
+            "name": "Hazard Zone",
+            "save": {
+              "ability": [
+                "wis"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            },
+            "damage": {
+              "onSave": "none",
+              "parts": [
+                {
+                  "custom": {
+                    "enabled": true,
+                    "formula": "(@prof - 2)d6"
+                  },
+                  "types": [
+                    "force"
+                  ],
+                  "scaling": {
+                    "number": 1
+                  }
+                }
+              ]
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "burst-force-wis",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "burst-force-wis"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.S4e2pnes3vZyXoRu",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.TookNpFuShoPOfL2"
+    },
+    {
+      "_id": "h7gcxW6Zssz36NaV",
+      "name": "Mesmerize",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>One creature within the work radius must succeed on a DC [[@attributes.spell.dc]] Wisdom saving throw or be &amp;Reference[Charmed apply=false] by this mishap until the end of its next turn. While charmed this way, its speed is 0 and it has disadvantage on checks made to Correct the mishap.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "tZAe5aEaSoqA3Nzy": {
+            "_id": "tZAe5aEaSoqA3Nzy",
+            "type": "save",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "save": {
+              "ability": [
+                "wis"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            },
+            "damage": {
+              "onSave": "none",
+              "parts": []
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "mesmerize",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "mesmerize"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.pZAvGK22UKjjyWZE",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.h7gcxW6Zssz36NaV"
+    },
+    {
+      "_id": "vuz5RSIqOb6JAUDH",
+      "name": "System Failure",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p>The afflicted ship system gains a Mishap token (impaired; a second token takes it offline) until this mishap is Corrected.</p>",
+          "chat": ""
+        },
+        "activities": {
+          "3ohHij6K2rPrjpS2": {
+            "_id": "3ohHij6K2rPrjpS2",
+            "type": "utility",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "failure",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "failure"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.BsKbZrI6Podq5wtb",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.vuz5RSIqOb6JAUDH"
+    },
+    {
+      "_id": "HSn458RE89yO5tdT",
+      "name": "Rebound",
+      "type": "feat",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "system": {
+        "description": {
+          "value": "<p><strong>Reaction.</strong> When this mishap is reduced below half its hit points for the first time, each creature within the work radius must succeed on a DC [[@attributes.spell.dc]] Dexterity saving throw or be knocked &amp;Reference[Prone apply=false].</p>",
+          "chat": ""
+        },
+        "activities": {
+          "jLBL0rtSVhH0FBjl": {
+            "_id": "jLBL0rtSVhH0FBjl",
+            "type": "save",
+            "activation": {
+              "type": "reaction",
+              "value": 1,
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "sort": 0,
+            "name": "",
+            "save": {
+              "ability": [
+                "dex"
+              ],
+              "dc": {
+                "calculation": "spellcasting",
+                "formula": ""
+              }
+            },
+            "damage": {
+              "onSave": "none",
+              "parts": []
+            },
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identifier": "rebound",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "custom": "Paradox 5E Starship Mishaps"
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Starship Mishap",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "mishapFeature": "rebound"
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.monster-features.Item.OgYtC0t7PPEW45he",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "folder": null,
+      "_key": "!actors.items!b0Go0Hl7CpD2Ln0F.HSn458RE89yO5tdT"
+    }
+  ],
+  "prototypeToken": {
+    "name": "Critical Wild Magic",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "texture": {
+      "src": "icons/magic/defensive/shield-barrier-flaming-diamond-teal.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "width": 3,
+    "height": 3,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "mishap": {
+        "types": [
+          "Wild Magic"
+        ],
+        "base": "Wild Magic",
+        "tier": "Critical",
+        "cr": 15,
+        "generated": true,
+        "draft": true,
+        "features": [
+          "nature",
+          "hidden",
+          "contest-arc",
+          "feed",
+          "completion",
+          "resist-force-wis",
+          "worsen",
+          "hamper",
+          "lockout",
+          "feedback",
+          "disruption",
+          "instability",
+          "lurch",
+          "burst-force-wis",
+          "mesmerize",
+          "failure",
+          "rebound"
+        ]
+      }
+    }
+  },
+  "folder": "VbuB0icsZJOZGKYM",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790602901145,
+    "modifiedTime": 1790602901145,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!actors!b0Go0Hl7CpD2Ln0F"
+}

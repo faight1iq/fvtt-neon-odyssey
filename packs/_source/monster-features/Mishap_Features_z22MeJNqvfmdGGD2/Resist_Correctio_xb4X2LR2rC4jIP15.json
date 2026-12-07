@@ -1,0 +1,196 @@
+{
+  "_id": "xb4X2LR2rC4jIP15",
+  "name": "Resist Correction (Knockdown)",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "system": {
+    "description": {
+      "value": "<p><strong>Action.</strong> One creature within the work radius must succeed on a DC [[@attributes.spell.dc]] Strength or Dexterity saving throw (its choice) or be pushed [[5 * (@prof - 1)]] feet in a direction of the GM’s choice, knocked &amp;Reference[Prone apply=false], and have disadvantage on its next ability check before the end of its next turn.</p><p><strong>Backfire (Reaction).</strong> When a creature fails a Correct action against this mishap, the mishap uses Resist Correction against that creature.</p>",
+      "chat": ""
+    },
+    "activities": {
+      "4xVVwh69GrXiM1HY": {
+        "_id": "4xVVwh69GrXiM1HY",
+        "type": "save",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0,
+        "name": "Resist Correction",
+        "save": {
+          "ability": [
+            "str",
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "img": null,
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "Elaw5ZXwtE1cqzWp": {
+        "_id": "Elaw5ZXwtE1cqzWp",
+        "type": "save",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 100000,
+        "name": "Backfire",
+        "save": {
+          "ability": [
+            "str",
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "img": null,
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identifier": "resist-knockdown",
+    "source": {
+      "revision": 1,
+      "rules": "2024",
+      "custom": "Paradox 5E Starship Mishaps"
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "Starship Mishap",
+    "type": {
+      "value": "monster",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "mishapFeature": "resist-knockdown"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "folder": "z22MeJNqvfmdGGD2",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790602898422,
+    "modifiedTime": 1790602898422,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!xb4X2LR2rC4jIP15"
+}

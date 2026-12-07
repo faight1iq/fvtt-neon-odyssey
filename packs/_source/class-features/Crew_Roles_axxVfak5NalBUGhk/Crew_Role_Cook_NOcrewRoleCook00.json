@@ -1,0 +1,250 @@
+{
+  "_id": "NOcrewRoleCook00",
+  "name": "Crew Role: Cook",
+  "type": "feat",
+  "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+  "folder": "axxVfak5NalBUGhk",
+  "system": {
+    "type": {
+      "value": "crewRole",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p><em>Galley and damage control.</em> <strong>Station check:</strong> Constitution + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Survival or Persuasion.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Hot Meal</strong></td><td style=\"text-align:center\">— (before)</td><td>Before an encounter: a Galley station check, DC 12. On a success the ship starts its next encounter with +2 Tempo, +4 on a 20 or more.</td></tr><tr><td><strong>Fire Team</strong></td><td style=\"text-align:center\">1</td><td>Correct one Fire, Explosion or Habitat Mishap without leaving your station, with Advantage.</td></tr><tr><td><strong>Coffee and Cussing</strong></td><td style=\"text-align:center\">1 (bonus)</td><td>One crew member who failed a Gain Tempo this round rerolls it, keeping the new result.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p>",
+      "chat": ""
+    },
+    "activities": {
+      "NOcaHotMeal00000": {
+        "_id": "NOcaHotMeal00000",
+        "type": "utility",
+        "name": "Hot Meal",
+        "sort": 100000,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: No cost (before the encounter).</strong> Before an encounter: a Galley station check, DC 12. On a success the ship starts its next encounter with +2 Tempo, +4 on a 20 or more."
+        },
+        "img": "icons/consumables/food/bowl-stew-tofu-potato-red.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaFireTeam0000": {
+        "_id": "NOcaFireTeam0000",
+        "type": "utility",
+        "name": "Fire Team",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1.</strong> Correct one Fire, Explosion or Habitat Mishap without leaving your station, with Advantage."
+        },
+        "img": "icons/magic/fire/flame-burning-campfire-orange.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaCoffeeCuss00": {
+        "_id": "NOcaCoffeeCuss00",
+        "type": "utility",
+        "name": "Coffee and Cussing",
+        "sort": 100000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1 (bonus action).</strong> One crew member who failed a Gain Tempo this round rerolls it, keeping the new result."
+        },
+        "img": "icons/consumables/drinks/alcohol-beer-stein-wooden-metal-brown.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "source": {
+      "book": "Paradox 5E",
+      "custom": "Starship Operations",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "crew-role-engineer",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "crewRole": "cook",
+      "costs": {
+        "NOcaHotMeal00000": {
+          "tempo": 0
+        },
+        "NOcaFireTeam0000": {
+          "tempo": 1
+        },
+        "NOcaCoffeeCuss00": {
+          "tempo": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1792988905410,
+    "modifiedTime": 1792988905410,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!NOcrewRoleCook00"
+}

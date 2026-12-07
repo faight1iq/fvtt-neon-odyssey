@@ -1,0 +1,224 @@
+{
+  "name": "Light Laser Pistol",
+  "type": "weapon",
+  "folder": "XqJF2bhS8HBE6ZCh",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/light-laser-pistol.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>Neon Odyssey simple ranged weapon.</em> Properties: Ammunition (Range 80/320; Power Cell), Close Quarters, Light, Reload (50 Shots). Mastery: Nick.</p><p><strong>Special properties</strong></p><ul><li><strong>Reload (50)</strong> — reload as an action or Bonus Action after this many shots.</li><li><strong>Close Quarters</strong> — no Disadvantage on ranged attacks within 5 ft.</li></ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "light-laser-pistol",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 1,
+      "units": "lb"
+    },
+    "price": {
+      "value": 750,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "range": {
+      "value": 80,
+      "long": 320,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 6,
+        "types": [
+          "radiant"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "bonus": ""
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "armor": {
+      "value": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "simpleR",
+      "baseItem": "lightlaserpistol"
+    },
+    "properties": [
+      "lgt",
+      "amm"
+    ],
+    "proficient": null,
+    "ammunition": {
+      "type": "powerCell"
+    },
+    "mastery": "nick",
+    "activities": {
+      "LightLaserPistol": {
+        "_id": "LightLaserPistol",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "value": "80",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": false,
+          "override": false
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "name": "",
+        "img": "",
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": ""
+    },
+    "crew": {
+      "value": []
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    },
+    "fvtt-neon-odyssey": {
+      "adventure": "5LGT-1",
+      "room": 9,
+      "map": "twelve-easy-parsecs-ship"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1793551755553,
+    "modifiedTime": 1793551755553,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_id": "B8T0Ks1MTQnDoYz2"
+}

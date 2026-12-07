@@ -1,0 +1,155 @@
+{
+  "_id": "de1d3ab2487ca351",
+  "name": "Cygnian",
+  "type": "race",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_cygnian.webp",
+  "folder": "e66c312b38e9090f",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>As a Cygnian, you have these special traits.</p><p><strong>Creature Type:</strong> Celestial</p><p><strong>Size:</strong> Medium (about 5–7 feet tall)</p><p><strong>Speed:</strong> 30 feet</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "advancement": [
+      {
+        "_id": "426d6042985e5343",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "level": 0,
+        "title": "",
+        "hint": "Medium (about 5–7 feet tall)",
+        "value": {}
+      },
+      {
+        "_id": "aa8f7e368135e826",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.bea401ee6ea42f5d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.494844fe63f81708",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.aa18c7f147f6b05b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.5d668996b1324c6e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.ccacd64aa59b4c4d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.cb41c5b4ae86d2af",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Cygnian Traits"
+      },
+      {
+        "_id": "NeCygnianGloryOf",
+        "type": "ItemChoice",
+        "title": "Glory of Agathos",
+        "hint": "",
+        "icon": "",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.Beacon0000000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.Chronicle0000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.Fountain00000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.Tower00000000000"
+            }
+          ],
+          "spell": null,
+          "restriction": {
+            "type": "race",
+            "subtype": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      }
+    ],
+    "movement": {
+      "burrow": null,
+      "climb": null,
+      "fly": null,
+      "swim": null,
+      "walk": 30,
+      "units": null,
+      "hover": false
+    },
+    "senses": {
+      "darkvision": null,
+      "blindsight": null,
+      "tremorsense": null,
+      "truesight": null,
+      "units": null,
+      "special": ""
+    },
+    "type": {
+      "value": "celestial",
+      "custom": "",
+      "subtype": "Cygnian"
+    },
+    "identifier": "cygnian"
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790192746947,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!de1d3ab2487ca351"
+}

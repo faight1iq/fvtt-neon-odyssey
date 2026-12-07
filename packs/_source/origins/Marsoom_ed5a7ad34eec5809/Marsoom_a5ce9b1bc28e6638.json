@@ -1,0 +1,128 @@
+{
+  "_id": "a5ce9b1bc28e6638",
+  "name": "Marsoom",
+  "type": "race",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_marsoom.webp",
+  "folder": "ed5a7ad34eec5809",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>As a Marsoom, you have these special traits.</p><p><strong>Creature Type:</strong> Humanoid</p><p><strong>Size:</strong> Medium (about 5–8 feet tall)</p><p><strong>Speed:</strong> 30 feet</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "advancement": [
+      {
+        "_id": "49e75a1d12bb24b3",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "level": 0,
+        "title": "",
+        "hint": "Medium (about 5–8 feet tall)",
+        "value": {}
+      },
+      {
+        "_id": "623d93c60460f032",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.9b1b920186f2b276",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.e030b986f15e646b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.3e567d8b37bf0fb5",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.c990bbd533c0f1ab",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.3c4b186f5afa46fa",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Marsoom Traits"
+      },
+      {
+        "_id": "NeMarsoomDangerS",
+        "type": "Trait",
+        "level": 0,
+        "title": "Danger Sense",
+        "hint": "You have proficiency in the Perception skill.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "movement": {
+      "burrow": null,
+      "climb": null,
+      "fly": null,
+      "swim": null,
+      "walk": 30,
+      "units": null,
+      "hover": false
+    },
+    "senses": {
+      "darkvision": null,
+      "blindsight": null,
+      "tremorsense": null,
+      "truesight": null,
+      "units": null,
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "custom": "",
+      "subtype": "Marsoom"
+    },
+    "identifier": "marsoom"
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790192746947,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!a5ce9b1bc28e6638"
+}

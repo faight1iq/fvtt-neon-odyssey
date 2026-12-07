@@ -1,0 +1,152 @@
+{
+  "_id": "fa01d24a971076d9",
+  "name": "Surge",
+  "type": "feat",
+  "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+  "system": {
+    "description": {
+      "value": "<p>Your core contains an inner power called Surge. Unleashing it pushes you to exceed your normal limits, augmenting your body with kinetic force to grant you unbound strength and endurance. You can activate it as a Bonus Action if you aren’t wearing Heavy armor.</p><p>You can activate your Surge the number of times shown for your Juggernaut level in the Surges column of the Juggernaut Features table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.</p><p>While active, your Surge follows the rules below.</p><p><strong>Damage Resistance.</strong> You have Resistance to three damage types of your choice from the following list (choose when you activate Surge): Bludgeoning, Fire, Lightning, Piercing, Radiant, Slashing.</p><p><strong>Surge Damage.</strong> When you make an attack using Strength—with either a weapon or an Unarmed Strike—and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Juggernaut, as shown in the Surge Damage column of the Juggernaut Features table.</p><p><strong>Strength Advantage.</strong> You have Advantage on Strength checks and Strength saving throws.</p><p><strong>No Concentration or Spells.</strong> You can’t maintain Concentration, and you can’t cast spells.</p><p><strong>Duration.</strong> The Surge lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Surge is still active on your next turn, you can extend the Surge for another round by doing one of the following: ► Make an attack roll against an enemy. ► Force an enemy to make a saving throw. ► Take a Bonus Action to extend your Surge. Each time the Surge is extended, it lasts until the end of your next turn. You can maintain a Surge for up to 10 minutes.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "uses": {
+      "max": "@scale.juggernaut.rages",
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        },
+        {
+          "period": "sr",
+          "type": "formula",
+          "formula": "1"
+        }
+      ],
+      "spent": 0
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": 1,
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "Barbarian",
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "special": "",
+          "override": false,
+          "concentration": false
+        },
+        "effects": [
+          {
+            "_id": "G5XZTi4zYTFiHVll"
+          }
+        ],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": false,
+          "override": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Expend Rage"
+      }
+    },
+    "enchant": {},
+    "identifier": "surge"
+  },
+  "effects": [],
+  "folder": "ed49dab55c816087",
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103997323,
+    "modifiedTime": 1790103997323,
+    "lastModifiedBy": null
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!fa01d24a971076d9"
+}

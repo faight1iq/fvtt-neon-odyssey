@@ -1,0 +1,130 @@
+{
+  "_id": "NOsclPsychonaut1",
+  "name": "Psychonaut",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_esper_psychonaut.webp",
+  "folder": "toIISmF0KtQ252Tx",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Dive into Mindscapes to Fracture Identity Psychonauts are navigators of thought, voyaging into the minds of others to alter perception, emotion, and even identity. These Espers are master telepaths who effortlessly explore mindscapes, traversing ideas and memories to reshape reality or shatter the very psyche of their enemies. Some Psychonauts use their gifts to guide troubled minds through healing memory, while others command mesmerized minions whose identities have been lost in an endless dream.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "psychonaut",
+    "classIdentifier": "esper",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "5a491aed374e9796",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.6215e52a39a72f11",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.fb8af8adb617901a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.d68b680a66b8e757",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "ffa77fd7939d07ed",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.89b82549ab8788eb",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.af1fa900d9640aa5",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "5042e7f695b7cbb7",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.5dd09425b5c146c5",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "ebe988b9ab97fb06",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.6e7f660c80c22de7",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 18,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103727941,
+    "modifiedTime": 1790103727941,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclPsychonaut1"
+}

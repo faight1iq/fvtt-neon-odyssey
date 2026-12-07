@@ -1,0 +1,108 @@
+{
+  "_id": "NzRMb2v1QutkCR6Z",
+  "name": "Command & Control (Standard)",
+  "type": "equipment",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": {
+      "value": "<p>General Command &amp; Control for a Tiny Vessel, includes space for Pilot, Commander, Navigator, and a small bathroom.</p><table class=\"no-comp\"><tbody><tr><th>Crew</th><td>3</td></tr><tr><th>Passengers</th><td>2</td></tr><tr><th>Cost</th><td>2000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+3</td></tr><tr><th>passengers</th><td>+2</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>2000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "202-command-control-standard",
+    "quantity": 1,
+    "price": {
+      "value": 2000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Habitats",
+        "id": "202-Command & Control (Standard)",
+        "slot": "habitat",
+        "stats": {
+          "crew": 3,
+          "passengers": 2,
+          "compartments": -2,
+          "cost": 2000
+        },
+        "info": {
+          "ID": "202-Command & Control (Standard)",
+          "Name": "Command & Control (Standard)",
+          "Description": "General Command & Control for a Tiny Vessel, includes space for Pilot, Commander, Navigator, and a small bathroom.",
+          "Crew": 3,
+          "Passengers": 2,
+          "Cost": 2000,
+          "Mishap List": "Crew-Injury,Electrical",
+          "Compartments": 2
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Electrical"
+        ],
+        "hudSystem": "command",
+        "stationRoles": [
+          "commander"
+        ]
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "iimwbxcVjdKvHPO0",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566150,
+    "modifiedTime": 1791936566150,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!NzRMb2v1QutkCR6Z"
+}

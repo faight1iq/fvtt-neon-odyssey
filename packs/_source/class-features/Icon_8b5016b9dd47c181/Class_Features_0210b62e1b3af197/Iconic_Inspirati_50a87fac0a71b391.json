@@ -1,0 +1,149 @@
+{
+  "_id": "50a87fac0a71b391",
+  "name": "Iconic Inspiration",
+  "type": "feat",
+  "folder": "0210b62e1b3af197",
+  "img": "icons/magic/light/orbs-firefly-hand-yellow.webp",
+  "system": {
+    "description": {
+      "value": "<p>You resonate with cosmic song to uplift and inspire those around you through your preferred means of expression. This inspiration is represented by your Iconic Inspiration die, which is a [[/r d6]].</p><p><strong>Using Iconic Inspiration.</strong> As a Bonus Action, you can inspire another creature within 60 feet of yourself who can see or hear you. That creature gains one of your Iconic Inspiration dice. A creature can have only one Iconic Inspiration die at a time.</p><p>Once within the next hour when the creature fails a D20 Test, the creature can roll the Iconic Inspiration die and add the number rolled to the [[/r d20]], potentially turning the failure into a success. An Iconic Inspiration die is expended when it’s rolled.</p><p><strong>Number of Uses.</strong> You can confer an Iconic Inspiration die a number of times equal to your Charisma modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p><p><strong>At Higher Levels.</strong> Your Iconic Inspiration die changes when you reach certain Icon levels, as shown in the Iconic Die column of the Icon Features table. The die becomes a [[/r d8]] at level 5, a [[/r d10]] at level 10, and a [[/r d12]] at level 15.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "uses": {
+      "max": "max(1, @abilities.cha.mod)",
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ],
+      "spent": 0
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": 1,
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "Bard",
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour",
+          "special": "",
+          "override": false,
+          "concentration": false
+        },
+        "effects": [
+          {
+            "_id": "WIHaOwkGqnX71mK1"
+          }
+        ],
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": false,
+          "override": false
+        },
+        "roll": {
+          "formula": "@scale.icon.inspiration",
+          "name": "Bardic Inspiration",
+          "prompt": false,
+          "visible": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Inspire",
+        "img": "systems/dnd5e/icons/svg/damage/psychic.svg"
+      }
+    },
+    "enchant": {},
+    "identifier": "iconic-inspiration"
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103727976,
+    "modifiedTime": 1790103727976,
+    "lastModifiedBy": null
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!50a87fac0a71b391"
+}

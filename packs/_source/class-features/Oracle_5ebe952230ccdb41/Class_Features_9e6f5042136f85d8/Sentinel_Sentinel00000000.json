@@ -1,0 +1,83 @@
+{
+  "_id": "Sentinel00000000",
+  "name": "Sentinel",
+  "type": "feat",
+  "folder": "9e6f5042136f85d8",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Sentinel.</strong> Trained for battle, you gain proficiency with Martial weapons and training with Heavy armor.</p>",
+      "chat": ""
+    },
+    "identifier": "sentinel",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Oracle 1, Destined Path",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [
+      {
+        "_id": "NeSentinelSentin",
+        "type": "Trait",
+        "level": 0,
+        "title": "Sentinel",
+        "hint": "",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar",
+            "armor:hvy"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!Sentinel00000000"
+}

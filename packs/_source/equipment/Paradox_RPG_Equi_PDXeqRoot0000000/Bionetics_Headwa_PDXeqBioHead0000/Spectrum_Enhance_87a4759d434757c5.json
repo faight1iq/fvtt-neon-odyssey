@@ -1,0 +1,131 @@
+{
+  "_id": "87a4759d434757c5",
+  "name": "Spectrum Enhancement",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/spectrum-enhancement.webp",
+  "folder": "PDXeqBioHead0000",
+  "sort": 104000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790136701001,
+    "modifiedTime": 1790136701001,
+    "lastModifiedBy": null
+  },
+  "effects": [
+    {
+      "_id": "4bbd4ac4141d23ba",
+      "name": "Full Spectrum",
+      "img": "icons/magic/perception/eye-ringed-glow-angry-teal.webp",
+      "origin": null,
+      "transfer": true,
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.senses.darkvision",
+          "mode": 4,
+          "value": "120",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!87a4759d434757c5.4bbd4ac4141d23ba"
+    }
+  ],
+  "type": "equipment",
+  "system": {
+    "description": {
+      "value": "<p><em>Heat-sensitive engineered cells let you see UV and IR light as well as normal light.</em></p><p><em>Procedure:</em> 3 days downtime.</p><p><strong>Full Spectrum.</strong> Darkvision 120 ft. Doesn't stack with Iris Enlargement or Low-Light Retina (max 120 ft).</p><p><strong>Thermographic Vision.</strong> See creatures and objects warmer or colder than their surroundings within 60 ft, even in darkness, smoke or fog; not through solid barriers.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox RPG (d20 conversion)",
+      "book": "Personal Resource Catalog",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "spectrum-enhancement",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2200,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "properties": [],
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": null,
+    "proficient": null,
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "crew": {
+      "value": []
+    }
+  },
+  "_key": "!items!87a4759d434757c5"
+}

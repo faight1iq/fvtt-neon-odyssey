@@ -1,0 +1,827 @@
+{
+  "_id": "NOclsCryptist000",
+  "name": "Cryptist",
+  "type": "class",
+  "folder": "NOClassCryptis01",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_cryptist.webp",
+  "system": {
+    "description": {
+      "value": "<p>Cryptists are the ultimate researchers, delving into forbidden truths hidden throughout the galaxy and binding themselves to occult secrets that grant power beyond mortal understanding. They wield <strong>Occult Magic</strong> drawn from pacts with unseen powers.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "startingEquipment": [
+      {
+        "type": "AND",
+        "requiresProficiency": false,
+        "_id": "HNL3GVldnPCsg4BR",
+        "group": "",
+        "sort": 100000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbarmLeatherArm",
+        "requiresProficiency": false,
+        "_id": "E16bWj9PWbA3ZDHF",
+        "group": "HNL3GVldnPCsg4BR",
+        "sort": 200000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbwepSickle0000",
+        "requiresProficiency": false,
+        "_id": "c2w1NtOevecavhT1",
+        "group": "HNL3GVldnPCsg4BR",
+        "sort": 300000
+      },
+      {
+        "type": "linked",
+        "count": 2,
+        "key": "Compendium.dnd5e.equipment24.Item.phbwepDagger0000",
+        "requiresProficiency": false,
+        "_id": "cbnBTbycZMQuhcSY",
+        "group": "HNL3GVldnPCsg4BR",
+        "sort": 400000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbafcOrb0000000",
+        "requiresProficiency": false,
+        "_id": "O8EoDIxQhPCa9Y1L",
+        "group": "HNL3GVldnPCsg4BR",
+        "sort": 600000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbagBook0000000",
+        "requiresProficiency": false,
+        "_id": "azIjGwebr4IUGOUW",
+        "group": "HNL3GVldnPCsg4BR",
+        "sort": 700000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbagScholarsPac",
+        "requiresProficiency": false,
+        "_id": "QtlLMEGt8LF296xx",
+        "group": "HNL3GVldnPCsg4BR",
+        "sort": 800000
+      },
+      {
+        "type": "currency",
+        "count": 15,
+        "key": "gp",
+        "requiresProficiency": false,
+        "_id": "KqxMWGbayv1QRIDV",
+        "group": "HNL3GVldnPCsg4BR",
+        "sort": 900000
+      }
+    ],
+    "identifier": "cryptist",
+    "levels": 1,
+    "advancement": [
+      {
+        "_id": "viu0ntZhrve35HNy",
+        "type": "HitPoints",
+        "configuration": {},
+        "value": {}
+      },
+      {
+        "_id": "yjm7B73po6OV5DPi",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfEsotericSec0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfOccultMagic0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 1,
+        "title": "Class Features"
+      },
+      {
+        "_id": "IUkGspfJYbVXFLjw",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfCrypticGuil0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 2,
+        "title": "Class Features"
+      },
+      {
+        "_id": "sDYsem2WwWHtRGj9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfForbiddenKn0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 9,
+        "title": "Class Features"
+      },
+      {
+        "_id": "T6SDpQI1L8qivGUw",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfEldritchRev0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 11,
+        "title": "Class Features"
+      },
+      {
+        "_id": "E698BngQ7tgxYG9T",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfMasterWhisp0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 20,
+        "title": "Class Features"
+      },
+      {
+        "_id": "bwCLOdauuzoHofil",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 4,
+        "title": "",
+        "hint": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Warlock levels 8, 12, and 16."
+      },
+      {
+        "_id": "mRSh9oUVjLU33e7p",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 8,
+        "title": "",
+        "hint": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Warlock levels 8, 12, and 16."
+      },
+      {
+        "_id": "mhZh3LfLMa15tXee",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 12,
+        "title": "",
+        "hint": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Warlock levels 8, 12, and 16."
+      },
+      {
+        "_id": "FOf5CkGnSs0OlppY",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 16,
+        "title": "",
+        "hint": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Warlock levels 8, 12, and 16."
+      },
+      {
+        "_id": "HucmTSEzIq7OeJr7",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "invocations-known",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "value": 1
+            },
+            "2": {
+              "value": 3
+            },
+            "5": {
+              "value": 5
+            },
+            "7": {
+              "value": 6
+            },
+            "9": {
+              "value": 7
+            },
+            "12": {
+              "value": 8
+            },
+            "15": {
+              "value": 9
+            },
+            "18": {
+              "value": 10
+            }
+          }
+        },
+        "value": {},
+        "title": "Esoteric Secrets Known",
+        "hint": ""
+      },
+      {
+        "_id": "dZ29O2QGbIsj25Vg",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "value": 2
+            },
+            "4": {
+              "value": 3
+            },
+            "10": {
+              "value": 4
+            }
+          }
+        },
+        "value": {},
+        "title": "Cantrips Known",
+        "hint": ""
+      },
+      {
+        "_id": "KTLPtUpPuGbXWiap",
+        "type": "Subclass",
+        "configuration": {},
+        "value": {
+          "document": null,
+          "uuid": null
+        },
+        "level": 3,
+        "title": "",
+        "hint": "You gain a Warlock subclass of your choice. A subclass is a specialization that grants you features at certain Warlock levels. For the rest of your career, you gain each of your subclass’s features that are of your Warlock level or lower."
+      },
+      {
+        "_id": "v3lym1uxhRr5SHcH",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "max-prepared",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "value": 2
+            },
+            "2": {
+              "value": 3
+            },
+            "3": {
+              "value": 4
+            },
+            "4": {
+              "value": 5
+            },
+            "5": {
+              "value": 6
+            },
+            "6": {
+              "value": 7
+            },
+            "7": {
+              "value": 8
+            },
+            "8": {
+              "value": 9
+            },
+            "9": {
+              "value": 10
+            },
+            "11": {
+              "value": 11
+            },
+            "13": {
+              "value": 12
+            },
+            "15": {
+              "value": 13
+            },
+            "17": {
+              "value": 14
+            },
+            "19": {
+              "value": 15
+            }
+          }
+        },
+        "value": {},
+        "title": "Max Occult Magic Spells",
+        "hint": ""
+      },
+      {
+        "_id": "xMtpuEuf5g6C8cqA",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "1": {
+              "count": 1,
+              "replacement": true
+            },
+            "2": {
+              "count": 2,
+              "replacement": true
+            },
+            "3": {
+              "count": null,
+              "replacement": true
+            },
+            "4": {
+              "count": null,
+              "replacement": true
+            },
+            "5": {
+              "count": 2,
+              "replacement": true
+            },
+            "6": {
+              "count": null,
+              "replacement": true
+            },
+            "7": {
+              "count": 1,
+              "replacement": true
+            },
+            "8": {
+              "count": null,
+              "replacement": true
+            },
+            "9": {
+              "count": 1,
+              "replacement": true
+            },
+            "10": {
+              "count": null,
+              "replacement": true
+            },
+            "11": {
+              "count": null,
+              "replacement": true
+            },
+            "12": {
+              "count": 1,
+              "replacement": true
+            },
+            "13": {
+              "count": null,
+              "replacement": true
+            },
+            "14": {
+              "count": null,
+              "replacement": true
+            },
+            "15": {
+              "count": 1,
+              "replacement": true
+            },
+            "16": {
+              "count": null,
+              "replacement": true
+            },
+            "17": {
+              "count": null,
+              "replacement": true
+            },
+            "18": {
+              "count": 1,
+              "replacement": true
+            },
+            "19": {
+              "count": null,
+              "replacement": true
+            },
+            "20": {
+              "count": null,
+              "replacement": true
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.AbyssalRevelatio"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ArcadianCheatCod"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CallOfTheDeep000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CipherOfTheWatch"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.DeathlessEons000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.DuelistsDue00000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.DeceptiveVisions"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.DeepSight0000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.DefyGravity00000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.DiscordantMalice"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.DreamsOfTheEldes"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ForceOfTheBeyond"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.EnduringKnowledg"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.EnigmaOfFleshAnd"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.FadeAway00000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.FarFlungVisions0"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.FatalForm0000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ForbiddenForm000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.GravitySolution0"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.HarmoniousUnific"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.HypergridDecrypt"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ImpossibleLeap00"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.InescapableSight"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.IntrusiveAwarene"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.InvestTheStrange"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.MysteryOfTheCiph"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.MysteryOfTheDuel"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.MysteryOfTheStra"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.PrimordialImprin"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.PsionicExpansion"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ReachOfTheExpans"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.RuinousPower0000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SecretOfEndlessS"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SecretsFromTheGr"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ShellOfShadows00"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SignOfTheStars00"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.TemporalUndersta"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.TruthOfBeauty000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.WarpingImpact000"
+            }
+          ],
+          "spell": null,
+          "restriction": {
+            "type": "class",
+            "subtype": "eldritchInvocation",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "title": "Esoteric Secrets",
+        "hint": "You have unearthed Eldritch Invocations, pieces of forbidden knowledge that imbue you with an abiding magical ability or other lessons."
+      },
+      {
+        "_id": "pNAJJ0MCkjHO2ZK1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.dnd5e.spells24.Item.phbsplContactOth"
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 9,
+        "title": "Forbidden Knowledge",
+        "hint": "In the past, you usually contacted your patron through intermediaries. Now you can communicate directly; you always have the Contact Other Plane spell prepared."
+      },
+      {
+        "_id": "W9auMtMHTf0KV1Xw",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:wis",
+            "saves:cha"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Saving Throw Proficiencies",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "9LblGv17rkWDNni2",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:arc",
+                "skills:dec",
+                "skills:his",
+                "skills:itm",
+                "skills:inv",
+                "skills:nat",
+                "skills:rel"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Skill Proficiencies",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "4XUbrDNUSRAH6TqT",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Weapon Proficiencies",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "yB5RTWToMnl2sB6c",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Armor Training",
+        "hint": ""
+      },
+      {
+        "type": "AbilityScoreImprovement",
+        "_id": "8I38hJ6buQAYd1QL",
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 2,
+          "recommendation": "Compendium.dnd5e.feats24.Item.phbBoonofFate000",
+          "max": null
+        },
+        "value": {},
+        "level": 19,
+        "title": "",
+        "hint": ""
+      },
+      {
+        "_id": "73f69eff5762912c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfHiddenTruth0",
+              "optional": false
+            }
+          ]
+        },
+        "value": {},
+        "level": 5,
+        "title": "Class Features",
+        "icon": "",
+        "classRestriction": ""
+      }
+    ],
+    "spellcasting": {
+      "progression": "pact",
+      "ability": "cha",
+      "preparation": {
+        "formula": "@scale.cryptist.max-prepared"
+      }
+    },
+    "wealth": "100",
+    "primaryAbility": {
+      "value": [
+        "cha"
+      ],
+      "all": true
+    },
+    "hd": {
+      "denomination": "d8",
+      "spent": 0,
+      "additional": ""
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790090692897,
+    "modifiedTime": 1790093685454,
+    "lastModifiedBy": null
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!NOclsCryptist000"
+}

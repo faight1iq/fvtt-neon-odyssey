@@ -1,0 +1,90 @@
+{
+  "_id": "SpellChipCantrip",
+  "name": "Spell Chip (Cantrip)",
+  "type": "consumable",
+  "folder": "NOeqGear00000000",
+  "img": "icons/svg/book.svg",
+  "sort": 74000,
+  "system": {
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "154",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "spell-chip-cantrip",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 300,
+      "denomination": "gp"
+    },
+    "rarity": "common",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "description": {
+      "value": "<p>A Spell Chip is a hypertech version of a Spell Scroll. A Spell Chip (Cantrip) or Spell Chip (Level 1) is a magic item that bears the words of a cantrip or level 1 spell, respectively, determined by the chip’s creator. If the spell is on your class’s spell list, you can read the spell stored on the chip (a simple reader is included, or the chip can be inserted in a computer or Datapad) and cast the spell using its normal casting time and without providing any Material components.</p><p>If the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The chip (and its included reader if any) disintegrates when the casting is completed.</p>",
+      "chat": ""
+    },
+    "properties": [
+      "mgc"
+    ],
+    "type": {
+      "value": "scroll",
+      "subtype": ""
+    },
+    "uses": {
+      "spent": 0,
+      "max": "1",
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "activities": {},
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": {
+        "page": 154,
+        "book": "Outrunner's Handbook v0.1.1"
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!SpellChipCantrip"
+}

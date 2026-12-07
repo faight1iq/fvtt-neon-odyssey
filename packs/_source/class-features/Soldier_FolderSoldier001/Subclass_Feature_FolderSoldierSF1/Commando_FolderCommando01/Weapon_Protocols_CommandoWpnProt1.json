@@ -1,0 +1,70 @@
+{
+  "_id": "CommandoWpnProt1",
+  "name": "Weapon Protocols",
+  "type": "feat",
+  "img": "icons/weapons/guns/gun-blunderbuss-bronze.webp",
+  "folder": "FolderCommando01",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Your Hypergrid armory can modify your weapons in an instant for the situation at hand. While you’re holding a weapon registered to your Loadout, as a Bonus Action or in place of an attack when you take the Attack action on your turn, you can use one of the options below. The Commando Weapon Protocols table shows the number of uses you have when you reach certain Soldier levels.</p><table><caption>Commando Weapon Protocols</caption><thead><tr><th>Soldier Level</th><th>Number of Uses</th></tr></thead><tbody><tr><td>3</td><td>2</td></tr><tr><td>5</td><td>3</td></tr><tr><td>9</td><td>4</td></tr><tr><td>13</td><td>5</td></tr><tr><td>17</td><td>6</td></tr></tbody></table><p>You regain all expended uses when you finish a Short or Long Rest.</p><p><strong>Plasma Charge.</strong> Move up to half your Speed. Once during this movement, if you move within 5 feet of a creature you can deal Lightning damage equal to [[/r 1d8]] plus your Strength or Dexterity modifier (your choice) to the target.</p><p><strong>Resolve Breaker.</strong> Make an attack with the weapon. On a hit, the target takes the weapon’s normal damage and must subtract [[/r 1d6]] from the next attack roll or saving throw it makes before the end of your next turn.</p><p><strong>Rocket Launch.</strong> You launch an explosive at a point you can see within 120 feet of yourself. Each creature in a 5-foot-radius Sphere centered on that point makes a Dexterity saving throw (DC 8 plus your Strength or Dexterity modifier [your choice] and Proficiency Bonus), taking [[/r 2d6]] Fire damage on a failed save or half as much damage on a successful one.</p><p><strong>Suppressive Fire.</strong> You unleash a rapid burst of plasma in a 10-foot Cube centered on a point you can see within 120 feet of yourself. The Cube lasts until the start of your next turn. Each creature in that area has Disadvantage on attack rolls. When a creature enters the area, or moves within it, the creature takes [[/r 1d8]] Lightning damage for every 5 feet it moves.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "identifier": "weapon-protocols",
+    "prerequisites": {
+      "level": 3,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {},
+    "uses": {
+      "max": "@scale.commando.weapon-protocols",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        },
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "enchant": {},
+    "crewed": false,
+    "advancement": {}
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3"
+  },
+  "_key": "!items!CommandoWpnProt1"
+}

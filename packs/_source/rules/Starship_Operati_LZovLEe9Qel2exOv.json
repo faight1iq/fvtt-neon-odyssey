@@ -1,0 +1,432 @@
+{
+  "name": "Starship Operations",
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "sort": 100000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>Draft rules, under review.</em></p><p>Build Tempo to act. Acting costs Tempo. Mistakes and damage add Strain, and every time Strain passes a multiple of the ship's <strong>Mishap Threshold</strong>, a Mishap strikes the ship.</p><p>Each round, every crewed station takes one turn: <strong>Gain Tempo</strong> or <strong>Spend Tempo</strong> on a station action.</p>"
+      },
+      "_id": "BmzpnOwsCDjkHlcn",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1790551406411
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.BmzpnOwsCDjkHlcn"
+    },
+    {
+      "name": "Ranges and Movement",
+      "type": "text",
+      "sort": 200000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Ranges:</strong> Point Blank, Short, Medium, Long, Extreme. A weapon fires at its designed range; one range farther is at disadvantage.</p><p><strong>Speed</strong> is the ship's movement budget each round (minimum 1). Moving farther or turning harder in one round costs more: each extra range band costs double the band before it, and each extra clock facing costs 1 more than the facing before it.</p><h3>Range bands moved in one round</h3><table><thead><tr><th>Band</th><th>Cost of that band</th><th>Total Speed</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td></tr><tr><td>2</td><td>2</td><td>3</td></tr><tr><td>3</td><td>4</td><td>7</td></tr><tr><td>4</td><td>8</td><td>15</td></tr><tr><td>5 (out of range)</td><td>16</td><td>31</td></tr></tbody></table><p><em>Range-band costs are still under review.</em></p><h3>Clock facings turned in one round</h3><table><thead><tr><th>Facing</th><th>Cost of that facing</th><th>Total Speed</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td></tr><tr><td>2</td><td>2</td><td>3</td></tr><tr><td>3</td><td>3</td><td>6</td></tr><tr><td>4</td><td>4</td><td>10</td></tr><tr><td>5</td><td>5</td><td>15</td></tr><tr><td>6 (180°)</td><td>6</td><td>21</td></tr></tbody></table>"
+      },
+      "_id": "pkUTTSuUBIIH3Wn3",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1791766958241
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.pkUTTSuUBIIH3Wn3"
+    },
+    {
+      "name": "Tempo",
+      "type": "text",
+      "sort": 300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Starting Tempo</strong> equals the number of players, or 0 if the ship is surprised.</p><p><strong>Gain Tempo.</strong> Choose a skill and describe how it readies the ship (a Persuasion pep talk, Acrobatics at the helm, Investigation on the engines). The DC equals the current Tempo, minimum 8. On a success, add your Proficiency Bonus in that skill to Tempo (minimum 1). On a failure, add 1 Strain.</p><p><strong>Critical success</strong> on any check or attack: add 1 Tempo.</p><p><strong>Spend Tempo.</strong> Take a station action and pay its Tempo cost. If your ship is out of Tempo, you may pay 2 Strain per Tempo cost instead.</p>"
+      },
+      "_id": "2wQgnyMSiHrG3YMw",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1790599571141
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.2wQgnyMSiHrG3YMw"
+    },
+    {
+      "name": "Strain",
+      "type": "text",
+      "sort": 400000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<table><thead><tr><th>Event</th><th>Strain</th></tr></thead><tbody><tr><td>Failed Gain Tempo</td><td>+1</td></tr><tr><td>Fumble</td><td>+1</td></tr><tr><td>Damage over the Damage Threshold</td><td>+ the excess</td></tr><tr><td>Out of Tempo, acting anyway</td><td>+2 per Tempo cost</td></tr><tr><td>Engineer: Vent (1 Tempo)</td><td>−2</td></tr><tr><td>Commander: Damage Control (2 Tempo)</td><td>next Correct removes 2 extra</td></tr><tr><td>Correcting a Mishap</td><td>− the ship's Mishap Threshold</td></tr></tbody></table><p><strong>Disabled.</strong> When Strain reaches the ship's maximum Hit Points, the ship is disabled and no station can take actions. The only way to recover is to Correct Mishaps. Offline systems can leave a ship adrift, defenseless or unable to attack long before its Hit Points run out.</p>"
+      },
+      "_id": "sm6pVOwoOLFa2xVv",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1790551406411
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.sm6pVOwoOLFa2xVv"
+    },
+    {
+      "name": "Mishaps",
+      "type": "text",
+      "sort": 500000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Trigger.</strong> Each time Strain passes a multiple of the ship's <strong>Mishap Threshold</strong>, roll on the ship's Possible Mishaps list and drop that Mishap token on the struck system (or a random one). Passing the same multiple again after Strain drops triggers a new Mishap.</p><p><strong>Systems.</strong> One Mishap token: that station's checks have disadvantage. Two: the system is offline and its actions are unavailable.</p><p><strong>Correct.</strong> A player leaves their station for the turn and makes the check the Mishap names. When the Mishap reaches 0 HP, remove its token and Strain equal to the ship's Mishap Threshold.</p>"
+      },
+      "_id": "ef4xRQHbFu0Gqv0t",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1790551406411
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.ef4xRQHbFu0Gqv0t"
+    },
+    {
+      "name": "Stations",
+      "type": "text",
+      "sort": 600000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Players choose which stations to crew: Commander, Navigator, Helmsman, Gunner and Engineer, or the combined Pilot and Copilot stations. Every station can Gain Tempo or take one of its actions. Stations can also be used creatively in Social, Exploration and Combat scenes.</p><table><thead><tr><th>Any station</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td>Gain Tempo</td><td>+PB</td><td>Any skill you can justify; DC = current Tempo (minimum 8). Failure: +1 Strain.</td></tr><tr><td>Correct</td><td>—</td><td>Leave your station to work on a Mishap. Success removes Strain equal to the ship's Mishap Threshold.</td></tr></tbody></table><h3>Combined Stations</h3><p>A small crew can merge stations. A combined station is crewed by one character, who may use the actions and skills of both stations it combines. It still takes one turn each round: Gain Tempo or one action from either station.</p><table><thead><tr><th>Station</th><th>Combines</th><th>Skills</th></tr></thead><tbody><tr><td>Pilot</td><td>Helmsman + Gunner</td><td>Piloting, Acrobatics, Perception, or an attack roll</td></tr><tr><td>Copilot</td><td>Helmsman + Navigator</td><td>Piloting, Acrobatics, Insight, Perception, Investigation, Computers</td></tr></tbody></table>"
+      },
+      "_id": "jNLHlcUOqFeckIXA",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1791776100219
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.jNLHlcUOqFeckIXA"
+    },
+    {
+      "name": "Commander",
+      "type": "text",
+      "sort": 700000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Coordinates the crew.</p><p><strong>Skills:</strong> Persuasion, Intimidation, Insight</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td>Rally</td><td>1</td><td>One station's next check this round has advantage.</td></tr><tr><td>Orders</td><td>2</td><td>One station that has already acted takes one more action (it still pays that action's cost).</td></tr><tr><td>Damage Control</td><td>2</td><td>The next Correct this round has advantage, and a success removes 2 extra Strain.</td></tr></tbody></table>"
+      },
+      "_id": "zjW0QzK1sOzvVPbB",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.zjW0QzK1sOzvVPbB"
+    },
+    {
+      "name": "Navigator",
+      "type": "text",
+      "sort": 800000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Information, positioning and electronic warfare.</p><p><strong>Skills:</strong> Insight, Perception, Investigation, Computers</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td>Scan</td><td>1</td><td>Learn one enemy's AC, Strain, Active Mishaps or weapon ranges.</td></tr><tr><td>Target Lock</td><td>2</td><td>Gunners firing into one arc (bow, stern, port or starboard) have advantage this round.</td></tr><tr><td>Evasive Plot</td><td>2</td><td>Attacks from one arc have disadvantage until your next turn.</td></tr><tr><td>Electronic Warfare</td><td>3</td><td>Hack one enemy ship: a Computers check against DC 10 + the target's current Tempo. On a success, choose one: the target loses Tempo equal to your Proficiency Bonus, <strong>or</strong> gains Strain equal to your Proficiency Bonus, <strong>or</strong> one of its stations has disadvantage until the end of its next turn.</td></tr></tbody></table>"
+      },
+      "_id": "bUux0skb1zksCXGo",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1790551406411
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.bUux0skb1zksCXGo"
+    },
+    {
+      "name": "Helmsman",
+      "type": "text",
+      "sort": 900000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Movement.</p><p><strong>Skills:</strong> Piloting, Acrobatics</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td>Maneuver</td><td>1</td><td>Spend the ship's Speed on moves and turns (see Ranges and Movement). Once per round.</td></tr><tr><td>Attack Position</td><td>2</td><td>Piloting check: shift one enemy 1 facing relative to your ship without spending Speed.</td></tr><tr><td>Roll with the Punch</td><td>2 (reaction)</td><td>Piloting check when the ship is hit: reduce the damage by 2d8.</td></tr></tbody></table><h3>Special Maneuvers</h3><table><thead><tr><th>Maneuver</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td>Crazy Ivan</td><td>3</td><td><strong>Maneuverable</strong> ships only. Piloting check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap.</td></tr><tr><td>Flee</td><td>4</td><td>Each enemy may make one opportunity attack against the ship, at disadvantage. The ship escapes at the end of that turn.</td></tr></tbody></table>"
+      },
+      "_id": "eRTllytNQYVTP5Zo",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1790551406411
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.eRTllytNQYVTP5Zo"
+    },
+    {
+      "name": "Gunner",
+      "type": "text",
+      "sort": 1000000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Fire control. Ship weapon attacks use the gunner's DEX (STR for melee) modifier and proficiency bonus.</p><p><strong>Skills:</strong> Perception, or an attack roll</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td>Fire</td><td>1</td><td>Attack with one weapon crewed at this station.</td></tr><tr><td>Suppressing Fire</td><td>1</td><td>One enemy's next attack has disadvantage.</td></tr><tr><td>Aimed Shot</td><td>2</td><td>Fire with advantage.</td></tr><tr><td>Empowered Shot</td><td>4</td><td>Fire with advantage. On a hit, add one extra damage die.</td></tr></tbody></table>"
+      },
+      "_id": "Vd2CZnMJaLuPH4x7",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1790551406411
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.Vd2CZnMJaLuPH4x7"
+    },
+    {
+      "name": "Engineer",
+      "type": "text",
+      "sort": 1100000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Power and repair.</p><p><strong>Skills:</strong> Engineering, Investigation</p><table><thead><tr><th>Action</th><th>Cost</th><th>Effect</th></tr></thead><tbody><tr><td>Vent</td><td>1</td><td>Remove 2 Strain.</td></tr><tr><td>Reroute Power</td><td>2 (+1 Strain)</td><td>Push power to one system until the start of your next turn. Choose from the Reroute Power table below.</td></tr><tr><td>Divert Power to Shields</td><td>2 + 2 Strain (reaction)</td><td>When the ship is hit by an attack, before damage is rolled: +5 AC until the start of your next turn, including against the triggering attack. The ship must have a Shield component installed, and the Shields system cannot be offline.</td></tr><tr><td>Emergency Repair</td><td>3</td><td>Engineering check to Correct one Mishap without leaving the station.</td></tr></tbody></table><h3>Reroute Power</h3><table><thead><tr><th>System</th><th>Effect</th></tr></thead><tbody><tr><td>One weapon system</td><td>Hits from that weapon system add one extra damage die.</td></tr><tr><td>One weapon system</td><td>That weapon system fires one range band farther without disadvantage.</td></tr><tr><td>Propulsion</td><td>The ship gains Speed equal to your Proficiency Bonus.</td></tr><tr><td>Navigation</td><td>The Navigator adds your Proficiency Bonus to their next check, including Electronic Warfare.</td></tr><tr><td>Command &amp; Control</td><td>The Commander's next action costs 1 less Tempo (minimum 0).</td></tr></tbody></table><ul><li>Weapon systems are the weapon mounts on your ship; they vary from ship to ship.</li><li>Rerouting power to a system with one Mishap cancels that Mishap's disadvantage while the reroute lasts.</li><li>A system with two Mishaps (offline) cannot receive power.</li></ul>"
+      },
+      "_id": "s2mwsH2Gpvq4rIx7",
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+        "modifiedTime": 1790552477006
+      },
+      "_key": "!journal.pages!LZovLEe9Qel2exOv.s2mwsH2Gpvq4rIx7"
+    }
+  ],
+  "_id": "LZovLEe9Qel2exOv",
+  "folder": null,
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790550046682,
+    "modifiedTime": 1790550046682,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!journal!LZovLEe9Qel2exOv"
+}

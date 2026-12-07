@@ -1,0 +1,153 @@
+{
+  "_id": "RelentlessRide00",
+  "name": "Relentless Ride",
+  "type": "spell",
+  "img": "icons/magic/air/wind-stream-blue-gray.webp",
+  "folder": "NOspLevel2000000",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>You summon a cosmic ride that appears in an unoccupied space you can see within range. It takes the form of a Cruising Bike* or a Racing Bike* (choose when you cast the spell). If you already have a ride from this spell, it is replaced by the new one. Combat. The ride functions as a normal vehicle, but only you and creatures you choose can operate it. While you have the Incapacitated condition, if the ride is within 5 feet of you attack rolls that hit you hit the ride instead, and during your turn the ride moves to get as close to you as it can. Disappearance. The ride disappears if it drops to 0 Hit Points or if you die. When it disappears, it leaves behind anything it was carrying. If you cast this spell again, you decide whether you summon the ride that disappeared or a different one.</p><p><strong>Using a Higher-Level Spell Slot.</strong> The ride gains 10 Hit Points for each spell slot level above 2. With a level 4+ spell slot, the ride gains a Fly Speed equal to its Speed.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": null
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "choice": false
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "type": "",
+        "stationary": false
+      }
+    },
+    "range": {
+      "value": "30",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 2,
+    "school": "con",
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "activities": {
+      "RelentlessRiutl0": {
+        "_id": "RelentlessRiutl0",
+        "type": "utility",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "override": false,
+          "concentration": false
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "img": null,
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "identifier": "relentless-ride",
+    "method": "spell",
+    "prepared": 0,
+    "sourceClass": ""
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      },
+      "noClasses": [
+        "Enforcer"
+      ]
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3"
+  },
+  "_key": "!items!RelentlessRide00"
+}

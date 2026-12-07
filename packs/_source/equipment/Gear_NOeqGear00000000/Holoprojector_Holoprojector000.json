@@ -1,0 +1,156 @@
+{
+  "_id": "Holoprojector000",
+  "name": "Holoprojector",
+  "type": "equipment",
+  "folder": "NOeqGear00000000",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 45000,
+  "system": {
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "154",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "holoprojector",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 250,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "description": {
+      "value": "<p>A Holoprojector is a compact, portable holo emitter with limited storage, about the size of a deck of cards. You can activate or deactivate it with a Utilize action, and you can select a new stored image as part of the same action. While activated, it projects a holographic image up to 5 feet away from it. The projector can store up to 10 images. An image can be an object, a creature, or a scene such as a photograph, and it can be animated with one round worth of movement or apparent actions, which can loop. The projector has enough power to operate for 10 minutes before needing to be recharged (which takes 1 hour connected to a power source), or it can be wired into a power source for continuous function. Physical contact reveals the hologram for what it is. A creature can take the Study action to examine the image, and determines its true nature with a successful DC 13 Intelligence (Investigation) check.</p>",
+      "chat": ""
+    },
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "strength": null,
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {
+      "neActivateorDeac": {
+        "_id": "neActivateorDeac",
+        "type": "utility",
+        "name": "Activate or Deactivate",
+        "img": "",
+        "sort": 0,
+        "flags": {},
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "Utilize action",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "value": "",
+          "units": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": false,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "proficient": null
+  },
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": {
+        "page": 154,
+        "book": "Outrunner's Handbook v0.1.1"
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Holoprojector000"
+}

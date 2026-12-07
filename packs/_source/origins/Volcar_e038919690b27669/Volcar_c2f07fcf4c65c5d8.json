@@ -1,0 +1,110 @@
+{
+  "_id": "c2f07fcf4c65c5d8",
+  "name": "Volcar",
+  "type": "race",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_volcar.webp",
+  "folder": "e038919690b27669",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>As a Volcar, you have these special traits.</p><p><strong>Creature Type:</strong> Elemental</p><p><strong>Size:</strong> Medium (about 6–8 feet tall)</p><p><strong>Speed:</strong> 30 feet</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "advancement": [
+      {
+        "_id": "057bd158f55deed4",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "level": 0,
+        "title": "",
+        "hint": "Medium (about 6–8 feet tall)",
+        "value": {}
+      },
+      {
+        "_id": "aaef342faeb44c78",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.845085a6971c16f3",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.83acbdfecf9a891d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.5c15683351f2fe58",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.4eb4af9544986c5b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.e48b2ca0e1485308",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Volcar Traits"
+      }
+    ],
+    "movement": {
+      "burrow": null,
+      "climb": null,
+      "fly": null,
+      "swim": null,
+      "walk": 30,
+      "units": null,
+      "hover": false
+    },
+    "senses": {
+      "darkvision": null,
+      "blindsight": null,
+      "tremorsense": null,
+      "truesight": null,
+      "units": null,
+      "special": ""
+    },
+    "type": {
+      "value": "elemental",
+      "custom": "",
+      "subtype": "Volcar"
+    },
+    "identifier": "volcar"
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790192746947,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!c2f07fcf4c65c5d8"
+}

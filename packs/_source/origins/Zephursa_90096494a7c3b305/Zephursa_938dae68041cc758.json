@@ -1,0 +1,106 @@
+{
+  "_id": "938dae68041cc758",
+  "name": "Zephursa",
+  "type": "race",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_zephursa.webp",
+  "folder": "90096494a7c3b305",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>As a Zephursa, you have these special traits.</p><p><strong>Creature Type:</strong> Humanoid</p><p><strong>Size:</strong> Small (about 3–4 feet tall)</p><p><strong>Speed:</strong> 30 feet</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "advancement": [
+      {
+        "_id": "dc9def578d48976d",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "level": 0,
+        "title": "",
+        "hint": "Small (about 3–4 feet tall)",
+        "value": {}
+      },
+      {
+        "_id": "c0ed2038978a9696",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.0502995f9b9049f9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.5099ae7de9562ad1",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.e270bf45921776cc",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.1e66c226c42c5b13",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Zephursa Traits"
+      }
+    ],
+    "movement": {
+      "burrow": null,
+      "climb": null,
+      "fly": null,
+      "swim": null,
+      "walk": 30,
+      "units": null,
+      "hover": false
+    },
+    "senses": {
+      "darkvision": null,
+      "blindsight": null,
+      "tremorsense": null,
+      "truesight": null,
+      "units": null,
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "custom": "",
+      "subtype": "Zephursa"
+    },
+    "identifier": "zephursa"
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790192746947,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!938dae68041cc758"
+}

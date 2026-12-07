@@ -1,0 +1,222 @@
+{
+  "_id": "hvLpI6iASQzvYK7o",
+  "name": "Ballistic MLA (Medium)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Ballistic MLA (Medium): Ranged weapon attack, range Long–Extreme. Hit: 3d4 piercing damage. Ignores armor. Loading.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ballistic MLA (Medium)</td></tr><tr><th>Delivery</th><td>MLA</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>3d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>Long–Extreme</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>9375</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>9375</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "123-ballistic-mla-medium",
+    "quantity": 1,
+    "price": {
+      "value": 9375,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 3,
+        "denomination": 4,
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "S4dMKdX7eV5JNd4A": {
+        "_id": "S4dMKdX7eV5JNd4A",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Long–Extreme",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "123-Ballistic MLA (Medium)",
+        "slot": "weapon",
+        "stats": {
+          "crew": 1,
+          "compartments": -8,
+          "cost": 9375
+        },
+        "info": {
+          "ID": "123-Ballistic MLA (Medium)",
+          "Weapon": "Ballistic MLA (Medium)",
+          "Delivery": "MLA",
+          "Energy": "Ballistic",
+          "Size": "Medium",
+          "Damage": "3d4",
+          "Damage Type": "Piercing",
+          "Range": "Long–Extreme",
+          "Crew": 1,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 9375,
+          "Desc Name": "123 Ballistic MLA (Medium)",
+          "Description": "Ballistic MLA (Medium): Ranged weapon attack, range Long–Extreme. Hit: 3d4 piercing damage. Ignores armor. Loading.",
+          "Mishap List": "Crew-Injury,Jam,Misfire,Weapon-Break",
+          "Compartments": 8,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Jam",
+          "Misfire",
+          "Weapon-Break"
+        ],
+        "hudSystem": "weapons",
+        "size": "Medium",
+        "powerRate": 0
+      },
+      "rangeBand": "Long–Extreme",
+      "crew": 1
+    }
+  },
+  "sort": 0,
+  "folder": "qtQMuLZOpPt73f8t",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791828315564,
+    "modifiedTime": 1791833018583,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!hvLpI6iASQzvYK7o"
+}

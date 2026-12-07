@@ -1,0 +1,1051 @@
+{
+  "name": "Soldier",
+  "type": "class",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_soldier.webp",
+  "system": {
+    "identifier": "soldier",
+    "description": {
+      "value": "<p><em>Neon Odyssey — the Soldier is the Neon Odyssey expression of the Fighter. Transcribed from the Outrunner's Handbook (Playtest v0.1.1). Drag onto a character sheet to run its level-up flow.</em></p>\n<p>Soldiers are combat experts with the skill and discipline to fight and survive in a galaxy at war. Their training and experience have earned them mastery of the weapons, armor, and equipment needed to claim victory on battlefields of any scale — from planning to execution to aftermath. Whether career military, conscripts, veteran mercenaries, bodyguards, or bounty hunters, the art of battle is their shared language, and they drill relentlessly to master it.</p>\n\n<h3>Core Soldier Traits</h3>\n<p><strong>Primary Ability:</strong> Strength or Dexterity<br>\n<strong>Hit Point Die:</strong> D10 per Soldier level<br>\n<strong>Saving Throw Proficiencies:</strong> Strength &amp; Constitution<br>\n<strong>Skill Proficiencies:</strong> Choose 2 — Acrobatics, Athletics, History, Insight, Intimidation, Medicine, Persuasion, Perception, Stealth, or Survival<br>\n<strong>Weapon Proficiencies:</strong> Simple and Martial weapons<br>\n<strong>Armor Training:</strong> Light, Medium, and Heavy armor and Shields<br>\n<strong>Starting Equipment:</strong> Choose A, B, or C — (A) Heavy Armor, Mag Flail, Breach Rifle, Heavy Laser Pistol, 2 Power Cells, 40 Shells, 2 Magazines, Outrunner's Pack, and $150; (B) Light Armor (Composite Weave), Quickblade, Saber, Plasma Pistol, Repeating Laser, 4 Power Cells, Outrunner's Pack, and $120; or (C) $11,000.</p>\n\n<table style=\"width:100%\">\n<thead><tr><th>Level</th><th>Prof. Bonus</th><th>Features</th><th>Frontline Rally</th><th>Weapon Mastery</th></tr></thead>\n<tbody><tr><td style=\"text-align:center\">1st</td><td style=\"text-align:center\">+2</td><td>Fighting Style, Frontline Rally, Rapid Reload, Weapon Mastery</td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">3</td></tr><tr><td style=\"text-align:center\">2nd</td><td style=\"text-align:center\">+2</td><td>Adrenaline Rush (one use), Tactical Discipline</td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">3</td></tr><tr><td style=\"text-align:center\">3rd</td><td style=\"text-align:center\">+2</td><td>Soldier Subclass</td><td style=\"text-align:center\">2</td><td style=\"text-align:center\">3</td></tr><tr><td style=\"text-align:center\">4th</td><td style=\"text-align:center\">+2</td><td>Ability Score Improvement</td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">4</td></tr><tr><td style=\"text-align:center\">5th</td><td style=\"text-align:center\">+3</td><td>Extra Attack, Field Reposition</td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">4</td></tr><tr><td style=\"text-align:center\">6th</td><td style=\"text-align:center\">+3</td><td>Ability Score Improvement</td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">4</td></tr><tr><td style=\"text-align:center\">7th</td><td style=\"text-align:center\">+3</td><td>Subclass feature</td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">4</td></tr><tr><td style=\"text-align:center\">8th</td><td style=\"text-align:center\">+3</td><td>Ability Score Improvement</td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">4</td></tr><tr><td style=\"text-align:center\">9th</td><td style=\"text-align:center\">+4</td><td>No Surrender (one use), Adaptive Arsenal</td><td style=\"text-align:center\">3</td><td style=\"text-align:center\">4</td></tr><tr><td style=\"text-align:center\">10th</td><td style=\"text-align:center\">+4</td><td>Subclass feature</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">5</td></tr><tr><td style=\"text-align:center\">11th</td><td style=\"text-align:center\">+4</td><td>Two Extra Attacks</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">5</td></tr><tr><td style=\"text-align:center\">12th</td><td style=\"text-align:center\">+4</td><td>Ability Score Improvement</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">5</td></tr><tr><td style=\"text-align:center\">13th</td><td style=\"text-align:center\">+5</td><td>No Surrender (two uses), Combat Recalibration</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">5</td></tr><tr><td style=\"text-align:center\">14th</td><td style=\"text-align:center\">+5</td><td>Ability Score Improvement</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">5</td></tr><tr><td style=\"text-align:center\">15th</td><td style=\"text-align:center\">+5</td><td>Subclass feature</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">5</td></tr><tr><td style=\"text-align:center\">16th</td><td style=\"text-align:center\">+5</td><td>Ability Score Improvement</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">6</td></tr><tr><td style=\"text-align:center\">17th</td><td style=\"text-align:center\">+6</td><td>Adrenaline Rush (two uses), No Surrender (three uses)</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">6</td></tr><tr><td style=\"text-align:center\">18th</td><td style=\"text-align:center\">+6</td><td>Subclass feature</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">6</td></tr><tr><td style=\"text-align:center\">19th</td><td style=\"text-align:center\">+6</td><td>Epic Boon</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">6</td></tr><tr><td style=\"text-align:center\">20th</td><td style=\"text-align:center\">+6</td><td>Warzone Supremacy</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">6</td></tr></tbody>\n</table>\n\n<h2>Level 1: Fighting Style</h2><p>You have completed rigorous training and gained a Fighting Style feat of your choice. Defense is recommended. Whenever you gain a Soldier level, you can replace the feat you chose with a different Fighting Style feat.</p>\n<h2>Level 1: Frontline Rally</h2><p>You tap into your hard-earned discipline and resolve to push through the pain and continue the fight. As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your Soldier level.</p><p>You can use this feature twice. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest. When you reach certain Soldier levels, you gain more uses of this feature, as shown in the Frontline Rally column of the Soldier Features table.</p>\n<h2>Level 1: Rapid Reload</h2><p>Your regular weapon drills have made their operation second nature to you. Once on each of your turns while you don't have the Incapacitated condition, you can reload a weapon you're holding that has the Powered or Reload property (no action required).</p>\n<h2>Level 1: Weapon Mastery</h2><p>Your training with weapons allows you to use the mastery properties of three kinds of Simple or Martial weapons of your choice. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices. When you reach certain Soldier levels, you gain the ability to use the mastery properties of more kinds of weapons, as shown in the Weapon Mastery column of the Soldier Features table.</p>\n<h2>Level 2: Adrenaline Rush</h2><p>Battle-honed instincts or experience have taught you when to conserve energy and when to go all out. On your turn, you can take one additional action, except the Magic action.</p><p>Once you use this feature, you can't do so again until you finish a Short or Long Rest. Starting at level 17, you can use it twice before a rest but only once on a turn.</p>\n<h2>Level 2: Tactical Discipline</h2><p>Battlefield experience has honed your mind to analyze and adapt to any situation both in and out of combat. When you fail an ability check, you can expend a use of your Frontline Rally to push yourself toward success. Rather than regaining Hit Points, you roll 1d10 and add the number rolled to the ability check, potentially turning it into a success. If the check still fails, this use of Frontline Rally isn't expended.</p>\n<h2>Level 3: Soldier Subclass</h2><p>You gain a Soldier subclass of your choice. The Commando and Trooper subclasses are detailed after this class's description, and the Exomech and Nanomedic subclasses appear in the Overdrive Expansion. A subclass is a specialization that grants you features at certain Soldier levels. For the rest of your career, you gain each of your subclass's features that are of your Soldier level or lower.</p>\n<h2>Level 4: Ability Score Improvement</h2><p>You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Soldier levels 6, 8, 12, 14, and 16.</p>\n<h2>Level 5: Extra Attack</h2><p>You can attack twice instead of once whenever you take the Attack action on your turn.</p>\n<h2>Level 5: Field Reposition</h2><p>Combat shifts from moment to moment, and you're always ready to advance with tactical precision. Whenever you activate your Frontline Rally with a Bonus Action, you can move up to half your Speed without provoking Opportunity Attacks.</p>\n<h2>Level 9: No Surrender</h2><p>When war and strife try to break you, you refuse to yield. If you fail a saving throw, you can reroll it with a bonus equal to your Soldier level. You must use the new roll, and you can't use this feature again until you finish a Long Rest.</p><p>You can use this feature twice before a Long Rest starting at level 13 and three times before a Long Rest starting at 17.</p>\n<h2>Level 9: Adaptive Arsenal</h2><p>Your martial aptitude allows you to find an edge with any weapon you know how to use. When you attack with a weapon whose mastery property you can use, you can replace that property with the Push, Sap, or Slow property for that attack.</p>\n<h2>Level 11: Two Extra Attacks</h2><p>You can attack three times instead of once whenever you take the Attack action on your turn.</p>\n<h2>Level 13: Combat Recalibration</h2><p>You analyze every engagement, empowering you to strike with enhanced precision. If you make an attack roll against a creature and miss, you have Advantage on your next attack roll against that creature before the end of your next turn.</p>\n<h2>Level 19: Epic Boon</h2><p>You gain an Epic Boon feat or another feat of your choice for which you qualify. Boon of Combat Prowess is recommended.</p>\n<h2>Level 20: Warzone Supremacy</h2><p>Your mastery of the battlefield is unmatched, granting you the following benefits.</p><p><strong>Dreadnought.</strong> When you're hit by an attack roll and take damage, you can take a Reaction and expend a use of your Frontline Rally to reduce the damage by 1d10 + your Soldier level. If you reduce the damage to 0, the attack misses you instead.</p><p><strong>Three Extra Attacks.</strong> You can attack four times instead of once whenever you take the Attack action on your turn.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook",
+      "page": "113",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "levels": 1,
+    "hd": {
+      "denomination": "d10",
+      "spent": 0,
+      "additional": ""
+    },
+    "spellcasting": {
+      "progression": "none",
+      "preparation": {}
+    },
+    "primaryAbility": {
+      "value": [
+        "str",
+        "dex"
+      ],
+      "all": false
+    },
+    "wealth": "11000",
+    "properties": [],
+    "advancement": {
+      "NO00000000000013": {
+        "_id": "NO00000000000013",
+        "type": "HitPoints",
+        "configuration": {},
+        "value": {},
+        "flags": {},
+        "hint": ""
+      },
+      "NO00000000000014": {
+        "_id": "NO00000000000014",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:str",
+            "saves:con"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1,
+        "title": "Saving Throw Proficiencies",
+        "classRestriction": "primary",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000015": {
+        "_id": "NO00000000000015",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:acr",
+                "skills:ath",
+                "skills:his",
+                "skills:ins",
+                "skills:itm",
+                "skills:med",
+                "skills:per",
+                "skills:prc",
+                "skills:ste",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 1,
+        "title": "Skill Proficiencies",
+        "classRestriction": "primary",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000016": {
+        "_id": "NO00000000000016",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim",
+            "weapon:mar"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1,
+        "title": "Weapon Proficiencies",
+        "classRestriction": "primary",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000017": {
+        "_id": "NO00000000000017",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt",
+            "armor:med",
+            "armor:hvy",
+            "armor:shl"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1,
+        "title": "Armor Training",
+        "classRestriction": "primary",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000018": {
+        "_id": "NO00000000000018",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1,
+        "title": "Weapon Proficiencies",
+        "classRestriction": "secondary",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000019": {
+        "_id": "NO00000000000019",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt",
+            "armor:med",
+            "armor:shl"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1,
+        "title": "Armor Training",
+        "classRestriction": "secondary",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000020": {
+        "_id": "NO00000000000020",
+        "type": "Trait",
+        "configuration": {
+          "mode": "mastery",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 3,
+              "pool": [
+                "weapon:sim:*",
+                "weapon:mar:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 1,
+        "title": "Weapon Mastery",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000021": {
+        "_id": "NO00000000000021",
+        "type": "Trait",
+        "configuration": {
+          "mode": "mastery",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "weapon:sim:*",
+                "weapon:mar:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 4,
+        "title": "Weapon Mastery",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000022": {
+        "_id": "NO00000000000022",
+        "type": "Trait",
+        "configuration": {
+          "mode": "mastery",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "weapon:sim:*",
+                "weapon:mar:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 10,
+        "title": "Weapon Mastery",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000023": {
+        "_id": "NO00000000000023",
+        "type": "Trait",
+        "configuration": {
+          "mode": "mastery",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "weapon:sim:*",
+                "weapon:mar:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 16,
+        "title": "Weapon Mastery",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000024": {
+        "_id": "NO00000000000024",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "value": 2
+            },
+            "4": {
+              "value": 3
+            },
+            "10": {
+              "value": 4
+            }
+          }
+        },
+        "value": {},
+        "title": "Frontline Rally",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000025": {
+        "_id": "NO00000000000025",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "mastery",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "value": 3
+            },
+            "4": {
+              "value": 4
+            },
+            "10": {
+              "value": 5
+            },
+            "16": {
+              "value": 6
+            }
+          }
+        },
+        "value": {},
+        "title": "Weapon Masteries Known",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000026": {
+        "_id": "NO00000000000026",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "2": {
+              "value": 1
+            },
+            "17": {
+              "value": 2
+            }
+          }
+        },
+        "value": {},
+        "title": "Adrenaline Rush",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000027": {
+        "_id": "NO00000000000027",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "9": {
+              "value": 1
+            },
+            "13": {
+              "value": 2
+            },
+            "17": {
+              "value": 3
+            }
+          }
+        },
+        "value": {},
+        "title": "No Surrender",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000028": {
+        "_id": "NO00000000000028",
+        "type": "ItemGrant",
+        "level": 1,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierFStyle001",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierFRally001",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierRReload01",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierWMastery1",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000029": {
+        "_id": "NO00000000000029",
+        "type": "ItemGrant",
+        "level": 2,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierAdrenal01",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierTactDis01",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000030": {
+        "_id": "NO00000000000030",
+        "type": "ItemGrant",
+        "level": 5,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierXAttack01",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierFieldRe01",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000031": {
+        "_id": "NO00000000000031",
+        "type": "ItemGrant",
+        "level": 9,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierNoSurr001",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierAdaptA001",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000032": {
+        "_id": "NO00000000000032",
+        "type": "ItemGrant",
+        "level": 11,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierXAttack02",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000033": {
+        "_id": "NO00000000000033",
+        "type": "ItemGrant",
+        "level": 13,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierCombRe001",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000034": {
+        "_id": "NO00000000000034",
+        "type": "ItemGrant",
+        "level": 20,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SoldierWarSup001",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000035": {
+        "_id": "NO00000000000035",
+        "type": "ItemGrant",
+        "level": 1,
+        "title": "Unarmed Strike",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.equipment.Item.UnarmedStrike000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000036": {
+        "_id": "NO00000000000036",
+        "type": "ItemChoice",
+        "title": "Fighting Style",
+        "configuration": {
+          "choices": {
+            "1": {
+              "count": 1,
+              "replacement": true
+            },
+            "2": {
+              "count": null,
+              "replacement": true
+            },
+            "3": {
+              "count": null,
+              "replacement": true
+            },
+            "4": {
+              "count": null,
+              "replacement": true
+            },
+            "5": {
+              "count": null,
+              "replacement": true
+            },
+            "6": {
+              "count": null,
+              "replacement": true
+            },
+            "7": {
+              "count": null,
+              "replacement": true
+            },
+            "8": {
+              "count": null,
+              "replacement": true
+            },
+            "9": {
+              "count": null,
+              "replacement": true
+            },
+            "10": {
+              "count": null,
+              "replacement": true
+            },
+            "11": {
+              "count": null,
+              "replacement": true
+            },
+            "12": {
+              "count": null,
+              "replacement": true
+            },
+            "13": {
+              "count": null,
+              "replacement": true
+            },
+            "14": {
+              "count": null,
+              "replacement": true
+            },
+            "15": {
+              "count": null,
+              "replacement": true
+            },
+            "16": {
+              "count": null,
+              "replacement": true
+            },
+            "17": {
+              "count": null,
+              "replacement": true
+            },
+            "18": {
+              "count": null,
+              "replacement": true
+            },
+            "19": {
+              "count": null,
+              "replacement": true
+            },
+            "20": {
+              "count": null,
+              "replacement": true
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.phbfstArchery000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.phbfstDefense000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.phbfstGreatWeapo"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.phbfstTwoWeaponF"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.NOfstBlindFight0"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.NOfstDueling0000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.NOfstIntercept00"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.NOfstProtection0"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.NOfstThrownWpn00"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.NOfstUnarmed0000"
+            }
+          ],
+          "spell": null,
+          "restriction": {
+            "type": "feat",
+            "subtype": "fightingStyle",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000037": {
+        "_id": "NO00000000000037",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 4,
+        "title": "",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000038": {
+        "_id": "NO00000000000038",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000039": {
+        "_id": "NO00000000000039",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 8,
+        "title": "",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000040": {
+        "_id": "NO00000000000040",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 12,
+        "title": "",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000041": {
+        "_id": "NO00000000000041",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000042": {
+        "_id": "NO00000000000042",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 16,
+        "title": "",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000043": {
+        "_id": "NO00000000000043",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": "Compendium.dnd5e.feats24.Item.phbBoonofCombatP",
+          "max": null
+        },
+        "value": {},
+        "level": 19,
+        "title": "",
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000044": {
+        "_id": "NO00000000000044",
+        "type": "Subclass",
+        "configuration": {},
+        "value": {
+          "document": null,
+          "uuid": null
+        },
+        "level": 3,
+        "title": "",
+        "hint": "",
+        "flags": {}
+      }
+    },
+    "startingEquipment": [
+      {
+        "type": "OR",
+        "requiresProficiency": false,
+        "_id": "SE00000000000000",
+        "group": "",
+        "sort": 100000
+      },
+      {
+        "type": "AND",
+        "requiresProficiency": false,
+        "_id": "SE00000000000001",
+        "group": "SE00000000000000",
+        "sort": 200000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.HeavyArmor000000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000002",
+        "group": "SE00000000000001",
+        "sort": 210000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.MagFlail00000000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000003",
+        "group": "SE00000000000001",
+        "sort": 220000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.BreachRifle00000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000004",
+        "group": "SE00000000000001",
+        "sort": 230000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.HeavyLaserPistol",
+        "requiresProficiency": false,
+        "_id": "SE00000000000005",
+        "group": "SE00000000000001",
+        "sort": 240000
+      },
+      {
+        "type": "linked",
+        "count": 2,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.PowerCell0000000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000006",
+        "group": "SE00000000000001",
+        "sort": 250000
+      },
+      {
+        "type": "linked",
+        "count": 40,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.Shells0000000000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000007",
+        "group": "SE00000000000001",
+        "sort": 260000
+      },
+      {
+        "type": "linked",
+        "count": 2,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.Magazine00000000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000008",
+        "group": "SE00000000000001",
+        "sort": 270000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.OutrunnersPack00",
+        "requiresProficiency": false,
+        "_id": "SE00000000000009",
+        "group": "SE00000000000001",
+        "sort": 280000
+      },
+      {
+        "type": "currency",
+        "count": 150,
+        "key": "gp",
+        "requiresProficiency": false,
+        "_id": "SE00000000000010",
+        "group": "SE00000000000001",
+        "sort": 290000
+      },
+      {
+        "type": "AND",
+        "requiresProficiency": false,
+        "_id": "SE00000000000011",
+        "group": "SE00000000000000",
+        "sort": 300000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.LightArmor000000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000012",
+        "group": "SE00000000000011",
+        "sort": 310000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.Quickblade000000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000013",
+        "group": "SE00000000000011",
+        "sort": 320000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.Saber00000000000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000014",
+        "group": "SE00000000000011",
+        "sort": 330000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.PlasmaPistol0000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000015",
+        "group": "SE00000000000011",
+        "sort": 340000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.RepeatingLaser00",
+        "requiresProficiency": false,
+        "_id": "SE00000000000016",
+        "group": "SE00000000000011",
+        "sort": 350000
+      },
+      {
+        "type": "linked",
+        "count": 4,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.PowerCell0000000",
+        "requiresProficiency": false,
+        "_id": "SE00000000000017",
+        "group": "SE00000000000011",
+        "sort": 360000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.fvtt-neon-odyssey.equipment.Item.OutrunnersPack00",
+        "requiresProficiency": false,
+        "_id": "SE00000000000018",
+        "group": "SE00000000000011",
+        "sort": 370000
+      },
+      {
+        "type": "currency",
+        "count": 120,
+        "key": "gp",
+        "requiresProficiency": false,
+        "_id": "SE00000000000019",
+        "group": "SE00000000000011",
+        "sort": 380000
+      },
+      {
+        "type": "AND",
+        "requiresProficiency": false,
+        "_id": "SE00000000000020",
+        "group": "SE00000000000000",
+        "sort": 400000
+      },
+      {
+        "type": "currency",
+        "count": 11000,
+        "key": "gp",
+        "requiresProficiency": false,
+        "_id": "SE00000000000021",
+        "group": "SE00000000000020",
+        "sort": 410000
+      }
+    ]
+  },
+  "flags": {},
+  "effects": [],
+  "folder": "NOClassSoldier01",
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "modifiedTime": 1790087514203
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "SoldierClass0001",
+  "sort": 0,
+  "_key": "!items!SoldierClass0001"
+}

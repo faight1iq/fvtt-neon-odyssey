@@ -1,0 +1,109 @@
+{
+  "_id": "o5mUOrwu1OTzRbGu",
+  "name": "Navigation Computer",
+  "type": "equipment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "description": {
+      "value": "<p>Dedicated course-plotting computer.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Navigation Computer</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>12</td></tr><tr><th>Feature</th><td>Advantage on astrogation (Survival) checks</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>5000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+12</td></tr><tr><th>power</th><td>-1</td></tr><tr><th>cost</th><td>5000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "103-navigation-computer",
+    "quantity": 1,
+    "price": {
+      "value": 5000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Nexus Core",
+        "id": "103-Navigation Computer",
+        "slot": "nexus",
+        "stats": {
+          "int": 12,
+          "power": -1,
+          "cost": 5000
+        },
+        "info": {
+          "ID": "103-Navigation Computer",
+          "Nexus Core": "Navigation Computer",
+          "Category": "Tech",
+          "INT": 12,
+          "Feature": "Advantage on astrogation (Survival) checks",
+          "Power Req": 1,
+          "Mishap": -1,
+          "Crew": 0,
+          "Cost": 5000,
+          "Description": "Dedicated course-plotting computer.",
+          "Desc Name": "nav-linked",
+          "Mishap List": "Electrical,Defect",
+          "Compartment %": 0
+        },
+        "mishaps": [
+          "Electrical",
+          "Defect"
+        ],
+        "hudSystem": "command"
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "42Gefv1Ssb1n1s6a",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936565881,
+    "modifiedTime": 1791936565881,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!o5mUOrwu1OTzRbGu"
+}

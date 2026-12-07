@@ -1,0 +1,1271 @@
+{
+  "name": "HUD-Tempo-Strain",
+  "type": "group",
+  "folder": "VGlTHYhZkND7W0Br",
+  "img": "tokenizer/npc-images/hud_tempo_strain.Avatar.webp?1791765240565",
+  "prototypeToken": {
+    "name": "HUD-Tempo-Strain",
+    "texture": {
+      "src": "tokenizer/npc-images/hud_tempo_strain.Token.webp?1791765240565",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#1100ff",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "actorLink": true,
+    "displayName": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "token-attacher": {
+        "pos": {
+          "base_id": "rUHc4P8o3mVngO1h",
+          "xy": {
+            "x": 4000,
+            "y": 2100
+          },
+          "center": {
+            "x": 4050,
+            "y": 2150
+          },
+          "rotation": 0,
+          "hidden": false,
+          "elevation": 0,
+          "width": 1,
+          "height": 1
+        },
+        "prototypeAttached": {
+          "Tile": [
+            {
+              "texture": {
+                "src": "modules/fvtt-neon-odyssey/assets/tiles/UI/no-ship-guage-green.webp",
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0,
+                "tint": "#ffffff",
+                "alphaThreshold": 0.75
+              },
+              "x": 3600,
+              "y": 2150,
+              "width": 505,
+              "height": 447,
+              "elevation": 0,
+              "sort": 3,
+              "occlusion": {
+                "mode": 0,
+                "alpha": 0
+              },
+              "rotation": 0,
+              "alpha": 1,
+              "hidden": false,
+              "locked": false,
+              "restrictions": {
+                "light": false,
+                "weather": false
+              },
+              "video": {
+                "loop": true,
+                "autoplay": true,
+                "volume": 0
+              },
+              "flags": {
+                "monks-active-tiles": {
+                  "name": "",
+                  "active": true,
+                  "record": false,
+                  "restriction": "all",
+                  "controlled": "all",
+                  "trigger": [
+                    "enter"
+                  ],
+                  "allowpaused": false,
+                  "usealpha": false,
+                  "pointer": false,
+                  "vision": true,
+                  "pertoken": false,
+                  "minrequired": null,
+                  "cooldown": null,
+                  "chance": 100,
+                  "fileindex": -1,
+                  "actions": [],
+                  "files": []
+                },
+                "tile-scroll": {
+                  "enableScroll": false,
+                  "scrollDirection": 0,
+                  "enableRotate": false,
+                  "scrollSpeed": 1,
+                  "repeatx": 1,
+                  "repeaty": 1,
+                  "pivotx": 0.5,
+                  "pivoty": 0.5,
+                  "offsetx": 0,
+                  "offsety": 0,
+                  "parallax": 0
+                },
+                "tagger": {
+                  "tags": [
+                    "strain_gauge"
+                  ]
+                },
+                "betterroofs": {
+                  "brMode": false,
+                  "occlusionLinkId": "",
+                  "occlusionLinkSource": false
+                },
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -450,
+                    "y": 0,
+                    "rot": 0,
+                    "centerX": -197.5,
+                    "centerY": 223.5,
+                    "offRot": 0,
+                    "size": {
+                      "width": 505,
+                      "height": 447,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "texture": {
+                "src": "icons/svg/upgrade.svg",
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0,
+                "tint": "#66ff00",
+                "alphaThreshold": 0.75
+              },
+              "x": 3400,
+              "y": 2500,
+              "width": 100,
+              "height": 100,
+              "elevation": 0,
+              "sort": 4,
+              "occlusion": {
+                "mode": 0,
+                "alpha": 0
+              },
+              "rotation": 0,
+              "alpha": 1,
+              "hidden": false,
+              "locked": false,
+              "restrictions": {
+                "light": false,
+                "weather": false
+              },
+              "video": {
+                "loop": true,
+                "autoplay": true,
+                "volume": 0
+              },
+              "flags": {
+                "monks-active-tiles": {
+                  "name": "",
+                  "active": true,
+                  "record": false,
+                  "restriction": "all",
+                  "controlled": "all",
+                  "trigger": [
+                    "click"
+                  ],
+                  "allowpaused": false,
+                  "usealpha": false,
+                  "pointer": true,
+                  "vision": true,
+                  "pertoken": false,
+                  "minrequired": null,
+                  "cooldown": null,
+                  "chance": 100,
+                  "fileindex": 0,
+                  "actions": [
+                    {
+                      "id": "4KyJovxOlxJpbrkC",
+                      "action": "runcode",
+                      "data": {
+                        "code": "await game.modules.get(\"fvtt-neon-odyssey\").crew.adjustStat(\"Tempo\", 1, tile?.parent ?? canvas.scene);"
+                      }
+                    }
+                  ],
+                  "files": []
+                },
+                "tile-scroll": {
+                  "enableScroll": false,
+                  "scrollDirection": 0,
+                  "enableRotate": false,
+                  "scrollSpeed": 1,
+                  "repeatx": 1,
+                  "repeaty": 1,
+                  "pivotx": 0.5,
+                  "pivoty": 0.5,
+                  "offsetx": 0,
+                  "offsety": 0,
+                  "parallax": 0
+                },
+                "tagger": {
+                  "tags": [
+                    "tempo_up"
+                  ]
+                },
+                "betterroofs": {
+                  "brMode": false,
+                  "occlusionLinkId": "",
+                  "occlusionLinkSource": false
+                },
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -650,
+                    "y": 350,
+                    "rot": 0,
+                    "centerX": -600,
+                    "centerY": 400,
+                    "offRot": 0,
+                    "size": {
+                      "width": 100,
+                      "height": 100,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "texture": {
+                "src": "modules/fvtt-neon-odyssey/assets/tiles/UI/no-ship-guage-red.webp",
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0,
+                "tint": "#ffffff",
+                "alphaThreshold": 0.75
+              },
+              "x": 3000,
+              "y": 2150,
+              "width": 505,
+              "height": 447,
+              "elevation": 0,
+              "sort": 3,
+              "occlusion": {
+                "mode": 0,
+                "alpha": 0
+              },
+              "rotation": 0,
+              "alpha": 1,
+              "hidden": false,
+              "locked": false,
+              "restrictions": {
+                "light": false,
+                "weather": false
+              },
+              "video": {
+                "loop": true,
+                "autoplay": true,
+                "volume": 0
+              },
+              "flags": {
+                "monks-active-tiles": {
+                  "name": "",
+                  "active": true,
+                  "record": false,
+                  "restriction": "all",
+                  "controlled": "all",
+                  "trigger": [
+                    "enter"
+                  ],
+                  "allowpaused": false,
+                  "usealpha": false,
+                  "pointer": false,
+                  "vision": true,
+                  "pertoken": false,
+                  "minrequired": null,
+                  "cooldown": null,
+                  "chance": 100,
+                  "fileindex": -1,
+                  "actions": [],
+                  "files": []
+                },
+                "tile-scroll": {
+                  "enableScroll": false,
+                  "scrollDirection": 0,
+                  "enableRotate": false,
+                  "scrollSpeed": 1,
+                  "repeatx": 1,
+                  "repeaty": 1,
+                  "pivotx": 0.5,
+                  "pivoty": 0.5,
+                  "offsetx": 0,
+                  "offsety": 0,
+                  "parallax": 0
+                },
+                "tagger": {
+                  "tags": [
+                    "tempo_gauge"
+                  ]
+                },
+                "betterroofs": {
+                  "brMode": false,
+                  "occlusionLinkId": "",
+                  "occlusionLinkSource": false
+                },
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -1050,
+                    "y": 0,
+                    "rot": 0,
+                    "centerX": -797.5,
+                    "centerY": 223.5,
+                    "offRot": 0,
+                    "size": {
+                      "width": 505,
+                      "height": 447,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "texture": {
+                "src": "icons/svg/upgrade.svg",
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0,
+                "tint": "#ff0000",
+                "alphaThreshold": 0.75
+              },
+              "x": 4000,
+              "y": 2500,
+              "width": 100,
+              "height": 100,
+              "elevation": 0,
+              "sort": 4,
+              "occlusion": {
+                "mode": 0,
+                "alpha": 0
+              },
+              "rotation": 0,
+              "alpha": 1,
+              "hidden": false,
+              "locked": false,
+              "restrictions": {
+                "light": false,
+                "weather": false
+              },
+              "video": {
+                "loop": true,
+                "autoplay": true,
+                "volume": 0
+              },
+              "flags": {
+                "monks-active-tiles": {
+                  "name": "",
+                  "active": true,
+                  "record": false,
+                  "restriction": "all",
+                  "controlled": "all",
+                  "trigger": [
+                    "click"
+                  ],
+                  "allowpaused": false,
+                  "usealpha": false,
+                  "pointer": true,
+                  "vision": true,
+                  "pertoken": false,
+                  "minrequired": null,
+                  "cooldown": null,
+                  "chance": 100,
+                  "fileindex": 0,
+                  "actions": [
+                    {
+                      "id": "B1QzoMo55QetIpPz",
+                      "action": "runcode",
+                      "data": {
+                        "code": "await game.modules.get(\"fvtt-neon-odyssey\").crew.adjustStat(\"Strain\", 1, tile?.parent ?? canvas.scene);"
+                      }
+                    }
+                  ],
+                  "files": []
+                },
+                "tile-scroll": {
+                  "enableScroll": false,
+                  "scrollDirection": 0,
+                  "enableRotate": false,
+                  "scrollSpeed": 1,
+                  "repeatx": 1,
+                  "repeaty": 1,
+                  "pivotx": 0.5,
+                  "pivoty": 0.5,
+                  "offsetx": 0,
+                  "offsety": 0,
+                  "parallax": 0
+                },
+                "tagger": {
+                  "tags": [
+                    "strain_up"
+                  ]
+                },
+                "betterroofs": {
+                  "brMode": false,
+                  "occlusionLinkId": "",
+                  "occlusionLinkSource": false
+                },
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -50,
+                    "y": 350,
+                    "rot": 0,
+                    "centerX": 0,
+                    "centerY": 400,
+                    "offRot": 0,
+                    "size": {
+                      "width": 100,
+                      "height": 100,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "texture": {
+                "src": "icons/svg/downgrade.svg",
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0,
+                "tint": "#ff0000",
+                "alphaThreshold": 0.75
+              },
+              "x": 3000,
+              "y": 2500,
+              "width": 100,
+              "height": 100,
+              "elevation": 0,
+              "sort": 5,
+              "occlusion": {
+                "mode": 0,
+                "alpha": 0
+              },
+              "rotation": 0,
+              "alpha": 1,
+              "hidden": false,
+              "locked": false,
+              "restrictions": {
+                "light": false,
+                "weather": false
+              },
+              "video": {
+                "loop": true,
+                "autoplay": true,
+                "volume": 0
+              },
+              "flags": {
+                "monks-active-tiles": {
+                  "name": "",
+                  "active": true,
+                  "record": false,
+                  "restriction": "all",
+                  "controlled": "all",
+                  "trigger": [
+                    "click"
+                  ],
+                  "allowpaused": false,
+                  "usealpha": false,
+                  "pointer": true,
+                  "vision": true,
+                  "pertoken": false,
+                  "minrequired": null,
+                  "cooldown": null,
+                  "chance": 100,
+                  "fileindex": 0,
+                  "actions": [
+                    {
+                      "id": "H3S8QCDhvwb2Jl4r",
+                      "action": "runcode",
+                      "data": {
+                        "code": "await game.modules.get(\"fvtt-neon-odyssey\").crew.adjustStat(\"Tempo\", -1, tile?.parent ?? canvas.scene);"
+                      }
+                    }
+                  ],
+                  "files": []
+                },
+                "tile-scroll": {
+                  "enableScroll": false,
+                  "scrollDirection": 0,
+                  "enableRotate": false,
+                  "scrollSpeed": 1,
+                  "repeatx": 1,
+                  "repeaty": 1,
+                  "pivotx": 0.5,
+                  "pivoty": 0.5,
+                  "offsetx": 0,
+                  "offsety": 0,
+                  "parallax": 0
+                },
+                "tagger": {
+                  "tags": [
+                    "tempo_down"
+                  ]
+                },
+                "betterroofs": {
+                  "brMode": false,
+                  "occlusionLinkId": "",
+                  "occlusionLinkSource": false
+                },
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -1050,
+                    "y": 350,
+                    "rot": 0,
+                    "centerX": -1000,
+                    "centerY": 400,
+                    "offRot": 0,
+                    "size": {
+                      "width": 100,
+                      "height": 100,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "texture": {
+                "src": "icons/svg/downgrade.svg",
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0,
+                "tint": "#37ff00",
+                "alphaThreshold": 0.75
+              },
+              "x": 3600,
+              "y": 2500,
+              "width": 100,
+              "height": 100,
+              "elevation": 0,
+              "sort": 5,
+              "occlusion": {
+                "mode": 0,
+                "alpha": 0
+              },
+              "rotation": 0,
+              "alpha": 1,
+              "hidden": false,
+              "locked": false,
+              "restrictions": {
+                "light": false,
+                "weather": false
+              },
+              "video": {
+                "loop": true,
+                "autoplay": true,
+                "volume": 0
+              },
+              "flags": {
+                "monks-active-tiles": {
+                  "name": "",
+                  "active": true,
+                  "record": false,
+                  "restriction": "all",
+                  "controlled": "all",
+                  "trigger": [
+                    "click"
+                  ],
+                  "allowpaused": false,
+                  "usealpha": false,
+                  "pointer": true,
+                  "vision": true,
+                  "pertoken": false,
+                  "minrequired": null,
+                  "cooldown": null,
+                  "chance": 100,
+                  "fileindex": 0,
+                  "actions": [
+                    {
+                      "id": "BFpmavxVz22Q5Gvc",
+                      "action": "runcode",
+                      "data": {
+                        "code": "await game.modules.get(\"fvtt-neon-odyssey\").crew.adjustStat(\"Strain\", -1, tile?.parent ?? canvas.scene);"
+                      }
+                    }
+                  ],
+                  "files": []
+                },
+                "tile-scroll": {
+                  "enableScroll": false,
+                  "scrollDirection": 0,
+                  "enableRotate": false,
+                  "scrollSpeed": 1,
+                  "repeatx": 1,
+                  "repeaty": 1,
+                  "pivotx": 0.5,
+                  "pivoty": 0.5,
+                  "offsetx": 0,
+                  "offsety": 0,
+                  "parallax": 0
+                },
+                "tagger": {
+                  "tags": [
+                    "strain_down"
+                  ]
+                },
+                "betterroofs": {
+                  "brMode": false,
+                  "occlusionLinkId": "",
+                  "occlusionLinkSource": false
+                },
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -450,
+                    "y": 350,
+                    "rot": 0,
+                    "centerX": -400,
+                    "centerY": 400,
+                    "offRot": 0,
+                    "size": {
+                      "width": 100,
+                      "height": 100,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "texture": {
+                "src": "icons/svg/ice-shield.svg",
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0,
+                "tint": "#ffffff",
+                "alphaThreshold": 0.75
+              },
+              "x": 3500,
+              "y": 2200,
+              "width": 100,
+              "height": 100,
+              "elevation": 0,
+              "sort": 6,
+              "occlusion": {
+                "mode": 0,
+                "alpha": 0
+              },
+              "rotation": 0,
+              "alpha": 1,
+              "hidden": false,
+              "locked": false,
+              "restrictions": {
+                "light": false,
+                "weather": false
+              },
+              "video": {
+                "loop": true,
+                "autoplay": true,
+                "volume": 0
+              },
+              "flags": {
+                "monks-active-tiles": {
+                  "name": "",
+                  "active": true,
+                  "record": false,
+                  "restriction": "gm",
+                  "controlled": "all",
+                  "trigger": [
+                    "click"
+                  ],
+                  "allowpaused": false,
+                  "usealpha": false,
+                  "pointer": true,
+                  "vision": true,
+                  "pertoken": false,
+                  "minrequired": null,
+                  "cooldown": null,
+                  "chance": 100,
+                  "fileindex": -1,
+                  "actions": [
+                    {
+                      "id": "B58og4AXZQ2OXlUy",
+                      "action": "runcode",
+                      "data": {
+                        "code": "await game.modules.get(\"fvtt-neon-odyssey\").crew.resetStats(tile?.parent ?? canvas.scene);"
+                      }
+                    }
+                  ],
+                  "files": []
+                },
+                "tile-scroll": {
+                  "enableScroll": false,
+                  "scrollDirection": 0,
+                  "enableRotate": false,
+                  "scrollSpeed": 1,
+                  "repeatx": 1,
+                  "repeaty": 1,
+                  "pivotx": 0.5,
+                  "pivoty": 0.5,
+                  "offsetx": 0,
+                  "offsety": 0,
+                  "parallax": 0
+                },
+                "tagger": {
+                  "tags": [
+                    "reset"
+                  ]
+                },
+                "betterroofs": {
+                  "brMode": false,
+                  "occlusionLinkId": "",
+                  "occlusionLinkSource": false
+                },
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -550,
+                    "y": 50,
+                    "rot": 0,
+                    "centerX": -500,
+                    "centerY": 100,
+                    "offRot": 0,
+                    "size": {
+                      "width": 100,
+                      "height": 100,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "Drawing": [
+            {
+              "author": "aydGssimF4wx2LV4",
+              "shape": {
+                "type": "r",
+                "width": 216,
+                "height": 116,
+                "radius": null,
+                "points": []
+              },
+              "x": 3150,
+              "y": 2450,
+              "elevation": 0,
+              "sort": 0,
+              "rotation": 0,
+              "bezierFactor": 0.5,
+              "fillType": 0,
+              "fillColor": "#ffffff",
+              "fillAlpha": 0.1,
+              "strokeWidth": 0,
+              "strokeColor": "#ffffff",
+              "strokeAlpha": 1,
+              "texture": null,
+              "text": "TEMPO",
+              "fontFamily": "Bruno Ace",
+              "fontSize": 48,
+              "textColor": "#ffffff",
+              "textAlpha": 1,
+              "hidden": false,
+              "locked": false,
+              "interface": false,
+              "flags": {
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -900,
+                    "y": 300,
+                    "rot": 0,
+                    "centerX": -792,
+                    "centerY": 358,
+                    "offRot": 0,
+                    "points": [],
+                    "shape": {
+                      "points": []
+                    },
+                    "size": {
+                      "width": 216,
+                      "height": 116,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "author": "aydGssimF4wx2LV4",
+              "shape": {
+                "type": "r",
+                "width": 216,
+                "height": 116,
+                "radius": null,
+                "points": []
+              },
+              "x": 3750,
+              "y": 2450,
+              "elevation": 0,
+              "sort": 0,
+              "rotation": 0,
+              "bezierFactor": 0.5,
+              "fillType": 0,
+              "fillColor": "#ffffff",
+              "fillAlpha": 0.1,
+              "strokeWidth": 0,
+              "strokeColor": "#ffffff",
+              "strokeAlpha": 1,
+              "texture": null,
+              "text": "STRAIN",
+              "fontFamily": "Bruno Ace",
+              "fontSize": 48,
+              "textColor": "#ffffff",
+              "textAlpha": 1,
+              "hidden": false,
+              "locked": false,
+              "interface": false,
+              "flags": {
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -300,
+                    "y": 300,
+                    "rot": 0,
+                    "centerX": -192,
+                    "centerY": 358,
+                    "offRot": 0,
+                    "points": [],
+                    "shape": {
+                      "points": []
+                    },
+                    "size": {
+                      "width": 216,
+                      "height": 116,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "author": "aydGssimF4wx2LV4",
+              "shape": {
+                "type": "r",
+                "width": 297,
+                "height": 234,
+                "radius": null,
+                "points": []
+              },
+              "x": 3100,
+              "y": 2237.5,
+              "elevation": 0,
+              "sort": 0,
+              "rotation": 0,
+              "bezierFactor": 0.5,
+              "fillType": 0,
+              "fillColor": "#ffffff",
+              "fillAlpha": 0.1,
+              "strokeWidth": 0,
+              "strokeColor": "#ffffff",
+              "strokeAlpha": 1,
+              "texture": null,
+              "text": "0",
+              "fontFamily": "Modesto Condensed",
+              "fontSize": 256,
+              "textColor": "#ffffff",
+              "textAlpha": 1,
+              "hidden": false,
+              "locked": false,
+              "interface": false,
+              "flags": {
+                "tagger": {
+                  "tags": [
+                    "Tempo"
+                  ]
+                },
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -950,
+                    "y": 87.5,
+                    "rot": 0,
+                    "centerX": -801.5,
+                    "centerY": 204.5,
+                    "offRot": 0,
+                    "points": [],
+                    "shape": {
+                      "points": []
+                    },
+                    "size": {
+                      "width": 297,
+                      "height": 234,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "author": "aydGssimF4wx2LV4",
+              "shape": {
+                "type": "r",
+                "width": 297,
+                "height": 234,
+                "radius": null,
+                "points": []
+              },
+              "x": 3700,
+              "y": 2237.5,
+              "elevation": 0,
+              "sort": 0,
+              "rotation": 0,
+              "bezierFactor": 0.5,
+              "fillType": 0,
+              "fillColor": "#ffffff",
+              "fillAlpha": 0.1,
+              "strokeWidth": 0,
+              "strokeColor": "#ffffff",
+              "strokeAlpha": 1,
+              "texture": null,
+              "text": "0",
+              "fontFamily": "Modesto Condensed",
+              "fontSize": 256,
+              "textColor": "#ffffff",
+              "textAlpha": 1,
+              "hidden": false,
+              "locked": false,
+              "interface": false,
+              "flags": {
+                "tagger": {
+                  "tags": [
+                    "Strain"
+                  ]
+                },
+                "fvtt-neon-odyssey": {
+                  "hudBuilt": true
+                },
+                "token-attacher": {
+                  "parent": "rUHc4P8o3mVngO1h",
+                  "offset": {
+                    "x": -350,
+                    "y": 87.5,
+                    "rot": 0,
+                    "centerX": -201.5,
+                    "centerY": 204.5,
+                    "offRot": 0,
+                    "points": [],
+                    "shape": {
+                      "points": []
+                    },
+                    "size": {
+                      "width": 297,
+                      "height": 234,
+                      "widthBase": 1,
+                      "heightBase": 1
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "grid": {
+          "size": 100,
+          "sizeX": 100,
+          "sizeY": 100
+        }
+      },
+      "tagger": {},
+      "wall-height": {
+        "tokenHeight": 0
+      },
+      "tokenmagic": {
+        "filters": [
+          {
+            "tmFilters": {
+              "tmFilterId": "superSpookyGlow",
+              "tmFilterInternalId": "IQT2aqBLRkUM1ORG",
+              "tmFilterType": "glow",
+              "tmFilterOwner": "aydGssimF4wx2LV4",
+              "tmParams": {
+                "filterType": "glow",
+                "filterId": "superSpookyGlow",
+                "outerStrength": 4,
+                "innerStrength": 0,
+                "color": 5282269,
+                "quality": 0.5,
+                "padding": 10,
+                "animated": {
+                  "color": {
+                    "active": true,
+                    "loopDuration": 30000,
+                    "animType": "colorOscillation",
+                    "val1": 5282269,
+                    "val2": 9498367
+                  }
+                },
+                "updateId": "w4bolUkrWR5Icymo",
+                "rank": 10050,
+                "enabled": true,
+                "placeableId": "Q339Xoj4fxj3wUxc",
+                "filterInternalId": "IQT2aqBLRkUM1ORG",
+                "filterOwner": "aydGssimF4wx2LV4",
+                "placeableType": "Token"
+              }
+            }
+          }
+        ]
+      },
+      "fvtt-neon-odyssey": {
+        "hudBuilt": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "_id": "dVlQHUwO7Uk20zPz",
+  "system": {
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "description": {
+      "full": "",
+      "summary": ""
+    },
+    "attributes": {
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {},
+        "time": 8,
+        "units": "mph"
+      }
+    },
+    "details": {
+      "xp": {}
+    },
+    "members": [],
+    "primaryVehicle": null
+  },
+  "items": [],
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791764563778,
+    "modifiedTime": 1791819745603,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  }
+}

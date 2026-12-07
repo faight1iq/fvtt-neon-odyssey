@@ -1,0 +1,86 @@
+{
+  "_id": "6ee479a288cf6d67",
+  "name": "Cosmic Origin",
+  "type": "feat",
+  "img": "icons/magic/light/explosion-star-blue.webp",
+  "folder": "9269657785f8c482",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Origin Feat (Prerequisite: Starry or Temporal Homeworld)</p><p>You have absorbed the essence of your home’s cosmically charged nature or world soul, gaining the following benefits.</p><p><strong>Cosmic Understanding.</strong> You have proficiency in the Arcana, History, or Religion skill.</p><p><strong>Foretelling.</strong> You can cast Augury once without a spell slot and requiring no Material components, and you regain the ability to do so when you finish a Long Rest. You can also cast the spell using spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for it (choose when you select this feat).</p><p>When you cast Augury with this feat, your premonition is accompanied by an image of a constellation (Starry) or swirling sand (Temporal).</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "cosmic-origin",
+    "type": {
+      "value": "feat",
+      "subtype": "origin"
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "Starry or Temporal Homeworld",
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "enchant": {},
+    "advancement": [
+      {
+        "_id": "NeCosmicOriginCo",
+        "type": "Trait",
+        "level": 0,
+        "title": "Cosmic Origin",
+        "hint": "You have proficiency in the Arcana, History, or Religion skill.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:arc",
+                "skills:his",
+                "skills:rel"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "crewed": false
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790105477964,
+    "modifiedTime": 1790105477964,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!6ee479a288cf6d67"
+}

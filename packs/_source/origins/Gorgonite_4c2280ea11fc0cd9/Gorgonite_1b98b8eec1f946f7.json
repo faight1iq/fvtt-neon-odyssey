@@ -1,0 +1,143 @@
+{
+  "name": "Gorgonite",
+  "system": {
+    "description": {
+      "value": "<p>As a Gorgonite, you have these special traits.</p><p><strong>Creature Type:</strong> Humanoid</p><p><strong>Size:</strong> Medium (about 5–6 feet tall)</p><p><strong>Speed:</strong> 30 feet</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "advancement": [
+      {
+        "_id": "1280fad3ff36b40f",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "level": 0,
+        "title": "",
+        "hint": "Medium (about 4-7 feet tall) or Small (about 2-4 feet tall), chosen when you select this species",
+        "value": {}
+      },
+      {
+        "_id": "452fe8ee79317164",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.031d05aafb35a101",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.c4a20f1cc457ab4f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.70de4a46b7a24c6d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.a38f851212551986",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.b24ac94265f62dd3",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.e0cde0580c3f597b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.8a0d4db266b26233",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Gorgonite Traits"
+      },
+      {
+        "_id": "NeGorgoniteKeenS",
+        "type": "Trait",
+        "level": 0,
+        "title": "Keen Senses",
+        "hint": "",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ins",
+                "skills:prc",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "movement": {
+      "burrow": null,
+      "climb": null,
+      "fly": null,
+      "swim": null,
+      "walk": 30,
+      "units": null,
+      "hover": false
+    },
+    "senses": {
+      "darkvision": null,
+      "blindsight": null,
+      "tremorsense": null,
+      "truesight": null,
+      "units": null,
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "custom": "",
+      "subtype": "Gorgonite"
+    },
+    "identifier": "gorgonite"
+  },
+  "_id": "1b98b8eec1f946f7",
+  "type": "race",
+  "folder": "4c2280ea11fc0cd9",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_gorgonite.webp",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790114613737,
+    "modifiedTime": 1790114613737,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!1b98b8eec1f946f7"
+}

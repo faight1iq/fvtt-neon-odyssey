@@ -1,0 +1,223 @@
+{
+  "name": "Guidance",
+  "system": {
+    "description": {
+      "value": "<p>You touch a willing creature and choose a skill. Until the spell ends, the creature adds 1d4 to any ability check using the chosen skill.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "rules": "2024",
+      "license": "CC-BY-4.0",
+      "book": ""
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": null
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "choice": false,
+        "count": "1",
+        "type": "willing",
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "level": 0,
+    "school": "div",
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "always",
+      "prepared": false
+    },
+    "activities": {
+      "R6Fs3rsgXlgHPOFn": {
+        "type": "utility",
+        "_id": "R6Fs3rsgXlgHPOFn",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "GezMMzvZhWXEYyGm"
+          },
+          {
+            "_id": "y6aODSkiubtFt6Ap"
+          },
+          {
+            "_id": "Vlfh8IFOezrSpeBZ"
+          },
+          {
+            "_id": "sPkLWVpkJ7NqDQT0"
+          },
+          {
+            "_id": "Je4xWElmaiSDsOjU"
+          },
+          {
+            "_id": "cw02ZbuiRn6GyoEv"
+          },
+          {
+            "_id": "VsU5vUhMioT9pCwG"
+          },
+          {
+            "_id": "UQixxmOdHUDjVYNh"
+          },
+          {
+            "_id": "Cpte6tynFFJbraX2"
+          },
+          {
+            "_id": "Vl1YSG1DlZvx9nSI"
+          },
+          {
+            "_id": "IqxGXju1tYDWoda6"
+          },
+          {
+            "_id": "fCdLUO5DoSIT4wVK"
+          },
+          {
+            "_id": "qPowjrduxnzKpH8x"
+          },
+          {
+            "_id": "E4BqoCkyoKLJbGmb"
+          },
+          {
+            "_id": "jVKWknHHFuMwvTct"
+          },
+          {
+            "_id": "pwFahx7uqM4DOgnu"
+          },
+          {
+            "_id": "Vb4iRJ73Nw78UUMW"
+          },
+          {
+            "_id": "A1T0X0DUFIxx3qhE"
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "",
+          "formula": ""
+        },
+        "name": "",
+        "img": "",
+        "appliedEffects": [
+          "GezMMzvZhWXEYyGm",
+          "y6aODSkiubtFt6Ap",
+          "Vlfh8IFOezrSpeBZ",
+          "sPkLWVpkJ7NqDQT0",
+          "Je4xWElmaiSDsOjU",
+          "cw02ZbuiRn6GyoEv",
+          "VsU5vUhMioT9pCwG",
+          "UQixxmOdHUDjVYNh",
+          "Cpte6tynFFJbraX2",
+          "Vl1YSG1DlZvx9nSI",
+          "IqxGXju1tYDWoda6",
+          "fCdLUO5DoSIT4wVK",
+          "qPowjrduxnzKpH8x",
+          "E4BqoCkyoKLJbGmb",
+          "jVKWknHHFuMwvTct",
+          "pwFahx7uqM4DOgnu",
+          "Vb4iRJ73Nw78UUMW",
+          "A1T0X0DUFIxx3qhE"
+        ]
+      }
+    },
+    "identifier": "guidance"
+  },
+  "_id": "phbsplGuidance00",
+  "type": "spell",
+  "img": "icons/sundries/lights/candle-lit-angelic.webp",
+  "effects": [],
+  "folder": "L3cdGH0VCBkgcEYa",
+  "sort": 1200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "13.344",
+    "systemId": "dnd5e",
+    "systemVersion": "4.4.0",
+    "createdTime": 1724425957414,
+    "modifiedTime": 1745256794163,
+    "lastModifiedBy": "dnd5ebuilder0000",
+    "exportSource": null,
+    "compendiumSource": "Compendium.dnd5e.spells24.Item.phbsplGuidance00"
+  },
+  "_key": "!items!phbsplGuidance00"
+}

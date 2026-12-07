@@ -1,0 +1,481 @@
+{
+  "_id": "NOrulesEquip0000",
+  "name": "Equipment Rules",
+  "pages": [
+    {
+      "_id": "NOrEqEquipment00",
+      "name": "Equipment",
+      "type": "text",
+      "text": {
+        "content": "<p>An outrunner’s survival can depend on having the right gear for the mission. This section provides rules and prices for weapons, armor, and other kinds of equipment that characters might purchase or find. The GM lets you know if a shop has an item for sale and whether it’s available at the listed price.</p><aside><h3>Selling Equipment</h3><p>Equipment fetches half its cost when sold. In contrast, trade goods and valuables—like precious stones, commodities, and art objects—retain their full value in the marketplace.</p></aside><h2>Currency</h2><p>The core currency used throughout the galaxy is the Galactic Note, denoted by this symbol: $. Notes are a physical or digital manifestation of the concept of value as embodied and empowered in the Hypergrid. Nexus Financial, the galaxy’s largest and most powerful banking and financial institution, controls the minting and distribution of notes.</p><p>Galactic Notes come in several forms, including metal or plastic coins, paper or polymer bills, and digital “credit” chips or simply account balances.</p><p>Notes are notoriously difficult to counterfeit due to their magical origin and nature (though they aren’t magic items themselves), and successful counterfeiters are or work closely with data mavens versed in technomagic such as Gridrunners.</p><aside><h3>Currency Conversion</h3><p>If you need to compare values with items from outside the Neon Odyssey setting, 1 GP equals $50. Some prices of equivalent gear might not match this ratio, as several prices have been intentionally adjusted to account for a variety of factors.</p><p>As a consideration, the buying power of $1 is roughly equivalent to that of 1 US dollar circa 1997.</p></aside><h2>Hypertech</h2><p>Magic items created with technological magic resemble technology despite functioning as magic items. Technomagic items are known throughout the Stardust Rhapsody as “hypertech.” Hypertech items follow all the same rules as standard magic items.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqEquipment00"
+    },
+    {
+      "_id": "NOrEqWeapons0000",
+      "name": "Weapons",
+      "type": "text",
+      "text": {
+        "content": "<p>Weapons in Neon Odyssey are drawn from space opera and fantasy, but all with an air of technological magic.</p><p>Melee weapons function just as one would expect a sword, axe, or spear to work, but the high-tech nature of these weapons means they’re enhanced and empowered if they have the Powered property. These weapons might have energized striking surfaces, hypersonic vibrations, or self-honing, monomolecular cutting edges that keep them on par with space-age ranged weapons.</p><p>The Weapons tables in this section show the game’s main weapons. These tables lists the game statistics, cost, and weight of each weapon.</p><p>The new weapon properties are on the @UUID[Compendium.fvtt-neon-odyssey.rules.JournalEntry.NOrulesWeapons00]{Weapon Properties} page.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqWeapons0000"
+    },
+    {
+      "_id": "NOrEqNonLethal00",
+      "name": "Non-Lethal Ranged Attacks",
+      "type": "text",
+      "text": {
+        "content": "<p>When you reduce a creature that isn’t a player character to 0 Hit Points using a ranged attack roll, you can choose not to kill the creature outright. The creature is dying and makes Death Saving Throws, even if it would normally die immediately upon reaching 0 Hit Points.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqNonLethal00"
+    },
+    {
+      "_id": "NOrEqWeaponMods0",
+      "name": "Weapon Modules and Mod Slots",
+      "type": "text",
+      "text": {
+        "content": "<p>The arms industry has found many creative ways to improve weapons using cutting-edge technology.</p><p><strong>Mod Slots.</strong> This technology is widespread enough in the galaxy that Simple and Martial weapons are constructed with two mod slots, and more expensive and advanced weapons have as many as six. Additional mod slots increase the cost of the weapon as shown in the Weapon Mod Slot Costs table.</p><p><strong>Installing Modules in Mod Slots.</strong> You can set or remove a weapon module in a weapon mod slot with 1 minute of work.</p><p><strong>One of a Kind.</strong> The effects of multiple weapon modules of the same type don’t stack unless otherwise noted in the module.</p><table><caption>Weapon Mod Slot Costs</caption><thead><tr><th>Additional Mod Slots</th><th>Cost</th></tr></thead><tbody><tr><td>1</td><td>+ $2,500</td></tr><tr><td>2</td><td>+ $20,000</td></tr><tr><td>3</td><td>+ $180,000</td></tr><tr><td>4</td><td>+ $1,500,000</td></tr></tbody></table><aside><h3>Weapon and Armor Modules Preview</h3><p>This document contains a sample of the weapon and armor mods that will be available in the full books. This limited selection is merely to whet your appetite.</p></aside><p>The weapon modules are in the Equipment compendium, folder \"Weapon Modules\".</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqWeaponMods0"
+    },
+    {
+      "_id": "NOrEqArmor000000",
+      "name": "Armor",
+      "type": "text",
+      "text": {
+        "content": "<p>Armor in Neon Odyssey is created in a near-endless variety of materials, styles, and intentions. It would be impossible to do justice to a galaxy of variations in such limited space, so the rules present armor as basic shells which can then be upgraded and customized with armor modules. The Armor table presents the base varieties of Light, Medium, and Heavy armor, and Shields.</p><p>Consider your character’s origin world and culture when deciding what their armor looks like and what purpose it was designed for.</p><p>The Armor table lists the game statistics, cost, and weight of each type of armor.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqArmor000000"
+    },
+    {
+      "_id": "NOrEqArmorMods00",
+      "name": "Armor Modules and Mod Slots",
+      "type": "text",
+      "text": {
+        "content": "<p>Armor can be improved in a wide variety of ways, including affixing modules to mod slots in the armor.</p><p><strong>Mod Slots.</strong> This technology is widespread enough in the galaxy that the ordinary suit of Light, Medium, or Heavy armor has two mod slots, and more expensive and advanced suits have as many as six.</p><p><strong>Installing Modules in Mod Slots.</strong> You can install or remove an armor module in an armor mod slot with 1 minute of work.</p><p><strong>One of a Kind.</strong> The effects of multiple armor modules of the same type don’t stack unless otherwise noted in the module.</p><table><caption>Armor Mod Slot Costs</caption><thead><tr><th>Additional Mod Slots</th><th>Cost</th></tr></thead><tbody><tr><td>1</td><td>+ $2,500</td></tr><tr><td>2</td><td>+ $20,000</td></tr><tr><td>3</td><td>+ $180,000</td></tr><tr><td>4</td><td>+ $1,500,000</td></tr></tbody></table><p>The armor modules are in the Equipment compendium, folder \"Armor Modules\".</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqArmorMods00"
+    },
+    {
+      "_id": "NOrEqTools000000",
+      "name": "Tools",
+      "type": "text",
+      "text": {
+        "content": "<p>Tools are used to make specialized ability checks, craft items, or both. A tool’s description includes the tool’s cost and weight, as well as the typical ability to use when making an ability check with the tool. Some tools list two ability scores—use the most appropriate of the two for a given task if none is specified.</p><h2>Crafter’s Tools</h2><p>Crafter’s Tools are each focused on crafting items and pursuing a trade.</p><h2>Other Tools</h2><p>These tools support outrunning and other pursuits.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqTools000000"
+    },
+    {
+      "_id": "NOrEqGear0000000",
+      "name": "Outrunning Gear",
+      "type": "text",
+      "text": {
+        "content": "<p>The Outrunning Gear table in this section includes gear that adventurers often find useful. These items are described here in alphabetical order with an item’s price appearing after its name.</p><aside><h3>Variant: Power Cell Charges</h3><p>The rules for weapons with the Reload property take a simplified approach and tell you how many shots you can fire with the weapon with a full Power Cell before the cell needs to be replaced. If you want a more complex look at Power Cells, a cell has 50 charges when fully charged. Each shot with a weapon depletes a number of charges equal to 50 divided by the number of shots in the weapon’s Reload property. For example, a Laser Rife (10 shots per Power Cell) expends 5 charges from its cell with every shot.</p><p>The same holds true for gear that uses Power Cells to function. To determine the cost in charges to run the item, divide 50 by the operation time listed in the item’s description. For example, a Flashlight runs for 10 hours on a full Power Cell, and so consumes 5 charges per hour.</p></aside>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqGear0000000"
+    },
+    {
+      "_id": "NOrEqExplosives0",
+      "name": "Explosives",
+      "type": "text",
+      "text": {
+        "content": "<p>Explosive devices with various effects and applications abound.</p><p><strong>Breaching Charge.</strong> Breaching Charges are blocks or satchels of explosives shaped to penetrate doors, or reinforced walls. You can attach a charge to a surface and arm it as a Utilize action. When you arm the charge, you can set a timer up to 1 hour, or set it to receive a signal from a transmitter or Communicator. You can signal a charge to explode as a Utilize action. When the charge detonates, the surface it’s attached to takes damage determined by the charge type.</p><p><strong>Small Breaching Charge.</strong> 8d10 Force damage. Creatures within a 20-foot-radius Sphere make a DC 15 Constitution saving throw, taking 4d10 Thunder damage on a failure or half as much damage on a success.</p><p><strong>Large Breaching Charge.</strong> 20d10 Force damage. Creatures within a 50-foot-radius Sphere make a DC 15 Constitution saving throw, taking 10d10 Thunder damage on a failure or half as much damage on a success.</p><p><strong>Using Grenades.</strong> When you take the Attack action, you can replace one of your attacks with throwing a Grenade at a point up to 60 feet away or using a Grenade Launcher to fire one at a point up to 1,000 feet away. The Grenade explodes at that point, creating an effect in a 20-foot-radius Sphere. You can load and fire a Grenade Launcher once per action, even if you can make multiple attacks.</p><p><strong>EMP Grenade.</strong> Each creature in the Sphere makes a DC 15 Constitution saving throw. On a failed save, all powered devices carried by the creature don’t function for 1 minute. A Construct that fails the save has the Incapacitated condition for the duration. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success.</p><p>A Power Cell or powered device in the Sphere that isn’t being worn or carried doesn’t function for 1 minute.</p><p><strong>Flashbang Grenade.</strong> Each creature in the Sphere must succeed on a DC 15 Constitution saving throw or have the Blinded and Deafened conditions. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute it succeeds automatically.</p><p><strong>Frag Grenade.</strong> Each creature in the Sphere makes a DC 15 Dexterity saving throw, taking 14 (4d6) Piercing damage on a failed save or half as much damage on a successful one.</p><p><strong>Incendiary Grenade.</strong> Each creature in the Sphere makes a DC 15 Dexterity saving throw, taking 14 (4d6) Fire damage on a failed save and starts burning, or takes half as much damage only on a successful one. Flammable objects in the area that aren’t being worn or carried start burning.</p><p><strong>Smoke Grenade.</strong> The Sphere is Heavily Obscured by smoke for 1 minute. A strong wind disperses the smoke.</p><p><strong>Plasma Grenade.</strong> Each creature in the sphere makes a DC 15 Dexterity saving throw, taking 17 (5d6) Lightning damage and can’t take Reactions until the start of its next turn on a failed save, or half as much damage on a successful one.</p><table><caption>Explosives</caption><thead><tr><th>Explosive</th><th>Weight</th><th>Cost</th></tr></thead><tbody><tr><td>Breaching Charge (Small)</td><td>1 lb.</td><td>$7,500</td></tr><tr><td>Breaching Charge (Large)</td><td>20 lb.</td><td>$25,000</td></tr><tr><td>Grenade Launcher</td><td>7 lb.</td><td>$3,000</td></tr><tr><td>EMP Grenade</td><td>3 lb.</td><td>$1,000</td></tr><tr><td>Flashbang Grenade</td><td>1 lb.</td><td>$1,000</td></tr><tr><td>Frag Grenade</td><td>1 lb.</td><td>$1,000</td></tr><tr><td>Incendiary Grenade</td><td>2 lb.</td><td>$2,500</td></tr><tr><td>Smoke Grenade</td><td>3 lb.</td><td>$250</td></tr><tr><td>Plasma Grenade</td><td>1 1b.</td><td>$2,500</td></tr></tbody></table>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqExplosives0"
+    },
+    {
+      "_id": "NOrEqLifestyle00",
+      "name": "Lifestyle Expenses",
+      "type": "text",
+      "text": {
+        "content": "<p>Lifestyle expenses summarize the cost of living in the Stardust Rhapsody. They cover lodging, food, equipment maintenance, comm subscriptions, public transit or personal vehicle (but not starship) fuel costs, and other necessities.</p><p>At the start of each month, choose a lifestyle below— Squalid, Poor, Modest, Comfortable, Wealthy, Corporate, or Aristocratic—and pay the price to sustain that lifestyle.</p><h3>Squalid (Free)</h3><p>You survive via chance and charity, public services, or barely sufficient minimal spending. You are often exposed to unhealthy conditions or opportunistic criminals.</p><h3>Poor ($300 per month)</h3><p>You spend frugally for your necessities.</p><h3>Modest ($1,500 per month)</h3><p>You support yourself at an average level.</p><h3>Comfortable ($3,000 per month)</h3><p>You spend modestly for your necessities and enjoy a few luxuries.</p><h3>Wealthy ($6,000 per month)</h3><p>You’re accustomed to the finer things in life and might have servants or assistants.</p><h3>Corporate ($15,000 per month)</h3><p>You let few luxuries and fewer amenities pass you by, paying handsomely for preferential treatment and high-quality circumstance.</p><h3>Aristocratic ($30,000 per month)</h3><p>You pay for the best the galaxy has to offer and might have a staff that supports your lifestyle. Others notice your wealth and might encourage you to share it, either legally or otherwise.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqLifestyle00"
+    },
+    {
+      "_id": "NOrEqFood0000000",
+      "name": "Food, Drink, and Lodging",
+      "type": "text",
+      "text": {
+        "content": "<p>The Food, Drink, and Lodging table gives prices for food and a single night’s lodging. Prices for daily lodging and meals are included in your lifestyle’s expenses.</p><table><caption>Food, Drink, and Lodging</caption><thead><tr><th>Item</th><th>Cost</th></tr></thead><tbody><tr><td>Beer (bottle)</td><td>$3</td></tr><tr><td>Pizza (slice)</td><td>$2</td></tr><tr><td>Burger</td><td>$2</td></tr><tr><td>► hotel stay per</td><td>day</td></tr><tr><td>Poor</td><td>$40</td></tr><tr><td>Modest</td><td>$60</td></tr><tr><td>Comfortable</td><td>$80</td></tr><tr><td>Wealthy</td><td>$150</td></tr><tr><td>Corporate</td><td>$250</td></tr><tr><td>Aristocratic</td><td>$500</td></tr><tr><td>► meal</td><td></td></tr><tr><td>Poor</td><td>$2</td></tr><tr><td>Modest</td><td>$5</td></tr><tr><td>Comfortable</td><td>$10</td></tr><tr><td>Wealthy</td><td>$50</td></tr><tr><td>Corporate</td><td>$150</td></tr><tr><td>Aristocratic</td><td>$300</td></tr><tr><td>► Wine or spirits</td><td>(bottle)</td></tr><tr><td>Cheap</td><td>$10</td></tr><tr><td>Top Shelf</td><td>$500</td></tr></tbody></table>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqFood0000000"
+    },
+    {
+      "_id": "NOrEqTravel00000",
+      "name": "Travel",
+      "type": "text",
+      "text": {
+        "content": "<p>Booking passage on commercial or privately owned starships is a staple of modern travel in the Stardust Rhapsody. The Travel table shows prices of a one-way trip to various destinations by different means.</p><p><strong>Starship Steerage.</strong> Booking passage on a freighter or other privately owned ship already going to your destination with minimal accommodations.</p><p><strong>Commercial Transport.</strong> A ticket on a commercial liner traveling to the destination with modest to comfortable accommodations. A local region transport is a taxi speeder.</p><p><strong>Charter Starship.</strong> Hiring a private starship to take you to your desired destination. Accommodations are on par or slightly less than those on a commercial transport.</p><table><caption>Travel</caption><thead><tr><th>Destination</th><th>Starship Steerage</th><th>Commercial Transport</th><th>Charter Starship</th></tr></thead><tbody><tr><td>Local Region</td><td>—</td><td>$10</td><td>—</td></tr><tr><td>Same Planet</td><td>$100</td><td>$250</td><td>$500</td></tr><tr><td>Same Sector</td><td>$250</td><td>$500</td><td>$1,000</td></tr><tr><td>Same Quadrant</td><td>$500</td><td>$1,000</td><td>$2,000</td></tr><tr><td>Different Quadrant</td><td>$1,000</td><td>$2,000</td><td>$4,000</td></tr></tbody></table>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "coreVersion": "13.351",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NOrulesEquip0000.NOrEqTravel00000"
+    }
+  ],
+  "folder": null,
+  "categories": [],
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!NOrulesEquip0000"
+}

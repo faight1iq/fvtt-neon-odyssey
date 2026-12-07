@@ -1,0 +1,126 @@
+{
+  "_id": "NOsclWorldspeak1",
+  "name": "Worldspeaker",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_primalist_worldspeaker.webp",
+  "folder": "tSBqhFZWwULiBrFb",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Connect with Living Worlds to Harness Planetary Power Worldspeakers are conduits of the living world souls at the core of planets across the Stardust Rhapsody, feeling their intense emotions and sharing in their power. By forming spiritual tethers with these elemental entities, they can usher forth the untamed environments and biomes of their bonded worlds wherever they find themselves. Most Worldspeakers become influenced by the planet they’re most connected to, even taking on personality traits or physical characteristics that resemble its unique elemental attributes.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "worldspeaker",
+    "classIdentifier": "primalist",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "12a8685b44f078c8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.83f97fb69c6af1d4",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.b6dce8dee465999b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.51fcb48ced8a7f2e",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "ea8c41eaf3897667",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.d5427000b0176f64",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "33af341ce10d9a7b",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.d5cff226e81224df",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 10,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "3dd439b5504195bb",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.88dcdb019d36d6aa",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103997369,
+    "modifiedTime": 1790103997369,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclWorldspeak1"
+}

@@ -1,0 +1,149 @@
+{
+  "_id": "NOsclPowertech01",
+  "name": "Powertech",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_tracer_powertech.webp",
+  "folder": "LDjVzMksVvc3r5zq",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Upgrade Armor and Arsenal for the Ultimate Hunt Powertechs fuse the natural and mechanical to forge enhanced suits of armor outfitted with integrated weaponry and adaptive systems, granting them technological superiority in any hunt. They constantly upgrade and modify this armor with specialized attachments that equip them with the right tool for the job. Many Powertechs cherish their armor, bearing a deep respect and reverence for the improbable union of technology and primordial magic.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "powertech",
+    "classIdentifier": "tracer",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "1ad3d01bfa0b0ad4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.4a8f26bb4ef12378",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.9828b44b14145f57",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.1fe9c0eed3560763",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.48e0d944bededa17",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "c161ab98bbcbdc1f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.b773d2acbd945cc3",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 7,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "1a5f57ab8f095e07",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.94019b5965c9cb19",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 11,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "9c860137ff6a6c17",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.0587d2e3ef3d9ec6",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 15,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "NePowertechSuitS",
+        "type": "Trait",
+        "level": 3,
+        "title": "Suit Specialist",
+        "hint": "You gain training with Heavy armor. You gain a set of Mechanic’s Tools, and you have proficiency with them.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:hvy",
+            "tool:mechanicstools"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790104062799,
+    "modifiedTime": 1790104062799,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclPowertech01"
+}

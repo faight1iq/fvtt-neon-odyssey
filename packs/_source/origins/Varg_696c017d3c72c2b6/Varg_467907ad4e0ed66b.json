@@ -1,0 +1,150 @@
+{
+  "_id": "467907ad4e0ed66b",
+  "name": "Varg",
+  "type": "race",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_varg.webp",
+  "folder": "696c017d3c72c2b6",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>As a Varg, you have these special traits.</p><p><strong>Creature Type:</strong> Humanoid</p><p><strong>Size:</strong> Medium (about 4–6 feet tall) or Small (about 2–4 feet tall), chosen when you select this species</p><p><strong>Speed:</strong> 30 feet</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "advancement": [
+      {
+        "_id": "b5c08cc9a888f43e",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "level": 0,
+        "title": "",
+        "hint": "Medium (about 4–6 feet tall) or Small (about 2–4 feet",
+        "value": {}
+      },
+      {
+        "_id": "9eba8ffd2f0db3fb",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.b8954cdc97e82379",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.f37a8f523b7e874f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.f3aeee8022cf5e30",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.bf6c245b4e06b591",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.8b433c70beaae458",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.ef39e30d45fa7f4f",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Varg Traits"
+      },
+      {
+        "_id": "NeVargPathOfEntr",
+        "type": "ItemChoice",
+        "title": "Path of Entropy",
+        "hint": "",
+        "icon": "",
+        "configuration": {
+          "choices": {
+            "3": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.DistantDesire000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.WingsOfNight0000"
+            }
+          ],
+          "spell": null,
+          "restriction": {
+            "type": "race",
+            "subtype": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      }
+    ],
+    "movement": {
+      "burrow": null,
+      "climb": null,
+      "fly": null,
+      "swim": null,
+      "walk": 30,
+      "units": null,
+      "hover": false
+    },
+    "senses": {
+      "darkvision": null,
+      "blindsight": null,
+      "tremorsense": null,
+      "truesight": null,
+      "units": null,
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "custom": "",
+      "subtype": "Varg"
+    },
+    "identifier": "varg"
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790192746947,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!467907ad4e0ed66b"
+}

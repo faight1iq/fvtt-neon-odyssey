@@ -1,0 +1,122 @@
+{
+  "_id": "NOsclQuickdraw01",
+  "name": "Quickdraw",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_scoundrel_quickdraw.webp",
+  "folder": "CBlMOqCsPe10nE8B",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Outgun Opponents with Deadly Aim Quickdraws are known for the blazing speed and accuracy of their every shot. These gun-slinging Scoundrels have a knack for marksmanship and misdirection with sharp eyes that can find opportunities and openings in gunfights. Some Quickdraws become feared desperados, while others try their hand at bringing order to the lawless corners of the galaxy.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "quickdraw",
+    "classIdentifier": "scoundrel",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "08d4d12fd3a04477",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.707ee5c29a72dc40",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.4e8e7127e4d62191",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "f21f2a800b4dacd1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.182494e7030751f6",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 9,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "0491b1824ececdc6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.867b8ca98a19039b",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 13,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "93c01c3dd1996fd2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.c19d099a8616038d",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 17,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103997385,
+    "modifiedTime": 1790103997385,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclQuickdraw01"
+}

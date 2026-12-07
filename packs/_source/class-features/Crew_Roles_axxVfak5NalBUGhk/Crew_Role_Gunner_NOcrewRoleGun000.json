@@ -1,0 +1,391 @@
+{
+  "_id": "NOcrewRoleGun000",
+  "name": "Crew Role: Gunner",
+  "type": "feat",
+  "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+  "folder": "axxVfak5NalBUGhk",
+  "system": {
+    "type": {
+      "value": "crewRole",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p><em>Fire control.</em> <strong>Station check:</strong> Dexterity + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Perception or Survival. Weapon attacks are Gunnery station rolls: DEX (STR for melee) + your PB + the ship’s PB; damage adds the ship’s PB.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Fire</strong></td><td style=\"text-align:center\">1</td><td>Attack with one weapon crewed at this station.</td></tr><tr><td><strong>Suppressing Fire</strong></td><td style=\"text-align:center\">1</td><td>One enemy's next attack has disadvantage.</td></tr><tr><td><strong>Aimed Shot</strong></td><td style=\"text-align:center\">2</td><td>Fire with advantage.</td></tr><tr><td><strong>Empowered Shot</strong></td><td style=\"text-align:center\">4</td><td>Fire with advantage. On a hit, add one extra damage die.</td></tr><tr><td><strong>Let 'em Have It!</strong></td><td style=\"text-align:center\">2 (bonus)</td><td>Fire one weapon slaved to this station that hasn’t fired this round.</td></tr><tr><td><strong>Shoot it Down</strong></td><td style=\"text-align:center\">— (reaction)</td><td>When an enemy torpedo moves to Short range or closer of your ship (whatever its target, so escorts can defend other ships), inside the facing of a weapon crewed at this station, attack it with that weapon. Torpedoes are AC 16 with 5 HP: a hit for 5 or more destroys it before it reaches Point Blank. Once per round. A pilot uses this with the weapons the pilot fires.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p>",
+      "chat": ""
+    },
+    "activities": {
+      "NOcaFire00000000": {
+        "_id": "NOcaFire00000000",
+        "type": "utility",
+        "name": "Fire",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1.</strong> Attack with one weapon crewed at this station."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaSuppressingF": {
+        "_id": "NOcaSuppressingF",
+        "type": "utility",
+        "name": "Suppressing Fire",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1.</strong> One enemy's next attack has disadvantage."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaAimedShot000": {
+        "_id": "NOcaAimedShot000",
+        "type": "utility",
+        "name": "Aimed Shot",
+        "sort": 300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 2.</strong> Fire with advantage."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaEmpoweredSho": {
+        "_id": "NOcaEmpoweredSho",
+        "type": "utility",
+        "name": "Empowered Shot",
+        "sort": 400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 4.</strong> Fire with advantage. On a hit, add one extra damage die."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaShootitDown0": {
+        "_id": "NOcaShootitDown0",
+        "type": "utility",
+        "name": "Shoot it Down",
+        "sort": 500000,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>No cost (reaction).</strong> When an enemy torpedo moves to Short range or closer of your ship (whatever its target, so escorts can defend other ships), inside the facing of a weapon crewed at this station, attack it with that weapon. Torpedoes are AC 16 with 5 HP: a hit for 5 or more destroys it before it reaches Point Blank. Once per round. A pilot uses this with the weapons the pilot fires."
+        }
+      },
+      "NOcaLetEmHaveIt0": {
+        "_id": "NOcaLetEmHaveIt0",
+        "type": "utility",
+        "name": "Let 'em Have It!",
+        "sort": 300001,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 2 (bonus action).</strong> Fire one weapon slaved to this station that hasn’t fired this round."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "source": {
+      "book": "Paradox 5E",
+      "custom": "Starship Operations",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "crew-role-gunner",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "crewRole": "gunner",
+      "costs": {
+        "NOcaFire00000000": {
+          "tempo": 1
+        },
+        "NOcaSuppressingF": {
+          "tempo": 1
+        },
+        "NOcaAimedShot000": {
+          "tempo": 2
+        },
+        "NOcaEmpoweredSho": {
+          "tempo": 4
+        },
+        "NOcaShootitDown0": {
+          "tempo": 0
+        },
+        "NOcaLetEmHaveIt0": {
+          "tempo": 2
+        }
+      }
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790561834952,
+    "modifiedTime": 1792987095451,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!NOcrewRoleGun000"
+}

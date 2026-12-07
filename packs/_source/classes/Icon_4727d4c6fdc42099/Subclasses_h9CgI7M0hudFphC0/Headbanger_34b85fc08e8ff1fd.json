@@ -1,0 +1,136 @@
+{
+  "_id": "34b85fc08e8ff1fd",
+  "name": "Headbanger",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_icon_headbanger.webp",
+  "folder": "h9CgI7M0hudFphC0",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Thrash and Smash with Rocking Rebellion Headbangers are Icons who scream the song of existence with rebellious defiance to tear down anything or anyone that stands in their way. They unleash their unrest and aggression with thunderous bursts and brutal blows, transforming every fight into a frenzied mosh pit. Rock and roll rages in the heart of most Headbangers, particularly metal and punk, but some forgo music for activism, protest, and other acts of impassioned dissension.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "headbanger",
+    "classIdentifier": "icon",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "50b541d95d5b2436",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.fc1f9aceb785e0d9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.555cda9405185732",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.477a2da56ef1d5d1",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "a49d1f66869a70d7",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.29a4b8d992e80aa8",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "90f46103e70da043",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.1c688bdef8bfd424",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "NeHeadbangerShre",
+        "type": "Trait",
+        "level": 3,
+        "title": "Shredder",
+        "hint": "You gain training with Medium armor and Shields, and you gain proficiency in the Athletics or Intimidation skill.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:med",
+            "armor:shl"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ath",
+                "skills:itm"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790202674550,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!34b85fc08e8ff1fd"
+}

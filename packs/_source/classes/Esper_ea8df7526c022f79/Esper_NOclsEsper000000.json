@@ -1,0 +1,708 @@
+{
+  "_id": "NOclsEsper000000",
+  "name": "Esper",
+  "type": "class",
+  "folder": "ea8df7526c022f79",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_esper.webp",
+  "system": {
+    "description": {
+      "value": "<p>Espers are born with raw psionic power surging through their minds, shaping reality with thought alone. Esper is the Neon Odyssey expression of the Sorcerer.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "startingEquipment": [
+      {
+        "type": "AND",
+        "requiresProficiency": false,
+        "_id": "pR0mEuxe1qPdiMXB",
+        "group": "",
+        "sort": 100000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbwepSpear00000",
+        "requiresProficiency": false,
+        "_id": "qlvsOcz6euiRnNL3",
+        "group": "pR0mEuxe1qPdiMXB",
+        "sort": 200000
+      },
+      {
+        "type": "linked",
+        "count": 2,
+        "key": "Compendium.dnd5e.equipment24.Item.phbwepDagger0000",
+        "requiresProficiency": false,
+        "_id": "A2PetGWTbbmothUy",
+        "group": "pR0mEuxe1qPdiMXB",
+        "sort": 300000
+      },
+      {
+        "type": "OR",
+        "requiresProficiency": false,
+        "_id": "C1ovxcWZDF54nw08",
+        "group": "pR0mEuxe1qPdiMXB",
+        "sort": 400000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbafcCrystal000",
+        "requiresProficiency": false,
+        "_id": "zmwYHbS3JVzU8FXX",
+        "group": "C1ovxcWZDF54nw08",
+        "sort": 600000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbagDungeoneers",
+        "requiresProficiency": false,
+        "_id": "LgbG4QYKBQTlDhOd",
+        "group": "pR0mEuxe1qPdiMXB",
+        "sort": 500000
+      },
+      {
+        "type": "currency",
+        "count": 28,
+        "key": "gp",
+        "requiresProficiency": false,
+        "_id": "mXGHdwbuSIEboiMy",
+        "group": "pR0mEuxe1qPdiMXB",
+        "sort": 700000
+      }
+    ],
+    "identifier": "esper",
+    "levels": 1,
+    "advancement": [
+      {
+        "_id": "wu4INYdfnMUSeDqH",
+        "type": "HitPoints",
+        "configuration": {},
+        "value": {}
+      },
+      {
+        "_id": "preISmaDhLpsoWqy",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.3c49f600d0261349",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.3a287ffc8d996c63",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.PsychicTalent000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 1,
+        "title": "Class Features"
+      },
+      {
+        "_id": "c5fRAxTbRHamZM7M",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.537f3f838162b01f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.34baf55b05291e0c",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 2,
+        "title": "Class Features"
+      },
+      {
+        "_id": "SihgGDvXjAktGkt1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.af330c83bd2ebb7a",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 5,
+        "title": "Class Features"
+      },
+      {
+        "_id": "vGoDRNITjHNqxW1z",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.20bd44c4051f2261"
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 7,
+        "title": "Class Features"
+      },
+      {
+        "_id": "g3PLJU1zYyUrHCY0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.InfinitePsyche00",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 20,
+        "title": "Class Features"
+      },
+      {
+        "_id": "bwCLOdauuzoHofil",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 4,
+        "title": ""
+      },
+      {
+        "_id": "mRSh9oUVjLU33e7p",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 8,
+        "title": ""
+      },
+      {
+        "_id": "mhZh3LfLMa15tXee",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 12,
+        "title": ""
+      },
+      {
+        "_id": "FOf5CkGnSs0OlppY",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 16,
+        "title": ""
+      },
+      {
+        "_id": "DUHZI0oND7OQ6lox",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "max-prepared",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "value": 2
+            },
+            "2": {
+              "value": 4
+            },
+            "3": {
+              "value": 6
+            },
+            "4": {
+              "value": 7
+            },
+            "5": {
+              "value": 9
+            },
+            "6": {
+              "value": 10
+            },
+            "7": {
+              "value": 11
+            },
+            "8": {
+              "value": 12
+            },
+            "9": {
+              "value": 14
+            },
+            "10": {
+              "value": 15
+            },
+            "11": {
+              "value": 16
+            },
+            "13": {
+              "value": 17
+            },
+            "15": {
+              "value": 18
+            },
+            "17": {
+              "value": 19
+            },
+            "18": {
+              "value": 20
+            },
+            "19": {
+              "value": 21
+            },
+            "20": {
+              "value": 22
+            }
+          }
+        },
+        "value": {},
+        "title": "Max Prepared Spells",
+        "hint": ""
+      },
+      {
+        "_id": "zMjMi0B3XrcQMqAS",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "value": 4
+            },
+            "4": {
+              "value": 5
+            },
+            "10": {
+              "value": 6
+            }
+          }
+        },
+        "value": {},
+        "title": "Cantrips Known",
+        "hint": ""
+      },
+      {
+        "_id": "nIaa61I4SSnwAQvz",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "2": {
+              "count": 2,
+              "replacement": false
+            },
+            "3": {
+              "count": null,
+              "replacement": true
+            },
+            "4": {
+              "count": null,
+              "replacement": true
+            },
+            "5": {
+              "count": null,
+              "replacement": true
+            },
+            "6": {
+              "count": null,
+              "replacement": true
+            },
+            "7": {
+              "count": null,
+              "replacement": true
+            },
+            "8": {
+              "count": null,
+              "replacement": true
+            },
+            "9": {
+              "count": null,
+              "replacement": true
+            },
+            "10": {
+              "count": 2,
+              "replacement": true
+            },
+            "11": {
+              "count": null,
+              "replacement": true
+            },
+            "12": {
+              "count": null,
+              "replacement": true
+            },
+            "13": {
+              "count": null,
+              "replacement": true
+            },
+            "14": {
+              "count": null,
+              "replacement": true
+            },
+            "15": {
+              "count": null,
+              "replacement": true
+            },
+            "16": {
+              "count": null,
+              "replacement": true
+            },
+            "17": {
+              "count": 2,
+              "replacement": true
+            },
+            "18": {
+              "count": null,
+              "replacement": true
+            },
+            "19": {
+              "count": null,
+              "replacement": true
+            },
+            "20": {
+              "count": null,
+              "replacement": true
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.AdaptedPsi000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.FocusedPsi000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.HiddenPsi0000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.LingeringPsi0000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.MeasuredPsi00000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.MirroredPsi00000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.PotentPsi0000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.RapidPsi00000000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ReachingPsi00000"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.SharpenedPsi0000"
+            }
+          ],
+          "spell": null,
+          "restriction": {
+            "type": "class",
+            "subtype": "metamagic",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "title": "Psi Shaping",
+        "hint": "Because your magic flows from within, you can alter your spells to suit your needs; you gain two Metamagic options."
+      },
+      {
+        "_id": "q7N6Am8hFSq15JTl",
+        "type": "Subclass",
+        "configuration": {},
+        "value": {
+          "document": null,
+          "uuid": null
+        },
+        "level": 3,
+        "title": "",
+        "hint": ""
+      },
+      {
+        "_id": "XzTd1a6iGhCAqMs3",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:con",
+            "saves:cha"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Saving Throw Proficiencies",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "7xtY4ilruYHMPFfM",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:arc",
+                "skills:dec",
+                "skills:ins",
+                "skills:itm",
+                "skills:per",
+                "skills:rel"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Skill Proficiencies",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "nFvwOhQGBMwm07Fa",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Weapon Proficiencies",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "mQyTV3LMkMQT1zfO",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "points",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "2": {
+              "value": 2
+            },
+            "3": {
+              "value": 3
+            },
+            "4": {
+              "value": 4
+            },
+            "5": {
+              "value": 5
+            },
+            "6": {
+              "value": 6
+            },
+            "7": {
+              "value": 7
+            },
+            "8": {
+              "value": 8
+            },
+            "9": {
+              "value": 9
+            },
+            "10": {
+              "value": 10
+            },
+            "11": {
+              "value": 11
+            },
+            "12": {
+              "value": 12
+            },
+            "13": {
+              "value": 13
+            },
+            "14": {
+              "value": 14
+            },
+            "15": {
+              "value": 15
+            },
+            "16": {
+              "value": 16
+            },
+            "17": {
+              "value": 17
+            },
+            "18": {
+              "value": 18
+            },
+            "19": {
+              "value": 19
+            },
+            "20": {
+              "value": 20
+            }
+          }
+        },
+        "value": {},
+        "title": "Sorcery Points",
+        "hint": ""
+      },
+      {
+        "type": "AbilityScoreImprovement",
+        "_id": "EgWvwpbMp6gDqqiT",
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 2,
+          "recommendation": "Compendium.dnd5e.feats24.Item.phbBoonofDimensi",
+          "max": null
+        },
+        "value": {},
+        "level": 19,
+        "title": "",
+        "hint": ""
+      }
+    ],
+    "spellcasting": {
+      "progression": "full",
+      "ability": "cha",
+      "preparation": {
+        "formula": "@scale.esper.max-prepared"
+      }
+    },
+    "wealth": "50",
+    "primaryAbility": {
+      "value": [
+        "cha"
+      ],
+      "all": true
+    },
+    "hd": {
+      "denomination": "d6",
+      "spent": 0,
+      "additional": ""
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103727935,
+    "modifiedTime": 1790103727935,
+    "lastModifiedBy": null
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!NOclsEsper000000"
+}

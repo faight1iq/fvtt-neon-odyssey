@@ -1,0 +1,126 @@
+{
+  "_id": "216d85975f78ba9a",
+  "name": "Supersprite",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_enforcer_supersprite.webp",
+  "folder": "dUQ6mI40C6X3SdLK",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Power Up with the Heart of a Hero Supersprites are Enforcers who uphold the code of the arcade hero, drawing upon the power of Arcadia to seek grand adventures, courageously face evil, and rescue those in danger. They collect Arcadian power-ups that transform them for the challenge ahead, granting them the speed, strength, or resilience needed to defeat any enemy and clear any stage. Supersprites are typically bright optimists who believe there’s always another chance, but some are brooding loners who prove their heroism with deeds rather than cheer.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "supersprite",
+    "classIdentifier": "enforcer",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "ac62e226295c7b0d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.88a421c80aeb4a64",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.95a778b92f7fbd2c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.95fb8f0a3f81fe40",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "e9d9f8ffc0780454",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.9b6ccefa580845fa",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 7,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "2dcdb98f38b948b9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ff2989a9a9a944ce",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 15,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "9a49480d9c16f53c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.408ee9f230d844aa",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 20,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790202674549,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!216d85975f78ba9a"
+}

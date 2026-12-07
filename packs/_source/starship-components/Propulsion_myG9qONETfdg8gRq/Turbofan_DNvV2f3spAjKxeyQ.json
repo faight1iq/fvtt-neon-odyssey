@@ -1,0 +1,110 @@
+{
+  "_id": "DNvV2f3spAjKxeyQ",
+  "name": "Turbofan",
+  "type": "equipment",
+  "img": "icons/svg/wing.svg",
+  "system": {
+    "description": {
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Propulsion</th><td>Turbofan</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Speed Bonus</th><td>4</td></tr><tr><th>Mishap</th><td>-5</td></tr><tr><th>DEX</th><td>12</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>300</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-2</td></tr><tr><th>speed</th><td>+4</td></tr><tr><th>dex</th><td>+12</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>300</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "121-turbofan",
+    "quantity": 1,
+    "price": {
+      "value": 300,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Propulsion",
+        "id": "121-Turbofan",
+        "slot": "propulsion",
+        "stats": {
+          "mt": -2,
+          "speed": 4,
+          "dex": 12,
+          "power": -2,
+          "compartments": -0.125,
+          "cost": 300
+        },
+        "info": {
+          "Propulsion": "Turbofan",
+          "Power Req": 2,
+          "Speed Bonus": 4,
+          "Mishap": -5,
+          "DEX": 12,
+          "Crew": 0,
+          "Cost": 300,
+          "Desc Name": "turbofan",
+          "Mishap List": "Crew-Injury,Loss-of-Control,Loss-of-Speed",
+          "Compartment %": 0.15
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Loss-of-Control",
+          "Loss-of-Speed"
+        ],
+        "hudSystem": "propulsion"
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "myG9qONETfdg8gRq",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936565679,
+    "modifiedTime": 1791936565679,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!DNvV2f3spAjKxeyQ"
+}

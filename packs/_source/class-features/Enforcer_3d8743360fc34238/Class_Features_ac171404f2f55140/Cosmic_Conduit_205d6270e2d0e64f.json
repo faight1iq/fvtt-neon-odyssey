@@ -1,0 +1,146 @@
+{
+  "_id": "205d6270e2d0e64f",
+  "name": "Cosmic Conduit",
+  "type": "feat",
+  "folder": "ac171404f2f55140",
+  "img": "icons/magic/fire/projectile-wave-arrow.webp",
+  "system": {
+    "description": {
+      "value": "<p>Your conviction to your code has drawn the notice of the cosmos, allowing you to channel it to enact magical effects. You start with one such effect: Vigilance, which is described below. Other Enforcer features give additional Cosmic Conduit effect options. Each time you use this class’s Cosmic Conduit, you choose which effect from this class to create.</p><p>You can use this class’s Cosmic Conduit twice. You regain one of its expended uses when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest. You gain an additional use when you reach Enforcer level 11.</p><p>If a Cosmic Conduit effect requires a saving throw, the DC equals the spell save DC from this class’s Spellcasting feature.</p><p><strong>Vigilance.</strong> Your connection to the cosmos makes you sensitive to intrusions from beyond the material galaxy. As a Bonus Action, you can open your awareness to detect Aberrations, Celestials, Constructs, Fey, Fiends, and Undead. For the next 10 minutes or until you have the Incapacitated condition, you know the location of any creature of those types within 60 feet of yourself, and you know its creature type. Within the same radius, you also detect the presence of any place or object that has been consecrated or desecrated, as with the Hallow spell.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "uses": {
+      "max": "@scale.enforcer.channel-divinity",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        },
+        {
+          "period": "sr",
+          "type": "formula",
+          "formula": "1"
+        }
+      ]
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "prerequisites": {
+      "level": 3,
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {
+      "kjHydAAcspH9wVPI": {
+        "type": "utility",
+        "name": "Divine Sense",
+        "_id": "kjHydAAcspH9wVPI",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "hr8wnlgs3uXphCnI"
+          }
+        ],
+        "range": {
+          "override": false,
+          "units": "ft",
+          "special": "",
+          "value": "60"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "type": ""
+          },
+          "affects": {
+            "choice": false,
+            "count": "",
+            "type": "self",
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "",
+          "formula": ""
+        }
+      }
+    },
+    "enchant": {},
+    "identifier": "cosmic-conduit"
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103590929,
+    "modifiedTime": 1790103590929,
+    "lastModifiedBy": null
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!205d6270e2d0e64f"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "WeaponPeripheral",
+  "name": "Weapon Peripheral",
+  "type": "feat",
+  "folder": "FoHypertechSchem",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Level 5+ Machinist</p><p>Gear: Simple or Martial weapon Choose one of the following pieces of outrunning gear to build into the weapon: Ascension Gun, Flamethrower, Grenade Launcher, Mesh Net, or Scanner. A creature holding the weapon can activate the gear as a Bonus Action or in place of an attack when it takes the Attack action on its turn. When created, the Flamethrower is fully loaded with Fuel Oil, the Grenade Launcher has one Grenade (Frag or Smoke Grenade only), and a Mesh Net has one net, none of which can be removed. They can be reloaded as normal (or as a Utilize action for a Mesh Net). The peripheral magically refills daily at dawn.</p>",
+      "chat": ""
+    },
+    "identifier": "weapon-peripheral",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": "artificerInfusion"
+    },
+    "requirements": "Level 5+ Machinist",
+    "properties": [],
+    "prerequisites": {
+      "level": 5,
+      "repeatable": false
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!WeaponPeripheral"
+}

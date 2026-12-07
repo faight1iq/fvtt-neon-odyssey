@@ -1,0 +1,204 @@
+{
+  "_id": "58aa094723c474ce",
+  "name": "Large Plasma",
+  "img": "icons/svg/target.svg",
+  "folder": "ba2ba0abe6ea4407",
+  "sort": 19000,
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "type": "weapon",
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "category": "weapon",
+        "key": "2050 Large Plasma",
+        "damage": "2d10*10",
+        "range": "Medium",
+        "crew": 1,
+        "power": 10,
+        "mishap": -2,
+        "minSize": "Medium",
+        "damageType": "Radiant",
+        "cost": 750000,
+        "desc": "Large Plasma (1 Crew): Ranged Weapon Attack: range: Medium, Hit: 2d10*10 Radiant damage.",
+        "mishaps": [
+          "Jam",
+          "Misfire",
+          "Weapon-Break",
+          "Operator-Injury",
+          "Swivel-Lock"
+        ]
+      },
+      "crew": 1,
+      "rangeBand": "Medium"
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>Large Plasma (1 Crew): Ranged Weapon Attack: range: Medium, Hit: 2d10*10 Radiant damage.</p><p><em>Paradox starship component: Weapons.</em></p><ul><li><strong>Mishap:</strong> -2</li><li><strong>Power:</strong> 10</li><li><strong>Crew:</strong> 1</li><li><strong>Cost:</strong> 750,000 gp</li><li><strong>Min Ship Size:</strong> Medium</li><li><strong>Mishaps:</strong> Jam, Misfire, Weapon-Break, Operator-Injury, Swivel-Lock</li></ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox 5E Starships",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "2050-large-plasma",
+    "quantity": 1,
+    "price": {
+      "value": 750000,
+      "denomination": "gp"
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [
+          "radiant"
+        ],
+        "custom": {
+          "enabled": true,
+          "formula": "2d10*10"
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "properties": [],
+    "activities": {
+      "58aa094723c474ce": {
+        "_id": "58aa094723c474ce",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Medium",
+          "override": false
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {},
+    "proficient": null
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790549069845,
+    "modifiedTime": 1790549069845,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!58aa094723c474ce"
+}

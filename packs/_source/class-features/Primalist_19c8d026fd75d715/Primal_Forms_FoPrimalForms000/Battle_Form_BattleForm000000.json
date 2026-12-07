@@ -1,0 +1,63 @@
+{
+  "_id": "BattleForm000000",
+  "name": "Battle Form",
+  "type": "feat",
+  "folder": "FoPrimalForms000",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p>This form excels at bringing down enemies with raw power or brutal cunning. Hulking territorial carnivores, dauntless pack hunters, blood-frenzied aquatic creatures, hardy reptiles, and giant insects are common battle forms.</p><p><em>Large or Medium Animal (Your Creature Type Doesn’t Change)</em></p><table><tbody><tr><th>AC</th><td>12 + your Wisdom modifier</td></tr><tr><th>Initiative</th><td>equals your Initiative</td></tr><tr><th>HP</th><td>use your Hit Points and Hit Point Dice</td></tr><tr><th>Speed</th><td>30 ft.</td></tr><tr><th>STR, DEX</th><td>equal your Wisdom score</td></tr><tr><th>CON, INT, WIS, CHA</th><td>use your scores</td></tr><tr><th>Saves</th><td>use your proficiencies</td></tr><tr><th>Skills</th><td>use your proficiencies</td></tr><tr><th>Senses</th><td>Darkvision 60 ft.</td></tr><tr><th>Languages</th><td>the languages you know</td></tr><tr><th>PB</th><td>equals your Proficiency Bonus</td></tr></tbody></table><h4>Traits</h4><p><strong>Keen Senses.</strong> You have Advantage on Wisdom (Perception) checks.</p><p><strong>Primal Aspects.</strong> You can choose a number of Primal Aspects up to your Proficiency Bonus.</p><h4>Actions</h4><p><strong>Primal Thrash.</strong> Melee Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. Hit: [[/r 1d8]] plus your Wisdom modifier Bludgeoning, Piercing, or Slashing damage (your choice when you assume this form). If the target is a creature no larger than you, it must succeed on a Strength saving throw against your spell save DC or have the Prone condition.</p><p>Multiattack (Requires Level 5+ Primalist). You make two Primal Thrash attacks.</p><h4>Reactions</h4><p><strong>Pack Protection.</strong> Trigger: An ally within 5 feet of you that you can see is hit by an attack roll. Response: Reduce the damage dealt by the attack by [[/r 1d8]] plus your Wisdom modifier.</p>",
+      "chat": ""
+    },
+    "identifier": "battle-form",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Primalist",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!BattleForm000000"
+}

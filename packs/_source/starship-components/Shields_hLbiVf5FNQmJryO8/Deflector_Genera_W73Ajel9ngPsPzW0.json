@@ -1,0 +1,116 @@
+{
+  "_id": "W73Ajel9ngPsPzW0",
+  "name": "Deflector Generator (Medium)",
+  "type": "equipment",
+  "img": "icons/svg/mage-shield.svg",
+  "system": {
+    "description": {
+      "value": "<p>Deflector Generator (Medium): Projects forward, aft, port and starboard deflector shields. While a facing has charges, the ship gains +5 AC against attacks from that 90° quarter. Each attack from that quarter whose total meets or beats the ship's base AC spends 1 charge from that facing, whether the shield turns it aside or not. Each facing holds 8 charges. A facing at 0 charges is down until the Engineer raises it again. Track charges on the bridge HUD. A ship mounts one deflector generator.</p><table class=\"no-comp\"><tbody><tr><th>Shield</th><td>Deflector Generator (Medium)</td></tr><tr><th>Type</th><td>Deflector</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Shield AC</th><td>5</td></tr><tr><th>Charges per Facing</th><td>8</td></tr><tr><th>Ablative HP</th><td>0</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>50000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-16</td></tr><tr><th>cost</th><td>50000</td></tr><tr><th>shieldAc</th><td>+5</td></tr><tr><th>shieldCharges</th><td>+8</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Overpower, Power Hungry</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "103-deflector-generator-medium",
+    "quantity": 1,
+    "price": {
+      "value": 50000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Shields",
+        "id": "103-Deflector Generator (Medium)",
+        "slot": "deflector",
+        "stats": {
+          "power": -6,
+          "compartments": -16,
+          "cost": 50000,
+          "shieldAc": 5,
+          "shieldCharges": 8
+        },
+        "info": {
+          "ID": "103-Deflector Generator (Medium)",
+          "Shield": "Deflector Generator (Medium)",
+          "Type": "Deflector",
+          "Size": "Medium",
+          "Shield AC": 5,
+          "Charges per Facing": 8,
+          "Ablative HP": 0,
+          "Crew": 0,
+          "Power Req": 6,
+          "Mishap": -1,
+          "Cost": 50000,
+          "Desc Name": "103 Deflector Generator (Medium)",
+          "Description": "Deflector Generator (Medium): Projects forward, aft, port and starboard deflector shields. While a facing has charges, the ship gains +5 AC against attacks from that 90° quarter. Each attack from that quarter whose total meets or beats the ship's base AC spends 1 charge from that facing, whether the shield turns it aside or not. Each facing holds 8 charges. A facing at 0 charges is down until the Engineer raises it again. Track charges on the bridge HUD. A ship mounts one deflector generator.",
+          "Mishap List": "Electrical,Overpower,Power Hungry",
+          "Compartments": 16
+        },
+        "mishaps": [
+          "Electrical",
+          "Overpower",
+          "Power Hungry"
+        ],
+        "hudSystem": "shields",
+        "size": "Medium",
+        "powerRate": 1
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "hLbiVf5FNQmJryO8",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936565881,
+    "modifiedTime": 1791936565881,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!W73Ajel9ngPsPzW0"
+}

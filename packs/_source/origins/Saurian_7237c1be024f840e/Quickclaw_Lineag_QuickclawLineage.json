@@ -1,0 +1,82 @@
+{
+  "_id": "QuickclawLineage",
+  "name": "Quickclaw Lineage",
+  "type": "feat",
+  "folder": "7237c1be024f840e",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Natural Weapon.</strong> Bite or Claw</p><p><strong>Traits.</strong> You have proficiency in the Stealth skill, and while you are Lightly Obscured, you can hide while in an enemy’s line of sight.</p>",
+      "chat": ""
+    },
+    "identifier": "quickclaw-lineage",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Saurian, Saurian Lineage",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [
+      {
+        "_id": "NeQuickclawLinea",
+        "type": "Trait",
+        "level": 0,
+        "title": "Quickclaw",
+        "hint": "",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ste"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!QuickclawLineage"
+}

@@ -1,0 +1,88 @@
+{
+  "_id": "PowerCell0000000",
+  "name": "Power Cell",
+  "type": "consumable",
+  "folder": "NOeqAmmo00000000",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/power-cell.webp",
+  "sort": 2000,
+  "system": {
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "154",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "power-cell",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 100,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "description": {
+      "value": "<p>Power Cells are compact energy storage devices compatible with a wide spectrum of equipment. A standard Power Cell can’t be recharged. A Power Cell is empty when first crafted and can be charged to full once by connecting it to a power supply for 24 hours.</p><p><strong>Energy Weapons.</strong> A Power Cell powers a Ranged weapon that uses it for ammunition or a Melee weapon with the Powered property. A weapon’s Reload property lists how many shots or attacks a cell can power.</p><p><strong>Powered Devices.</strong> The description of a piece of equipment that requires a Power Cell to operate notes how long the cell can power it. You can exchange a Power Cell in a device as an action or a Bonus Action.</p>",
+      "chat": ""
+    },
+    "properties": [],
+    "type": {
+      "value": "ammo",
+      "subtype": "energyCell"
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": [],
+      "autoDestroy": false
+    },
+    "activities": {},
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": {
+        "page": 154,
+        "book": "Outrunner's Handbook v0.1.1"
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!PowerCell0000000"
+}

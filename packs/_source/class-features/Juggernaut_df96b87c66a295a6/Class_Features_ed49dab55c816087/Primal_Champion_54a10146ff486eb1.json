@@ -1,0 +1,96 @@
+{
+  "_id": "54a10146ff486eb1",
+  "name": "Primal Champion",
+  "type": "feat",
+  "img": "icons/magic/control/sihouette-hold-beam-green.webp",
+  "system": {
+    "description": {
+      "value": "<p>You embody primal power. Your Strength and Constitution scores increase by 4, to a maximum of 25.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": 20,
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "Barbarian",
+    "activities": {},
+    "enchant": {},
+    "identifier": "primal-champion",
+    "advancement": [
+      {
+        "_id": "apkonPAaBjVFh5eF",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 0,
+          "fixed": {
+            "str": 4,
+            "dex": 0,
+            "con": 4,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": null,
+          "locked": [
+            "str",
+            "dex",
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "recommendation": null,
+          "max": 25
+        },
+        "value": {},
+        "level": 20,
+        "title": "Primal Champion",
+        "hint": "You embody primal power. Your Strength and Constitution scores increase by 4, to a maximum of 25."
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "ed49dab55c816087",
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103997330,
+    "modifiedTime": 1790103997330,
+    "lastModifiedBy": null
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!54a10146ff486eb1"
+}

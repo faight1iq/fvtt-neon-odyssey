@@ -1,0 +1,90 @@
+{
+  "_id": "UrbanHunter00000",
+  "name": "Urban Hunter",
+  "type": "feat",
+  "folder": "c6582429afe51218",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Urban Hunter.</strong> You gain proficiency in two skills of your choice from the following: Acrobatics, Deception, Intimidation, or Persuasion.</p>",
+      "chat": ""
+    },
+    "identifier": "urban-hunter",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Tracer 2, Fighting Style",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [
+      {
+        "_id": "NeUrbanHunterUrb",
+        "type": "Trait",
+        "level": 0,
+        "title": "Urban Hunter",
+        "hint": "",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:acr",
+                "skills:dec",
+                "skills:itm",
+                "skills:per"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!UrbanHunter00000"
+}

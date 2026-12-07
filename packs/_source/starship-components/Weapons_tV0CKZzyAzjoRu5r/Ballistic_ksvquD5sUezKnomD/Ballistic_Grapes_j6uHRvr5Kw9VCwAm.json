@@ -1,0 +1,224 @@
+{
+  "_id": "j6uHRvr5Kw9VCwAm",
+  "name": "Ballistic Grapeshot (Tiny)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Ballistic Grapeshot (Tiny): Ranged weapon attack, range PB. Hit: 1d3 piercing damage. Can target up to 3 Small-or-smaller targets in range.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ballistic Grapeshot (Tiny)</td></tr><tr><th>Delivery</th><td>Grapeshot</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d3</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>375</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>375</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "101-ballistic-grapeshot-tiny",
+    "quantity": 1,
+    "price": {
+      "value": 375,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 3,
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "s5Xs7tDWFGKohsJG": {
+        "_id": "s5Xs7tDWFGKohsJG",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "101-Ballistic Grapeshot (Tiny)",
+        "slot": "weapon",
+        "stats": {
+          "compartments": -1,
+          "cost": 375
+        },
+        "info": {
+          "ID": "101-Ballistic Grapeshot (Tiny)",
+          "Weapon": "Ballistic Grapeshot (Tiny)",
+          "Delivery": "Grapeshot",
+          "Energy": "Ballistic",
+          "Size": "Tiny",
+          "Damage": "1d3",
+          "Damage Type": "Piercing",
+          "Range": "PB",
+          "Crew": 0,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 375,
+          "Desc Name": "101 Ballistic Grapeshot (Tiny)",
+          "Description": "Ballistic Grapeshot (Tiny): Ranged weapon attack, range PB. Hit: 1d3 piercing damage. Can target up to 3 Small-or-smaller targets in range.",
+          "Mishap List": "Jam,Misfire,Weapon-Break",
+          "Compartments": 1,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Jam",
+          "Misfire",
+          "Weapon-Break"
+        ],
+        "hudSystem": "weapons",
+        "size": "Tiny",
+        "ammo": {
+          "size": "Tiny",
+          "cost": 1
+        },
+        "powerRate": 0
+      },
+      "rangeBand": "PB",
+      "crew": 0
+    }
+  },
+  "sort": 0,
+  "folder": "ksvquD5sUezKnomD",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!j6uHRvr5Kw9VCwAm"
+}

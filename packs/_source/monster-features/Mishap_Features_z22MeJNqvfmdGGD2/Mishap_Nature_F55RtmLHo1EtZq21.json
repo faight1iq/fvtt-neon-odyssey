@@ -1,0 +1,61 @@
+{
+  "_id": "F55RtmLHo1EtZq21",
+  "name": "Mishap Nature",
+  "type": "feat",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "system": {
+    "description": {
+      "value": "<p><strong>Actions.</strong> This mishap takes its turn on initiative count 20 (losing initiative ties) and takes [[@prof - 1]] different actions from its options. It can’t take an action it took on its previous turn.</p><p><strong>Reactions.</strong> It can take up to [[@prof - 1]] reactions per round and can’t take the same reaction it took most recently.</p><p><strong>Work Radius.</strong> Its actions and reactions affect only creatures within [[5 * (@prof - 1)]] feet of it: those close enough to work on the affected system.</p><p><strong>Countdown.</strong> It begins with [[@prof + 1]] countdown counters. At the end of each of its turns, if it still has at least 1 hit point, it loses 1 counter.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identifier": "nature",
+    "source": {
+      "revision": 1,
+      "rules": "2024",
+      "custom": "Paradox 5E Starship Mishaps"
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "Starship Mishap",
+    "type": {
+      "value": "monster",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "mishapFeature": "nature"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "folder": "z22MeJNqvfmdGGD2",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790602898422,
+    "modifiedTime": 1790602898422,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!F55RtmLHo1EtZq21"
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "a05d412c59230718",
+  "name": "Junker",
+  "type": "feat",
+  "img": "icons/tools/hand/wrench-iron-grey.webp",
+  "folder": "e1c8b8ccf538e2dc",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>You have a scrappy mind and know how to create make-shift equipment out of otherwise useless junk. You gain the following benefits.</p><p><strong>Scrappy Tinker.</strong> You gain a set of Mechanic’s Tools, and you are proficient with them.</p><p><strong>Gritty Survivor.</strong> When a Scrapper feature requires a saving throw, the DC is 8 plus your Strength modifier and Proficiency Bonus.</p><p><strong>Junk-Rigger.</strong> With 1 minute of work using Mechanic’s Tools, you can cobble together simple, working tech out of scrap or spare parts. You can fashion: a single piece of nonmagical outrunning gear worth no more than $500, 40 Bullets or 20 Shells in a Magazine, a Simple weapon, a suit of Light or Medium armor, or a Shield. The item created is obviously constructed from junk and has no monetary value. Additionally, the item’s construction is temporary, and it falls apart when you finish a Short or Long Rest or when you create another item with this feature.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "junker",
+    "type": {
+      "value": "subclass",
+      "subtype": ""
+    },
+    "activities": {
+      "NOactJunkRigger0": {
+        "_id": "NOactJunkRigger0",
+        "type": "utility",
+        "name": "Junk-Rigger",
+        "img": "icons/tools/hand/wrench-steel-grey.webp",
+        "activation": {
+          "type": "minute",
+          "value": 1,
+          "condition": "Requires Mechanic's Tools"
+        },
+        "description": {
+          "chatFlavor": "Cobble together one item from scrap: a piece of nonmagical outrunning gear worth up to $500, 40 Bullets or 20 Shells in a Magazine, a Simple weapon, a suit of Light or Medium armor, or a Shield. It has no monetary value and falls apart when you finish a Short or Long Rest or make another item with this feature."
+        },
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "properties": [],
+    "requirements": "",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": [],
+    "enchant": {}
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103997331,
+    "modifiedTime": 1796611093265,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!a05d412c59230718"
+}

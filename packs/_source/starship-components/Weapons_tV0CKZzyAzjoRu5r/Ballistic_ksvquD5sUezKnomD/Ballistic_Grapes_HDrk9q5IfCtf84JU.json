@@ -1,0 +1,227 @@
+{
+  "_id": "HDrk9q5IfCtf84JU",
+  "name": "Ballistic Grapeshot (Gargantuan)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Ballistic Grapeshot (Gargantuan): Ranged weapon attack, range PB. Hit: 22d4 piercing damage. Can target up to 3 Small-or-smaller targets in range.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ballistic Grapeshot (Gargantuan)</td></tr><tr><th>Delivery</th><td>Grapeshot</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Gargantuan</td></tr><tr><th>Damage</th><td>22d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>8</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>1125000</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+8</td></tr><tr><th>compartments</th><td>-453</td></tr><tr><th>cost</th><td>1125000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "106-ballistic-grapeshot-gargantuan",
+    "quantity": 1,
+    "price": {
+      "value": 1125000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 22,
+        "denomination": 4,
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "XNc9qDZUsdX8OUqK": {
+        "_id": "XNc9qDZUsdX8OUqK",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "106-Ballistic Grapeshot (Gargantuan)",
+        "slot": "weapon",
+        "stats": {
+          "mt": -1,
+          "crew": 8,
+          "compartments": -453,
+          "cost": 1125000
+        },
+        "info": {
+          "ID": "106-Ballistic Grapeshot (Gargantuan)",
+          "Weapon": "Ballistic Grapeshot (Gargantuan)",
+          "Delivery": "Grapeshot",
+          "Energy": "Ballistic",
+          "Size": "Gargantuan",
+          "Damage": "22d4",
+          "Damage Type": "Piercing",
+          "Range": "PB",
+          "Crew": 8,
+          "Power Req": 0,
+          "Mishap": -2,
+          "Cost": 1125000,
+          "Desc Name": "106 Ballistic Grapeshot (Gargantuan)",
+          "Description": "Ballistic Grapeshot (Gargantuan): Ranged weapon attack, range PB. Hit: 22d4 piercing damage. Can target up to 3 Small-or-smaller targets in range.",
+          "Mishap List": "Crew-Injury,Jam,Misfire,Weapon-Break",
+          "Compartments": 453,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Jam",
+          "Misfire",
+          "Weapon-Break"
+        ],
+        "hudSystem": "weapons",
+        "size": "Gargantuan",
+        "ammo": {
+          "size": "Gargantuan",
+          "cost": 1
+        },
+        "powerRate": 0
+      },
+      "rangeBand": "PB",
+      "crew": 8
+    }
+  },
+  "sort": 0,
+  "folder": "ksvquD5sUezKnomD",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!HDrk9q5IfCtf84JU"
+}

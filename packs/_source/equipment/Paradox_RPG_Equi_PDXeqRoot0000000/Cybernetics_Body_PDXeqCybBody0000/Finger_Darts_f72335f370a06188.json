@@ -1,0 +1,223 @@
+{
+  "_id": "f72335f370a06188",
+  "name": "Finger Darts",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/finger-darts.webp",
+  "folder": "PDXeqCybBody0000",
+  "sort": 132000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790136701001,
+    "modifiedTime": 1790136701001,
+    "lastModifiedBy": null
+  },
+  "effects": [],
+  "type": "weapon",
+  "system": {
+    "description": {
+      "value": "<p><em>A concealed projectile assembly in the finger and forearm fires needle-thin alloy darts.</em></p><p><em>Procedure:</em> 10 days downtime.</p><p><strong>Loading.</strong> The barrel holds 1 dart; you can fire only once per turn. A forearm clip holds 10 darts.</p><p><strong>Concealed.</strong> It looks like an ordinary hand until it fires. The darts can be coated with poison like any piercing ammunition.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox RPG (d20 conversion)",
+      "book": "Personal Resource Catalog",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "finger-darts",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1200,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "range": {
+      "value": 20,
+      "long": 60,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "bonus": ""
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "bonus": ""
+      }
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "simpleR",
+      "baseItem": ""
+    },
+    "properties": [
+      "lod"
+    ],
+    "proficient": null,
+    "ammunition": {
+      "type": ""
+    },
+    "mastery": "",
+    "activities": {
+      "da71e7c9974de4fc": {
+        "_id": "da71e7c9974de4fc",
+        "type": "attack",
+        "sort": 0,
+        "name": "Finger Dart",
+        "img": "",
+        "flags": {},
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "value": "20",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": false,
+          "override": false
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 4,
+              "types": [
+                "piercing"
+              ],
+              "custom": {
+                "enabled": false
+              },
+              "scaling": {
+                "number": 1
+              },
+              "bonus": ""
+            }
+          ]
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "crew": {
+      "value": []
+    }
+  },
+  "_key": "!items!f72335f370a06188"
+}

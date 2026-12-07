@@ -1,0 +1,176 @@
+{
+  "name": "Saurian",
+  "system": {
+    "description": {
+      "value": "<p>As a Saurian, you have these special traits.</p><p><strong>Creature Type:</strong> Humanoid</p><p><strong>Size:</strong> Medium (about 4–7 feet tall) or Small (about 3–4 feet tall), chosen when you select this species</p><p><strong>Speed:</strong> 30 feet</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "advancement": [
+      {
+        "_id": "9985e4b2d8de0eb8",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "level": 0,
+        "title": "",
+        "hint": "Medium (about 4-7 feet tall) or Small (about 2-4 feet tall), chosen when you select this species",
+        "value": {}
+      },
+      {
+        "_id": "382b4886b1c7184f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.32dd20598d58e6c0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.956b7315b19ea859",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.d5252010d902d9bc",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.603731dad35cc558",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Saurian Traits"
+      },
+      {
+        "_id": "NeSaurianAncestr",
+        "type": "Trait",
+        "level": 0,
+        "title": "Ancestral Memory",
+        "hint": "",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:arc",
+                "skills:his",
+                "skills:rel"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      },
+      {
+        "_id": "NeSaurianSaurian",
+        "type": "ItemChoice",
+        "title": "Saurian Lineage",
+        "hint": "",
+        "icon": "",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.DeepfinLineage00"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.QuickclawLineage"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.RockhideLineage0"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.SharptoothLineag"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.SkywingLineage00"
+            }
+          ],
+          "spell": null,
+          "restriction": {
+            "type": "race",
+            "subtype": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      }
+    ],
+    "movement": {
+      "burrow": null,
+      "climb": null,
+      "fly": null,
+      "swim": null,
+      "walk": 30,
+      "units": null,
+      "hover": false
+    },
+    "senses": {
+      "darkvision": null,
+      "blindsight": null,
+      "tremorsense": null,
+      "truesight": null,
+      "units": null,
+      "special": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "custom": "",
+      "subtype": "Saurian"
+    },
+    "identifier": "saurian"
+  },
+  "_id": "7ceabe29d467752e",
+  "type": "race",
+  "folder": "7237c1be024f840e",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_saurian.webp",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790114613749,
+    "modifiedTime": 1790114613749,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!7ceabe29d467752e"
+}

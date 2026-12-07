@@ -1,0 +1,199 @@
+{
+  "_id": "f085f2031ac83e0f",
+  "name": "Essence Amplification",
+  "type": "feat",
+  "folder": "2ca5f89208711e16",
+  "img": "icons/skills/movement/arrows-up-trio-red.webp",
+  "system": {
+    "description": {
+      "value": "<p>Your control over the flow of Essence increases. Your Ensouled Strikes, Flowing Step, and Measured Guard gain the following benefits.</p><p><strong>Ensouled Strikes.</strong> You can expend 1 Essence Point to use Ensouled Strikes and make three Unarmed Strikes with it instead of two.</p><p><strong>Flowing Step.</strong> When you expend an Essence Point to use Flowing Step, you can choose a willing creature within 5 feet of yourself that is Large or smaller. You move the creature with you until the end of your turn. The creature’s movement doesn’t provoke Opportunity Attacks.</p><p><strong>Measured Guard.</strong> When you expend an Essence Point to use Measured Guard, you gain a number of Temporary Hit Points equal to two rolls of your die.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": 10,
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {
+      "XLma1NEOJNEBD6mH": {
+        "type": "utility",
+        "name": "Flurry of Blows",
+        "_id": "XLma1NEOJNEBD6mH",
+        "activation": {
+          "type": "",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "Compendium.dnd5e.classes24.Item.phbmnkMonksFocus",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self",
+          "special": ""
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "type": ""
+          },
+          "affects": {
+            "choice": false,
+            "count": "",
+            "type": "",
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "",
+          "formula": ""
+        }
+      },
+      "x5fBC7ybAnr79AxK": {
+        "type": "heal",
+        "name": "Patient Defense",
+        "_id": "x5fBC7ybAnr79AxK",
+        "activation": {
+          "type": "",
+          "value": null,
+          "override": false,
+          "condition": "When you expend a Focus Point to use Patient Defense"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self",
+          "special": ""
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "type": ""
+          },
+          "affects": {
+            "choice": false,
+            "count": "",
+            "type": "self",
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "healing": {
+          "number": null,
+          "denomination": 0,
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "2@scale.disciple.die"
+          },
+          "scaling": {
+            "number": 1
+          },
+          "bonus": ""
+        }
+      }
+    },
+    "enchant": {},
+    "identifier": "essence-amplification"
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103427120,
+    "modifiedTime": 1790103427120,
+    "lastModifiedBy": null
+  },
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!f085f2031ac83e0f"
+}

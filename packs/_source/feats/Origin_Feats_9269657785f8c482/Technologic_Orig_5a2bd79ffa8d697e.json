@@ -1,0 +1,107 @@
+{
+  "_id": "5a2bd79ffa8d697e",
+  "name": "Technologic Origin",
+  "type": "feat",
+  "img": "icons/magic/lightning/orb-ball-blue.webp",
+  "folder": "9269657785f8c482",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Origin Feat (Prerequisite: Technological or Urbanized Homeworld)</p><p>You have absorbed the essence of your home’s technological nature or world soul, gaining the following benefits.</p><p><strong>Lightning Resistance.</strong> You have Resistance to Lightning damage.</p><p><strong>Techgnostic.</strong> You gain proficiency in the Computers or Technology skill, and you speak SIGNAL.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "technologic-origin",
+    "type": {
+      "value": "feat",
+      "subtype": "origin"
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "Technological or Urbanized Homeworld",
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "enchant": {},
+    "advancement": [
+      {
+        "_id": "ed405f6c46929a10",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:computerinterface",
+                "tool:technologytoolkit"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Techgnostic",
+        "hint": "Proficiency with the Computer Interface or Technology Toolkit."
+      },
+      {
+        "_id": "NeTechnologicOri",
+        "type": "Trait",
+        "level": 0,
+        "title": "Technologic Origin",
+        "hint": "You gain proficiency in the Computers or Technology skill (Computer Interface or Technology Toolkit).",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:computerinterface",
+                "tool:technologytoolkit"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "crewed": false
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790105477964,
+    "modifiedTime": 1790105477964,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!5a2bd79ffa8d697e"
+}

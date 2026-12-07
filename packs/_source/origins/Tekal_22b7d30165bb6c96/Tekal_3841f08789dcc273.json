@@ -1,0 +1,110 @@
+{
+  "name": "Tekal",
+  "system": {
+    "description": {
+      "value": "<p>As a Tekal, you have these special traits.</p><p><strong>Creature Type:</strong> Construct</p><p><strong>Size:</strong> Medium (about 4–7 feet tall)</p><p><strong>Speed:</strong> 30 feet</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "advancement": [
+      {
+        "_id": "0b083153b4f248fc",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "level": 0,
+        "title": "",
+        "hint": "Medium (about 4-7 feet tall) or Small (about 2-4 feet tall), chosen when you select this species",
+        "value": {}
+      },
+      {
+        "_id": "7ebf889f7a1d93bf",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.e3e47dd8f36eea55",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.73e18b9f94e00a6a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.399b7c79ef2c44fa",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.e2383581b633ba33",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.12aadf72402f7219",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Tekal Traits"
+      }
+    ],
+    "movement": {
+      "burrow": null,
+      "climb": null,
+      "fly": null,
+      "swim": null,
+      "walk": 30,
+      "units": null,
+      "hover": false
+    },
+    "senses": {
+      "darkvision": null,
+      "blindsight": null,
+      "tremorsense": null,
+      "truesight": null,
+      "units": null,
+      "special": ""
+    },
+    "type": {
+      "value": "construct",
+      "custom": "",
+      "subtype": "Tekal"
+    },
+    "identifier": "tekal"
+  },
+  "_id": "3841f08789dcc273",
+  "type": "race",
+  "folder": "22b7d30165bb6c96",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_tekal.webp",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790114613751,
+    "modifiedTime": 1790114613751,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!3841f08789dcc273"
+}

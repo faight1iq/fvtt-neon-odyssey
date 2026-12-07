@@ -1,0 +1,203 @@
+{
+  "_id": "62da0f36e1d57d5c",
+  "name": "Tiny Ion",
+  "img": "icons/svg/target.svg",
+  "folder": "ba2ba0abe6ea4407",
+  "sort": 17900,
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "type": "weapon",
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "category": "weapon",
+        "key": "2020 Tiny Ion",
+        "damage": "d10",
+        "range": "PB",
+        "crew": 1,
+        "power": 3,
+        "mishap": -1,
+        "minSize": "Diminutive",
+        "damageType": "Lightning",
+        "cost": 25000,
+        "desc": "Tiny Ion (1 Crew): Ranged Weapon Attack: range: PB, Hit: d10 Lightning damage.",
+        "mishaps": [
+          "Jam",
+          "Misfire",
+          "Weapon-Break",
+          "Operator-Injury",
+          "Swivel-Lock"
+        ]
+      },
+      "crew": 1,
+      "rangeBand": "Point Blank"
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>Tiny Ion (1 Crew): Ranged Weapon Attack: range: PB, Hit: d10 Lightning damage.</p><p><em>Paradox starship component: Weapons.</em></p><ul><li><strong>Mishap:</strong> -1</li><li><strong>Power:</strong> 3</li><li><strong>Crew:</strong> 1</li><li><strong>Cost:</strong> 25,000 gp</li><li><strong>Min Ship Size:</strong> Diminutive</li><li><strong>Mishaps:</strong> Jam, Misfire, Weapon-Break, Operator-Injury, Swivel-Lock</li></ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox 5E Starships",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "2020-tiny-ion",
+    "quantity": 1,
+    "price": {
+      "value": 25000,
+      "denomination": "gp"
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 10,
+        "types": [
+          "lightning"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "properties": [],
+    "activities": {
+      "62da0f36e1d57d5c": {
+        "_id": "62da0f36e1d57d5c",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Point Blank",
+          "override": false
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {},
+    "proficient": null
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790549069845,
+    "modifiedTime": 1790549069845,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!62da0f36e1d57d5c"
+}

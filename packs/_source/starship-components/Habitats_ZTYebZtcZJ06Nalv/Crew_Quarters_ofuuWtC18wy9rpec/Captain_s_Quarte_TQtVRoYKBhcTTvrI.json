@@ -1,0 +1,103 @@
+{
+  "_id": "TQtVRoYKBhcTTvrI",
+  "name": "Captain's Quarters",
+  "type": "equipment",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": {
+      "value": "<p>A suite with an office and meeting space for the captain.</p><table class=\"no-comp\"><tbody><tr><th>Berths</th><td>1</td></tr><tr><th>Cost</th><td>4000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>4000</td></tr><tr><th>berths</th><td>+1</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "341-captain-s-quarters",
+    "quantity": 1,
+    "price": {
+      "value": 4000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Habitats",
+        "id": "341-Captain's Quarters",
+        "slot": "habitat",
+        "stats": {
+          "compartments": -2,
+          "cost": 4000,
+          "berths": 1
+        },
+        "info": {
+          "ID": "341-Captain's Quarters",
+          "Name": "Captain's Quarters",
+          "Description": "A suite with an office and meeting space for the captain.",
+          "Berths": 1,
+          "Cost": 4000,
+          "Mishap List": "Crew-Injury,Fire",
+          "Compartments": 2
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Fire"
+        ],
+        "hudSystem": "habitat"
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "ofuuWtC18wy9rpec",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566150,
+    "modifiedTime": 1791936566150,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!TQtVRoYKBhcTTvrI"
+}

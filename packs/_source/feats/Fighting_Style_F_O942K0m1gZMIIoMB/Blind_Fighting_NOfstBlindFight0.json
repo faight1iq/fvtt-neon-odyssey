@@ -1,0 +1,110 @@
+{
+  "_id": "NOfstBlindFight0",
+  "name": "Blind Fighting",
+  "type": "feat",
+  "img": "icons/skills/melee/hand-grip-sword-white-brown.webp",
+  "folder": "O942K0m1gZMIIoMB",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>You have Blindsight with a range of 10 feet. Within that range you can effectively see anything that isn't behind Total Cover, even if you have the Blinded condition or are in Darkness.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "feat",
+      "subtype": "fightingStyle"
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "fighting-style"
+      ]
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {},
+    "enchant": {},
+    "identifier": "blind-fighting",
+    "advancement": {},
+    "crewed": false
+  },
+  "effects": [
+    {
+      "name": "Blind Fighting",
+      "img": "icons/skills/melee/hand-grip-sword-white-brown.webp",
+      "_id": "NOfstBlindAE0001",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.senses.blindsight",
+          "mode": 4,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NOfstBlindFight0.NOfstBlindAE0001"
+    }
+  ],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOfstBlindFight0"
+}

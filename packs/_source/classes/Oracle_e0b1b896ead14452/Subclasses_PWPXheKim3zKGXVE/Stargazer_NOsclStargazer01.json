@@ -1,0 +1,109 @@
+{
+  "_id": "NOsclStargazer01",
+  "name": "Stargazer",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_oracle_stargazer.webp",
+  "folder": "PWPXheKim3zKGXVE",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Read and Call Upon Divine Portents in the Stars Stargazers are Oracles who find guidance in the heavenly stars that surround and protect the Stardust Rhapsody. Able to see the course of fate written in the constellations, they call down the divine power of the gods of Agathos to enact their grand designs. Most Stargazers foster an especially deep communion with a single patron deity, but some embody the virtues of an entire triad or even seek to serve the will of the twelve.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "stargazer",
+    "classIdentifier": "oracle",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "8712aadfc8a63351",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.643ea9207e957182",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.b04af2467a2900d6",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.3374c19b68b246cb",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "7523067a1dd5097f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.292a69bf659f137c",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "52445f01afcd6762",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.8b1799a184aeaad3",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 17,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103997352,
+    "modifiedTime": 1790103997352,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclStargazer01"
+}

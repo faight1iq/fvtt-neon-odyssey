@@ -1,0 +1,237 @@
+{
+  "_id": "y3TE15rNzvzjVCSj",
+  "name": "Missile Rack (Tiny)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Missile Rack (Tiny): a broadside launcher that fires a volley of 6 Tiny missiles into its facing (90°). Every ship in that facing at PB, Short or Medium range makes a DC 17 Dexterity saving throw, taking 1d6 thunder damage on a failed save, or half as much on a success. Guided: friendly ships make the save with advantage. Holds 3 volleys. After each volley the rack must recharge (5–6) before it fires again; an empty rack reloads 3 more from a Missile Rack Magazine (Tiny) as part of that recharge.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Missile Rack (Tiny)</td></tr><tr><th>Delivery</th><td>Rack</td></tr><tr><th>Energy</th><td>Warhead</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Thunder</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>3750</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-6</td></tr><tr><th>cost</th><td>3750</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "1201-missile-rack-tiny",
+    "quantity": 1,
+    "price": {
+      "value": 3750,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 6,
+        "types": [
+          "thunder"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "5cmYJVZDO4yW9x2E": {
+        "_id": "5cmYJVZDO4yW9x2E",
+        "type": "save",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "thunder"
+              ],
+              "custom": {
+                "enabled": false
+              },
+              "bonus": "",
+              "scaling": {
+                "number": 1
+              }
+            }
+          ]
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB–Medium",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "17"
+          }
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "1201-Missile Rack (Tiny)",
+        "slot": "weapon",
+        "stats": {
+          "crew": 1,
+          "compartments": -6,
+          "cost": 3750
+        },
+        "info": {
+          "ID": "1201-Missile Rack (Tiny)",
+          "Weapon": "Missile Rack (Tiny)",
+          "Delivery": "Rack",
+          "Energy": "Warhead",
+          "Size": "Tiny",
+          "Damage": "1d6",
+          "Damage Type": "Thunder",
+          "Range": "PB–Medium",
+          "Crew": 1,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 3750,
+          "Desc Name": "1201 Missile Rack (Tiny)",
+          "Description": "Missile Rack (Tiny): a broadside launcher that fires a volley of 6 Tiny missiles into its facing (90°). Every ship in that facing at PB, Short or Medium range makes a DC 17 Dexterity saving throw, taking 1d6 thunder damage on a failed save, or half as much on a success. Guided: friendly ships make the save with advantage. Holds 3 volleys. After each volley the rack must recharge (5–6) before it fires again; an empty rack reloads 3 more from a Missile Rack Magazine (Tiny) as part of that recharge.",
+          "Mishap List": "Crew-Injury,Misfire,Targeting-Failure,Explosion",
+          "Compartments": 6
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Misfire",
+          "Targeting-Failure",
+          "Explosion"
+        ],
+        "hudSystem": "weapons",
+        "size": "Tiny",
+        "rack": {
+          "size": "Tiny",
+          "dc": 17,
+          "volleys": 3,
+          "range": "PB–Medium",
+          "recharge": 5
+        },
+        "powerRate": 0
+      },
+      "rangeBand": "PB–Medium",
+      "crew": 1
+    }
+  },
+  "sort": 0,
+  "folder": "tDUH6LkiLPtrZFtO",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936567334,
+    "modifiedTime": 1791936567334,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!y3TE15rNzvzjVCSj"
+}

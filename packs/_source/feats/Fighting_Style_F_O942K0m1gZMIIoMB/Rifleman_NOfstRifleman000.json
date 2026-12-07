@@ -1,0 +1,111 @@
+{
+  "name": "Rifleman",
+  "system": {
+    "description": {
+      "value": "<p><em>(Prerequisite: Fighting Style Feature)</em></p><p>You gain a +2 bonus to attack rolls you make with firearms.</p><section id=\"secret-rifleman0000000\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which adds a +2 bonus to Ranged weapon attack rolls. In the dnd5e system this bonus is applied to all Ranged weapon attacks, so keep it on a firearms-using character to match the intended flavor.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "rules": "2024",
+      "revision": 1,
+      "license": "CC-BY-4.0",
+      "book": "Outrunner’s Handbook v0.1.1"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "feat",
+      "subtype": "fightingStyle"
+    },
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "fighting-style"
+      ]
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {},
+    "enchant": {},
+    "identifier": "rifleman",
+    "advancement": {},
+    "crewed": false
+  },
+  "_id": "NOfstRifleman000",
+  "type": "feat",
+  "img": "icons/skills/ranged/rifle-scoped-firing-yellow-green.webp",
+  "effects": [
+    {
+      "name": "Rifleman Style",
+      "img": "icons/skills/ranged/rifle-scoped-firing-yellow-green.webp",
+      "_id": "NOfstRifleAE0001",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.bonuses.rwak.attack",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NOfstRifleman000.NOfstRifleAE0001"
+    }
+  ],
+  "folder": "O942K0m1gZMIIoMB",
+  "sort": 110000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "duplicateSource": null,
+    "exportSource": null,
+    "compendiumSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790085496925,
+    "modifiedTime": 1790085496925,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOfstRifleman000"
+}

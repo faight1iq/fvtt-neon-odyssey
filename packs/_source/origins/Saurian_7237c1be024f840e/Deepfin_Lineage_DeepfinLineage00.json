@@ -1,0 +1,82 @@
+{
+  "_id": "DeepfinLineage00",
+  "name": "Deepfin Lineage",
+  "type": "feat",
+  "folder": "7237c1be024f840e",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Natural Weapon.</strong> Bite or Slam</p><p><strong>Traits.</strong> You have Resistance to Cold damage and a Swim Speed equal to your Speed. In addition, you can hold your breath for a number of hours equal to your Constitution modifier (minimum of 1).</p>",
+      "chat": ""
+    },
+    "identifier": "deepfin-lineage",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "Saurian, Saurian Lineage",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [
+      {
+        "_id": "NeDeepfinLineage",
+        "type": "Trait",
+        "level": 0,
+        "title": "Deepfin",
+        "hint": "",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "dr:cold"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!DeepfinLineage00"
+}

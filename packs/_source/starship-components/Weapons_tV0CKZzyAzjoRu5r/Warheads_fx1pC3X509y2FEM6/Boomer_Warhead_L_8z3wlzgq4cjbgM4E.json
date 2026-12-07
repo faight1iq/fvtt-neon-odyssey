@@ -1,0 +1,219 @@
+{
+  "_id": "8z3wlzgq4cjbgM4E",
+  "name": "Boomer Warhead (Large)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Boomer Warhead (Large): fits a Torpedo (Large). When its torpedo ends its move at Point Blank of its target, it makes one attack. Hit: 7d6 thunder damage. The torpedo detonates, hit or miss. On a hit, add a Major Rupture mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Boomer Warhead (Large)</td></tr><tr><th>Delivery</th><td>Warhead</td></tr><tr><th>Energy</th><td>Boomer</td></tr><tr><th>Size</th><td>Large</td></tr><tr><th>Damage</th><td>7d6</td></tr><tr><th>Damage Type</th><td>Thunder</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>156250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>156250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "1003-boomer-warhead-large",
+    "quantity": 1,
+    "price": {
+      "value": 156250,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 7,
+        "denomination": 6,
+        "types": [
+          "thunder"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "XrsjCXTDj6HQa4xb": {
+        "_id": "XrsjCXTDj6HQa4xb",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "1003-Boomer Warhead (Large)",
+        "slot": "weapon",
+        "stats": {
+          "mt": -1,
+          "compartments": -2,
+          "cost": 156250
+        },
+        "info": {
+          "ID": "1003-Boomer Warhead (Large)",
+          "Weapon": "Boomer Warhead (Large)",
+          "Delivery": "Warhead",
+          "Energy": "Boomer",
+          "Size": "Large",
+          "Damage": "7d6",
+          "Damage Type": "Thunder",
+          "Range": "PB",
+          "Crew": 0,
+          "Power Req": 0,
+          "Mishap": -2,
+          "Cost": 156250,
+          "Desc Name": "1003 Boomer Warhead (Large)",
+          "Description": "Boomer Warhead (Large): fits a Torpedo (Large). When its torpedo ends its move at Point Blank of its target, it makes one attack. Hit: 7d6 thunder damage. The torpedo detonates, hit or miss. On a hit, add a Major Rupture mishap to the area of the ship that was hit.",
+          "Mishap List": "Misfire,Explosion",
+          "Compartments": 2
+        },
+        "mishaps": [
+          "Misfire",
+          "Explosion"
+        ],
+        "hudSystem": "weapons",
+        "size": "Large",
+        "powerRate": 0
+      },
+      "rangeBand": "PB",
+      "crew": 0
+    }
+  },
+  "sort": 0,
+  "folder": "fx1pC3X509y2FEM6",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936567334,
+    "modifiedTime": 1791936567334,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!8z3wlzgq4cjbgM4E"
+}

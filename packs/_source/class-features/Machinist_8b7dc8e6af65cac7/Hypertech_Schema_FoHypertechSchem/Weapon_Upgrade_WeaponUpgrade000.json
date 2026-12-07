@@ -1,0 +1,63 @@
+{
+  "_id": "WeaponUpgrade000",
+  "name": "Weapon Upgrade",
+  "type": "feat",
+  "folder": "FoHypertechSchem",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p>Gear: Simple or Martial weapon A creature gains a +1 bonus to attack rolls and damage rolls made with the weapon. The bonus doesn’t stack with another magical bonus provided by the weapon, and it increases by 1 when you reach Machinist level 10 (+2 bonus).</p><p><strong>Repeatable.</strong> You can gain this schematic more than once. Each time you do, the number of weapons you can affect at one time with it increases by 1.</p>",
+      "chat": ""
+    },
+    "identifier": "weapon-upgrade",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": "artificerInfusion"
+    },
+    "requirements": "Machinist",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": true
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!WeaponUpgrade000"
+}

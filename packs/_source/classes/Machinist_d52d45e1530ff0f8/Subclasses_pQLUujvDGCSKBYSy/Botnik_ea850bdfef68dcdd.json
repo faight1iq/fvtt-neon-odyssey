@@ -1,0 +1,144 @@
+{
+  "_id": "ea850bdfef68dcdd",
+  "name": "Botnik",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_machinist_botnik.webp",
+  "folder": "pQLUujvDGCSKBYSy",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Build, Upgrade, and Command Your Own Robot Botniks are masters of robotics, they innovate in artificial intelligence and use it to create loyal mechanical assistants that protect them in their endeavors across the galaxy. These bots are smarter, tougher, and more upgraded for combat protocols than standard models, with unique personalities that often reflect the idiosyncrasies of their creators. Many Botniks view their robot creations as precious companions or even friends, while some see them as disposable minions to do their bidding.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "botnik",
+    "classIdentifier": "machinist",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "3c121bfa941ee8a9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.1726c7879c677a4c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.59be24d07903bf8f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.5ab7ae0b65470ee8",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "f026a5b097b1696a",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.72d1b50fbede1b7e",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 5,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "b2116057f7b14ab5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.2e5135cb4420f42d",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 9,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "76a4040459871a7f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.d95ec3339b12e7a0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 15,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "NeBotnikBotniksT",
+        "type": "Trait",
+        "level": 3,
+        "title": "Botnik’s Toolbox",
+        "hint": "You gain proficiency with Electronics Tools. If you already have this proficiency, you gain proficiency with one other type of Crafter’s Tools of your choice.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "tool:electronicstools"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790202674556,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ea850bdfef68dcdd"
+}

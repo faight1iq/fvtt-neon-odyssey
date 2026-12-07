@@ -1,0 +1,310 @@
+{
+  "_id": "NOcfEldritchRev0",
+  "name": "Eldritch Revelation",
+  "type": "feat",
+  "folder": "FolderCryptClas1",
+  "img": "icons/magic/unholy/hand-marked-pink.webp",
+  "system": {
+    "description": {
+      "value": "<p>In your delving into hidden secrets, you have unearthed a cosmic truth called a revelation. Choose one level 6 Cryptist spell as this revelation.</p><p>You can cast your revelation spell once without expending a spell slot, and you must finish a Long Rest before you can cast it in this way again.</p><p>As shown in the Cryptist Features table, you gain another Cryptist spell of your choice that can be cast in this way when you reach Cryptist levels 13 (level 7 spell), 15 (level 8 spell), and 17 (level 9 spell). You regain all uses of your Eldritch Revelation when you finish a Long Rest.</p><p>Whenever you gain a Cryptist level, you can replace one of your revelation spells with another Cryptist spell of the same level.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": 11,
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {},
+    "enchant": {},
+    "identifier": "eldritch-revelation",
+    "advancement": [
+      {
+        "type": "ItemChoice",
+        "title": "Eldritch Revelation (6th level)",
+        "_id": "vU3Qgfor0qryKp5Q",
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "11": {
+              "count": 1,
+              "replacement": false
+            },
+            "12": {
+              "count": null,
+              "replacement": true
+            },
+            "13": {
+              "count": null,
+              "replacement": true
+            },
+            "14": {
+              "count": null,
+              "replacement": true
+            },
+            "15": {
+              "count": null,
+              "replacement": true
+            },
+            "16": {
+              "count": null,
+              "replacement": true
+            },
+            "17": {
+              "count": null,
+              "replacement": true
+            },
+            "18": {
+              "count": null,
+              "replacement": true
+            },
+            "19": {
+              "count": null,
+              "replacement": true
+            },
+            "20": {
+              "count": null,
+              "replacement": true
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "list": [
+              "class:warlock"
+            ],
+            "level": "6"
+          },
+          "spell": {
+            "ability": [],
+            "method": "atwill",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 0
+          },
+          "type": "spell"
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "hint": "Choose one level 6 Warlock spell as this arcanum. You can cast your arcanum spell without expending a spell slot, and you must finish a Long Rest before you can cast it this way again."
+      },
+      {
+        "type": "ItemChoice",
+        "title": "Eldritch Revelation (7th level)",
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "13": {
+              "count": 1,
+              "replacement": false
+            },
+            "14": {
+              "count": null,
+              "replacement": true
+            },
+            "15": {
+              "count": null,
+              "replacement": true
+            },
+            "16": {
+              "count": null,
+              "replacement": true
+            },
+            "17": {
+              "count": null,
+              "replacement": true
+            },
+            "18": {
+              "count": null,
+              "replacement": true
+            },
+            "19": {
+              "count": null,
+              "replacement": true
+            },
+            "20": {
+              "count": null,
+              "replacement": true
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "list": [
+              "class:warlock"
+            ],
+            "level": "7"
+          },
+          "spell": {
+            "ability": [],
+            "method": "atwill",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 0
+          },
+          "type": "spell"
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "hint": "Choose one level 7 Warlock spell as this arcanum. You can cast your arcanum spell without expending a spell slot, and you must finish a Long Rest before you can cast it this way again.",
+        "_id": "QYz2YofPZodLOxWE"
+      },
+      {
+        "type": "ItemChoice",
+        "title": "Eldritch Revelation (8th level)",
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "15": {
+              "count": 1,
+              "replacement": false
+            },
+            "16": {
+              "count": null,
+              "replacement": true
+            },
+            "17": {
+              "count": null,
+              "replacement": true
+            },
+            "18": {
+              "count": null,
+              "replacement": true
+            },
+            "19": {
+              "count": null,
+              "replacement": true
+            },
+            "20": {
+              "count": null,
+              "replacement": true
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "list": [
+              "class:warlock"
+            ],
+            "level": "8"
+          },
+          "spell": {
+            "ability": [],
+            "method": "atwill",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 0
+          },
+          "type": "spell"
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "hint": "Choose one level 8 Warlock spell as this arcanum. You can cast your arcanum spell without expending a spell slot, and you must finish a Long Rest before you can cast it this way again.",
+        "_id": "IpPxk9slDo87T3Pj"
+      },
+      {
+        "type": "ItemChoice",
+        "title": "Eldritch Revelation (9th level)",
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "17": {
+              "count": 1,
+              "replacement": false
+            },
+            "18": {
+              "count": null,
+              "replacement": true
+            },
+            "19": {
+              "count": null,
+              "replacement": true
+            },
+            "20": {
+              "count": null,
+              "replacement": true
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "list": [
+              "class:warlock"
+            ],
+            "level": "9"
+          },
+          "spell": {
+            "ability": [],
+            "method": "atwill",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 0
+          },
+          "type": "spell"
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "hint": "Choose one level 9 Warlock spell as this arcanum. You can cast your arcanum spell without expending a spell slot, and you must finish a Long Rest before you can cast it this way again.",
+        "_id": "1KvdZINFnTrQEsqx"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790090692895,
+    "modifiedTime": 1790090692895,
+    "lastModifiedBy": null
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!NOcfEldritchRev0"
+}

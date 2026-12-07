@@ -1,0 +1,153 @@
+{
+  "_id": "Firewall00000000",
+  "name": "Firewall",
+  "type": "spell",
+  "img": "icons/magic/movement/portal-vortex-orange.webp",
+  "folder": "NOspLevel3000000",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>You touch a point and deploy a security field. The area can have a radius up to 20 feet, and the spell fails if the radius includes an area already under the effect of Firewall. The affected area has the following effects. Access Control. Choose one creature type. Creatures of the chosen type can’t willingly enter the area, and any creature that is possessed by or that has the Charmed or Poisoned condition from such creature isn’t possessed, Charmed, or Poisoned by them while in the area. Extra Effect. You bind an extra effect to the area from the list below: Adaptive Encryption. Creatures of the chosen type have Disadvantage on ability checks using Intelligence, Wisdom, or Charisma while in the area or against targets in the area. Antivirus. Creatures of the chosen type can’t gain the Poisoned condition while in the area. Device Lockout. Power Cells and powered devices carried or used by creatures of the chosen type don’t function. Port Closure. Creatures of any types you choose can’t enter or exit the area using teleportation or interplanar travel. Resistance. Creatures of the chosen type have Resistance to one of the following damage types: Fire, Lightning, Poison, Psychic. Signal Jammer. Nonmagical sensors and communication devices don’t function within, or into the area. System Hardening. The DC of any Intelligence (Computers) check made in the area or against a computer system in the area can’t be lower than your spell save DC.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "activation": {
+      "type": "hour",
+      "condition": "",
+      "value": null
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "choice": false
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "type": "",
+        "stationary": false
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 3,
+    "school": "abj",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "activities": {
+      "Firewallutl00000": {
+        "_id": "Firewallutl00000",
+        "type": "utility",
+        "sort": 0,
+        "activation": {
+          "type": "hour",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "override": false,
+          "concentration": false
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "img": null,
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "identifier": "firewall",
+    "method": "spell",
+    "prepared": 0,
+    "sourceClass": ""
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      },
+      "noClasses": [
+        "Gridrunner"
+      ]
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3"
+  },
+  "_key": "!items!Firewall00000000"
+}

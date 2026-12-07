@@ -1,0 +1,225 @@
+{
+  "_id": "TzaFu23U0yPB39AK",
+  "name": "Point Defense Cannon (Small)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Point Defense Cannon (Small): automated close-in turret, no gunner. Ranged weapon attack against ships in its facing, range PB–Short. Hit: 2d4 piercing damage. Uses ammo. Defense: against missiles and torpedoes coming from its facing, the ship makes its saves against Missile Rack volleys with advantage, and missile and torpedo attack rolls against it have disadvantage. Does not stack with another Point Defense on the same facing, and does not work while that facing is disabled.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Point Defense Cannon (Small)</td></tr><tr><th>Delivery</th><td>Point Defense</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Small</td></tr><tr><th>Damage</th><td>2d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>3750</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>3750</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "1302-point-defense-cannon-small",
+    "quantity": 1,
+    "price": {
+      "value": 3750,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 2,
+        "denomination": 4,
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "M8FteiqRh7QpIOHt": {
+        "_id": "M8FteiqRh7QpIOHt",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB–Short",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "1302-Point Defense Cannon (Small)",
+        "slot": "weapon",
+        "stats": {
+          "compartments": -2,
+          "cost": 3750
+        },
+        "info": {
+          "ID": "1302-Point Defense Cannon (Small)",
+          "Weapon": "Point Defense Cannon (Small)",
+          "Delivery": "Point Defense",
+          "Energy": "Ballistic",
+          "Size": "Small",
+          "Damage": "2d4",
+          "Damage Type": "Piercing",
+          "Range": "PB–Short",
+          "Crew": 0,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 3750,
+          "Desc Name": "1302 Point Defense Cannon (Small)",
+          "Description": "Point Defense Cannon (Small): automated close-in turret, no gunner. Ranged weapon attack against ships in its facing, range PB–Short. Hit: 2d4 piercing damage. Uses ammo. Defense: against missiles and torpedoes coming from its facing, the ship makes its saves against Missile Rack volleys with advantage, and missile and torpedo attack rolls against it have disadvantage. Does not stack with another Point Defense on the same facing, and does not work while that facing is disabled.",
+          "Mishap List": "Jam,Misfire,Weapon-Break",
+          "Compartments": 2,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Jam",
+          "Misfire",
+          "Weapon-Break"
+        ],
+        "hudSystem": "weapons",
+        "size": "Small",
+        "pointDefense": true,
+        "ammo": {
+          "size": "Small",
+          "cost": 1
+        },
+        "powerRate": 0
+      },
+      "rangeBand": "PB–Short",
+      "crew": 0
+    }
+  },
+  "sort": 0,
+  "folder": "NFKNOEnFvjQWB7Lv",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936567619,
+    "modifiedTime": 1791936567619,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!TzaFu23U0yPB39AK"
+}

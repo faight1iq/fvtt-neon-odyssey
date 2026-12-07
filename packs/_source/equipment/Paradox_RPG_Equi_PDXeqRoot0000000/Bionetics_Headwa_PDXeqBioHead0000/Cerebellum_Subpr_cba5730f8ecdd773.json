@@ -1,0 +1,137 @@
+{
+  "_id": "cba5730f8ecdd773",
+  "name": "Cerebellum Subprocessor",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/cerebellum-subprocessor.webp",
+  "folder": "PDXeqBioHead0000",
+  "sort": 90000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790136701001,
+    "modifiedTime": 1790136701001,
+    "lastModifiedBy": null
+  },
+  "effects": [
+    {
+      "_id": "b845f57a724b72e6",
+      "name": "Subprocessor",
+      "img": "icons/commodities/tech/coil-steel.webp",
+      "origin": null,
+      "transfer": true,
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.int.value",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.abilities.int.value",
+          "mode": 3,
+          "value": "20",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!cba5730f8ecdd773.b845f57a724b72e6"
+    }
+  ],
+  "type": "equipment",
+  "system": {
+    "description": {
+      "value": "<p><em>A molecutronic subprocessor at the base of the cerebellum coordinates voluntary motor skills.</em></p><p><em>Prerequisite:</em> Cortex Databus Interlink (CDI).</p><p><em>Procedure:</em> 14 days downtime.</p><p><strong>Subprocessor.</strong> Your Intelligence score increases by 1, to a maximum of 20.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox RPG (d20 conversion)",
+      "book": "Personal Resource Catalog",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "cerebellum-subprocessor",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 6000,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "properties": [],
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": null,
+    "proficient": null,
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "crew": {
+      "value": []
+    }
+  },
+  "_key": "!items!cba5730f8ecdd773"
+}

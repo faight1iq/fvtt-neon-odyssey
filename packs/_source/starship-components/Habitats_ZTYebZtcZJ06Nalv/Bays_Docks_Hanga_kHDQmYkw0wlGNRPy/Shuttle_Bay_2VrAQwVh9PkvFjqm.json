@@ -1,0 +1,104 @@
+{
+  "_id": "2VrAQwVh9PkvFjqm",
+  "name": "Shuttle Bay",
+  "type": "equipment",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": {
+      "value": "<p>Launches and recovers one Small craft. Compartments equal the carried craft's.</p><table class=\"no-comp\"><tbody><tr><th>Crew</th><td>2</td></tr><tr><th>Cost</th><td>7500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+2</td></tr><tr><th>compartments</th><td>-15</td></tr><tr><th>cost</th><td>7500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "831-shuttle-bay",
+    "quantity": 1,
+    "price": {
+      "value": 7500,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Habitats",
+        "id": "831-Shuttle Bay",
+        "slot": "habitat",
+        "stats": {
+          "crew": 2,
+          "compartments": -15,
+          "cost": 7500
+        },
+        "info": {
+          "ID": "831-Shuttle Bay",
+          "Name": "Shuttle Bay",
+          "Description": "Launches and recovers one Small craft. Compartments equal the carried craft's.",
+          "Crew": 2,
+          "Cost": 7500,
+          "Mishap List": "Crew-Injury,Fire,Explosion",
+          "Compartments": 15
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Fire",
+          "Explosion"
+        ],
+        "hudSystem": "habitat"
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "kHDQmYkw0wlGNRPy",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566150,
+    "modifiedTime": 1791936566150,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!2VrAQwVh9PkvFjqm"
+}

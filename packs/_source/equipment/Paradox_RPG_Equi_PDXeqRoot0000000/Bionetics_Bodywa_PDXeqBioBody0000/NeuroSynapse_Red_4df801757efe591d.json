@@ -1,0 +1,137 @@
+{
+  "_id": "4df801757efe591d",
+  "name": "NeuroSynapse Reduction III",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/neurosynapse-reduction-iii.webp",
+  "folder": "PDXeqBioBody0000",
+  "sort": 87000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790136701000,
+    "modifiedTime": 1790136701000,
+    "lastModifiedBy": null
+  },
+  "effects": [
+    {
+      "_id": "0bfe5292f373bc02",
+      "name": "Faster Synapses",
+      "img": "icons/commodities/tech/wire-blue.webp",
+      "origin": null,
+      "transfer": true,
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.dex.value",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        },
+        {
+          "key": "system.abilities.dex.value",
+          "mode": 3,
+          "value": "20",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!4df801757efe591d.0bfe5292f373bc02"
+    }
+  ],
+  "type": "equipment",
+  "system": {
+    "description": {
+      "value": "<p><em>Microsurgeons shorten the distance between neurons, speeding reactions (Hyper-Quick).</em></p><p><em>Procedure:</em> 14 days, outpatient.</p><p><strong>Faster Synapses.</strong> Your Dexterity score increases by 3, to a maximum of 20. Grades don't stack; a higher grade replaces a lower one.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox RPG (d20 conversion)",
+      "book": "Personal Resource Catalog",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "neurosynapse-reduction-iii",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 49400,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "properties": [],
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": null,
+    "proficient": null,
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "crew": {
+      "value": []
+    }
+  },
+  "_key": "!items!4df801757efe591d"
+}

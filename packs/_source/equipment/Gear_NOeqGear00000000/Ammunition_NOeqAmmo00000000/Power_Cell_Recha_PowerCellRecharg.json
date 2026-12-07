@@ -1,0 +1,88 @@
+{
+  "_id": "PowerCellRecharg",
+  "name": "Power Cell, Rechargeable",
+  "type": "consumable",
+  "folder": "NOeqAmmo00000000",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 3000,
+  "system": {
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "154",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "power-cell-rechargeable",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 3000,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "description": {
+      "value": "<p>Rechargeable Power Cells are more advanced, and more expensive, reusable Power Cells. When depleted, you can recharge a Rechargeable Power Cell by connecting it to a power supply for 8 hours. These cells are fully charged when purchased new and are empty when first crafted.</p>",
+      "chat": ""
+    },
+    "properties": [],
+    "type": {
+      "value": "ammo",
+      "subtype": "energyCell"
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": [],
+      "autoDestroy": false
+    },
+    "activities": {},
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": {
+        "page": 154,
+        "book": "Outrunner's Handbook v0.1.1"
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!PowerCellRecharg"
+}

@@ -1,0 +1,224 @@
+{
+  "_id": "RgWxnFZdN5LNUuak",
+  "name": "Plasma Lance (Huge)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Plasma Lance (Huge): Ranged weapon attack, range PB–Short. Hit: 13d6 radiant damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Plasma Lance (Huge)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Plasma</td></tr><tr><th>Size</th><td>Huge</td></tr><tr><th>Damage</th><td>13d6</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>4</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>1125000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+4</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-125</td></tr><tr><th>cost</th><td>1125000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "705-plasma-lance-huge",
+    "quantity": 1,
+    "price": {
+      "value": 1125000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 13,
+        "denomination": 6,
+        "types": [
+          "radiant"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "xPkjuBM16CdI6BdV": {
+        "_id": "xPkjuBM16CdI6BdV",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB–Short",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "705-Plasma Lance (Huge)",
+        "slot": "weapon",
+        "stats": {
+          "mt": -1,
+          "crew": 4,
+          "power": -6,
+          "compartments": -125,
+          "cost": 1125000
+        },
+        "info": {
+          "ID": "705-Plasma Lance (Huge)",
+          "Weapon": "Plasma Lance (Huge)",
+          "Delivery": "Lance",
+          "Energy": "Plasma",
+          "Size": "Huge",
+          "Damage": "13d6",
+          "Damage Type": "Radiant",
+          "Range": "PB–Short",
+          "Crew": 4,
+          "Power Req": 6,
+          "Mishap": -2,
+          "Cost": 1125000,
+          "Desc Name": "705 Plasma Lance (Huge)",
+          "Description": "Plasma Lance (Huge): Ranged weapon attack, range PB–Short. Hit: 13d6 radiant damage.",
+          "Mishap List": "Crew-Injury,Misfire,Targeting-Failure,Electrical,Fire",
+          "Compartments": 125
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Misfire",
+          "Targeting-Failure",
+          "Electrical",
+          "Fire"
+        ],
+        "hudSystem": "weapons",
+        "size": "Huge",
+        "powerRate": 1
+      },
+      "rangeBand": "PB–Short",
+      "crew": 4
+    }
+  },
+  "sort": 0,
+  "folder": "HqXCk5VhaxlheXPz",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566925,
+    "modifiedTime": 1791936566925,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!RgWxnFZdN5LNUuak"
+}

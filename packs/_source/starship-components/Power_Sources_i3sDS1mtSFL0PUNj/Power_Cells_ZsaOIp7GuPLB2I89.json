@@ -1,0 +1,110 @@
+{
+  "_id": "ZsaOIp7GuPLB2I89",
+  "name": "Power Cells",
+  "type": "equipment",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "description": {
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Power Source</th><td>Power Cells</td></tr><tr><th>Power</th><td>6</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>STR</th><td>14</td></tr><tr><th>Daily Burn Rate</th><td>1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>6000</td></tr><tr><th>Fuel Size</th><td>1</td></tr><tr><th>Descriptive Name</th><td>cell-powered</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>str</th><td>+14</td></tr><tr><th>power</th><td>+6</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>6000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Loss-of-Power, Electrical, Fire, Fuel-Depletion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "301-power-cells",
+    "quantity": 1,
+    "price": {
+      "value": 6000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Power Source",
+        "id": "301-Power Cells",
+        "slot": "power",
+        "stats": {
+          "str": 14,
+          "power": 6,
+          "compartments": -0.125,
+          "cost": 6000
+        },
+        "info": {
+          "Power Source": "Power Cells",
+          "Power": 6,
+          "Mishap": -1,
+          "STR": 14,
+          "Daily Burn Rate": 1,
+          "Crew": 0,
+          "Cost": 6000,
+          "Fuel Size": 1,
+          "Descriptive Name": "cell-powered",
+          "Mishap List": "Loss-of-Power,Electrical,Fire,Fuel-Depletion",
+          "Compartment %": 0.15
+        },
+        "mishaps": [
+          "Loss-of-Power",
+          "Electrical",
+          "Fire",
+          "Fuel-Depletion"
+        ],
+        "hudSystem": "power"
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "i3sDS1mtSFL0PUNj",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936565679,
+    "modifiedTime": 1791936565679,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!ZsaOIp7GuPLB2I89"
+}

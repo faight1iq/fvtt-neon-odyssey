@@ -1,0 +1,87 @@
+{
+  "_id": "ExtendedMagazine",
+  "name": "Extended Magazine",
+  "type": "equipment",
+  "folder": "NOeqWeaponMods00",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 2000,
+  "system": {
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "151",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "extended-magazine",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 3500,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "description": {
+      "value": "<p><strong>Price:</strong> $3,500</p><p><strong>Requires:</strong> Ranged weapons with the Reload property that use Bullets or Shells</p><p>This weapon module doubles the ammo capacity of Ranged weapons with the Reload property that use Bullets or Shells.</p><p>See @UUID[Compendium.fvtt-neon-odyssey.rules.JournalEntry.NOrulesEquip0000]{Equipment Rules} for mod slots.</p>",
+      "chat": ""
+    },
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "strength": null,
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "proficient": null
+  },
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": {
+        "page": 151,
+        "book": "Outrunner's Handbook v0.1.1"
+      },
+      "module": {
+        "kind": "weapon",
+        "requires": [
+          "ranged+reload+bullets",
+          "ranged+reload+shells"
+        ],
+        "excludes": []
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ExtendedMagazine"
+}

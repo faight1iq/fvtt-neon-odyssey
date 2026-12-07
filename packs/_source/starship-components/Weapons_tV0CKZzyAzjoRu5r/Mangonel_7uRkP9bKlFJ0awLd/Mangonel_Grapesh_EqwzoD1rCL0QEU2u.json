@@ -1,0 +1,222 @@
+{
+  "_id": "EqwzoD1rCL0QEU2u",
+  "name": "Mangonel Grapeshot (Medium)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Mangonel Grapeshot (Medium): Ranged weapon attack, range PB. Hit: 3d4 slashing damage. Can target up to 3 Small-or-smaller targets in range.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Mangonel Grapeshot (Medium)</td></tr><tr><th>Delivery</th><td>Grapeshot</td></tr><tr><th>Energy</th><td>Mangonel</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>3d4</td></tr><tr><th>Damage Type</th><td>Slashing</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>5625</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>5625</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Weapon-Break, Swivel-Lock</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "223-mangonel-grapeshot-medium",
+    "quantity": 1,
+    "price": {
+      "value": 5625,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 3,
+        "denomination": 4,
+        "types": [
+          "slashing"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "gvAAUHkVOK6zr2Ut": {
+        "_id": "gvAAUHkVOK6zr2Ut",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "223-Mangonel Grapeshot (Medium)",
+        "slot": "weapon",
+        "stats": {
+          "crew": 1,
+          "compartments": -8,
+          "cost": 5625
+        },
+        "info": {
+          "ID": "223-Mangonel Grapeshot (Medium)",
+          "Weapon": "Mangonel Grapeshot (Medium)",
+          "Delivery": "Grapeshot",
+          "Energy": "Mangonel",
+          "Size": "Medium",
+          "Damage": "3d4",
+          "Damage Type": "Slashing",
+          "Range": "PB",
+          "Crew": 1,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 5625,
+          "Desc Name": "223 Mangonel Grapeshot (Medium)",
+          "Description": "Mangonel Grapeshot (Medium): Ranged weapon attack, range PB. Hit: 3d4 slashing damage. Can target up to 3 Small-or-smaller targets in range.",
+          "Mishap List": "Crew-Injury,Jam,Weapon-Break,Swivel-Lock",
+          "Compartments": 8,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Jam",
+          "Weapon-Break",
+          "Swivel-Lock"
+        ],
+        "hudSystem": "weapons",
+        "size": "Medium",
+        "powerRate": 0
+      },
+      "rangeBand": "PB",
+      "crew": 1
+    }
+  },
+  "sort": 0,
+  "folder": "7uRkP9bKlFJ0awLd",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!EqwzoD1rCL0QEU2u"
+}

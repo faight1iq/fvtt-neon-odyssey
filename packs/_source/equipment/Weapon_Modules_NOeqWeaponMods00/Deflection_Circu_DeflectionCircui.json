@@ -1,0 +1,163 @@
+{
+  "_id": "DeflectionCircui",
+  "name": "Deflection Circuitry",
+  "type": "equipment",
+  "folder": "NOeqWeaponMods00",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 1000,
+  "system": {
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "151",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "deflection-circuitry",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2000,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "description": {
+      "value": "<p><strong>Price:</strong> $2,000</p><p><strong>Requires:</strong> Powered melee weapons only</p><p>This weapon module enhances melee weapons with force-projection circuitry and can only be applied to weapons with the Powered property. When you are hit by a ranged attack roll that deals Force, Lightning, or Radiant damage, you can take a Reaction to expend a charge from its Power Cell and add 1d4 to your AC against that attack, possibly causing it to miss.</p><p>See @UUID[Compendium.fvtt-neon-odyssey.rules.JournalEntry.NOrulesEquip0000]{Equipment Rules} for mod slots.</p>",
+      "chat": ""
+    },
+    "properties": [],
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "strength": null,
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {
+      "neDeflect0000000": {
+        "_id": "neDeflect0000000",
+        "type": "utility",
+        "name": "Deflect",
+        "img": "",
+        "sort": 0,
+        "flags": {},
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "You are hit by a ranged attack roll that deals Force, Lightning, or Radiant damage; expend a charge from the weapon's Power Cell",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "value": "",
+          "units": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": false,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "formula": "1d4",
+          "name": "AC bonus against that attack",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "proficient": null
+  },
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": {
+        "page": 151,
+        "book": "Outrunner's Handbook v0.1.1"
+      },
+      "module": {
+        "kind": "weapon",
+        "requires": [
+          "melee+powered"
+        ],
+        "excludes": []
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!DeflectionCircui"
+}

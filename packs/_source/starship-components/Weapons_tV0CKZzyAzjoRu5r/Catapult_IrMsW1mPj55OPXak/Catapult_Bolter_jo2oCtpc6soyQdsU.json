@@ -1,0 +1,223 @@
+{
+  "_id": "jo2oCtpc6soyQdsU",
+  "name": "Catapult Bolter (Huge)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Catapult Bolter (Huge): Ranged weapon attack, range Short–Long. Hit: 15d4 bludgeoning damage. Disadvantage on attacks at PB.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Catapult Bolter (Huge)</td></tr><tr><th>Delivery</th><td>Bolter</td></tr><tr><th>Energy</th><td>Catapult</td></tr><tr><th>Size</th><td>Huge</td></tr><tr><th>Damage</th><td>15d4</td></tr><tr><th>Damage Type</th><td>Bludgeoning</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>4</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>180000</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+4</td></tr><tr><th>compartments</th><td>-125</td></tr><tr><th>cost</th><td>180000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Weapon-Break, Swivel-Lock</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "215-catapult-bolter-huge",
+    "quantity": 1,
+    "price": {
+      "value": 180000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 15,
+        "denomination": 4,
+        "types": [
+          "bludgeoning"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "TLkol4AoOTBZBebb": {
+        "_id": "TLkol4AoOTBZBebb",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Short–Long",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "215-Catapult Bolter (Huge)",
+        "slot": "weapon",
+        "stats": {
+          "mt": -1,
+          "crew": 4,
+          "compartments": -125,
+          "cost": 180000
+        },
+        "info": {
+          "ID": "215-Catapult Bolter (Huge)",
+          "Weapon": "Catapult Bolter (Huge)",
+          "Delivery": "Bolter",
+          "Energy": "Catapult",
+          "Size": "Huge",
+          "Damage": "15d4",
+          "Damage Type": "Bludgeoning",
+          "Range": "Short–Long",
+          "Crew": 4,
+          "Power Req": 0,
+          "Mishap": -2,
+          "Cost": 180000,
+          "Desc Name": "215 Catapult Bolter (Huge)",
+          "Description": "Catapult Bolter (Huge): Ranged weapon attack, range Short–Long. Hit: 15d4 bludgeoning damage. Disadvantage on attacks at PB.",
+          "Mishap List": "Crew-Injury,Jam,Weapon-Break,Swivel-Lock",
+          "Compartments": 125,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Jam",
+          "Weapon-Break",
+          "Swivel-Lock"
+        ],
+        "hudSystem": "weapons",
+        "size": "Huge",
+        "powerRate": 0
+      },
+      "rangeBand": "Short–Long",
+      "crew": 4
+    }
+  },
+  "sort": 0,
+  "folder": "IrMsW1mPj55OPXak",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!jo2oCtpc6soyQdsU"
+}

@@ -1,0 +1,224 @@
+{
+  "_id": "UbUNlVdGyOTYo4sj",
+  "name": "MLA (Gargantuan)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>MLA (Gargantuan): Ranged weapon attack, range Long–Extreme. Hit: 22d4 piercing damage. Ignores armor. Loading.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>MLA (Gargantuan)</td></tr><tr><th>Delivery</th><td>MLA</td></tr><tr><th>Energy</th><td>MLA</td></tr><tr><th>Size</th><td>Gargantuan</td></tr><tr><th>Damage</th><td>22d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>Long–Extreme</td></tr><tr><th>Crew</th><td>8</td></tr><tr><th>Power Req</th><td>8</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>1125000</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+8</td></tr><tr><th>power</th><td>-8</td></tr><tr><th>compartments</th><td>-453</td></tr><tr><th>cost</th><td>1125000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "126-mla-gargantuan",
+    "quantity": 1,
+    "price": {
+      "value": 1125000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 22,
+        "denomination": 4,
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "tSC3Bv7rhkZjV4qN": {
+        "_id": "tSC3Bv7rhkZjV4qN",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Long–Extreme",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "126-MLA (Gargantuan)",
+        "slot": "weapon",
+        "stats": {
+          "mt": -1,
+          "crew": 8,
+          "power": -8,
+          "compartments": -453,
+          "cost": 1125000
+        },
+        "info": {
+          "ID": "126-MLA (Gargantuan)",
+          "Weapon": "MLA (Gargantuan)",
+          "Delivery": "MLA",
+          "Energy": "MLA",
+          "Size": "Gargantuan",
+          "Damage": "22d4",
+          "Damage Type": "Piercing",
+          "Range": "Short–Extreme",
+          "Crew": 8,
+          "Power Req": 8,
+          "Mishap": -2,
+          "Cost": 1125000,
+          "Desc Name": "126 MLA (Gargantuan)",
+          "Description": "MLA (Gargantuan): Ranged weapon attack, range Long–Extreme. Hit: 22d4 piercing damage. Ignores armor. Loading.",
+          "Mishap List": "Crew-Injury,Jam,Misfire,Weapon-Break",
+          "Compartments": 453,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Jam",
+          "Misfire",
+          "Weapon-Break"
+        ],
+        "hudSystem": "weapons",
+        "size": "Gargantuan",
+        "powerRate": 1
+      },
+      "rangeBand": "Short–Extreme",
+      "crew": 8
+    }
+  },
+  "sort": 0,
+  "folder": "Q4ZHKLtzb1kPMUdT",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1792992045868,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!UbUNlVdGyOTYo4sj"
+}

@@ -1,0 +1,315 @@
+{
+  "_id": "NOcrewRoleEng000",
+  "name": "Crew Role: Engineer",
+  "type": "feat",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "axxVfak5NalBUGhk",
+  "system": {
+    "type": {
+      "value": "crewRole",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p><em>Power and repair.</em> <strong>Station check:</strong> Intelligence + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Insight or Investigation.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Vent</strong></td><td style=\"text-align:center\">1</td><td>Remove 2 Strain.</td></tr><tr><td><strong>Reroute Power</strong></td><td style=\"text-align:center\">2 + 1 Strain</td><td>Push power to one system until the start of your next turn: one weapon system adds an extra damage die, or fires one range band farther without disadvantage; Propulsion gains 2 Speed; Navigation adds 2 to the effect of the Navigator's next action; Command &amp; Control makes the Commander's next action cost 1 less Tempo (minimum 0).</td></tr><tr><td><strong>Divert Power to Shields</strong></td><td style=\"text-align:center\">2 + 2 Strain (reaction)</td><td>When the ship is hit by an attack, before damage is rolled, the ship gains +5 AC until the start of your next turn, including against the triggering attack. Requires a Shield component, and the Shields system cannot be offline.</td></tr><tr><td><strong>Emergency Repair</strong></td><td style=\"text-align:center\">3</td><td>Engineering station check to Correct one Mishap without leaving the station.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p>",
+      "chat": ""
+    },
+    "activities": {
+      "NOcaVent00000000": {
+        "_id": "NOcaVent00000000",
+        "type": "utility",
+        "name": "Vent",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1.</strong> Remove 2 Strain."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaReroutePower": {
+        "_id": "NOcaReroutePower",
+        "type": "utility",
+        "name": "Reroute Power",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 2 + 1 Strain.</strong> Push power to one system until the start of your next turn: one weapon system adds an extra damage die, or fires one range band farther without disadvantage; Propulsion gains 2 Speed; Navigation adds 2 to the effect of the Navigator's next action; Command & Control makes the Commander's next action cost 1 less Tempo (minimum 0)."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaDivertPowert": {
+        "_id": "NOcaDivertPowert",
+        "type": "utility",
+        "name": "Divert Power to Shields",
+        "sort": 300000,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 2 + 2 Strain (reaction).</strong> When the ship is hit by an attack, before damage is rolled, the ship gains +5 AC until the start of your next turn, including against the triggering attack. Requires a Shield component, and the Shields system cannot be offline."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaEmergencyRep": {
+        "_id": "NOcaEmergencyRep",
+        "type": "utility",
+        "name": "Emergency Repair",
+        "sort": 400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 3.</strong> Engineering station check to Correct one Mishap without leaving the station."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "source": {
+      "book": "Paradox 5E",
+      "custom": "Starship Operations",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "crew-role-engineer",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "crewRole": "engineer",
+      "costs": {
+        "NOcaVent00000000": {
+          "tempo": 1,
+          "strainDelta": -2
+        },
+        "NOcaReroutePower": {
+          "tempo": 2,
+          "strain": 1
+        },
+        "NOcaDivertPowert": {
+          "tempo": 2,
+          "strain": 2
+        },
+        "NOcaEmergencyRep": {
+          "tempo": 3
+        }
+      }
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790561834952,
+    "modifiedTime": 1792987095401,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!NOcrewRoleEng000"
+}

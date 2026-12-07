@@ -1,0 +1,90 @@
+{
+  "_id": "Hypertech0000000",
+  "name": "Hypertech",
+  "type": "feat",
+  "folder": "326a695b6f884384",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Hypertech.</strong> You know two extra cantrips from the Machinist spell list. In addition, choose one of the following skills in which you have proficiency: Arcana Computers, Investigation, or Technology. You have Expertise in the chosen skill.</p>",
+      "chat": ""
+    },
+    "identifier": "hypertech",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Machinist 1, Invention Specialist",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [
+      {
+        "_id": "NeHypertechHyper",
+        "type": "Trait",
+        "level": 0,
+        "title": "Hypertech: Expertise",
+        "hint": "Choose one of the following skills in which you have proficiency: Arcana, Computers, Investigation, or Technology.",
+        "configuration": {
+          "mode": "expertise",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:arc",
+                "skills:inv",
+                "tool:computerinterface",
+                "tool:technologytoolkit"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!Hypertech0000000"
+}

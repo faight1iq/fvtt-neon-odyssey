@@ -1,0 +1,218 @@
+{
+  "_id": "BDbD5cDpGbbJNnhx",
+  "name": "Photon Warhead (Medium)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Photon Warhead (Medium): fits a Torpedo (Medium). When its torpedo ends its move at Point Blank of its target, it makes one attack. Hit: 4d6 radiant damage. The torpedo detonates, hit or miss. On a hit, add a Standard Radiation mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Photon Warhead (Medium)</td></tr><tr><th>Delivery</th><td>Warhead</td></tr><tr><th>Energy</th><td>Photon</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d6</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>31250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>31250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "1092-photon-warhead-medium",
+    "quantity": 1,
+    "price": {
+      "value": 31250,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 4,
+        "denomination": 6,
+        "types": [
+          "radiant"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "Wa1xhtoApAqZBhTv": {
+        "_id": "Wa1xhtoApAqZBhTv",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "1092-Photon Warhead (Medium)",
+        "slot": "weapon",
+        "stats": {
+          "compartments": -2,
+          "cost": 31250
+        },
+        "info": {
+          "ID": "1092-Photon Warhead (Medium)",
+          "Weapon": "Photon Warhead (Medium)",
+          "Delivery": "Warhead",
+          "Energy": "Photon",
+          "Size": "Medium",
+          "Damage": "4d6",
+          "Damage Type": "Radiant",
+          "Range": "PB",
+          "Crew": 0,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 31250,
+          "Desc Name": "1092 Photon Warhead (Medium)",
+          "Description": "Photon Warhead (Medium): fits a Torpedo (Medium). When its torpedo ends its move at Point Blank of its target, it makes one attack. Hit: 4d6 radiant damage. The torpedo detonates, hit or miss. On a hit, add a Standard Radiation mishap to the area of the ship that was hit.",
+          "Mishap List": "Misfire,Explosion",
+          "Compartments": 2
+        },
+        "mishaps": [
+          "Misfire",
+          "Explosion"
+        ],
+        "hudSystem": "weapons",
+        "size": "Medium",
+        "powerRate": 0
+      },
+      "rangeBand": "PB",
+      "crew": 0
+    }
+  },
+  "sort": 0,
+  "folder": "fx1pC3X509y2FEM6",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936567334,
+    "modifiedTime": 1791936567334,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!BDbD5cDpGbbJNnhx"
+}

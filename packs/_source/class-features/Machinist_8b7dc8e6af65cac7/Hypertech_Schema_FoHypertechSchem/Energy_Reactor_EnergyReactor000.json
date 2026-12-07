@@ -1,0 +1,63 @@
+{
+  "_id": "EnergyReactor000",
+  "name": "Energy Reactor",
+  "type": "feat",
+  "folder": "FoHypertechSchem",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Level 5+ Machinist</p><p>Gear: Simple or Martial weapon When you apply this schematic, choose one of the following damage types: Acid, Cold, Fire, Lightning, or Thunder. Once on each of its turns when a creature hits with an attack roll using the weapon, the creature can cause the weapon to deal an extra [[/r 1d6]] damage of the chosen type.</p>",
+      "chat": ""
+    },
+    "identifier": "energy-reactor",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": "artificerInfusion"
+    },
+    "requirements": "Level 5+ Machinist",
+    "properties": [],
+    "prerequisites": {
+      "level": 5,
+      "repeatable": false
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!EnergyReactor000"
+}

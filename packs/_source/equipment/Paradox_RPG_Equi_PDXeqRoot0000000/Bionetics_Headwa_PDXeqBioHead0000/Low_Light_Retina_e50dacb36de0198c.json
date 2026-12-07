@@ -1,0 +1,131 @@
+{
+  "_id": "e50dacb36de0198c",
+  "name": "Low-Light Retina Enhancement",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/low-light-retina-enhancement.webp",
+  "folder": "PDXeqBioHead0000",
+  "sort": 99000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790136701001,
+    "modifiedTime": 1790136701001,
+    "lastModifiedBy": null
+  },
+  "effects": [
+    {
+      "_id": "f6e660c2656c811f",
+      "name": "Night Vision",
+      "img": "icons/magic/perception/eye-slit-orange.webp",
+      "origin": null,
+      "transfer": true,
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.senses.darkvision",
+          "mode": 4,
+          "value": "60",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!e50dacb36de0198c.f6e660c2656c811f"
+    }
+  ],
+  "type": "equipment",
+  "system": {
+    "description": {
+      "value": "<p><em>Additional rods improve night vision.</em></p><p><em>Procedure:</em> 3 days downtime.</p><p><strong>Night Vision.</strong> You have Darkvision 60 ft. With Iris Enlargement, your Darkvision range becomes 120 ft.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox RPG (d20 conversion)",
+      "book": "Personal Resource Catalog",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "low-light-retina-enhancement",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1000,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "properties": [],
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": null,
+    "proficient": null,
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "crew": {
+      "value": []
+    }
+  },
+  "_key": "!items!e50dacb36de0198c"
+}

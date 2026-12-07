@@ -1,0 +1,223 @@
+{
+  "_id": "lmkHgJ3b8WNoDVjO",
+  "name": "Blaster Spear (Gargantuan)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Blaster Spear (Gargantuan): Ranged weapon attack, range PB–Medium. Hit: 29d4 force damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Blaster Spear (Gargantuan)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Blaster</td></tr><tr><th>Size</th><td>Gargantuan</td></tr><tr><th>Damage</th><td>29d4</td></tr><tr><th>Damage Type</th><td>Force</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>8</td></tr><tr><th>Power Req</th><td>8</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>3000000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+8</td></tr><tr><th>power</th><td>-8</td></tr><tr><th>compartments</th><td>-453</td></tr><tr><th>cost</th><td>3000000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "416-blaster-spear-gargantuan",
+    "quantity": 1,
+    "price": {
+      "value": 3000000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 29,
+        "denomination": 4,
+        "types": [
+          "force"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "iRtraZGdapKLw1k7": {
+        "_id": "iRtraZGdapKLw1k7",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB–Medium",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "416-Blaster Spear (Gargantuan)",
+        "slot": "weapon",
+        "stats": {
+          "mt": -1,
+          "crew": 8,
+          "power": -8,
+          "compartments": -453,
+          "cost": 3000000
+        },
+        "info": {
+          "ID": "416-Blaster Spear (Gargantuan)",
+          "Weapon": "Blaster Spear (Gargantuan)",
+          "Delivery": "Spear",
+          "Energy": "Blaster",
+          "Size": "Gargantuan",
+          "Damage": "29d4",
+          "Damage Type": "Force",
+          "Range": "PB–Medium",
+          "Crew": 8,
+          "Power Req": 8,
+          "Mishap": -2,
+          "Cost": 3000000,
+          "Desc Name": "416 Blaster Spear (Gargantuan)",
+          "Description": "Blaster Spear (Gargantuan): Ranged weapon attack, range PB–Medium. Hit: 29d4 force damage.",
+          "Mishap List": "Crew-Injury,Misfire,Targeting-Failure,Electrical",
+          "Compartments": 453
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Misfire",
+          "Targeting-Failure",
+          "Electrical"
+        ],
+        "hudSystem": "weapons",
+        "size": "Gargantuan",
+        "powerRate": 1
+      },
+      "rangeBand": "PB–Medium",
+      "crew": 8
+    }
+  },
+  "sort": 0,
+  "folder": "gZUxCCmbsONNyplH",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!lmkHgJ3b8WNoDVjO"
+}

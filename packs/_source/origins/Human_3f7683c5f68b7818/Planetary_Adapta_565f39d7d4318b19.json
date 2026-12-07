@@ -1,0 +1,129 @@
+{
+  "_id": "565f39d7d4318b19",
+  "name": "Planetary Adaptation",
+  "type": "feat",
+  "img": "icons/magic/light/explosion-star-blue-yellow.webp",
+  "folder": "3f7683c5f68b7818",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>Planetary Adaptation.</strong> You gain an Origin feat of your choice that has a homeworld prerequisite.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "identifier": "planetary-adaptation",
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "properties": [],
+    "requirements": "",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "enchant": {},
+    "advancement": [
+      {
+        "_id": "8a5f81a878de6894",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.2c9ff8ac5bf592cf"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.3fd2042e46798be5"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.413ab9334b4cc8de"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.5a2bd79ffa8d697e"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.5dcd464a2d3e3879"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.6ee479a288cf6d67"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.724ade27f3642e8c"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.7f69bed4bdd98396"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.8b4345fa4e105e26"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.afa49990bef31c34"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.b5cd5a911257410a"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.cb10de3ea76c9b1b"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.d43bdbb93e6e42dc"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.e3f84e0fd93021f8"
+            }
+          ],
+          "spell": null,
+          "restriction": {
+            "type": "feat",
+            "subtype": "origin"
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "title": "Planetary Adaptation",
+        "hint": "You gain an Origin feat of your choice that has a homeworld prerequisite."
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790105529245,
+    "modifiedTime": 1790105529245,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!565f39d7d4318b19"
+}

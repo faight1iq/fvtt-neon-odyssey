@@ -1,0 +1,152 @@
+{
+  "_id": "NOsclGravgunner1",
+  "name": "Gravgunner",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_machinist_gravgunner.webp",
+  "folder": "pQLUujvDGCSKBYSy",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Weaponize Gravity with High-Tech Heavy Weaponry Gravgunners are Machinists who specialize in exceedingly complex, advanced, and rare technology that manipulates the force of gravity and space itself. They utilize their discovery of a condensed singularity, miniaturized warp gate, or similar gravitational phenomenon to power a cutting-edge heavy weapon to blast foes with devastating, experimental gravitons capable of warping space or dematerializing their targets. Their impossibly heavy grav guns can only be lifted due to built-in anti-grav adaptations, and manipulating such a weapon is so complicated that none but Gravgunners themselves can even fire the weapons.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "gravgunner",
+    "classIdentifier": "machinist",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "cfea924569dae8d2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.652dcc491a4fd662",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.e17190589240619c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.9b1eed1d9803b84e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.b0d9c6a40cbd488b",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "e1bd83909f7de080",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.7f4899b0b7fc51b0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.0b2db1bd6c0b6ebb",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 5,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "8db4b77d73d6f330",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.1f7748d122052363",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 9,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "e1a09f6390e24482",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.9bce14f3029346aa",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 15,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "NeGravgunnerGrav",
+        "type": "Trait",
+        "level": 3,
+        "title": "Gravgunner’s Toolbox",
+        "hint": "You gain proficiency with Engineer’s Tools. If you already have this proficiency, you gain proficiency with one other type of Crafter’s Tools of your choice.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "tool:engineerstools"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790104269033,
+    "modifiedTime": 1790104269033,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclGravgunner1"
+}

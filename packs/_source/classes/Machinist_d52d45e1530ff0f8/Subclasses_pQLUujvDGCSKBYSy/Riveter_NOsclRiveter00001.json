@@ -1,0 +1,144 @@
+{
+  "_id": "NOsclRiveter00001",
+  "name": "Riveter",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_machinist_riveter.webp",
+  "folder": "pQLUujvDGCSKBYSy",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Cover the Battlefield with Automated Turrets Riveters are scrappy engineers who approach their craft with an improvisational knack to quickly build and deploy rivet-firing turrets. They can control the flow of every engagement with a flexible perimeter of supporting fire that pins down foes and provides allies with superior positioning. Some Riveters utilize their turrets only as sentries to defend their homes and workshops, while others aggressively seek out conflicts to unleash a molten rain of iron rivets against anyone in their sights.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "riveter",
+    "classIdentifier": "machinist",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "7e8ef9ea9050d9b1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.e2b70a9c1ed47255",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.beb03b369b3c66bf",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.9c6c9d4c5e9ad012",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "74e1e4992688bb0e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ff1b8c80670b00fe",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 5,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "c93ccd05b12f819f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.87363ddd630f785d",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 9,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "2c25e57d8bc3cd21",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.41b0d5816d587fb6",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 15,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "NeRiveterRiveter",
+        "type": "Trait",
+        "level": 3,
+        "title": "Riveter’s Toolbox",
+        "hint": "You gain proficiency with Engineer’s Tools. If you already have this proficiency, you gain proficiency with one other type of Crafter’s Tools of your choice.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "tool:engineerstools"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790104269033,
+    "modifiedTime": 1790104269033,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclRiveter00001"
+}

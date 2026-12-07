@@ -1,0 +1,104 @@
+{
+  "_id": "iFcUCBqADWmc4z8w",
+  "name": "Brig",
+  "type": "equipment",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": {
+      "value": "<p>Detention cells for up to 4 prisoners.</p><table class=\"no-comp\"><tbody><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1000</td></tr><tr><th>prisoners</th><td>+4</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "621-brig",
+    "quantity": 1,
+    "price": {
+      "value": 1000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Habitats",
+        "id": "621-Brig",
+        "slot": "habitat",
+        "stats": {
+          "compartments": -1,
+          "cost": 1000,
+          "prisoners": 4
+        },
+        "info": {
+          "ID": "621-Brig",
+          "Name": "Brig",
+          "Description": "Detention cells for up to 4 prisoners.",
+          "Crew": 1,
+          "Cost": 1000,
+          "Mishap List": "Crew-Injury,Defect",
+          "Compartments": 1
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Defect"
+        ],
+        "hudSystem": "habitat",
+        "brig": true
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "GdTLGAHUS88lntPA",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566150,
+    "modifiedTime": 1791936566150,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!iFcUCBqADWmc4z8w"
+}

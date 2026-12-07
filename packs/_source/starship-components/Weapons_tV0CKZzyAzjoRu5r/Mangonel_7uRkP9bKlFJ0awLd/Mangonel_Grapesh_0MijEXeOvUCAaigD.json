@@ -1,0 +1,220 @@
+{
+  "_id": "0MijEXeOvUCAaigD",
+  "name": "Mangonel Grapeshot (Tiny)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Mangonel Grapeshot (Tiny): Ranged weapon attack, range PB. Hit: 1d3 slashing damage. Can target up to 3 Small-or-smaller targets in range.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Mangonel Grapeshot (Tiny)</td></tr><tr><th>Delivery</th><td>Grapeshot</td></tr><tr><th>Energy</th><td>Mangonel</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d3</td></tr><tr><th>Damage Type</th><td>Slashing</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>225</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>225</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Weapon-Break, Swivel-Lock</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "221-mangonel-grapeshot-tiny",
+    "quantity": 1,
+    "price": {
+      "value": 225,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 3,
+        "types": [
+          "slashing"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "WenL7DOU6IUwJ3UP": {
+        "_id": "WenL7DOU6IUwJ3UP",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "221-Mangonel Grapeshot (Tiny)",
+        "slot": "weapon",
+        "stats": {
+          "compartments": -1,
+          "cost": 225
+        },
+        "info": {
+          "ID": "221-Mangonel Grapeshot (Tiny)",
+          "Weapon": "Mangonel Grapeshot (Tiny)",
+          "Delivery": "Grapeshot",
+          "Energy": "Mangonel",
+          "Size": "Tiny",
+          "Damage": "1d3",
+          "Damage Type": "Slashing",
+          "Range": "PB",
+          "Crew": 0,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 225,
+          "Desc Name": "221 Mangonel Grapeshot (Tiny)",
+          "Description": "Mangonel Grapeshot (Tiny): Ranged weapon attack, range PB. Hit: 1d3 slashing damage. Can target up to 3 Small-or-smaller targets in range.",
+          "Mishap List": "Jam,Weapon-Break,Swivel-Lock",
+          "Compartments": 1,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Jam",
+          "Weapon-Break",
+          "Swivel-Lock"
+        ],
+        "hudSystem": "weapons",
+        "size": "Tiny",
+        "powerRate": 0
+      },
+      "rangeBand": "PB",
+      "crew": 0
+    }
+  },
+  "sort": 0,
+  "folder": "7uRkP9bKlFJ0awLd",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!0MijEXeOvUCAaigD"
+}

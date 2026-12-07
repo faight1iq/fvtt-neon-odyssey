@@ -1,0 +1,250 @@
+{
+  "_id": "NOcrewRoleMed000",
+  "name": "Crew Role: Medic",
+  "type": "feat",
+  "img": "icons/svg/heal.svg",
+  "folder": "axxVfak5NalBUGhk",
+  "system": {
+    "type": {
+      "value": "crewRole",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p><em>Casualty care.</em> <strong>Station check:</strong> Wisdom + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Medicine or Insight.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Triage</strong></td><td style=\"text-align:center\">1</td><td>Correct one Crew Injury Mishap anywhere on the ship without leaving your station, with Advantage. On a success, remove it and its Strain as usual.</td></tr><tr><td><strong>Stim Shot</strong></td><td style=\"text-align:center\">1 (bonus)</td><td>One crew member ignores the penalties of an Impaired system for 1 minute (10 rounds), including a station disabled by a Crew Injury. They take 1 Strain when it wears off.</td></tr><tr><td><strong>Casualty Control</strong></td><td style=\"text-align:center\">1 (reaction)</td><td>When a hit would place a Crew Injury Mishap, reduce it one tier. A Minor one becomes no Mishap.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p>",
+      "chat": ""
+    },
+    "activities": {
+      "NOcaTriage000000": {
+        "_id": "NOcaTriage000000",
+        "type": "utility",
+        "name": "Triage",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1.</strong> Correct one Crew Injury Mishap anywhere on the ship without leaving your station, with Advantage. On a success, remove it and its Strain as usual."
+        },
+        "img": "icons/skills/wounds/injury-stitched-flesh-red.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaStimShot0000": {
+        "_id": "NOcaStimShot0000",
+        "type": "utility",
+        "name": "Stim Shot",
+        "sort": 100000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1 (bonus action).</strong> One crew member ignores the penalties of an Impaired system for 1 minute (10 rounds), including a station disabled by a Crew Injury. They take 1 Strain when it wears off."
+        },
+        "img": "icons/consumables/potions/vial-cork-empty.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaCasualtyCtrl": {
+        "_id": "NOcaCasualtyCtrl",
+        "type": "utility",
+        "name": "Casualty Control",
+        "sort": 100000,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1 (reaction).</strong> When a hit would place a Crew Injury Mishap, reduce it one tier. A Minor one becomes no Mishap."
+        },
+        "img": "icons/magic/life/cross-worn-green.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "source": {
+      "book": "Paradox 5E",
+      "custom": "Starship Operations",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "crew-role-engineer",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "crewRole": "medic",
+      "costs": {
+        "NOcaTriage000000": {
+          "tempo": 1
+        },
+        "NOcaStimShot0000": {
+          "tempo": 1
+        },
+        "NOcaCasualtyCtrl": {
+          "tempo": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1792988905384,
+    "modifiedTime": 1793015663082,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!NOcrewRoleMed000"
+}

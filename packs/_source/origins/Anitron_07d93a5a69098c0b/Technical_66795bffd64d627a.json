@@ -1,0 +1,83 @@
+{
+  "_id": "66795bffd64d627a",
+  "name": "Technical",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-carved-stone-purple.webp",
+  "folder": "07d93a5a69098c0b",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>Technical.</strong> You have proficiency in the Computers, Medicine, or Technology skill, and with one tool of your choice. You also know the Mending cantrip, and its casting time is an action for you.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "identifier": "technical",
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "properties": [],
+    "requirements": "",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "enchant": {},
+    "advancement": [
+      {
+        "_id": "ab79cc2c8ecd00c5",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:computerinterface",
+                "skills:med",
+                "tool:technologytoolkit"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Technical",
+        "hint": "Choose Computer Interface, Medicine, or Technology Toolkit proficiency."
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790114613733,
+    "modifiedTime": 1790114613733,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!66795bffd64d627a"
+}

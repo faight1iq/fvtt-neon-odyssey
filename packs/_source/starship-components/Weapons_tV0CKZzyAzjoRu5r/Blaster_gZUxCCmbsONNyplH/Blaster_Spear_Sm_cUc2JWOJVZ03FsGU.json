@@ -1,0 +1,222 @@
+{
+  "_id": "cUc2JWOJVZ03FsGU",
+  "name": "Blaster Spear (Small)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Blaster Spear (Small): Ranged weapon attack, range PB–Medium. Hit: 2d4 force damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Blaster Spear (Small)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Blaster</td></tr><tr><th>Size</th><td>Small</td></tr><tr><th>Damage</th><td>2d4</td></tr><tr><th>Damage Type</th><td>Force</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>5000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>5000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "412-blaster-spear-small",
+    "quantity": 1,
+    "price": {
+      "value": 5000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 2,
+        "denomination": 4,
+        "types": [
+          "force"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "M6rjdVQSJh0AZYjC": {
+        "_id": "M6rjdVQSJh0AZYjC",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB–Medium",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "412-Blaster Spear (Small)",
+        "slot": "weapon",
+        "stats": {
+          "crew": 1,
+          "power": -2,
+          "compartments": -2,
+          "cost": 5000
+        },
+        "info": {
+          "ID": "412-Blaster Spear (Small)",
+          "Weapon": "Blaster Spear (Small)",
+          "Delivery": "Spear",
+          "Energy": "Blaster",
+          "Size": "Small",
+          "Damage": "2d4",
+          "Damage Type": "Force",
+          "Range": "PB–Medium",
+          "Crew": 1,
+          "Power Req": 2,
+          "Mishap": -1,
+          "Cost": 5000,
+          "Desc Name": "412 Blaster Spear (Small)",
+          "Description": "Blaster Spear (Small): Ranged weapon attack, range PB–Medium. Hit: 2d4 force damage.",
+          "Mishap List": "Crew-Injury,Misfire,Targeting-Failure,Electrical",
+          "Compartments": 2
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Misfire",
+          "Targeting-Failure",
+          "Electrical"
+        ],
+        "hudSystem": "weapons",
+        "size": "Small",
+        "powerRate": 1
+      },
+      "rangeBand": "PB–Medium",
+      "crew": 1
+    }
+  },
+  "sort": 0,
+  "folder": "gZUxCCmbsONNyplH",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!cUc2JWOJVZ03FsGU"
+}

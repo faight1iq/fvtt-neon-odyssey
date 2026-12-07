@@ -1,0 +1,63 @@
+{
+  "_id": "ArmorUpgrade0000",
+  "name": "Armor Upgrade",
+  "type": "feat",
+  "folder": "FoHypertechSchem",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Level 5+ Machinist</p><p>Gear: Light, Medium, or Heavy armor The armor gains a +1 bonus to the AC it grants. The bonus doesn’t stack with another magical bonus provided by the armor, and it increases by 1 when you reach Machinist level 14 (+2 bonus).</p><p><strong>Repeatable.</strong> You can gain this schematic more than once. Each time you do, the number of suits of armor you can affect at one time with it increases by 1.</p>",
+      "chat": ""
+    },
+    "identifier": "armor-upgrade",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": "artificerInfusion"
+    },
+    "requirements": "Level 5+ Machinist",
+    "properties": [],
+    "prerequisites": {
+      "level": 5,
+      "repeatable": true
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!ArmorUpgrade0000"
+}

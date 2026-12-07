@@ -1,0 +1,83 @@
+{
+  "_id": "Armory0000000000",
+  "name": "Armory",
+  "type": "feat",
+  "folder": "326a695b6f884384",
+  "img": "icons/svg/item-bag.svg",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "source": "book"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Armory.</strong> You gain proficiency with Martial weapons and training with Heavy armor. You can use Intelligence in place of Strength or Dexterity for attack rolls, damage rolls, and the Heavy property for weapons, and you can use Intelligence to meet the Strength requirement of Heavy armor.</p>",
+      "chat": ""
+    },
+    "identifier": "armory",
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Machinist 1, Invention Specialist",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false
+    },
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "activities": {},
+    "advancement": [
+      {
+        "_id": "NeArmoryArmory00",
+        "type": "Trait",
+        "level": 0,
+        "title": "Armory",
+        "hint": "",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar",
+            "armor:hvy"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ],
+    "crewed": false,
+    "enchant": {}
+  },
+  "_key": "!items!Armory0000000000"
+}

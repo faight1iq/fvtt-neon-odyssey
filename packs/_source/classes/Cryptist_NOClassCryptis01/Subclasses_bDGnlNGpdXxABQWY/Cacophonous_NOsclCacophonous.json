@@ -1,0 +1,130 @@
+{
+  "_id": "NOsclCacophonous",
+  "name": "Cacophonous",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_cryptist_cacophonous.webp",
+  "folder": "bDGnlNGpdXxABQWY",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Corrupt Body and Soul with Discordant Powers The Cacophonous are especially cunning Cryptists who seek to outmaneuver the wicked malevolence of the Discordant to claim their fiendish power for themselves. They rip open tears to Cacophony to corrupt the body, mind, and soul of their enemies, marking them to succumb to the influences of Entropy, Instinct, Progress, or Thrill. Although they harness evil itself, many Cacophonous preserve their own souls through rigid discipline and calculated maneuvering, although some fully embrace the corruption and ascend to a new Discordant state of being.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "cacophonous",
+    "classIdentifier": "cryptist",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "4720d63fe89fcd20",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfDiscordTone0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfCacophSpells",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfInvokeCacop0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "4cef7a09bc686285",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfMarkDiscord0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfToneDissonc0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "8708c807b8d10ce4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfSpreadCorru0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 10,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "0e412b434619e69c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfCacophCresc0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790093113569,
+    "modifiedTime": 1790093929961,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclCacophonous"
+}

@@ -1,0 +1,207 @@
+{
+  "_id": "KthfUynEtyYjlcVJ",
+  "name": "Arcane Projector Mk2",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Arcane Projector Mk2: A spellcaster crewing the projector casts a spell of 2nd level or lower through it, out to Short range. Damage and effects are as the spell; save spells use the target ship's ability scores. Refresh 2–6.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Arcane Projector Mk2</td></tr><tr><th>Delivery</th><td>Projector</td></tr><tr><th>Energy</th><td>Arcane</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>As spell</td></tr><tr><th>Damage Type</th><td>As spell</td></tr><tr><th>Range</th><td>Short</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>Cost</th><td>10000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>10000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Backlash, Wild-Magic, Psychic-Blast</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "803-arcane-projector-mk2",
+    "quantity": 1,
+    "price": {
+      "value": 10000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "winF4cYTvtuFm3Ge": {
+        "_id": "winF4cYTvtuFm3Ge",
+        "type": "attack",
+        "img": null,
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "attack": {
+          "critical": {},
+          "flat": false,
+          "type": {}
+        },
+        "damage": {
+          "critical": {},
+          "includeBase": true,
+          "parts": []
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "803-Arcane Projector Mk2",
+        "slot": "weapon",
+        "stats": {
+          "mt": -1,
+          "crew": 1,
+          "power": -2,
+          "compartments": -1,
+          "cost": 10000
+        },
+        "info": {
+          "ID": "803-Arcane Projector Mk2",
+          "Weapon": "Arcane Projector Mk2",
+          "Delivery": "Projector",
+          "Energy": "Arcane",
+          "Size": "Tiny",
+          "Damage": "As spell",
+          "Damage Type": "As spell",
+          "Range": "Short",
+          "Crew": 1,
+          "Power Req": 2,
+          "Mishap": -3,
+          "Cost": 10000,
+          "Desc Name": "803 Arcane Projector Mk2",
+          "Description": "Arcane Projector Mk2: A spellcaster crewing the projector casts a spell of 2nd level or lower through it, out to Short range. Damage and effects are as the spell; save spells use the target ship's ability scores. Refresh 2–6.",
+          "Mishap List": "Crew-Injury,Backlash,Wild-Magic,Psychic-Blast",
+          "Compartments": 1
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Backlash",
+          "Wild-Magic",
+          "Psychic-Blast"
+        ],
+        "hudSystem": "weapons",
+        "size": "Tiny"
+      },
+      "rangeBand": "Short",
+      "crew": 1
+    }
+  },
+  "sort": 0,
+  "folder": "suhDgoxe3PEZjJct",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566925,
+    "modifiedTime": 1791936566925,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!KthfUynEtyYjlcVJ"
+}

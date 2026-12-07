@@ -1,0 +1,122 @@
+{
+  "_id": "NOsclSplicer0001",
+  "name": "Splicer",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_primalist_splicer.webp",
+  "folder": "tSBqhFZWwULiBrFb",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Engineer Your Flesh with Genetic Experimentation Splicers are Primalists who believe that science is simply an expression of interacting with the natural world, looking to discover ways to fuse the scientific and primordial to enhance themselves. By splicing their DNA with the biology of primordial and alien creatures, they can alter their flesh in bizarre new ways and become an evolved amalgamation never before seen. Many Splicers view their body as a research laboratory, experimenting on themselves and concocting new chimeric fusions until they discover the apex lifeform.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "splicer",
+    "classIdentifier": "primalist",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "3752f213b1869a68",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.6ee2253b3abcce8d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.36735b510283ee6c",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "21e3d1d7cbc82c10",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.2ea7c55b8f33fb10",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "e6ad6caeb636e8e9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.a033ad95c02c8d5d",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 10,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "5c687c83c8602c28",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.e26350d640d5ec1d",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103997369,
+    "modifiedTime": 1790103997369,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclSplicer0001"
+}

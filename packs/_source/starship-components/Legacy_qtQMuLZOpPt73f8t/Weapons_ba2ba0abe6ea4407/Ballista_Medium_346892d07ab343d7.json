@@ -1,0 +1,126 @@
+{
+  "_id": "346892d07ab343d7",
+  "name": "Ballista, Medium",
+  "img": "icons/svg/target.svg",
+  "folder": "ba2ba0abe6ea4407",
+  "sort": 11400,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "modifiedTime": 1790549070508,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "type": "weapon",
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "category": "weapon",
+        "key": "1010 Ballista, Medium",
+        "damage": "3d10",
+        "range": "PB",
+        "crew": 2,
+        "power": 0,
+        "mishap": -1,
+        "minSize": "Diminutive",
+        "damageType": "Piercing",
+        "cost": 600,
+        "desc": "Ballista, Medium (2 Crew): Ranged Weapon Attack: range: PB, Hit: 3d10 Piercing damage.",
+        "mishaps": [
+          "Jam",
+          "Misfire",
+          "Weapon-Break",
+          "Operator-Injury"
+        ]
+      },
+      "crew": 2,
+      "rangeBand": "Point Blank"
+    },
+    "dnd5e": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p>Ballista, Medium (2 Crew): Ranged Weapon Attack: range: PB, Hit: 3d10 Piercing damage.</p><p><em>Paradox starship component: Weapons.</em></p><ul><li><strong>Mishap:</strong> -1</li><li><strong>Crew:</strong> 2</li><li><strong>Cost:</strong> 600 gp</li><li><strong>Min Ship Size:</strong> Diminutive</li><li><strong>Mishaps:</strong> Jam, Misfire, Weapon-Break, Operator-Injury</li></ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox 5E Starships"
+    },
+    "identifier": "1010-ballista-medium",
+    "quantity": 1,
+    "price": {
+      "value": 600,
+      "denomination": "gp"
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 3,
+        "denomination": 10,
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": ""
+      }
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "properties": [],
+    "activities": {
+      "346892d07ab343d7": {
+        "_id": "346892d07ab343d7",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Point Blank",
+          "override": false
+        }
+      }
+    }
+  },
+  "_key": "!items!346892d07ab343d7"
+}

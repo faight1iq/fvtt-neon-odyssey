@@ -1,0 +1,790 @@
+{
+  "_id": "NOclsEnforcer000",
+  "name": "Enforcer",
+  "type": "class",
+  "folder": "27e8f1573ed5ec07",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_enforcer.webp",
+  "system": {
+    "description": {
+      "value": "<p>Enforcers are armored agents of cosmic justice, bound to an oath and channeling radiant power through cybernetics and unshakable conviction. Enforcer is the Neon Odyssey expression of the Paladin.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "startingEquipment": [
+      {
+        "type": "AND",
+        "requiresProficiency": false,
+        "_id": "55QxZJqMqe2yhcIx",
+        "group": "",
+        "sort": 100000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbarmChainMail0",
+        "requiresProficiency": false,
+        "_id": "CMW1osn8yyeBlaFN",
+        "group": "55QxZJqMqe2yhcIx",
+        "sort": 200000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbarmShield0000",
+        "requiresProficiency": false,
+        "_id": "DetedjFDDGEZPfHF",
+        "group": "55QxZJqMqe2yhcIx",
+        "sort": 300000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbwepLongsword0",
+        "requiresProficiency": false,
+        "_id": "2bS7ztlTwaWy3vBR",
+        "group": "55QxZJqMqe2yhcIx",
+        "sort": 400000
+      },
+      {
+        "type": "linked",
+        "count": 6,
+        "key": "Compendium.dnd5e.equipment24.Item.phbwepJavelin000",
+        "requiresProficiency": false,
+        "_id": "ah68oZH9CElaDWV7",
+        "group": "55QxZJqMqe2yhcIx",
+        "sort": 500000
+      },
+      {
+        "type": "focus",
+        "count": null,
+        "key": "holy",
+        "requiresProficiency": false,
+        "_id": "RDI84jZHYTkZIB8k",
+        "group": "55QxZJqMqe2yhcIx",
+        "sort": 600000
+      },
+      {
+        "type": "linked",
+        "count": null,
+        "key": "Compendium.dnd5e.equipment24.Item.phbagPriestsPack",
+        "requiresProficiency": false,
+        "_id": "QtswKbw3wDtJyho7",
+        "group": "55QxZJqMqe2yhcIx",
+        "sort": 650000
+      },
+      {
+        "type": "currency",
+        "count": 9,
+        "key": "gp",
+        "requiresProficiency": false,
+        "_id": "YWOqClo8j5g8L4Ml",
+        "group": "55QxZJqMqe2yhcIx",
+        "sort": 750000
+      }
+    ],
+    "identifier": "enforcer",
+    "levels": 1,
+    "advancement": [
+      {
+        "_id": "H67dh2nWpE6JMoS2",
+        "type": "HitPoints",
+        "configuration": {},
+        "value": {}
+      },
+      {
+        "_id": "Cu9TxxKJqfAOPURY",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.b4a301ad7089402a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.abec21116f96f091",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.Invigorate000000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 1,
+        "title": "Class Features"
+      },
+      {
+        "_id": "AKkVlHKAVYHNqf6q",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.77a375f0d7dcd505"
+            },
+            {
+              "optional": false,
+              "uuid": "Compendium.dnd5e.spells24.Item.phbsplDivineSmit"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CosmicJudgment00",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 2,
+        "title": "Class Features",
+        "hint": ""
+      },
+      {
+        "_id": "8I26b7hyVhhTyCho",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.205d6270e2d0e64f",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Class Features"
+      },
+      {
+        "_id": "ETE0AFEPZYVKhGeV",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.8b53878447173871"
+            },
+            {
+              "optional": false,
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.58475816582c3572"
+            },
+            {
+              "optional": false,
+              "uuid": "Compendium.dnd5e.spells24.Item.phbsplFindSteed0"
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": "Class Features",
+        "hint": ""
+      },
+      {
+        "_id": "4ZvtY8dxJGz7VaDN",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.c7a5af0c1ba960eb",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Class Features"
+      },
+      {
+        "_id": "S2e43900sVur7sOK",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.9e3afdd8608572c6",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 9,
+        "title": "Class Features"
+      },
+      {
+        "_id": "7Nhpo9BJt103peym",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.a66f19c4e8972412",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 10,
+        "title": "Class Features"
+      },
+      {
+        "_id": "sBD0PwAIuNSCs9Px",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.50cfda2d6e2f9d38",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 11,
+        "title": "Class Features"
+      },
+      {
+        "_id": "G6XicWkWUTdMTmC9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ccece47a96694cbf",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Class Features"
+      },
+      {
+        "_id": "dChGldRqBZQFRIoP",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.f9718e11ffb4366d"
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 18,
+        "title": "Class Features",
+        "hint": ""
+      },
+      {
+        "_id": "bwCLOdauuzoHofil",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 4,
+        "title": ""
+      },
+      {
+        "_id": "mRSh9oUVjLU33e7p",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 8,
+        "title": ""
+      },
+      {
+        "_id": "mhZh3LfLMa15tXee",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 12,
+        "title": ""
+      },
+      {
+        "_id": "FOf5CkGnSs0OlppY",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {},
+        "level": 16,
+        "title": ""
+      },
+      {
+        "_id": "xNrNjQXdjdqudAk8",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "aura",
+          "type": "distance",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "6": {
+              "value": 10
+            },
+            "18": {
+              "value": 30
+            }
+          }
+        },
+        "value": {},
+        "title": "Aura Distance",
+        "hint": ""
+      },
+      {
+        "_id": "K0m33nbxbp3BfUKd",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "max-prepared",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "value": 2
+            },
+            "2": {
+              "value": 3
+            },
+            "3": {
+              "value": 4
+            },
+            "4": {
+              "value": 5
+            },
+            "5": {
+              "value": 6
+            },
+            "7": {
+              "value": 7
+            },
+            "9": {
+              "value": 9
+            },
+            "11": {
+              "value": 10
+            },
+            "13": {
+              "value": 11
+            },
+            "15": {
+              "value": 12
+            },
+            "17": {
+              "value": 14
+            },
+            "19": {
+              "value": 15
+            }
+          }
+        },
+        "value": {},
+        "title": "Max Prepared Spells",
+        "hint": ""
+      },
+      {
+        "_id": "czWJhEH2Xw1gaXzl",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "channel-divinity",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "3": {
+              "value": 2
+            },
+            "11": {
+              "value": 3
+            }
+          }
+        },
+        "value": {},
+        "title": "Channel Divinity Uses",
+        "hint": ""
+      },
+      {
+        "_id": "tU89l5dpMkYJBBJ5",
+        "type": "Subclass",
+        "configuration": {},
+        "value": {
+          "document": null,
+          "uuid": null
+        },
+        "level": 3,
+        "title": "",
+        "hint": ""
+      },
+      {
+        "_id": "eK65opSkuSD1C22h",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:wis",
+            "saves:cha"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Saving Throw Proficiencies",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "WdtO0qeppSNvtel8",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:ath",
+                "skills:ins",
+                "skills:itm",
+                "skills:med",
+                "skills:per",
+                "skills:rel",
+                "tool:technologytoolkit"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Skill Proficiencies",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "iZReGwulhKjVqgRD",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim",
+            "weapon:mar"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Weapon Proficiencies",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "2sq0pcazOXs74X5l",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt",
+            "armor:med",
+            "armor:hvy",
+            "armor:shl"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Armor Training",
+        "hint": "",
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "dSjz0J0F5cQLvWTd",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Weapon Proficiencies",
+        "hint": "",
+        "classRestriction": "secondary"
+      },
+      {
+        "_id": "TZP9M5VqcBv8D313",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt",
+            "armor:med",
+            "armor:shl"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Armor Training",
+        "hint": "",
+        "classRestriction": "secondary"
+      },
+      {
+        "_id": "g88kf6OtX8abBt5c",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "2": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd5e.feats24.Item.phbfstArchery000"
+            },
+            {
+              "uuid": "Compendium.dnd5e.feats24.Item.phbfstDefense000"
+            },
+            {
+              "uuid": "Compendium.dnd5e.feats24.Item.phbfstGreatWeapo"
+            },
+            {
+              "uuid": "Compendium.dnd5e.feats24.Item.phbfstTwoWeaponF"
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CosmicAdjudicato"
+            }
+          ],
+          "spell": null,
+          "restriction": {
+            "type": "",
+            "subtype": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "title": "Fighting Style",
+        "hint": ""
+      },
+      {
+        "_id": "H2wzREytOuzt7qqC",
+        "type": "Trait",
+        "configuration": {
+          "mode": "mastery",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "weapon:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 1,
+        "title": "Weapon Mastery",
+        "hint": ""
+      },
+      {
+        "type": "AbilityScoreImprovement",
+        "_id": "dZtoyI6cd2vRIicZ",
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [],
+          "points": 2,
+          "recommendation": "Compendium.dnd5e.feats24.Item.phbBoonofTruesig",
+          "max": null
+        },
+        "value": {},
+        "level": 19,
+        "title": "",
+        "hint": ""
+      },
+      {
+        "_id": "808b0d99f88bbd8d",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:technologytoolkit"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 1,
+        "title": "Neon Odyssey Tool Proficiency",
+        "hint": "Proficiency with a Neon Odyssey tech tool (reskinned Computers/Technology skill)."
+      }
+    ],
+    "spellcasting": {
+      "progression": "half",
+      "ability": "cha",
+      "preparation": {
+        "formula": "@scale.enforcer.max-prepared"
+      }
+    },
+    "wealth": "150",
+    "primaryAbility": {
+      "value": [
+        "str",
+        "cha"
+      ],
+      "all": true
+    },
+    "hd": {
+      "denomination": "d10",
+      "spent": 0,
+      "additional": ""
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103590927,
+    "modifiedTime": 1790103590927,
+    "lastModifiedBy": null
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!NOclsEnforcer000"
+}

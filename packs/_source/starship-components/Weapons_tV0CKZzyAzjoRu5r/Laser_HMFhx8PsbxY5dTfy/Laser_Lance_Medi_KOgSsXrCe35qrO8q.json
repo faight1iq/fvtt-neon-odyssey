@@ -1,0 +1,222 @@
+{
+  "_id": "KOgSsXrCe35qrO8q",
+  "name": "Laser Lance (Medium)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Laser Lance (Medium): Ranged weapon attack, range PB–Short. Hit: 4d6 radiant damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Laser Lance (Medium)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Laser</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d6</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>3</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>31250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-3</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>31250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "433-laser-lance-medium",
+    "quantity": 1,
+    "price": {
+      "value": 31250,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 4,
+        "denomination": 6,
+        "types": [
+          "radiant"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "1KFmjaaEKBP5OJXw": {
+        "_id": "1KFmjaaEKBP5OJXw",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB–Short",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "433-Laser Lance (Medium)",
+        "slot": "weapon",
+        "stats": {
+          "crew": 1,
+          "power": -3,
+          "compartments": -8,
+          "cost": 31250
+        },
+        "info": {
+          "ID": "433-Laser Lance (Medium)",
+          "Weapon": "Laser Lance (Medium)",
+          "Delivery": "Lance",
+          "Energy": "Laser",
+          "Size": "Medium",
+          "Damage": "4d6",
+          "Damage Type": "Radiant",
+          "Range": "PB–Short",
+          "Crew": 1,
+          "Power Req": 3,
+          "Mishap": -1,
+          "Cost": 31250,
+          "Desc Name": "433 Laser Lance (Medium)",
+          "Description": "Laser Lance (Medium): Ranged weapon attack, range PB–Short. Hit: 4d6 radiant damage.",
+          "Mishap List": "Crew-Injury,Misfire,Targeting-Failure,Electrical",
+          "Compartments": 8
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Misfire",
+          "Targeting-Failure",
+          "Electrical"
+        ],
+        "hudSystem": "weapons",
+        "size": "Medium",
+        "powerRate": 1
+      },
+      "rangeBand": "PB–Short",
+      "crew": 1
+    }
+  },
+  "sort": 0,
+  "folder": "HMFhx8PsbxY5dTfy",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566925,
+    "modifiedTime": 1791936566925,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!KOgSsXrCe35qrO8q"
+}

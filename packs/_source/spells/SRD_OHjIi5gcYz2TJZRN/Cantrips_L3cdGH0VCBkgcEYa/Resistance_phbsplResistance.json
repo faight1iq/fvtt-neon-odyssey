@@ -1,0 +1,195 @@
+{
+  "name": "Resistance",
+  "system": {
+    "description": {
+      "value": "<p>You touch a willing creature and choose a damage type: Acid, Bludgeoning, Cold, Fire, Lightning, Necrotic, Piercing, Poison, Radiant, Slashing, or Thunder. When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by 1d4. A creature can benefit from this spell only once per turn.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "rules": "2024",
+      "license": "CC-BY-4.0",
+      "book": ""
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": null
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "choice": false,
+        "count": "1",
+        "type": "willing",
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "level": 0,
+    "school": "abj",
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "always",
+      "prepared": false
+    },
+    "activities": {
+      "MYf3X2bK9YdEJPBA": {
+        "type": "utility",
+        "_id": "MYf3X2bK9YdEJPBA",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "u2mf5JowVgwqCARq"
+          },
+          {
+            "_id": "XYOXUUgKLjXXGt9W"
+          },
+          {
+            "_id": "Wpc5zvXyw2FSCJSD"
+          },
+          {
+            "_id": "S7XVvtgRT8uEP1iw"
+          },
+          {
+            "_id": "E8jlVJoTlfjKcz1r"
+          },
+          {
+            "_id": "2TZhhhCDUC2pqqNg"
+          },
+          {
+            "_id": "iR95ZjBkbXXD3Ena"
+          },
+          {
+            "_id": "KZdzty5DTXdpGukZ"
+          },
+          {
+            "_id": "9EhogBhAM9yIoREK"
+          },
+          {
+            "_id": "sBrdZmXfn33LhYwh"
+          },
+          {
+            "_id": "jP1TZyrEYtskdWXf"
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "prompt": false,
+          "visible": true,
+          "name": "Damage Reduction",
+          "formula": "1d4"
+        },
+        "name": "",
+        "img": "",
+        "appliedEffects": [
+          "u2mf5JowVgwqCARq",
+          "XYOXUUgKLjXXGt9W",
+          "Wpc5zvXyw2FSCJSD",
+          "S7XVvtgRT8uEP1iw",
+          "E8jlVJoTlfjKcz1r",
+          "2TZhhhCDUC2pqqNg",
+          "iR95ZjBkbXXD3Ena",
+          "KZdzty5DTXdpGukZ",
+          "9EhogBhAM9yIoREK",
+          "sBrdZmXfn33LhYwh",
+          "jP1TZyrEYtskdWXf"
+        ]
+      }
+    },
+    "identifier": "resistance"
+  },
+  "_id": "phbsplResistance",
+  "type": "spell",
+  "img": "icons/magic/defensive/shield-barrier-deflect-teal.webp",
+  "effects": [],
+  "folder": "L3cdGH0VCBkgcEYa",
+  "sort": 150000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "13.344",
+    "systemId": "dnd5e",
+    "systemVersion": "4.4.0",
+    "createdTime": 1724425969088,
+    "modifiedTime": 1745256797599,
+    "lastModifiedBy": "dnd5ebuilder0000",
+    "exportSource": null,
+    "compendiumSource": "Compendium.dnd5e.spells24.Item.phbsplResistance"
+  },
+  "_key": "!items!phbsplResistance"
+}

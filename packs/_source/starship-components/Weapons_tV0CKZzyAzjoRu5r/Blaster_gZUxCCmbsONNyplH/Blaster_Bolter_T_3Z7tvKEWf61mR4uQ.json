@@ -1,0 +1,220 @@
+{
+  "_id": "3Z7tvKEWf61mR4uQ",
+  "name": "Blaster Bolter (Tiny)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Blaster Bolter (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d4 force damage. Disadvantage on attacks at PB.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Blaster Bolter (Tiny)</td></tr><tr><th>Delivery</th><td>Bolter</td></tr><tr><th>Energy</th><td>Blaster</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d4</td></tr><tr><th>Damage Type</th><td>Force</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-1</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "421-blaster-bolter-tiny",
+    "quantity": 1,
+    "price": {
+      "value": 1000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 4,
+        "types": [
+          "force"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "KPkK00fz3yNg7IB5": {
+        "_id": "KPkK00fz3yNg7IB5",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Short–Long",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "421-Blaster Bolter (Tiny)",
+        "slot": "weapon",
+        "stats": {
+          "power": -1,
+          "compartments": -1,
+          "cost": 1000
+        },
+        "info": {
+          "ID": "421-Blaster Bolter (Tiny)",
+          "Weapon": "Blaster Bolter (Tiny)",
+          "Delivery": "Bolter",
+          "Energy": "Blaster",
+          "Size": "Tiny",
+          "Damage": "1d4",
+          "Damage Type": "Force",
+          "Range": "Short–Long",
+          "Crew": 0,
+          "Power Req": 1,
+          "Mishap": -1,
+          "Cost": 1000,
+          "Desc Name": "421 Blaster Bolter (Tiny)",
+          "Description": "Blaster Bolter (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d4 force damage. Disadvantage on attacks at PB.",
+          "Mishap List": "Misfire,Targeting-Failure,Electrical",
+          "Compartments": 1
+        },
+        "mishaps": [
+          "Misfire",
+          "Targeting-Failure",
+          "Electrical"
+        ],
+        "hudSystem": "weapons",
+        "size": "Tiny",
+        "powerRate": 1
+      },
+      "rangeBand": "Short–Long",
+      "crew": 0
+    }
+  },
+  "sort": 0,
+  "folder": "gZUxCCmbsONNyplH",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!3Z7tvKEWf61mR4uQ"
+}

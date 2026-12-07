@@ -1,0 +1,128 @@
+{
+  "_id": "3353d491d3cc5c57",
+  "name": "Voidcaller",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_oracle_voidcaller.webp",
+  "folder": "PWPXheKim3zKGXVE",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Herald the Eldritch Horrors Beyond the Galaxy Voidcallers are Oracles who call into the unknowable emptiness of the Abyssal Void and listen for when it whispers back. They open the way for eldritch entities from outside space and time to enter the galaxy and warp reality by offering their foes’ bodies and minds as a sacrificial meal. Most Voidcallers reach out to the infinite hunger of the behemoths of the Deep, but some find an indifferent or even strangely benevolent patron to serve.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "voidcaller",
+    "classIdentifier": "oracle",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "1aaae3dab3615b31",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.9fa9d2f53da2277d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.6346c52036a6776e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.30f9e6045cd25198",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "105ddd7584a26640",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.9644899113748982",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "4c6cf10696946800",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.d94da812d4b6bf9b",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 17,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "NeVoidcallerUnfa",
+        "type": "Trait",
+        "level": 3,
+        "title": "Unfathomable Whispers",
+        "hint": "You gain proficiency in the Arcana and Religion skills. If you already have proficiency, you gain Expertise instead.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:arc",
+            "skills:rel"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790202674549,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!3353d491d3cc5c57"
+}

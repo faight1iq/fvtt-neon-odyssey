@@ -1,0 +1,108 @@
+{
+  "_id": "UhW1l6eG3ffPk3r9",
+  "name": "SIF Container Clamp",
+  "type": "equipment",
+  "img": "icons/svg/house.svg",
+  "system": {
+    "description": {
+      "value": "<p>External clamp on the central spine that runs from the crew compartment to the engines. Locks on one Standard Interlocking Freight (SIF) container (10 x 10 x 30 ft), which lies across the spine; containers sit side by side down its length and can be lifted straight off onto a train or trailer. Each clamp uses 10 ft of keel; the containers need a beam of 30 ft and a draft of 10 ft. A container is 3 blocks of cargo. External: the container is outside the hull.</p><table class=\"no-comp\"><tbody><tr><th>Cargo</th><td>3</td></tr><tr><th>Cost</th><td>400</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>cargo</th><td>+3</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>400</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "975-sif-container-clamp",
+    "quantity": 1,
+    "price": {
+      "value": 400,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Habitats",
+        "id": "975-SIF Container Clamp",
+        "slot": "habitat",
+        "stats": {
+          "cargo": 3,
+          "compartments": -1,
+          "cost": 400
+        },
+        "info": {
+          "ID": "975-SIF Container Clamp",
+          "Name": "SIF Container Clamp",
+          "Description": "External clamp on the central spine that runs from the crew compartment to the engines. Locks on one Standard Interlocking Freight (SIF) container (10 x 10 x 30 ft), which lies across the spine; containers sit side by side down its length and can be lifted straight off onto a train or trailer. Each clamp uses 10 ft of keel; the containers need a beam of 30 ft and a draft of 10 ft. A container is 3 blocks of cargo. External: the container is outside the hull.",
+          "Cargo": 3,
+          "Cost": 400,
+          "Mishap List": "Defect",
+          "Compartments": 1
+        },
+        "mishaps": [
+          "Defect"
+        ],
+        "hudSystem": "habitat",
+        "sif": {
+          "width": 30,
+          "height": 10,
+          "length": 10,
+          "external": true
+        }
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "M76Fw3ocGyr2CUyE",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!UhW1l6eG3ffPk3r9"
+}

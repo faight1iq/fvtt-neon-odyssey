@@ -1,0 +1,223 @@
+{
+  "_id": "P7Z8ohTRM6Ts4HVv",
+  "name": "Flamer Spear (Huge)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Flamer Spear (Huge): Cone out to Short range. Each ship in the cone makes a DEX saving throw (DC 8 + gunner's proficiency bonus + ship's DEX modifier), taking 15d4 fire damage on a failure or half as much on a success. Napalm: a ship that fails the save catches fire. Add a Critical Fire mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Flamer Spear (Huge)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Flamers</td></tr><tr><th>Size</th><td>Huge</td></tr><tr><th>Damage</th><td>15d4</td></tr><tr><th>Damage Type</th><td>Fire</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>4</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>360000</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+4</td></tr><tr><th>compartments</th><td>-125</td></tr><tr><th>cost</th><td>360000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire, Explosion, Misfire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "315-flamer-spear-huge",
+    "quantity": 1,
+    "price": {
+      "value": 360000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 15,
+        "denomination": 4,
+        "types": [
+          "fire"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "kuMsRz52rhzXKoMR": {
+        "_id": "kuMsRz52rhzXKoMR",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB–Short",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "315-Flamer Spear (Huge)",
+        "slot": "weapon",
+        "stats": {
+          "mt": -1,
+          "crew": 4,
+          "compartments": -125,
+          "cost": 360000
+        },
+        "info": {
+          "ID": "315-Flamer Spear (Huge)",
+          "Weapon": "Flamer Spear (Huge)",
+          "Delivery": "Spear",
+          "Energy": "Flamers",
+          "Size": "Huge",
+          "Damage": "15d4",
+          "Damage Type": "Fire",
+          "Range": "PB–Short",
+          "Crew": 4,
+          "Power Req": 0,
+          "Mishap": -2,
+          "Cost": 360000,
+          "Desc Name": "315 Flamer Spear (Huge)",
+          "Description": "Flamer Spear (Huge): Cone out to Short range. Each ship in the cone makes a DEX saving throw (DC 8 + gunner's proficiency bonus + ship's DEX modifier), taking 15d4 fire damage on a failure or half as much on a success. Napalm: a ship that fails the save catches fire. Add a Critical Fire mishap to the area of the ship that was hit.",
+          "Mishap List": "Crew-Injury,Fire,Explosion,Misfire",
+          "Compartments": 125,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Fire",
+          "Explosion",
+          "Misfire"
+        ],
+        "hudSystem": "weapons",
+        "size": "Huge",
+        "powerRate": 0
+      },
+      "rangeBand": "PB–Short",
+      "crew": 4
+    }
+  },
+  "sort": 0,
+  "folder": "XpERR025qhxlIzxF",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566415,
+    "modifiedTime": 1791936566415,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!P7Z8ohTRM6Ts4HVv"
+}

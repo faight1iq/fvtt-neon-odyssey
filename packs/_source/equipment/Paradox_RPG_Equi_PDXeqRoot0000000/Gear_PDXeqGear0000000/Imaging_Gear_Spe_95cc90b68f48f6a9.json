@@ -1,0 +1,131 @@
+{
+  "_id": "95cc90b68f48f6a9",
+  "name": "Imaging Gear: Spectrum Enhancement",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/imaging-gear-spectrum-enhancement.webp",
+  "folder": "PDXeqGear0000000",
+  "sort": 29000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790136700995,
+    "modifiedTime": 1790136700995,
+    "lastModifiedBy": null
+  },
+  "effects": [
+    {
+      "_id": "e665844b642e442f",
+      "name": "Spectrum Enhancement",
+      "img": "icons/magic/perception/eye-ringed-glow-angry-teal.webp",
+      "origin": null,
+      "transfer": true,
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.senses.darkvision",
+          "mode": 4,
+          "value": "120",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!95cc90b68f48f6a9.e665844b642e442f"
+    }
+  ],
+  "type": "equipment",
+  "system": {
+    "description": {
+      "value": "<p>Module for Tactical Goggles or Field Glasses. Its benefit applies while you wear or use the host device; modules stack.</p><p>You have Darkvision 120 ft and Thermographic Vision (you see creatures and objects warmer or colder than their surroundings within 60 ft, even in darkness, smoke or fog; not through solid barriers).</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox RPG (d20 conversion)",
+      "book": "Personal Resource Catalog",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "imaging-gear-spectrum-enhancement",
+    "identified": true,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1200,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "container": null,
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "properties": [],
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": null,
+    "proficient": null,
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "crew": {
+      "value": []
+    }
+  },
+  "_key": "!items!95cc90b68f48f6a9"
+}

@@ -1,0 +1,126 @@
+{
+  "_id": "8d3bd1899fee8bb3",
+  "name": "Mangonel, Heavy",
+  "img": "icons/svg/target.svg",
+  "folder": "ba2ba0abe6ea4407",
+  "sort": 12500,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "modifiedTime": 1790549070508,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "type": "weapon",
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "category": "weapon",
+        "key": "1120 Mangonel, Heavy",
+        "damage": "4d10",
+        "range": "Long",
+        "crew": 4,
+        "power": 0,
+        "mishap": -3,
+        "minSize": "Large",
+        "damageType": "Bludgeoning",
+        "cost": 1000,
+        "desc": "Mangonel, Heavy (4 Crew): Ranged Weapon Attack: range: Long, Hit: 4d10 Bludgeoning damage.",
+        "mishaps": [
+          "Jam",
+          "Misfire",
+          "Weapon-Break",
+          "Operator-Injury"
+        ]
+      },
+      "crew": 4,
+      "rangeBand": "Long"
+    },
+    "dnd5e": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p>Mangonel, Heavy (4 Crew): Ranged Weapon Attack: range: Long, Hit: 4d10 Bludgeoning damage.</p><p><em>Paradox starship component: Weapons.</em></p><ul><li><strong>Mishap:</strong> -3</li><li><strong>Crew:</strong> 4</li><li><strong>Cost:</strong> 1,000 gp</li><li><strong>Min Ship Size:</strong> Large</li><li><strong>Mishaps:</strong> Jam, Misfire, Weapon-Break, Operator-Injury</li></ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox 5E Starships"
+    },
+    "identifier": "1120-mangonel-heavy",
+    "quantity": 1,
+    "price": {
+      "value": 1000,
+      "denomination": "gp"
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 4,
+        "denomination": 10,
+        "types": [
+          "bludgeoning"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": ""
+      }
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "properties": [],
+    "activities": {
+      "8d3bd1899fee8bb3": {
+        "_id": "8d3bd1899fee8bb3",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Long",
+          "override": false
+        }
+      }
+    }
+  },
+  "_key": "!items!8d3bd1899fee8bb3"
+}

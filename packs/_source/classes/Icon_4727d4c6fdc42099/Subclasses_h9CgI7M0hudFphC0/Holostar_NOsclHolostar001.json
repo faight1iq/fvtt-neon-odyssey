@@ -1,0 +1,105 @@
+{
+  "_id": "NOsclHolostar001",
+  "name": "Holostar",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_icon_holostar.webp",
+  "folder": "h9CgI7M0hudFphC0",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Dazzle the Audience with a Glamorous Hologram Glitz and glamour are everything to Holostars, who command the stage and captivate audiences with the help of colorful holograms that perform alongside them. These Icons channel their star power through their holographic projections to dazzle friends and foes alike. Many Holostars are pop or glam musicians, while others use their holograms to elevate their craft as reporters, fashion icons, visual artists, and other larger-than-life entertainers.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "holostar",
+    "classIdentifier": "icon",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "64db08262929d81b",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ae073cf37df158f8",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.d2f1b7268309fefb",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "62b650ae93440ca1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.6475cd8891fd721e",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "b7fe6c5235abddbd",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.b720373ebf846516",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103727978,
+    "modifiedTime": 1790103727978,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclHolostar001"
+}

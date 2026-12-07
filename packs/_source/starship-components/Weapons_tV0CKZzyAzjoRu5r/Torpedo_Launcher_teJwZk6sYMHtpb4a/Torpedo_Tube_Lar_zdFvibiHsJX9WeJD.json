@@ -1,0 +1,208 @@
+{
+  "_id": "zdFvibiHsJX9WeJD",
+  "name": "Torpedo Tube (Large)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Torpedo Tube (Large): holds one Large torpedo, loaded and ready, and launches it at a chosen target. Mount on a Medium ship or larger.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Torpedo Tube (Large)</td></tr><tr><th>Delivery</th><td>Launcher</td></tr><tr><th>Energy</th><td>Torpedo</td></tr><tr><th>Size</th><td>Large</td></tr><tr><th>Range</th><td>Launch</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>10000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-4</td></tr><tr><th>cost</th><td>10000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "1103-torpedo-tube-large",
+    "quantity": 1,
+    "price": {
+      "value": 10000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "B1gSfI0D13R3mWtx": {
+        "_id": "B1gSfI0D13R3mWtx",
+        "type": "attack",
+        "img": null,
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "attack": {
+          "critical": {},
+          "flat": false,
+          "type": {}
+        },
+        "damage": {
+          "critical": {},
+          "includeBase": true,
+          "parts": []
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "1103-Torpedo Tube (Large)",
+        "slot": "weapon",
+        "stats": {
+          "crew": 1,
+          "compartments": -4,
+          "cost": 10000
+        },
+        "info": {
+          "ID": "1103-Torpedo Tube (Large)",
+          "Weapon": "Torpedo Tube (Large)",
+          "Delivery": "Launcher",
+          "Energy": "Torpedo",
+          "Size": "Large",
+          "Range": "Launch",
+          "Crew": 1,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 10000,
+          "Desc Name": "1103 Torpedo Tube (Large)",
+          "Description": "Torpedo Tube (Large): holds one Large torpedo, loaded and ready, and launches it at a chosen target. Mount on a Medium ship or larger.",
+          "Mishap List": "Jam,Misfire,Explosion",
+          "Compartments": 4
+        },
+        "mishaps": [
+          "Jam",
+          "Misfire",
+          "Explosion"
+        ],
+        "hudSystem": "weapons",
+        "size": "Large",
+        "launcher": {
+          "class": "Large",
+          "tubes": 1,
+          "minShip": "Medium"
+        },
+        "powerRate": 0
+      },
+      "rangeBand": "Launch",
+      "crew": 1
+    }
+  },
+  "sort": 0,
+  "folder": "teJwZk6sYMHtpb4a",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936567334,
+    "modifiedTime": 1791936567334,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!zdFvibiHsJX9WeJD"
+}

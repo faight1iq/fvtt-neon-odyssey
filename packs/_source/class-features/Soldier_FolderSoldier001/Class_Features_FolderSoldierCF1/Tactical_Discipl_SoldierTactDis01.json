@@ -1,0 +1,61 @@
+{
+  "_id": "SoldierTactDis01",
+  "name": "Tactical Discipline",
+  "type": "feat",
+  "img": "icons/skills/trades/academics-study-reading-book.webp",
+  "folder": "FolderSoldierCF1",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Battlefield experience has honed your mind to analyze and adapt to any situation both in and out of combat. When you fail an ability check, you can expend a use of your Frontline Rally to push yourself toward success. Rather than regaining Hit Points, you roll [[/r 1d10]] and add the number rolled to the ability check, potentially turning it into a success. If the check still fails, this use of Frontline Rally isn’t expended.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "identifier": "tactical-discipline",
+    "prerequisites": {
+      "level": 2,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "enchant": {},
+    "crewed": false,
+    "advancement": {}
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3"
+  },
+  "_key": "!items!SoldierTactDis01"
+}

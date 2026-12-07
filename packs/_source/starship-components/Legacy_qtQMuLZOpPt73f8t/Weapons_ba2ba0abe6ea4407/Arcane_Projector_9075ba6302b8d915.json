@@ -1,0 +1,124 @@
+{
+  "_id": "9075ba6302b8d915",
+  "name": "Arcane Projector Mk0",
+  "img": "icons/svg/target.svg",
+  "folder": "ba2ba0abe6ea4407",
+  "sort": 13100,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "modifiedTime": 1790549070508,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "type": "weapon",
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "category": "weapon",
+        "key": "1180 Arcane Projector Mk0",
+        "damage": "as spell",
+        "range": "PB",
+        "crew": 1,
+        "power": 1,
+        "mishap": -3,
+        "minSize": "Fine",
+        "damageType": "as spell",
+        "cost": 5000,
+        "desc": "Arcane Projector Mk0 (1 Crew): Ranged Spell Attack: range: PB, Hit: as spell as spell damage.",
+        "mishaps": [
+          "Weapon-Break",
+          "Operator-Injury",
+          "Backlash",
+          "Wild-Magic"
+        ]
+      },
+      "crew": 1,
+      "rangeBand": "Point Blank"
+    },
+    "dnd5e": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p>Arcane Projector Mk0 (1 Crew): Ranged Spell Attack: range: PB, Hit: as spell as spell damage.</p><p><em>Paradox starship component: Weapons.</em></p><ul><li><strong>Mishap:</strong> -3</li><li><strong>Power:</strong> 1</li><li><strong>Crew:</strong> 1</li><li><strong>Cost:</strong> 5,000 gp</li><li><strong>Min Ship Size:</strong> Fine</li><li><strong>Mishaps:</strong> Weapon-Break, Operator-Injury, Backlash, Wild-Magic</li></ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox 5E Starships"
+    },
+    "identifier": "1180-arcane-projector-mk0",
+    "quantity": 1,
+    "price": {
+      "value": 5000,
+      "denomination": "gp"
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": ""
+      }
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "properties": [],
+    "activities": {
+      "9075ba6302b8d915": {
+        "_id": "9075ba6302b8d915",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Point Blank",
+          "override": false
+        }
+      }
+    }
+  },
+  "_key": "!items!9075ba6302b8d915"
+}

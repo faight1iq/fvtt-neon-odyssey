@@ -1,0 +1,172 @@
+{
+  "_id": "CommandoSubcls01",
+  "name": "Commando",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_soldier_commando.webp",
+  "folder": "FWsCuFs5J46hRFX9",
+  "sort": 0,
+  "system": {
+    "identifier": "commando",
+    "classIdentifier": "soldier",
+    "description": {
+      "value": "<p>Gear Up to Become an Army of One When it comes to accomplishing a mission, Commandos are the best of the best, capable of diving headfirst into battle and fighting against overwhelming odds. They can access an entire armory stored in the Hypergrid at the press of a button, allowing them to instantly equip the optimal gear for the fight at hand. Commandos are often deployed behind enemy lines or into the galaxy’s most dangerous environments, though some join with a squad to turn the tide of battle.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": {
+      "NO00000000000001": {
+        "_id": "NO00000000000001",
+        "type": "ScaleValue",
+        "title": "Weapon Protocols",
+        "configuration": {
+          "identifier": "weapon-protocols",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "3": {
+              "value": 2
+            },
+            "5": {
+              "value": 3
+            },
+            "9": {
+              "value": 4
+            },
+            "13": {
+              "value": 5
+            },
+            "17": {
+              "value": 6
+            }
+          }
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "NO00000000000002": {
+        "_id": "NO00000000000002",
+        "type": "ItemGrant",
+        "level": 3,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CommandoLoadout1",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CommandoWpnProt1",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000003": {
+        "_id": "NO00000000000003",
+        "type": "ItemGrant",
+        "level": 7,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CommandoArmProt1",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CommandoAugWar01",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000004": {
+        "_id": "NO00000000000004",
+        "type": "ItemGrant",
+        "level": 10,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CommandoAdvArse1",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000005": {
+        "_id": "NO00000000000005",
+        "type": "ItemGrant",
+        "level": 15,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CommandoArmyOne1",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "NO00000000000006": {
+        "_id": "NO00000000000006",
+        "type": "ItemGrant",
+        "level": 18,
+        "title": "Features",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.CommandoEndWar01",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "modifiedTime": 1790087514212
+  },
+  "_key": "!items!CommandoSubcls01"
+}

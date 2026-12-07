@@ -1,0 +1,140 @@
+{
+  "_id": "NOsclScrapper001",
+  "name": "Scrapper",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_juggernaut_scrapper.webp",
+  "folder": "Rzp6yj1oD1j0XSPz",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Turn Junk into Improvised Mechanical Mayhem Scrappers are Juggernauts who build ramshackle gear and weapons out of scrap, forcing their crude inventions to function through sheer will alone. They can channel their Surge into their creations to unleash chaotic effects and ensure they always have the right tool for the situation. Scrappers thrive in junkyards, wastelands, rundown city slums, and wherever else they can find rampant scrap and violence.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "scrapper",
+    "classIdentifier": "juggernaut",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "1ed70f97f58e91c8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.a05d412c59230718",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.1762b7db91b7240f",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "bca03adf9640f9fb",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.387a7c3f91bad7c4",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "9a1168e5c30aae44",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.3dfc00e51089cf5e",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 10,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "9583f49fc1271bea",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.29b2a39d45121b74",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "NeScrapperJunker",
+        "type": "Trait",
+        "level": 3,
+        "title": "Junker",
+        "hint": "You gain a set of Mechanic’s Tools, and you are proficient with them.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:mechanicstools"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790103997332,
+    "modifiedTime": 1790103997332,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclScrapper001"
+}

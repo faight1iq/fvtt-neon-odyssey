@@ -1,0 +1,312 @@
+{
+  "_id": "NOcrewRoleNav000",
+  "name": "Crew Role: Navigator",
+  "type": "feat",
+  "img": "icons/tools/navigation/compass-plain-blue.webp",
+  "folder": "axxVfak5NalBUGhk",
+  "system": {
+    "type": {
+      "value": "crewRole",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p><em>Information, positioning, and electronic warfare.</em> <strong>Station check:</strong> Wisdom + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Stealth or Deception.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Scan</strong></td><td style=\"text-align:center\">1</td><td>Learn one enemy's AC, Strain, Active Mishaps, or weapon ranges.</td></tr><tr><td><strong>Target Lock</strong></td><td style=\"text-align:center\">2</td><td>Gunners firing into one arc (bow, stern, port, or starboard) have advantage this round.</td></tr><tr><td><strong>Evasive Plot</strong></td><td style=\"text-align:center\">2</td><td>Attacks from one arc have disadvantage until your next turn.</td></tr><tr><td><strong>Electronic Warfare</strong></td><td style=\"text-align:center\">3</td><td>Target an enemy ship within Extreme range (5 hexes or closer). Navigation station check against DC 10 + the target's current Tempo. On a success, choose one: the target loses 3 Tempo; the target gains 3 Strain; or one of its stations has disadvantage until the end of its next turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Countermeasures</strong> (Reaction, 1 Tempo). When a missile attack or a torpedo targets the ship: the missile attack has Disadvantage, or the ship has Advantage on its Dexterity saving throw against the torpedo.</p>",
+      "chat": ""
+    },
+    "activities": {
+      "NOcaScan00000000": {
+        "_id": "NOcaScan00000000",
+        "type": "utility",
+        "name": "Scan",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1.</strong> Learn one enemy's AC, Strain, Active Mishaps, or weapon ranges."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaTargetLock00": {
+        "_id": "NOcaTargetLock00",
+        "type": "utility",
+        "name": "Target Lock",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 2.</strong> Gunners firing into one arc (bow, stern, port, or starboard) have advantage this round."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaEvasivePlot0": {
+        "_id": "NOcaEvasivePlot0",
+        "type": "utility",
+        "name": "Evasive Plot",
+        "sort": 300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 2.</strong> Attacks from one arc have disadvantage until your next turn."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaElectronicWa": {
+        "_id": "NOcaElectronicWa",
+        "type": "utility",
+        "name": "Electronic Warfare",
+        "sort": 400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 3.</strong> Target an enemy ship within Extreme range (5 hexes or closer). Navigation station check against DC 10 + the target's current Tempo. On a success, choose one: the target loses 3 Tempo; the target gains 3 Strain; or one of its stations has disadvantage until the end of its next turn."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "source": {
+      "book": "Paradox 5E",
+      "custom": "Starship Operations",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "crew-role-navigator",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "crewRole": "navigator",
+      "costs": {
+        "NOcaScan00000000": {
+          "tempo": 1
+        },
+        "NOcaTargetLock00": {
+          "tempo": 2
+        },
+        "NOcaEvasivePlot0": {
+          "tempo": 2
+        },
+        "NOcaElectronicWa": {
+          "tempo": 3
+        }
+      }
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790561834952,
+    "modifiedTime": 1793032417067,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!NOcrewRoleNav000"
+}

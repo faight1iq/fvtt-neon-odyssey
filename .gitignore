@@ -1,5 +1,9 @@
 _backups/
 node_modules/
+# LevelDB writes these every time a pack is opened (by Foundry or by npm run build:packs). They are not pack content.
+packs/*/LOCK
+packs/*/LOG
+packs/*/LOG.old
 Claude outputs/
 assets/tmp/
 _runner/

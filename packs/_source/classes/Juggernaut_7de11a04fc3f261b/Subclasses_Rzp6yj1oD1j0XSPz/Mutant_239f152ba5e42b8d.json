@@ -1,0 +1,122 @@
+{
+  "_id": "239f152ba5e42b8d",
+  "name": "Mutant",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_juggernaut_mutant.webp",
+  "folder": "Rzp6yj1oD1j0XSPz",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Warp Your Flesh with Mutagenic Horror The bodies of Mutants course with volatile mutagens that change them and grant them the ability to twist their flesh into grotesque new forms. From fleshy tendrils to extra shrieking mouths, these mutations rip apart enemies in both body and mind. Some mutants are transformed in an instant after being doused by radioactive ooze, while others are slowly changed from the eldritch corruption of otherworldly influence.</p><p>You can choose the origin of your mutation or determine it by rolling on the Mutation Origin table.</p><table><caption>Mutation Origin</caption><thead><tr><th></th><th>Origin</th></tr></thead><tbody><tr><td>1</td><td>You drank something ancient, and it was a bit slimy.</td></tr><tr><td>2</td><td>You were exposed to the Void for an unknown amount of time.</td></tr><tr><td>3</td><td>You were subjected to an experimental treatment that had some unexpected side effects.</td></tr><tr><td>4</td><td>You fell into a vat of mysterious slime.</td></tr></tbody></table>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "mutant",
+    "classIdentifier": "juggernaut",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "8b86bfe6629b5cb1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.c621003925e6c4d7",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "5ceae76d829ecd41",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.906b426f322dde1b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.2a4613d0885f2204",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "7bd62b0709fd224a",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.474d8034aea88e37",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 10,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "a929b46b403373c9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.34c635af24f128eb",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790202674549,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!239f152ba5e42b8d"
+}

@@ -1,0 +1,224 @@
+{
+  "_id": "L18N5igkDry0piQ5",
+  "name": "Disruptor Missile (Tiny)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Disruptor Missile (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d6 necrotic damage. One attack roll; on a miss it detonates harmlessly. Uses ammo. On a hit, add a Minor Corrosion mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Disruptor Missile (Tiny)</td></tr><tr><th>Delivery</th><td>Missile</td></tr><tr><th>Energy</th><td>Warhead</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Necrotic</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>1250</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "971-disruptor-missile-tiny",
+    "quantity": 1,
+    "price": {
+      "value": 1250,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 6,
+        "types": [
+          "necrotic"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "f9UuQ9H9Wqg3Uxu7": {
+        "_id": "f9UuQ9H9Wqg3Uxu7",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Short–Long",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "971-Disruptor Missile (Tiny)",
+        "slot": "weapon",
+        "stats": {
+          "compartments": -1,
+          "cost": 1250
+        },
+        "info": {
+          "ID": "971-Disruptor Missile (Tiny)",
+          "Weapon": "Disruptor Missile (Tiny)",
+          "Delivery": "Missile",
+          "Energy": "Warhead",
+          "Size": "Tiny",
+          "Damage": "1d6",
+          "Damage Type": "Necrotic",
+          "Range": "Short–Long",
+          "Crew": 0,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 1250,
+          "Desc Name": "971 Disruptor Missile (Tiny)",
+          "Description": "Disruptor Missile (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d6 necrotic damage. One attack roll; on a miss it detonates harmlessly. Uses ammo. On a hit, add a Minor Corrosion mishap to the area of the ship that was hit.",
+          "Mishap List": "Misfire,Targeting-Failure,Explosion",
+          "Compartments": 1,
+          "Ammo": "Yes"
+        },
+        "mishaps": [
+          "Misfire",
+          "Targeting-Failure",
+          "Explosion"
+        ],
+        "hudSystem": "weapons",
+        "size": "Tiny",
+        "ammo": {
+          "size": "Tiny",
+          "cost": 6
+        },
+        "powerRate": 0
+      },
+      "rangeBand": "Short–Long",
+      "crew": 0
+    }
+  },
+  "sort": 0,
+  "folder": "1l1dSJh76V7cs8Za",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936567334,
+    "modifiedTime": 1791936567334,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!L18N5igkDry0piQ5"
+}

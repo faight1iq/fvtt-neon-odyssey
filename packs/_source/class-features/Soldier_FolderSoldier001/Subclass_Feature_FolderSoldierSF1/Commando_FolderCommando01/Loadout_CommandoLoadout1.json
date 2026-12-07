@@ -1,0 +1,61 @@
+{
+  "_id": "CommandoLoadout1",
+  "name": "Loadout",
+  "type": "feat",
+  "img": "icons/containers/bags/case-embossed-leather-tan.webp",
+  "folder": "FolderCommando01",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>You store your arsenal in a digital armory. You can register your gear to a Hypergrid armory and quickly store or retrieve that gear.</p><p>When you finish a Short or Long Rest, you can register a loadout consisting of up to three items you touch, each of which can be a set of armor, a weapon, or a Shield. This registration fails if another creature is wearing or carrying the item, another Soldier has already registered it, or if an item is a magic item to which someone else is attuned. If you register an item beyond your maximum, you must unregister one of the others, which appears at your feet in your space. You also can unregister an item as a Bonus Action.</p><p>As a Bonus Action, you can digitize a registered item and send it into Hypergrid storage, or you can summon one from storage. If you summon armor, you can don it instantly if you aren’t wearing armor, and if you summon a weapon, it appears in a free hand. Otherwise, a summoned object appears at your feet in your space.</p><p>Commando</p><p>Soldier Additionally, if you unequip a weapon on your turn, you can equip a different weapon as part of the same action or attack if you equip a registered weapon.</p><p>The maximum number of items you can have registered at once increases when you reach Soldier levels 7 (four items), 10 (five items), 15 (six items), and 18 (seven items).</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "identifier": "loadout",
+    "prerequisites": {
+      "level": 3,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "max": "",
+      "recovery": []
+    },
+    "enchant": {},
+    "crewed": false,
+    "advancement": {}
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3"
+  },
+  "_key": "!items!CommandoLoadout1"
+}

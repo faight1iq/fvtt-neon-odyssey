@@ -1,0 +1,112 @@
+{
+  "_id": "EsuES5zUoyP3iZ3R",
+  "name": "Truesight",
+  "type": "equipment",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": {
+      "value": "<p>Sees through illusion, invisibility and shapechange.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Truesight</td></tr><tr><th>Category</th><td>Magic</td></tr><tr><th>WIS</th><td>20</td></tr><tr><th>Sense</th><td>Truesight</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>500000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>wis</th><td>+20</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>cost</th><td>500000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "111-truesight",
+    "quantity": 1,
+    "price": {
+      "value": 500000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "vehicle",
+      "baseItem": ""
+    },
+    "equipped": true,
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "properties": [],
+    "strength": null
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Sensory Gear",
+        "id": "111-Truesight",
+        "slot": "sensory",
+        "stats": {
+          "mt": -1,
+          "wis": 20,
+          "crew": 1,
+          "power": -6,
+          "cost": 500000
+        },
+        "info": {
+          "ID": "111-Truesight",
+          "Sensory Gear": "Truesight",
+          "Category": "Magic",
+          "WIS": 20,
+          "Sense": "Truesight",
+          "Power Req": 6,
+          "Mishap": -3,
+          "Crew": 1,
+          "Cost": 500000,
+          "Description": "Sees through illusion, invisibility and shapechange.",
+          "Desc Name": "truesighted",
+          "Mishap List": "Crew-Injury,Backlash,Wild-Magic",
+          "Compartment %": 0
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Backlash",
+          "Wild-Magic"
+        ],
+        "hudSystem": "navigation"
+      }
+    }
+  },
+  "sort": 0,
+  "folder": "uTO5N1lhelz392Ov",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936565881,
+    "modifiedTime": 1791936565881,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!EsuES5zUoyP3iZ3R"
+}

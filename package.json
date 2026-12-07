@@ -1,0 +1,14 @@
+{
+  "name": "fvtt-neon-odyssey",
+  "private": true,
+  "type": "module",
+  "description": "Build scripts for the Neon Odyssey module. Not shipped with the module.",
+  "scripts": {
+    "unpack:packs": "node tools/pack-source.mjs unpack",
+    "build:packs": "node tools/pack-source.mjs build"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5",
+    "classic-level": "^3.0.0"
+  }
+}

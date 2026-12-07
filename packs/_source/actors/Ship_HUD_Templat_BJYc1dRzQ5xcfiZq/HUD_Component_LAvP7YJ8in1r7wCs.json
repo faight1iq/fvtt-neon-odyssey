@@ -1,0 +1,519 @@
+{
+  "folder": "BJYc1dRzQ5xcfiZq",
+  "name": "HUD-Component",
+  "type": "group",
+  "_id": "LAvP7YJ8in1r7wCs",
+  "img": "tokenizer/npc-images/hud_component.Avatar.webp?1791772140621",
+  "system": {
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "description": {
+      "full": "",
+      "summary": ""
+    },
+    "attributes": {
+      "travel": {
+        "pace": "normal",
+        "paces": {},
+        "speeds": {},
+        "time": 8,
+        "units": "mph"
+      }
+    },
+    "details": {
+      "xp": {
+        "value": null
+      }
+    },
+    "members": [],
+    "primaryVehicle": null
+  },
+  "prototypeToken": {
+    "name": "Group",
+    "displayName": 0,
+    "actorLink": true,
+    "width": 0.5,
+    "height": 0.5,
+    "texture": {
+      "src": "tokenizer/npc-images/hud_component.Token.webp?1791772140621",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#0400ff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "tokenmagic": {
+        "filters": [
+          {
+            "tmFilters": {
+              "tmFilterId": "superSpookyGlow",
+              "tmFilterInternalId": "hkS2GWdNyTi1pKwn",
+              "tmFilterType": "glow",
+              "tmFilterOwner": "aydGssimF4wx2LV4",
+              "tmParams": {
+                "filterType": "glow",
+                "filterId": "superSpookyGlow",
+                "outerStrength": 4,
+                "innerStrength": 0,
+                "color": 5282269,
+                "quality": 0.5,
+                "padding": 10,
+                "animated": {
+                  "color": {
+                    "active": true,
+                    "loopDuration": 30000,
+                    "animType": "colorOscillation",
+                    "val1": 5282269,
+                    "val2": 9498367
+                  }
+                },
+                "updateId": "PstAOyfwriDorEHV",
+                "rank": 10010,
+                "enabled": true,
+                "placeableId": "dksdZb0VJCpdl0TT",
+                "filterInternalId": "hkS2GWdNyTi1pKwn",
+                "filterOwner": "aydGssimF4wx2LV4",
+                "placeableType": "Token"
+              }
+            }
+          }
+        ]
+      },
+      "tagger": {},
+      "wall-height": {
+        "tokenHeight": 0
+      },
+      "token-attacher": {
+        "pos": {
+          "base_id": "dksdZb0VJCpdl0TT",
+          "xy": {
+            "x": 1250,
+            "y": 800
+          },
+          "center": {
+            "x": 1275,
+            "y": 825
+          },
+          "rotation": 0,
+          "hidden": false,
+          "elevation": 0,
+          "width": 0.5,
+          "height": 0.5
+        },
+        "prototypeAttached": {
+          "Tile": [
+            {
+              "texture": {
+                "src": "modules/fvtt-neon-odyssey/assets/tiles/UI/no-ship-dashboard-component-background.webp",
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0,
+                "tint": "#ffffff",
+                "alphaThreshold": 0.75
+              },
+              "x": 1000,
+              "y": 800,
+              "width": 300,
+              "height": 300,
+              "elevation": 0,
+              "sort": 0,
+              "occlusion": {
+                "mode": 0,
+                "alpha": 0
+              },
+              "rotation": 0,
+              "alpha": 1,
+              "hidden": false,
+              "locked": false,
+              "restrictions": {
+                "light": false,
+                "weather": false
+              },
+              "video": {
+                "loop": true,
+                "autoplay": true,
+                "volume": 0
+              },
+              "flags": {
+                "monks-active-tiles": {
+                  "name": "",
+                  "active": false,
+                  "record": false,
+                  "restriction": "all",
+                  "controlled": "all",
+                  "trigger": [
+                    ""
+                  ],
+                  "allowpaused": false,
+                  "usealpha": false,
+                  "pointer": false,
+                  "vision": false,
+                  "pertoken": false,
+                  "minrequired": null,
+                  "cooldown": null,
+                  "chance": 0,
+                  "fileindex": 0,
+                  "actions": [],
+                  "files": []
+                },
+                "tile-scroll": {
+                  "enableScroll": false,
+                  "scrollDirection": 0,
+                  "enableRotate": false,
+                  "scrollSpeed": 1,
+                  "repeatx": 1,
+                  "repeaty": 1,
+                  "pivotx": 0.5,
+                  "pivoty": 0.5,
+                  "offsetx": 0,
+                  "offsety": 0,
+                  "parallax": 0
+                },
+                "tagger": {},
+                "betterroofs": {
+                  "brMode": false,
+                  "occlusionLinkId": "",
+                  "occlusionLinkSource": false
+                },
+                "token-attacher": {
+                  "parent": "dksdZb0VJCpdl0TT",
+                  "offset": {
+                    "x": -275,
+                    "y": -25,
+                    "rot": 0,
+                    "centerX": -125,
+                    "centerY": 125,
+                    "offRot": 0,
+                    "size": {
+                      "width": 300,
+                      "height": 300,
+                      "widthBase": 0.5,
+                      "heightBase": 0.5
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "texture": {
+                "src": "modules/fvtt-neon-odyssey/assets/tiles/UI/no-ship-dashboard-component-border.webp",
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0,
+                "tint": "#ffffff",
+                "alphaThreshold": 0.75
+              },
+              "x": 1000,
+              "y": 800,
+              "width": 300,
+              "height": 300,
+              "elevation": 0,
+              "sort": 1,
+              "occlusion": {
+                "mode": 0,
+                "alpha": 0
+              },
+              "rotation": 0,
+              "alpha": 1,
+              "hidden": false,
+              "locked": false,
+              "restrictions": {
+                "light": false,
+                "weather": false
+              },
+              "video": {
+                "loop": true,
+                "autoplay": true,
+                "volume": 0
+              },
+              "flags": {
+                "tokenmagic": {
+                  "filters": [
+                    {
+                      "tmFilters": {
+                        "tmFilterId": "SolarRipples",
+                        "tmFilterInternalId": "K4MdPuj0ISOZr2Qs",
+                        "tmFilterType": "ripples",
+                        "tmFilterOwner": "aydGssimF4wx2LV4",
+                        "tmParams": {
+                          "filterType": "ripples",
+                          "filterId": "SolarRipples",
+                          "color": 13406208,
+                          "time": 0,
+                          "alphaDiscard": false,
+                          "animated": {
+                            "time": {
+                              "active": true,
+                              "speed": 0.00009,
+                              "animType": "move"
+                            }
+                          },
+                          "updateId": "O3ad5ClQk3LQkNUV",
+                          "rank": 10008,
+                          "enabled": true,
+                          "placeableId": "q9z89WbqgtjTTABE",
+                          "filterInternalId": "K4MdPuj0ISOZr2Qs",
+                          "filterOwner": "aydGssimF4wx2LV4",
+                          "placeableType": "Tile"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "monks-active-tiles": {
+                  "name": "",
+                  "active": true,
+                  "record": false,
+                  "restriction": "all",
+                  "controlled": "all",
+                  "trigger": [
+                    "enter"
+                  ],
+                  "allowpaused": false,
+                  "usealpha": false,
+                  "pointer": false,
+                  "vision": true,
+                  "pertoken": false,
+                  "minrequired": null,
+                  "cooldown": null,
+                  "chance": 100,
+                  "fileindex": -1,
+                  "actions": [],
+                  "files": []
+                },
+                "tile-scroll": {
+                  "enableScroll": false,
+                  "scrollDirection": 0,
+                  "enableRotate": false,
+                  "scrollSpeed": 1,
+                  "repeatx": 1,
+                  "repeaty": 1,
+                  "pivotx": 0.5,
+                  "pivoty": 0.5,
+                  "offsetx": 0,
+                  "offsety": 0,
+                  "parallax": 0
+                },
+                "tagger": {
+                  "tags": ""
+                },
+                "betterroofs": {
+                  "brMode": false,
+                  "occlusionLinkId": "",
+                  "occlusionLinkSource": false
+                },
+                "token-attacher": {
+                  "parent": "dksdZb0VJCpdl0TT",
+                  "offset": {
+                    "x": -275,
+                    "y": -25,
+                    "rot": 0,
+                    "centerX": -125,
+                    "centerY": 125,
+                    "offRot": 0,
+                    "size": {
+                      "width": 300,
+                      "height": 300,
+                      "widthBase": 0.5,
+                      "heightBase": 0.5
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "Drawing": [
+            {
+              "author": "aydGssimF4wx2LV4",
+              "shape": {
+                "type": "r",
+                "width": 300,
+                "height": 50,
+                "radius": null,
+                "points": []
+              },
+              "x": 1000,
+              "y": 1050,
+              "elevation": 0,
+              "sort": 0,
+              "rotation": 0,
+              "bezierFactor": 0.5,
+              "fillType": 0,
+              "fillColor": "#ffffff",
+              "fillAlpha": 0.5,
+              "strokeWidth": 0,
+              "strokeColor": "#ffffff",
+              "strokeAlpha": 1,
+              "texture": null,
+              "fontFamily": "Bruno Ace",
+              "fontSize": 24,
+              "textColor": "#ffffff",
+              "textAlpha": 1,
+              "hidden": false,
+              "locked": false,
+              "interface": false,
+              "flags": {
+                "tagger": {
+                  "tags": ""
+                },
+                "token-attacher": {
+                  "parent": "dksdZb0VJCpdl0TT",
+                  "offset": {
+                    "x": -275,
+                    "y": 225,
+                    "rot": 0,
+                    "centerX": -125,
+                    "centerY": 250,
+                    "offRot": 0,
+                    "points": [],
+                    "shape": {
+                      "points": []
+                    },
+                    "size": {
+                      "width": 300,
+                      "height": 50,
+                      "widthBase": 0.5,
+                      "heightBase": 0.5
+                    },
+                    "elevation": {
+                      "flags": {},
+                      "elevation": 0
+                    }
+                  }
+                }
+              },
+              "text": "Component"
+            }
+          ]
+        },
+        "grid": {
+          "size": 100,
+          "sizeX": 100,
+          "sizeY": 100
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [],
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1796610914838,
+    "modifiedTime": 1796610914838,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_key": "!actors!LAvP7YJ8in1r7wCs"
+}

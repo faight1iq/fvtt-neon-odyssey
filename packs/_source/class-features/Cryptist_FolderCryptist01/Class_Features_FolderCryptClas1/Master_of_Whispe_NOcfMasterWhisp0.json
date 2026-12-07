@@ -1,0 +1,136 @@
+{
+  "_id": "NOcfMasterWhisp0",
+  "name": "Master of Whispers",
+  "type": "feat",
+  "folder": "FolderCryptClas1",
+  "img": "icons/magic/lightning/orb-ball-purple.webp",
+  "system": {
+    "description": {
+      "value": "<p>You now control the power of secrets with a whisper.</p><p><strong>Guile Incarnate.</strong> When you use your Cryptic Guile feature, you regain all your expended Occult Magic spell slots.</p><p><strong>Manifest Secret.</strong> As a Magic action, you can speak a secret truth into being to cast the Wish spell to duplicate another spell only. Once you use this benefit, you must finish [[/r 1d6]] Long Rests before you can use it again.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": 20,
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {
+      "ySE8596WjBPyBt2W": {
+        "type": "utility",
+        "name": "Eldritch Master",
+        "_id": "ySE8596WjBPyBt2W",
+        "activation": {
+          "type": "",
+          "value": null,
+          "override": false,
+          "condition": "When you use Magical Cunning"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "Compendium.dnd5e.classes24.Item.phbwlkMagicalCun",
+              "scaling": {}
+            },
+            {
+              "type": "attribute",
+              "value": "-(@spells.pact.max)",
+              "target": "spells.pact.value",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self",
+          "special": ""
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "type": ""
+          },
+          "affects": {
+            "choice": false,
+            "count": "",
+            "type": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "",
+          "formula": ""
+        }
+      }
+    },
+    "enchant": {},
+    "identifier": "master-of-whispers"
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790090692895,
+    "modifiedTime": 1790090692895,
+    "lastModifiedBy": null
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!NOcfMasterWhisp0"
+}

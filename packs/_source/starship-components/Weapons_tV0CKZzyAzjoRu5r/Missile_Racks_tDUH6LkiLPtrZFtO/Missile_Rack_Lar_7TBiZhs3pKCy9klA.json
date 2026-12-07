@@ -1,0 +1,237 @@
+{
+  "_id": "7TBiZhs3pKCy9klA",
+  "name": "Missile Rack (Large)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Missile Rack (Large): a broadside launcher that fires a volley of 6 Large missiles into its facing (90°). Every ship in that facing at PB, Short or Medium range makes a DC 14 Dexterity saving throw, taking 7d6 thunder damage on a failed save, or half as much on a success. Guided: friendly ships make the save with advantage. Holds 2 volleys. After each volley the rack must recharge (5–6) before it fires again; an empty rack reloads 2 more from a Missile Rack Magazine (Large) as part of that recharge.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Missile Rack (Large)</td></tr><tr><th>Delivery</th><td>Rack</td></tr><tr><th>Energy</th><td>Warhead</td></tr><tr><th>Size</th><td>Large</td></tr><tr><th>Damage</th><td>7d6</td></tr><tr><th>Damage Type</th><td>Thunder</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>468750</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-108</td></tr><tr><th>cost</th><td>468750</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "1204-missile-rack-large",
+    "quantity": 1,
+    "price": {
+      "value": 468750,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 7,
+        "denomination": 6,
+        "types": [
+          "thunder"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "h1Ocx3kGzPxholCn": {
+        "_id": "h1Ocx3kGzPxholCn",
+        "type": "save",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 7,
+              "denomination": 6,
+              "types": [
+                "thunder"
+              ],
+              "custom": {
+                "enabled": false
+              },
+              "bonus": "",
+              "scaling": {
+                "number": 1
+              }
+            }
+          ]
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "PB–Medium",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "14"
+          }
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "1204-Missile Rack (Large)",
+        "slot": "weapon",
+        "stats": {
+          "crew": 1,
+          "compartments": -108,
+          "cost": 468750
+        },
+        "info": {
+          "ID": "1204-Missile Rack (Large)",
+          "Weapon": "Missile Rack (Large)",
+          "Delivery": "Rack",
+          "Energy": "Warhead",
+          "Size": "Large",
+          "Damage": "7d6",
+          "Damage Type": "Thunder",
+          "Range": "PB–Medium",
+          "Crew": 1,
+          "Power Req": 0,
+          "Mishap": -1,
+          "Cost": 468750,
+          "Desc Name": "1204 Missile Rack (Large)",
+          "Description": "Missile Rack (Large): a broadside launcher that fires a volley of 6 Large missiles into its facing (90°). Every ship in that facing at PB, Short or Medium range makes a DC 14 Dexterity saving throw, taking 7d6 thunder damage on a failed save, or half as much on a success. Guided: friendly ships make the save with advantage. Holds 2 volleys. After each volley the rack must recharge (5–6) before it fires again; an empty rack reloads 2 more from a Missile Rack Magazine (Large) as part of that recharge.",
+          "Mishap List": "Crew-Injury,Misfire,Targeting-Failure,Explosion",
+          "Compartments": 108
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Misfire",
+          "Targeting-Failure",
+          "Explosion"
+        ],
+        "hudSystem": "weapons",
+        "size": "Large",
+        "rack": {
+          "size": "Large",
+          "dc": 14,
+          "volleys": 2,
+          "range": "PB–Medium",
+          "recharge": 5
+        },
+        "powerRate": 0
+      },
+      "rangeBand": "PB–Medium",
+      "crew": 1
+    }
+  },
+  "sort": 0,
+  "folder": "tDUH6LkiLPtrZFtO",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936567334,
+    "modifiedTime": 1791936567334,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!7TBiZhs3pKCy9klA"
+}

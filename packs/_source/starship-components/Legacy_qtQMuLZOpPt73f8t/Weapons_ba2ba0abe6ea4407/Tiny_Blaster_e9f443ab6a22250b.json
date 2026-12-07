@@ -1,0 +1,127 @@
+{
+  "_id": "e9f443ab6a22250b",
+  "name": "Tiny Blaster",
+  "img": "icons/svg/target.svg",
+  "folder": "ba2ba0abe6ea4407",
+  "sort": 14600,
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3",
+    "modifiedTime": 1790549070508,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "type": "weapon",
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "category": "weapon",
+        "key": "2020 Tiny Blaster",
+        "damage": "d10",
+        "range": "PB",
+        "crew": 1,
+        "power": 3,
+        "mishap": -1,
+        "minSize": "Diminutive",
+        "damageType": "Force",
+        "cost": 25000,
+        "desc": "Tiny Blaster (1 Crew): Ranged Weapon Attack: range: PB, Hit: d10 Force damage.",
+        "mishaps": [
+          "Jam",
+          "Misfire",
+          "Weapon-Break",
+          "Operator-Injury",
+          "Swivel-Lock"
+        ]
+      },
+      "crew": 1,
+      "rangeBand": "Point Blank"
+    },
+    "dnd5e": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p>Tiny Blaster (1 Crew): Ranged Weapon Attack: range: PB, Hit: d10 Force damage.</p><p><em>Paradox starship component: Weapons.</em></p><ul><li><strong>Mishap:</strong> -1</li><li><strong>Power:</strong> 3</li><li><strong>Crew:</strong> 1</li><li><strong>Cost:</strong> 25,000 gp</li><li><strong>Min Ship Size:</strong> Diminutive</li><li><strong>Mishaps:</strong> Jam, Misfire, Weapon-Break, Operator-Injury, Swivel-Lock</li></ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Paradox 5E Starships"
+    },
+    "identifier": "2020-tiny-blaster",
+    "quantity": 1,
+    "price": {
+      "value": 25000,
+      "denomination": "gp"
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 10,
+        "types": [
+          "force"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": ""
+      }
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "properties": [],
+    "activities": {
+      "e9f443ab6a22250b": {
+        "_id": "e9f443ab6a22250b",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Point Blank",
+          "override": false
+        }
+      }
+    }
+  },
+  "_key": "!items!e9f443ab6a22250b"
+}

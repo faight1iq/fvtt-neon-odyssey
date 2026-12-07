@@ -1,0 +1,374 @@
+{
+  "_id": "NOcrewRoleHelm00",
+  "name": "Crew Role: Helmsman",
+  "type": "feat",
+  "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+  "folder": "axxVfak5NalBUGhk",
+  "system": {
+    "type": {
+      "value": "crewRole",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p><em>Movement.</em> <strong>Station check:</strong> Dexterity + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Sleight of Hand or Acrobatics.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Maneuver</strong></td><td style=\"text-align:center\">1</td><td>Spend the ship's Speed on moves and turns (see Ranges and Movement). Once per round.</td></tr><tr><td><strong>Attack Position</strong></td><td style=\"text-align:center\">2</td><td>Choose one of your ship’s facings: your gunners firing weapons on that facing have advantage until the beginning of your next turn.</td></tr><tr><td><strong>Roll with the Punch</strong></td><td style=\"text-align:center\">2 (reaction)</td><td>Helm station check when the ship is hit, DC 8 + the damage dealt: on a success, the ship takes half the damage (rounded up).</td></tr><tr><td><strong>Crazy Ivan</strong></td><td style=\"text-align:center\">3</td><td><strong>Maneuverable</strong> ships only. Helm station check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap.</td></tr><tr><td><strong>Flee</strong></td><td style=\"text-align:center\">4</td><td>Each enemy may make one opportunity attack against the ship, at disadvantage. The ship escapes at the end of that turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p>",
+      "chat": ""
+    },
+    "activities": {
+      "NOcaManeuver0000": {
+        "_id": "NOcaManeuver0000",
+        "type": "utility",
+        "name": "Maneuver",
+        "sort": 100000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 1.</strong> Spend the ship's Speed on moves and turns (see Ranges and Movement). Once per round."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaAttackPositi": {
+        "_id": "NOcaAttackPositi",
+        "type": "utility",
+        "name": "Attack Position",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 2.</strong> Choose one of your ship’s facings: your gunners firing weapons on that facing have advantage until the beginning of your next turn."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaRollwiththeP": {
+        "_id": "NOcaRollwiththeP",
+        "type": "utility",
+        "name": "Roll with the Punch",
+        "sort": 300000,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 2 (reaction).</strong> Helm station check when the ship is hit, DC 8 + the damage dealt: on a success, the ship takes half the damage (rounded up)."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaCrazyIvan000": {
+        "_id": "NOcaCrazyIvan000",
+        "type": "utility",
+        "name": "Crazy Ivan",
+        "sort": 400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 3.</strong> <strong>Maneuverable</strong> ships only. Helm station check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOcaFlee00000000": {
+        "_id": "NOcaFlee00000000",
+        "type": "utility",
+        "name": "Flee",
+        "sort": 500000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Cost: 4.</strong> Each enemy may make one opportunity attack against the ship, at disadvantage. The ship escapes at the end of that turn."
+        },
+        "img": null,
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "source": {
+      "book": "Paradox 5E",
+      "custom": "Starship Operations",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "crew-role-helmsman",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "crewRole": "helmsman",
+      "costs": {
+        "NOcaManeuver0000": {
+          "tempo": 1
+        },
+        "NOcaAttackPositi": {
+          "tempo": 2
+        },
+        "NOcaRollwiththeP": {
+          "tempo": 2
+        },
+        "NOcaCrazyIvan000": {
+          "tempo": 3
+        },
+        "NOcaFlee00000000": {
+          "tempo": 4
+        }
+      }
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790561834952,
+    "modifiedTime": 1792987095504,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!NOcrewRoleHelm00"
+}

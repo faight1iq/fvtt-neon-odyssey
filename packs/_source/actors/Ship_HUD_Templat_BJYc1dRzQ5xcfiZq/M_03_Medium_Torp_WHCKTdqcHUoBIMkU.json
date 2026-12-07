@@ -1,0 +1,1805 @@
+{
+  "name": "M-03 Medium Torpedo",
+  "type": "vehicle",
+  "folder": "BJYc1dRzQ5xcfiZq",
+  "system": {
+    "traits": {
+      "keel": {
+        "value": 6.6,
+        "units": "ft"
+      },
+      "beam": {
+        "value": 3.3,
+        "units": "ft"
+      },
+      "size": "tiny",
+      "di": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dr": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dv": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dm": {
+        "amount": {},
+        "bypasses": []
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "weight": {
+        "units": "tn",
+        "value": 2
+      },
+      "dimensions": ""
+    },
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "abilities": {
+      "str": {
+        "value": 18,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": "2"
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "dex": {
+        "value": 21,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": "2"
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "con": {
+        "value": 12,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": "2"
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "int": {
+        "value": 10,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": "2"
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "wis": {
+        "value": 12,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": "2"
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "cha": {
+        "value": 0,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": "2"
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      }
+    },
+    "attributes": {
+      "ac": {
+        "calc": "flat",
+        "flat": 16
+      },
+      "init": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonus": ""
+      },
+      "movement": {
+        "units": null,
+        "hover": false,
+        "ignoredDifficultTerrain": [],
+        "walk": "0",
+        "burrow": "0",
+        "climb": "0",
+        "fly": "13",
+        "swim": "0"
+      },
+      "hp": {
+        "max": 5,
+        "temp": 0,
+        "tempmax": 0,
+        "value": 5,
+        "mt": 2
+      },
+      "actions": {
+        "max": 3,
+        "spent": 0,
+        "stations": true,
+        "thresholds": {
+          "0": null,
+          "1": null,
+          "2": null
+        }
+      },
+      "capacity": {
+        "cargo": {
+          "units": "lb"
+        },
+        "creature": ""
+      },
+      "price": {
+        "value": 56350,
+        "denomination": "gp"
+      },
+      "quality": {
+        "value": 4
+      },
+      "travel": {
+        "paces": {},
+        "speeds": {},
+        "time": 24,
+        "units": "mph"
+      }
+    },
+    "crew": {
+      "value": [],
+      "max": 0
+    },
+    "details": {
+      "biography": {
+        "value": "",
+        "public": ""
+      },
+      "type": "space"
+    },
+    "draft": {
+      "value": []
+    },
+    "passengers": {
+      "value": [],
+      "max": 0
+    },
+    "source": {
+      "revision": 1,
+      "rules": "2024"
+    },
+    "cargo": {
+      "crew": [],
+      "passengers": []
+    }
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "draft": 3.3,
+      "baseName": "Medium Torpedo",
+      "era": "Second Resource Rush (2101–2201)",
+      "sizeName": "Tiny",
+      "description": "Tiny, Short Range, Automated, Maneuverable, Iron, Fusion-Powered, Atomic Starship",
+      "mishapNames": [
+        "Break",
+        "Core-Overload",
+        "Crew-Injury",
+        "Defect",
+        "Electrical",
+        "Explosion",
+        "Fire",
+        "Founder",
+        "Fuel-Depletion",
+        "List",
+        "Loss-of-Control",
+        "Loss-of-Power",
+        "Loss-of-Speed",
+        "Misfire",
+        "Radiation",
+        "Vulnerability"
+      ],
+      "powerSurplus": 7,
+      "speed": 13,
+      "movementKey": "fly",
+      "cargo": 0,
+      "shield": {
+        "ac": 0,
+        "acRaised": 16,
+        "charges": 0,
+        "ablativeHp": 0,
+        "ablativeRegen": 0
+      },
+      "stations": [],
+      "analysis": {
+        "v": 2,
+        "hitDie": 4,
+        "hitDice": 1,
+        "berths": 0,
+        "acrobatics": "Advantage",
+        "compartments": {
+          "budget": 4,
+          "used": 4,
+          "left": 0
+        },
+        "power": {
+          "produced": 10,
+          "needed": 3,
+          "net": 7
+        },
+        "combat": {
+          "hitChance": 0.6,
+          "dmgPerRound": 14,
+          "expected": 8.4,
+          "baselineHp": 4,
+          "roundsBaseline": 1,
+          "roundsCopy": 1,
+          "roundsCopyDeflector": null
+        },
+        "checks": [
+          {
+            "key": "shipClass",
+            "ok": true,
+            "label": "Size",
+            "detail": "Tiny (2 tons)"
+          },
+          {
+            "key": "compartments",
+            "ok": true,
+            "label": "Compartments",
+            "detail": "0 left (budget 4, used 4)"
+          },
+          {
+            "key": "power",
+            "ok": true,
+            "label": "Power",
+            "detail": "7 spare (produced 10, needed 3)"
+          },
+          {
+            "key": "berths",
+            "ok": true,
+            "label": "Berths",
+            "detail": "Not needed (Short Range)"
+          },
+          {
+            "key": "armorStr",
+            "ok": true,
+            "label": "Armor STR",
+            "detail": "no requirement"
+          },
+          {
+            "key": "tooBig",
+            "ok": true,
+            "label": "Part sizes",
+            "detail": "OK"
+          },
+          {
+            "key": "req-Habitat",
+            "ok": true,
+            "label": "Habitat",
+            "detail": "Not needed (Short Range)"
+          },
+          {
+            "key": "req-Command & Control",
+            "ok": true,
+            "label": "Command & Control",
+            "detail": "OK"
+          },
+          {
+            "key": "req-Navigation",
+            "ok": true,
+            "label": "Navigation",
+            "detail": "OK"
+          },
+          {
+            "key": "req-Power Systems",
+            "ok": true,
+            "label": "Power Systems",
+            "detail": "OK"
+          },
+          {
+            "key": "req-Propulsion",
+            "ok": true,
+            "label": "Propulsion",
+            "detail": "OK"
+          }
+        ],
+        "tons": 2,
+        "prisoners": 0,
+        "brigCrew": 0,
+        "ammo": {
+          "capacity": {},
+          "weapons": {
+            "JFQxAgjvUaH3BIdR": {
+              "size": "Tiny",
+              "cost": 6,
+              "name": "Boomer Missile (Tiny)"
+            }
+          },
+          "racks": {},
+          "torpedoes": {}
+        }
+      },
+      "level": 1,
+      "prof": 2,
+      "bridgeSceneId": "hetI5LbBdiG49RU3"
+    }
+  },
+  "_id": "WHCKTdqcHUoBIMkU",
+  "img": "modules/fvtt-neon-odyssey/assets/tokens/second-resource-rush/torpedo.png",
+  "prototypeToken": {
+    "name": "M-03 Medium Torpedo",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/fvtt-neon-odyssey/assets/tokens/second-resource-rush/torpedo.png",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "name": "Starship",
+      "type": "equipment",
+      "img": "icons/svg/anchor.svg",
+      "system": {
+        "description": {
+          "value": "<table class=\"no-comp\"><tbody><tr><th>Type</th><td>Starship</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Fire, Explosion, Founder, Listing, Loss-of-Control</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "40-starship",
+        "quantity": 1,
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Ship Type",
+            "id": "40 Starship",
+            "slot": "shipType",
+            "stats": {},
+            "info": {
+              "Type": "Starship"
+            },
+            "mishaps": [
+              "Fire",
+              "Explosion",
+              "Founder",
+              "Listing",
+              "Loss-of-Control"
+            ],
+            "hudSystem": null
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.gV29DDUz65WitAYU",
+          "buildKey": 0
+        }
+      },
+      "sort": 0,
+      "folder": "dEgARpmYTxs0sggf",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "VCdi6FlRiTcHvDiI",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.VCdi6FlRiTcHvDiI"
+    },
+    {
+      "name": "Atomic Pulse",
+      "type": "equipment",
+      "img": "icons/svg/wing.svg",
+      "system": {
+        "description": {
+          "value": "<table class=\"no-comp\"><tbody><tr><th>Propulsion</th><td>Atomic Pulse</td></tr><tr><th>Power Req</th><td>5</td></tr><tr><th>Speed Bonus</th><td>5</td></tr><tr><th>Mishap</th><td>-7</td></tr><tr><th>DEX</th><td>16</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>800</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-3</td></tr><tr><th>speed</th><td>+5</td></tr><tr><th>dex</th><td>+16</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-5</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>800</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Fire, Explosion, Electrical, Radiation, Core-Overload</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "221-atomic-pulse",
+        "quantity": 1,
+        "price": {
+          "value": 800,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Propulsion",
+            "id": "221-Atomic Pulse",
+            "slot": "propulsion",
+            "stats": {
+              "mt": -3,
+              "speed": 5,
+              "dex": 16,
+              "crew": 1,
+              "power": -5,
+              "compartments": -0.125,
+              "cost": 800
+            },
+            "info": {
+              "Propulsion": "Atomic Pulse",
+              "Power Req": 5,
+              "Speed Bonus": 5,
+              "Mishap": -7,
+              "DEX": 16,
+              "Crew": 1,
+              "Cost": 800,
+              "Desc Name": "atomic",
+              "Mishap List": "Crew-Injury,Loss-of-Control,Loss-of-Speed,Fire,Explosion,Electrical,Radiation,Core-Overload",
+              "Compartment %": 0.15
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Loss-of-Control",
+              "Loss-of-Speed",
+              "Fire",
+              "Explosion",
+              "Electrical",
+              "Radiation",
+              "Core-Overload"
+            ],
+            "hudSystem": "propulsion"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.qOEdIAiAjI1a80nS",
+          "buildKey": 1,
+          "station": {
+            "location": "none",
+            "itemId": null
+          }
+        }
+      },
+      "sort": 0,
+      "folder": "myG9qONETfdg8gRq",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "WRDQqpG1vMfOhx0o",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.WRDQqpG1vMfOhx0o"
+    },
+    {
+      "name": "Cladding, Light",
+      "type": "equipment",
+      "img": "icons/svg/shield.svg",
+      "system": {
+        "description": {
+          "value": "<table class=\"no-comp\"><tbody><tr><th>Armor</th><td>Cladding, Light</td></tr><tr><th>Category</th><td>Light</td></tr><tr><th>Base AC</th><td>11</td></tr><tr><th>Max DEX</th><td>24</td></tr><tr><th>Acrobatics</th><td>Advantage</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>ac</th><td>+11</td></tr><tr><th>cost</th><td>500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Defect, Vulnerability</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "101-cladding-light",
+        "quantity": 1,
+        "price": {
+          "value": 500,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Armor",
+            "id": "101-Cladding, Light",
+            "slot": "armor",
+            "stats": {
+              "ac": 11,
+              "cost": 500
+            },
+            "info": {
+              "ID": "101-Cladding, Light",
+              "Armor": "Cladding, Light",
+              "Category": "Light",
+              "Base AC": 11,
+              "Max DEX": 24,
+              "Acrobatics": "Advantage",
+              "Power Req": 0,
+              "Mishap": -1,
+              "Cost": 500,
+              "Desc Name": "armored",
+              "Mishap List": "Defect,Vulnerability",
+              "Compartment %": 0
+            },
+            "mishaps": [
+              "Defect",
+              "Vulnerability"
+            ],
+            "hudSystem": "armor"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.tOtZumSzPMh4e1jg",
+          "buildKey": 3
+        }
+      },
+      "sort": 0,
+      "folder": "rXNnejbEbM24iJ0E",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "K1clcV9pIscJGbc0",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.K1clcV9pIscJGbc0"
+    },
+    {
+      "name": "Basic Computer",
+      "type": "equipment",
+      "img": "icons/svg/clockwork.svg",
+      "system": {
+        "description": {
+          "value": "<p>Standard shipboard computer.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Basic Computer</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>10</td></tr><tr><th>Feature</th><td>—</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+10</td></tr><tr><th>power</th><td>-1</td></tr><tr><th>cost</th><td>1000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "102-basic-computer",
+        "quantity": 1,
+        "price": {
+          "value": 1000,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Nexus Core",
+            "id": "102-Basic Computer",
+            "slot": "nexus",
+            "stats": {
+              "int": 10,
+              "power": -1,
+              "cost": 1000
+            },
+            "info": {
+              "ID": "102-Basic Computer",
+              "Nexus Core": "Basic Computer",
+              "Category": "Tech",
+              "INT": 10,
+              "Feature": "—",
+              "Power Req": 1,
+              "Mishap": -1,
+              "Crew": 0,
+              "Cost": 1000,
+              "Description": "Standard shipboard computer.",
+              "Desc Name": "computerized",
+              "Mishap List": "Electrical,Defect",
+              "Compartment %": 0
+            },
+            "mishaps": [
+              "Electrical",
+              "Defect"
+            ],
+            "hudSystem": "command"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.xzutNrMRVeY0B9NA",
+          "buildKey": 4
+        }
+      },
+      "sort": 0,
+      "folder": "42Gefv1Ssb1n1s6a",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "MZG3iWE3VCqxb1vj",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.MZG3iWE3VCqxb1vj"
+    },
+    {
+      "name": "Aluminum",
+      "type": "equipment",
+      "img": "icons/svg/statue.svg",
+      "system": {
+        "description": {
+          "value": "<table class=\"no-comp\"><tbody><tr><th>Structure</th><td>Aluminum</td></tr><tr><th>Base AC</th><td>12</td></tr><tr><th>Speed Bonus</th><td>1</td></tr><tr><th>Dmg Threshold</th><td>+6</td></tr><tr><th>Cost</th><td>50000</td></tr><tr><th>Factor</th><td>500</td></tr><tr><th>Base</th><td>22</td></tr><tr><th>Ship Adjective</th><td>iron</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>+3</td></tr><tr><th>speed</th><td>+1</td></tr><tr><th>dex</th><td>+1</td></tr><tr><th>con</th><td>+12</td></tr></tbody></table><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "12-aluminum",
+        "quantity": 1,
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Materials",
+            "id": "12-Aluminum",
+            "slot": "material",
+            "stats": {
+              "mt": 3,
+              "speed": 1,
+              "dex": 1,
+              "con": 12
+            },
+            "info": {
+              "ID": "12-Aluminum",
+              "Structure": "Aluminum",
+              "Base AC": 12,
+              "Speed Bonus": 1,
+              "Dmg Threshold": "+6",
+              "Cost": 50000,
+              "Factor": 500,
+              "Base": 22,
+              "Ship Adjective": "iron"
+            },
+            "mishaps": [],
+            "hudSystem": "hull"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.NO30JmONKkVzvqtR",
+          "buildKey": 2
+        }
+      },
+      "sort": 0,
+      "folder": "SpLy9WNmVfW7fY71",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "7WJEhz0CSyQlJrBV",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.7WJEhz0CSyQlJrBV"
+    },
+    {
+      "name": "Telescopic Optics",
+      "type": "equipment",
+      "img": "icons/svg/eye.svg",
+      "system": {
+        "description": {
+          "value": "<p>Long-focus optical arrays.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Telescopic Optics</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>WIS</th><td>12</td></tr><tr><th>Sense</th><td>Advantage on Perception at long range</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>2000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>wis</th><td>+12</td></tr><tr><th>cost</th><td>2000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Break, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "102-telescopic-optics",
+        "quantity": 1,
+        "price": {
+          "value": 2000,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Sensory Gear",
+            "id": "102-Telescopic Optics",
+            "slot": "sensory",
+            "stats": {
+              "wis": 12,
+              "cost": 2000
+            },
+            "info": {
+              "ID": "102-Telescopic Optics",
+              "Sensory Gear": "Telescopic Optics",
+              "Category": "Tech",
+              "WIS": 12,
+              "Sense": "Advantage on Perception at long range",
+              "Power Req": 0,
+              "Mishap": -1,
+              "Crew": 0,
+              "Cost": 2000,
+              "Description": "Long-focus optical arrays.",
+              "Desc Name": "telescopic",
+              "Mishap List": "Break,Defect",
+              "Compartment %": 0
+            },
+            "mishaps": [
+              "Break",
+              "Defect"
+            ],
+            "hudSystem": "navigation"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.ek3qtwyFMJSLqywE",
+          "buildKey": 5
+        }
+      },
+      "sort": 0,
+      "folder": "uTO5N1lhelz392Ov",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "zyC0YrhpNfeiNc2w",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.zyC0YrhpNfeiNc2w"
+    },
+    {
+      "name": "Fusion",
+      "type": "equipment",
+      "img": "icons/svg/lightning.svg",
+      "system": {
+        "description": {
+          "value": "<table class=\"no-comp\"><tbody><tr><th>Power Source</th><td>Fusion</td></tr><tr><th>Power</th><td>20</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>STR</th><td>22</td></tr><tr><th>Daily Burn Rate</th><td>2</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>20000</td></tr><tr><th>Fuel Size</th><td>1</td></tr><tr><th>Descriptive Name</th><td>fusion</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>str</th><td>+22</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>+20</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>20000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Power, Fire, Explosion, Radiation, Core-Overload, Fuel-Depletion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "211-fusion",
+        "quantity": 1,
+        "price": {
+          "value": 20000,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Power Source",
+            "id": "211-Fusion",
+            "slot": "power",
+            "stats": {
+              "mt": -1,
+              "str": 22,
+              "crew": 1,
+              "power": 20,
+              "compartments": -0.125,
+              "cost": 20000
+            },
+            "info": {
+              "Power Source": "Fusion",
+              "Power": 20,
+              "Mishap": -3,
+              "STR": 22,
+              "Daily Burn Rate": 2,
+              "Crew": 1,
+              "Cost": 20000,
+              "Fuel Size": 1,
+              "Descriptive Name": "fusion",
+              "Mishap List": "Crew-Injury,Loss-of-Power,Fire,Explosion,Radiation,Core-Overload,Fuel-Depletion",
+              "Compartment %": 0.15
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Loss-of-Power",
+              "Fire",
+              "Explosion",
+              "Radiation",
+              "Core-Overload",
+              "Fuel-Depletion"
+            ],
+            "hudSystem": "power"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.x4FwZY4iXEilbNRx",
+          "buildKey": 6,
+          "station": {
+            "location": "none",
+            "itemId": null
+          }
+        }
+      },
+      "sort": 0,
+      "folder": "i3sDS1mtSFL0PUNj",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "86eggiWrtgXbjN4h",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.86eggiWrtgXbjN4h"
+    },
+    {
+      "name": "Short Range",
+      "type": "equipment",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": {
+          "value": "<table class=\"no-comp\"><tbody><tr><th>Descriptor</th><td>Short Range</td></tr></tbody></table><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "100-short-range",
+        "quantity": 1,
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Descriptors",
+            "id": "100 Short Range",
+            "slot": "descriptor",
+            "stats": {},
+            "info": {
+              "Descriptor": "Short Range"
+            },
+            "mishaps": [],
+            "hudSystem": null
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.K8fB4ljCXWpGNQe9"
+        }
+      },
+      "sort": 0,
+      "folder": "hy0ezXfWQMBq3HuY",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "KehoJ7DboRkIeVQz",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.KehoJ7DboRkIeVQz"
+    },
+    {
+      "name": "Automated",
+      "type": "equipment",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": {
+          "value": "<table class=\"no-comp\"><tbody><tr><th>Descriptor</th><td>Automated</td></tr></tbody></table><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "110-automated",
+        "quantity": 1,
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Descriptors",
+            "id": "110 Automated",
+            "slot": "descriptor",
+            "stats": {},
+            "info": {
+              "Descriptor": "Automated"
+            },
+            "mishaps": [],
+            "hudSystem": null
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.xra45Yt5pTTI9SmR"
+        }
+      },
+      "sort": 0,
+      "folder": "hy0ezXfWQMBq3HuY",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "qZnAZHBhY7IlcSb5",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.qZnAZHBhY7IlcSb5"
+    },
+    {
+      "name": "Maneuverable",
+      "type": "equipment",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": {
+          "value": "<table class=\"no-comp\"><tbody><tr><th>Descriptor</th><td>Maneuverable</td></tr><tr><th>Mishap</th><td>2</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>speed</th><td>+2</td></tr><tr><th>ac</th><td>-2</td></tr><tr><th>hpPct</th><td>-0.1</td></tr><tr><th>mt</th><td>+1</td></tr></tbody></table><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "90-maneuverable",
+        "quantity": 1,
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Descriptors",
+            "id": "90 Maneuverable",
+            "slot": "descriptor",
+            "stats": {
+              "speed": 2,
+              "ac": -2,
+              "hpPct": -0.1,
+              "mt": 1
+            },
+            "info": {
+              "Descriptor": "Maneuverable",
+              "Mishap": "2"
+            },
+            "mishaps": [],
+            "hudSystem": null
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.6nDSaKoSGBWipFG6"
+        }
+      },
+      "sort": 0,
+      "folder": "hy0ezXfWQMBq3HuY",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3,
+        "aydGssimF4wx2LV4": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "jb3wDhxa7Cazl4vM",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.jb3wDhxa7Cazl4vM"
+    },
+    {
+      "name": "Boomer Warhead (Medium)",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "system": {
+        "description": {
+          "value": "<p>Boomer Warhead (Medium): fits a Torpedo (Medium). When its torpedo ends its move at Point Blank of its target, it makes one attack. Hit: 4d6 thunder damage. The torpedo detonates, hit or miss. On a hit, add a Standard Rupture mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Boomer Warhead (Medium)</td></tr><tr><th>Delivery</th><td>Warhead</td></tr><tr><th>Energy</th><td>Boomer</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d6</td></tr><tr><th>Damage Type</th><td>Thunder</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>31250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>31250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "1002-boomer-warhead-medium",
+        "quantity": 1,
+        "price": {
+          "value": 31250,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "siege",
+          "baseItem": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "damage": {
+          "base": {
+            "number": 4,
+            "denomination": 6,
+            "types": [
+              "thunder"
+            ],
+            "custom": {
+              "enabled": false
+            },
+            "bonus": "",
+            "scaling": {
+              "number": 1
+            }
+          },
+          "versatile": {
+            "types": [],
+            "custom": {
+              "enabled": false
+            },
+            "scaling": {
+              "number": 1
+            }
+          }
+        },
+        "properties": [],
+        "equipped": true,
+        "proficient": 1,
+        "activities": {
+          "6LPh8SuubFuOA48S": {
+            "_id": "6LPh8SuubFuOA48S",
+            "type": "attack",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "attack": {
+              "ability": "none",
+              "bonus": "",
+              "flat": false,
+              "critical": {
+                "threshold": null
+              },
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            },
+            "range": {
+              "value": "",
+              "units": "self",
+              "special": "PB",
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "img": null,
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "ammunition": {},
+        "armor": {}
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Weapons",
+            "id": "1002-Boomer Warhead (Medium)",
+            "slot": "weapon",
+            "stats": {
+              "compartments": -2,
+              "cost": 31250
+            },
+            "info": {
+              "ID": "1002-Boomer Warhead (Medium)",
+              "Weapon": "Boomer Warhead (Medium)",
+              "Delivery": "Warhead",
+              "Energy": "Boomer",
+              "Size": "Medium",
+              "Damage": "4d6",
+              "Damage Type": "Thunder",
+              "Range": "PB",
+              "Crew": 0,
+              "Power Req": 0,
+              "Mishap": -1,
+              "Cost": 31250,
+              "Desc Name": "1002 Boomer Warhead (Medium)",
+              "Description": "Boomer Warhead (Medium): fits a Torpedo (Medium). When its torpedo ends its move at Point Blank of its target, it makes one attack. Hit: 4d6 thunder damage. The torpedo detonates, hit or miss. On a hit, add a Standard Rupture mishap to the area of the ship that was hit.",
+              "Mishap List": "Misfire,Explosion",
+              "Compartments": 2
+            },
+            "mishaps": [
+              "Misfire",
+              "Explosion"
+            ],
+            "hudSystem": "weapons",
+            "size": "Medium",
+            "powerRate": 0
+          },
+          "rangeBand": "PB",
+          "crew": 0,
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.z9BjgbQlGgvko5mI",
+          "facing": "bow",
+          "station": {
+            "location": "none",
+            "itemId": null
+          }
+        }
+      },
+      "sort": 0,
+      "folder": "5SfO7uvmrg62zsJa",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_id": "slqQTbQIFmj4sYuJ",
+      "_key": "!actors.items!WHCKTdqcHUoBIMkU.slqQTbQIFmj4sYuJ"
+    }
+  ],
+  "effects": [],
+  "sort": 0,
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1796610914838,
+    "modifiedTime": 1796610914838,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_key": "!actors!WHCKTdqcHUoBIMkU"
+}

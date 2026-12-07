@@ -1,0 +1,929 @@
+{
+  "name": "Twelve Easy Parsecs — Start",
+  "folder": "Ef5LNqSH3PZYWqbs",
+  "width": 3072,
+  "height": 2048,
+  "padding": 0,
+  "backgroundColor": "#000000",
+  "background": {
+    "src": "modules/fvtt-neon-odyssey/assets/ui/5LGT-1-landing-bg-starbolt.webp",
+    "anchorX": 0,
+    "anchorY": 0,
+    "offsetX": 0,
+    "offsetY": 0,
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0,
+    "tint": "#ffffff",
+    "alphaThreshold": 0
+  },
+  "grid": {
+    "type": 0,
+    "size": 140,
+    "distance": 5,
+    "units": "ft",
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2
+  },
+  "tokenVision": false,
+  "fog": {
+    "exploration": false,
+    "overlay": null,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+      "enabled": true,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "darknessLock": false,
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "adventure": "5LGT-1",
+      "role": "landing",
+      "partyCards": {
+        "slots": [
+          {
+            "x": 970,
+            "y": 1634,
+            "w": 272,
+            "h": 384
+          },
+          {
+            "x": 1270,
+            "y": 1634,
+            "w": 272,
+            "h": 384
+          },
+          {
+            "x": 1570,
+            "y": 1634,
+            "w": 272,
+            "h": 384
+          },
+          {
+            "x": 1870,
+            "y": 1634,
+            "w": 272,
+            "h": 384
+          },
+          {
+            "x": 2170,
+            "y": 1634,
+            "w": 272,
+            "h": 384
+          },
+          {
+            "x": 2470,
+            "y": 1634,
+            "w": 272,
+            "h": 384
+          },
+          {
+            "x": 2770,
+            "y": 1634,
+            "w": 272,
+            "h": 384
+          }
+        ]
+      }
+    }
+  },
+  "_id": "Aj5cpdy2uEwsOXg2",
+  "active": true,
+  "navigation": true,
+  "navOrder": 0,
+  "foreground": null,
+  "foregroundElevation": null,
+  "thumb": "modules/fvtt-neon-odyssey/assets/scenes/thumbs/Aj5cpdy2uEwsOXg2-thumb.webp",
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "templates": [],
+  "tiles": [
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/5LGT-1-plaque.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 40,
+      "y": 1747,
+      "width": 900,
+      "height": 293,
+      "sort": 5,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "landing-entrance"
+        },
+        "monks-active-tiles": {
+          "active": true,
+          "trigger": [
+            "enter"
+          ],
+          "restriction": "all",
+          "controlled": "all",
+          "pertoken": false,
+          "minrequired": 0,
+          "chance": 100,
+          "name": "Board the Eleventh Hour",
+          "actions": [
+            {
+              "id": "ogRb6cCPKn69ubhy",
+              "action": "teleport",
+              "data": {
+                "entity": {
+                  "id": "token",
+                  "name": "Triggering Token"
+                },
+                "location": {
+                  "x": 1540,
+                  "y": 4200,
+                  "sceneId": "8mbJWMYunW1DHJ0Z"
+                },
+                "position": "center",
+                "remotesnap": true,
+                "animatepan": true,
+                "triggerremote": true,
+                "deletesource": true,
+                "preservesettings": true,
+                "avoidtokens": true,
+                "colour": "#3fe0c8"
+              }
+            }
+          ]
+        }
+      },
+      "_id": "LvxOFFJsvz5nPq3K",
+      "elevation": 0,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-panel.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 970,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 0,
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-panel",
+          "slot": 0
+        }
+      },
+      "_id": "fy7hpG1u8lU0PepU",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-border.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 970,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 20,
+      "sort": 1,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-border",
+          "slot": 0
+        },
+        "levels": {
+          "showIfAbove": true,
+          "noFogHide": true
+        },
+        "betterroofs": {
+          "brMode": 0
+        }
+      },
+      "_id": "c6Fc1yE7wjt0wZ7x",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-panel.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1270,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 0,
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-panel",
+          "slot": 1
+        }
+      },
+      "_id": "SyM1cwukEIm686wI",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-border.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1270,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 20,
+      "sort": 1,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-border",
+          "slot": 1
+        },
+        "levels": {
+          "showIfAbove": true,
+          "noFogHide": true
+        },
+        "betterroofs": {
+          "brMode": 0
+        }
+      },
+      "_id": "xrsMsEGkmmvCrjtN",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-panel.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1570,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 0,
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-panel",
+          "slot": 2
+        }
+      },
+      "_id": "Wori6S4WwQgAsS1U",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-border.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1570,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 20,
+      "sort": 1,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-border",
+          "slot": 2
+        },
+        "levels": {
+          "showIfAbove": true,
+          "noFogHide": true
+        },
+        "betterroofs": {
+          "brMode": 0
+        }
+      },
+      "_id": "E9UflGIucGCI6vjE",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-panel.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1870,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 0,
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-panel",
+          "slot": 3
+        }
+      },
+      "_id": "eXa5fcdH7fSA0QzC",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-border.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1870,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 20,
+      "sort": 1,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-border",
+          "slot": 3
+        },
+        "levels": {
+          "showIfAbove": true,
+          "noFogHide": true
+        },
+        "betterroofs": {
+          "brMode": 0
+        }
+      },
+      "_id": "tlDhPGrf3GhaYGbi",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-panel.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2170,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 0,
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-panel",
+          "slot": 4
+        }
+      },
+      "_id": "vth8klikzmMgekJp",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-border.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2170,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 20,
+      "sort": 1,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-border",
+          "slot": 4
+        },
+        "levels": {
+          "showIfAbove": true,
+          "noFogHide": true
+        },
+        "betterroofs": {
+          "brMode": 0
+        }
+      },
+      "_id": "69r2CiW6YJycbCHi",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-panel.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2470,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 0,
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-panel",
+          "slot": 5
+        }
+      },
+      "_id": "ywqIkoxJzMnRzfeh",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-border.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2470,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 20,
+      "sort": 1,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-border",
+          "slot": 5
+        },
+        "levels": {
+          "showIfAbove": true,
+          "noFogHide": true
+        },
+        "betterroofs": {
+          "brMode": 0
+        }
+      },
+      "_id": "DJqrAv26754sVsQB",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-panel.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2770,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 0,
+      "sort": 0,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-panel",
+          "slot": 6
+        }
+      },
+      "_id": "bRxLnfmZGWEXucNU",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    },
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/ui/party-card-border.webp",
+        "fit": "fill",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2770,
+      "y": 1634,
+      "width": 272,
+      "height": 384,
+      "locked": true,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "elevation": 20,
+      "sort": 1,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "role": "card-border",
+          "slot": 6
+        },
+        "levels": {
+          "showIfAbove": true,
+          "noFogHide": true
+        },
+        "betterroofs": {
+          "brMode": 0
+        }
+      },
+      "_id": "1UzuyC1PzzBbdKo0",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      }
+    }
+  ],
+  "walls": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1796525951333,
+    "modifiedTime": 1796527855356,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  }
+}

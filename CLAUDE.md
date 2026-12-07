@@ -13,12 +13,21 @@ engine, and the adventure Twelve Easy Parsecs (solo 5LGT-1, party 5LGT-2). See R
 
 ## Rules for every change
 - Compendium packs (`packs/<name>/`) are compiled LevelDB. **Never edit `.ldb`/`.log` files by hand.**
-  - Until story #11 lands there is no pack source. A story that needs to change compendium content waits for #11
-    (block it: **Blocked by:** #11).
-  - After #11: the JSON under `packs/_source/<pack>/` is the source of record. Edit the JSON, then rebuild the packs
-    with the command #11 documents here, and commit the source and the rebuilt packs together.
+  - The JSON under `packs/_source/<pack>/` is the source of record: one file per document, compendium folders as
+    directories (`_Folder.json` in each), Adventure contents in their own files under the adventure's directory.
+    Names are the first 16 characters of the document name plus `_<id>`, which keeps paths under the Windows limit;
+    a new file follows the same pattern (the build reads every `.json` under the pack's folder, whatever its name).
+    The LevelDB packs are build output, still committed (the checkout is the installed module and the release zips
+    it; the release leaves `packs/_source` out).
+  - Setup once per checkout: `npm install` (repository root; installs `@foundryvtt/foundryvtt-cli`).
+  - A content story edits `packs/_source/<pack>/`, runs `npm run build:packs` (all packs; `node
+    tools/pack-source.mjs build <pack> ...` for some), and commits the source and the rebuilt `packs/<pack>/` files
+    together. A new document gets a new 16-character `_id` and a matching `_key` (`!items!<id>`, `!actors!<id>`, ...).
+  - `npm run unpack:packs` rewrites `packs/_source` from the LevelDB packs. Use it only when the packs were changed in
+    Foundry (for example John edited a compendium); then commit the new source.
   - Foundry must be closed to build packs (it locks them). The runner only starts while Foundry is closed; a session
     that finds Foundry open anyway blocks with **Blocked on:** foundry.
+  - `packs/*/LOCK`, `LOG` and `LOG.old` are ignored by git; LevelDB rewrites them on every open.
 - **The world folder is read-only.** Read world data (for example ship actors in `neon-oddyssey`) by unpacking it to
   a temporary folder outside the checkout; never write to the world. Content John wants in the module goes into the
   module's packs.

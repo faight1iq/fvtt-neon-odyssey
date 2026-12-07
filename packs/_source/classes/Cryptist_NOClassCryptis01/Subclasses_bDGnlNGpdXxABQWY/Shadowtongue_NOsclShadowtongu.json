@@ -1,0 +1,126 @@
+{
+  "_id": "NOsclShadowtongu",
+  "name": "Shadowtongue",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_cryptist_shadowtongue.webp",
+  "folder": "bDGnlNGpdXxABQWY",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Control the Living and the Dead with a Whisper Shadowtongues have uncovered the truths of mortal life essence and the ways in which the Harmony flows through living things, and they have learned how to manipulate and dominate it with their voice alone. They whisper secret frequencies to twist emotion and desire toward their aims, eventually discovering how to sever one’s connection to the Harmony to bind mind, body, and soul to their will. Many Shadowtongues find themselves in positions of power, guiding the galaxy from the shadows, while others forgo the concerns of the living and fully embrace the curse of undeath.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner’s Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "shadowtongue",
+    "classIdentifier": "cryptist",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "b482e9b8fd7b9b5f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfShadowSpell0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfInsidWhisp00",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "26fe0addbc777f49",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfSilentProxy0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfSpokenSever0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "ad516758a04701d7",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfDominVoice00",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 10,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "909cfd5cb6faa421",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcfWhisperInfl0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Subclass Features"
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790093113569,
+    "modifiedTime": 1790093929962,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NOsclShadowtongu"
+}

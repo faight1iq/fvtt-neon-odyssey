@@ -1,0 +1,224 @@
+{
+  "_id": "ShHkwZciXPjtUeNU",
+  "name": "Plasma Bolter (Gargantuan)",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": {
+      "value": "<p>Plasma Bolter (Gargantuan): Ranged weapon attack, range Short–Long. Hit: 29d4 radiant damage. Disadvantage on attacks at PB.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Plasma Bolter (Gargantuan)</td></tr><tr><th>Delivery</th><td>Bolter</td></tr><tr><th>Energy</th><td>Plasma</td></tr><tr><th>Size</th><td>Gargantuan</td></tr><tr><th>Damage</th><td>29d4</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>8</td></tr><tr><th>Power Req</th><td>8</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>4500000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+8</td></tr><tr><th>power</th><td>-8</td></tr><tr><th>compartments</th><td>-453</td></tr><tr><th>cost</th><td>4500000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey Starship Design Studio",
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identifier": "726-plasma-bolter-gargantuan",
+    "quantity": 1,
+    "price": {
+      "value": 4500000,
+      "denomination": "gp"
+    },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "type": {
+      "value": "siege",
+      "baseItem": ""
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "damage": {
+      "base": {
+        "number": 29,
+        "denomination": 4,
+        "types": [
+          "radiant"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "bonus": "",
+        "scaling": {
+          "number": 1
+        }
+      },
+      "versatile": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      }
+    },
+    "properties": [],
+    "equipped": true,
+    "proficient": 1,
+    "activities": {
+      "yFAbtDnEczt9gv1w": {
+        "_id": "yFAbtDnEczt9gv1w",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false,
+          "condition": ""
+        },
+        "attack": {
+          "ability": "none",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "value": "ranged",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "Short–Long",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {},
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "img": null,
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "crew": {
+      "value": []
+    },
+    "ammunition": {},
+    "armor": {}
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "component": {
+        "v": 2,
+        "tab": "Weapons",
+        "id": "726-Plasma Bolter (Gargantuan)",
+        "slot": "weapon",
+        "stats": {
+          "mt": -1,
+          "crew": 8,
+          "power": -8,
+          "compartments": -453,
+          "cost": 4500000
+        },
+        "info": {
+          "ID": "726-Plasma Bolter (Gargantuan)",
+          "Weapon": "Plasma Bolter (Gargantuan)",
+          "Delivery": "Bolter",
+          "Energy": "Plasma",
+          "Size": "Gargantuan",
+          "Damage": "29d4",
+          "Damage Type": "Radiant",
+          "Range": "Short–Long",
+          "Crew": 8,
+          "Power Req": 8,
+          "Mishap": -2,
+          "Cost": 4500000,
+          "Desc Name": "726 Plasma Bolter (Gargantuan)",
+          "Description": "Plasma Bolter (Gargantuan): Ranged weapon attack, range Short–Long. Hit: 29d4 radiant damage. Disadvantage on attacks at PB.",
+          "Mishap List": "Crew-Injury,Misfire,Targeting-Failure,Electrical,Fire",
+          "Compartments": 453
+        },
+        "mishaps": [
+          "Crew-Injury",
+          "Misfire",
+          "Targeting-Failure",
+          "Electrical",
+          "Fire"
+        ],
+        "hudSystem": "weapons",
+        "size": "Gargantuan",
+        "powerRate": 1
+      },
+      "rangeBand": "Short–Long",
+      "crew": 8
+    }
+  },
+  "sort": 0,
+  "folder": "HqXCk5VhaxlheXPz",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1791936566925,
+    "modifiedTime": 1791936566925,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "_key": "!items!ShHkwZciXPjtUeNU"
+}

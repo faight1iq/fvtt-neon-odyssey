@@ -1,0 +1,148 @@
+{
+  "_id": "f0558a4b4fb62dbe",
+  "name": "Boomdoctor",
+  "type": "subclass",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_machinist_boomdoctor.webp",
+  "folder": "pQLUujvDGCSKBYSy",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>Engineer Chaos with Unstable Concoctions and Gizmos Boomdoctors are Machinists who delve into the strange and unreliable sciences to create madcap inventions with wild and unpredictable effects. They typically have a love of explosions, whether from the volatile chemical bombs they concoct or through deadly experiments they conduct on their foes with their prototype gadgets. Some Boomdoctors discover ways to master and control their strange inventions, but occasionally, one pushes the boundaries of reasonable science so far that they inevitably get caught in their own blast.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "boomdoctor",
+    "classIdentifier": "machinist",
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "advancement": [
+      {
+        "_id": "2ef8441c410d1ecf",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.3500a94f603c2e5a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.78967048a26e2c42",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.2433b6abb538e4fc",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "7e4bdcfd269b5c30",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.33f54558e2734de1",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.b902320b2f174ff5",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 5,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "b53ef7a1a1cff108",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.ba2a5991f7c90d50",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 9,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "e8901587b2449ef0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.67a46d15ac82a133",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 15,
+        "title": "Subclass Features"
+      },
+      {
+        "_id": "NeBoomdoctorBoom",
+        "type": "Trait",
+        "level": 3,
+        "title": "Boomdoctor’s Toolbox",
+        "hint": "You gain proficiency with Chemist’s Supplies. If you already have this proficiency, you gain proficiency with one other type of Crafter’s Tools of your choice.",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "tool:chemistssupplies"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      }
+    ]
+  },
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1790192746947,
+    "modifiedTime": 1790202674556,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!f0558a4b4fb62dbe"
+}

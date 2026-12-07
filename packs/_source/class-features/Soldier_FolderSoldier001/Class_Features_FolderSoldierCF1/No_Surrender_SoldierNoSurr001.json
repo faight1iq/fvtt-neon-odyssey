@@ -1,0 +1,66 @@
+{
+  "_id": "SoldierNoSurr001",
+  "name": "No Surrender",
+  "type": "feat",
+  "img": "icons/magic/life/heart-shadow-red.webp",
+  "folder": "FolderSoldierCF1",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>When war and strife try to break you, you refuse to yield. If you fail a saving throw, you can reroll it with a bonus equal to your Soldier level. You must use the new roll, and you can’t use this feature again until you finish a Long Rest.</p><p>You can use this feature twice before a Long Rest starting at level 13 and three times before a Long Rest starting at 17.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Outrunner's Handbook v0.1.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "identifier": "no-surrender",
+    "prerequisites": {
+      "level": 9,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": [],
+    "requirements": "",
+    "activities": {},
+    "uses": {
+      "max": "@scale.soldier.no-surrender",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "enchant": {},
+    "crewed": false,
+    "advancement": {}
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "coreVersion": "13.351",
+    "systemVersion": "5.3.3"
+  },
+  "_key": "!items!SoldierNoSurr001"
+}

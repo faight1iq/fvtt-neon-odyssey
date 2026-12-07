@@ -1,0 +1,386 @@
+{
+  "name": "Sector Map",
+  "active": false,
+  "navigation": true,
+  "navOrder": 0,
+  "background": {
+    "src": null,
+    "anchorX": 0,
+    "anchorY": 0,
+    "offsetX": 0,
+    "offsetY": 0,
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0,
+    "tint": "#ffffff",
+    "alphaThreshold": 0
+  },
+  "foreground": null,
+  "foregroundElevation": null,
+  "thumb": "modules/fvtt-neon-odyssey/assets/scenes/thumbs/9VZMcqy9L1NFZk69-thumb.webp",
+  "width": 4000,
+  "height": 4000,
+  "padding": 0,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "backgroundColor": "#000000",
+  "grid": {
+    "type": 5,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#ffffff",
+    "alpha": 0.55,
+    "distance": 0.5,
+    "units": "ls"
+  },
+  "tokenVision": false,
+  "fog": {
+    "exploration": true,
+    "overlay": null,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/tokens/tep/starbolt-top.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 0.4,
+        "scaleY": 0.4,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "actorLink": true,
+      "disposition": 1,
+      "name": "Eleventh Hour",
+      "displayName": 0,
+      "width": 1,
+      "height": 1,
+      "lockRotation": false,
+      "rotation": 300,
+      "alpha": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "sectorFit": {
+            "width": 1,
+            "height": 1,
+            "scaleX": 0.55,
+            "scaleY": 0.55
+          }
+        }
+      },
+      "actorId": "qKfLvjnwNATCVdCS",
+      "x": 2165,
+      "y": 2150,
+      "hidden": false,
+      "shape": 4,
+      "_id": "DqEV6TYN5GDSsdgF",
+      "delta": {
+        "_id": "DqEV6TYN5GDSsdgF",
+        "system": {},
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "items": [],
+        "effects": [],
+        "ownership": null
+      },
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": []
+    }
+  ],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "templates": [],
+  "tiles": [
+    {
+      "texture": {
+        "src": "modules/fvtt-neon-odyssey/assets/tiles/UI/no-ship-space-foreground.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": -1039,
+      "y": -550,
+      "width": 6000,
+      "height": 6000,
+      "elevation": 0,
+      "sort": 0,
+      "occlusion": {
+        "mode": 0,
+        "alpha": 0
+      },
+      "_id": "Cde1xFBUoqVb8xZy",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "tokenmagic": {
+          "filters": [
+            {
+              "tmFilters": {
+                "tmFilterId": "letsShine",
+                "tmFilterInternalId": "YjZTVGHikoRzszkg",
+                "tmFilterType": "xbloom",
+                "tmFilterOwner": "aydGssimF4wx2LV4",
+                "tmParams": {
+                  "filterType": "xbloom",
+                  "filterId": "letsShine",
+                  "threshold": 0.35,
+                  "bloomScale": 0,
+                  "brightness": 1,
+                  "blur": 0.05,
+                  "padding": 5,
+                  "quality": 15,
+                  "blendMode": 0,
+                  "animated": {
+                    "bloomScale": {
+                      "active": true,
+                      "loopDuration": 20000,
+                      "animType": "syncCosOscillation",
+                      "val1": 0,
+                      "val2": 2.1
+                    },
+                    "threshold": {
+                      "active": false,
+                      "loopDuration": 10000,
+                      "animType": "syncCosOscillation",
+                      "val1": 0,
+                      "val2": 1.9
+                    }
+                  },
+                  "updateId": "f9YJAzPW1S94oCdd",
+                  "rank": 10012,
+                  "enabled": true,
+                  "placeableId": "Cde1xFBUoqVb8xZy",
+                  "filterInternalId": "YjZTVGHikoRzszkg",
+                  "filterOwner": "aydGssimF4wx2LV4",
+                  "placeableType": "Tile"
+                }
+              }
+            }
+          ]
+        },
+        "monks-active-tiles": {
+          "name": "",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "all",
+          "trigger": [
+            "enter"
+          ],
+          "allowpaused": false,
+          "usealpha": false,
+          "pointer": false,
+          "vision": true,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [],
+          "files": []
+        },
+        "tile-scroll": {
+          "enableScroll": true,
+          "scrollDirection": 0,
+          "enableRotate": true,
+          "scrollSpeed": 0.001,
+          "repeatx": 20,
+          "repeaty": 20,
+          "pivotx": 0,
+          "pivoty": 0,
+          "offsetx": 0,
+          "offsety": 0,
+          "parallax": 0
+        },
+        "tagger": {},
+        "betterroofs": {
+          "brMode": false,
+          "occlusionLinkId": "",
+          "occlusionLinkSource": false
+        },
+        "fvtt-neon-odyssey": {
+          "sectorMap": true
+        }
+      }
+    }
+  ],
+  "walls": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "vFomdlVTEvYHpUSX",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "aydGssimF4wx2LV4": 3,
+    "30L3FC4aX0Mz5BDU": 3
+  },
+  "flags": {
+    "wall-height": {
+      "advancedVision": true
+    },
+    "fxmaster": {
+      "effects": {}
+    },
+    "fvtt-neon-odyssey": {
+      "sectorMap": true,
+      "adventure": "5LGT-1",
+      "slug": "brine-run",
+      "role": "sector"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1793551856278,
+    "modifiedTime": 1793571502851,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "navName": "Sector Map",
+  "_id": "9VZMcqy9L1NFZk69"
+}
