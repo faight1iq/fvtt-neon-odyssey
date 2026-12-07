@@ -23,7 +23,118 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactSentinel0001": {
+        "_id": "NOactSentinel0001",
+        "type": "utility",
+        "name": "Remote Fire",
+        "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "See and hear through a turret as if standing in its space until the start of your next turn. You have the Blinded and Deafened conditions with regard to your body for that time. Turrets within 500 feet can be activated."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "1",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        },
+        "effects": []
+      },
+      "NOactSentinel0002": {
+        "_id": "NOactSentinel0002",
+        "type": "utility",
+        "name": "Sentry Gun",
+        "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "A creature without the Invisible condition moves to or appears in a space within 30 feet of the turret"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "See through the turret until the end of the turn, and use its Flash Charge, Rivet Burst, or Plasma Arc action targeting the triggering creature."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "1",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        },
+        "effects": []
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
