@@ -2,7 +2,7 @@
   "id": "fvtt-neon-odyssey",
   "title": "Foundry VTT Neon Odyssey -by Faight",
   "description": "A custom Foundry VTT Port for Neon Odyssey",
-  "version": "261206.13.10",
+  "version": "261206.21.38",
   "compatibility": {
     "minimum": "1",
     "verified": "13.351",
@@ -30,7 +30,7 @@
         "compatibility": {
           "minimum": "1.13.5.1"
         },
-        "reason": "Required by Token Magic FX and Tile Scroll."
+        "reason": "Required by Token Magic FX, Tile Scroll and Token Attacher."
       },
       {
         "id": "tagger",
@@ -76,6 +76,15 @@
           "minimum": "1.0.7"
         },
         "reason": "Guided character creation for Neon Odyssey characters."
+      },
+      {
+        "id": "token-attacher",
+        "type": "module",
+        "manifest": "https://github.com/KayelGee/token-attacher/releases/download/v4.6.12/module.json",
+        "compatibility": {
+          "minimum": "4.6.12"
+        },
+        "reason": "Keeps each spinning asteroid tile attached to its asteroid token on sector maps, and builds the bridge HUD components."
       }
     ]
   },
@@ -268,6 +277,7 @@
   "manifest": "https://github.com/faight1iq/fvtt-neon-odyssey/releases/latest/download/module.json",
   "download": "https://github.com/faight1iq/fvtt-neon-odyssey/releases/latest/download/module.zip",
   "esmodules": [
+    "scripts/weapon-properties.mjs",
     "scripts/register-weapons.mjs",
     "scripts/register-tools.mjs",
     "scripts/starship-designer.mjs",

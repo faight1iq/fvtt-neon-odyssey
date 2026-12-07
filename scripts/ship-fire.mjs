@@ -138,6 +138,12 @@ async function pickShot(solutions, mode, action, ship = null, die = null) {
 /** Fire one weapon at one target and send the hit to the GM. */
 export async function fireShot({ solution, mode, empowered = false, shooter }) {
   const { item, activity, target } = solution;
+  // Rolling the ship's weapon needs Owner on the ship (dnd5e updates the item: ammo, uses). Without it the
+  // roll silently does nothing, which is what players saw on Sqyre (issue #3). Say why instead.
+  if ( !item.actor?.isOwner ) {
+    ui.notifications.warn(`You need Owner permission on ${item.actor?.name ?? "the ship"} to fire its weapons. Ask the GM to give the crew Owner on the ship.`);
+    return null;
+  }
   // Target the ship so the dnd5e cards show it.
   target.object?.setTarget(true, { releaseOthers: true, groupSelection: false });
   // A missile gives the target's Navigator a Countermeasures reaction: Disadvantage on this attack.

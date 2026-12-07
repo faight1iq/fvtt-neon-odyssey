@@ -127,3 +127,14 @@
 
 /* Rally Command die armed for the next roll. */
 .nsh-side-btn.nsh-armed { box-shadow: 0 0 8px 2px #ffcc33; border-color: #ffcc33; color: #ffcc33; }
+
+/* Station option slot badge (issue #5): B = Bonus Action, R = Reaction. */
+#no-ship-hud .nsh-act { position: relative; }
+#no-ship-hud .nsh-kind {
+  position: absolute; top: 1px; right: 1px; min-width: 14px; height: 14px; padding: 0 2px; border-radius: 3px;
+  font: bold 10px/14px sans-serif; text-align: center; color: #000; pointer-events: none; z-index: 2;
+}
+#no-ship-hud .nsh-kind-bonus .nsh-kind { background: #f6c343; }
+#no-ship-hud .nsh-kind-reaction .nsh-kind { background: #6fd0ff; }
+#no-ship-hud .nsh-kind-bonus { border-color: #f6c343; }
+#no-ship-hud .nsh-kind-reaction { border-color: #6fd0ff; }

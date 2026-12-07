@@ -15,6 +15,7 @@
 // the whole HUD fits.
 
 import { FACINGS, GUNNER_FACINGS, LOCATION_KEYS, stationLocation } from "./starship-calc.mjs";
+import { ensureTemplates, HUD_TEMPLATES } from "./hud-templates.mjs";
 
 /** "Port Gunner", "Bridge Gunner" (Command & Control) or plain "Gunner", from where the station sits. */
 const gunnerTitle = loc => FACINGS.includes(loc) ? `${loc[0].toUpperCase()}${loc.slice(1)} Gunner` : (loc === "command" ? "Bridge Gunner" : "Gunner");
@@ -63,6 +64,9 @@ const ROLE_ACTOR = r => r === "deck" ? "Station-Deck-Crew" : `Station-${r[0].toU
 const cap = w => w ? w[0].toUpperCase() + w.slice(1) : w;
 
 const isGM = () => game.users.activeGM?.isSelf;
+/** A template actor the HUD needs is not in the world: say so instead of building a partial HUD silently. */
+const missingTemplate = name => ui.notifications.warn(`Ship HUD: no "${name}" actor in this world, so its part of the bridge was skipped. `
+  + `Import it from the Neon Odyssey Actors compendium (folder "Ship HUD Templates").`);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /**
@@ -308,6 +312,8 @@ async function _build(scene, { full }) {
   }
   const record = tile.getFlag(MODULE_ID, "hud");
   if ( !full && !record ) return;
+  // Templates missing from this world (fresh world, Sqyre): import them from the module first (issue #1).
+  await ensureTemplates(HUD_TEMPLATES);
   await _teardown(scene, { full });
 
   // Scale with the display, and keep the whole layout on the scene.
@@ -343,6 +349,7 @@ async function _build(scene, { full }) {
   // Radar, Tempo/Strain and the Component Area art.
   if ( full ) {
     const radar = game.actors.getName("HUD-Radar");
+    if ( !radar ) missingTemplate("HUD-Radar");
     if ( radar ) {
       const p = at(LAYOUT.radarToken);
       const r = await stamp(scene, radar, p.x, p.y, k, { edit: (type, d) => {
@@ -368,6 +375,7 @@ async function _build(scene, { full }) {
       }
     }
     const tempo = game.actors.getName("HUD-Tempo-Strain");
+    if ( !tempo ) missingTemplate("HUD-Tempo-Strain");
     if ( tempo ) {
       const p = at(LAYOUT.tempoToken);
       keep(rec.core, await stamp(scene, tempo, p.x, p.y, k));
@@ -392,7 +400,7 @@ async function _build(scene, { full }) {
   const crewSlots = slots(seats.length, bands, CREW.w, CREW.h, CREW.gapX, CREW.gapY, ck);
   for ( const [i, seat] of seats.entries() ) {
     const tmpl = game.actors.getName(ROLE_ACTOR(seat.role));
-    if ( !tmpl ) continue;
+    if ( !tmpl ) { missingTemplate(ROLE_ACTOR(seat.role)); continue; }
     const s = crewSlots[i];
     // The Station-* token sits at the card's top-right corner. Gunner cards are named by facing.
     keep(rec.parts, await stamp(scene, tmpl, s.x + (CREW.w - 100) * ck, s.y, ck, { edit: (type, d, e) => {
@@ -410,6 +418,7 @@ async function _build(scene, { full }) {
   // Component Area: one block per system the ship has, with a plain list of what is in it.
   const area = at(LAYOUT.area);
   const cardTmpl = game.actors.getName("HUD-Component");
+  if ( !cardTmpl ) missingTemplate("HUD-Component");
   const { componentLibrary } = await import("./starship-designer.mjs");
   const lines = blockLines(ship.actor, await componentLibrary());
   const P = cardTmpl?.prototypeToken.flags["token-attacher"]?.pos?.xy;

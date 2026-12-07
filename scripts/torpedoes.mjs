@@ -16,6 +16,7 @@
 import { MODULE_ID, nextForwardCost, nextFacingCost, getState, applyHit, rollWithThePunch, askReaction, markSlot, canUse, crewKey, crewOf,
   baseActor, shipProf, shipSpeed, systemOfItem, systemOffline, stationCheck, usesOwnStats, isTorpedo, impairedReason, d20, countermeasures, disabledReason } from "./ship-state.mjs";
 
+import { ensureTemplates } from "./hud-templates.mjs";
 const TORPEDO_ACTOR = { Small: "M-00 Small Torpedo", Medium: "M-03 Medium Torpedo", Large: "M-07 Large Torpedo" };
 const SAVE_DC = { Small: 15, Medium: 14, Large: 13 };
 const MAX_TURNS = 3, MAX_MISSES = 3, SHORT = 2;
@@ -84,6 +85,7 @@ export async function launchGM(shooterTok, data) {
   const size = tubeSize(item);
   if ( !item || !size || !target ) return { ok: false, error: "No such tube or target." };
   if ( !torpedoStock(ship, size) ) return { ok: false, error: `${ship.name} has no ${size} torpedoes left.` };
+  await ensureTemplates([TORPEDO_ACTOR[size]]);   // a world without the torpedo actors gets them from the module (issue #1)
   const proto = game.actors.getName(TORPEDO_ACTOR[size]);
   if ( !proto ) return { ok: false, error: `No "${TORPEDO_ACTOR[size]}" actor in the world.` };
   // Spend the torpedo.

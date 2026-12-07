@@ -26,6 +26,13 @@ import { blockRect } from "./ship-hud.mjs";
 import "./asteroids.mjs";
 
 const PACK_ID = `${MODULE_ID}.class-features`;
+/** Station option slots (activity activation types), for the button badge and tooltip. */
+const KIND = {
+  action: { key: "action", label: "Action", badge: "" },
+  special: { key: "free", label: "Action (special)", badge: "" },
+  bonus: { key: "bonus", label: "Bonus Action", badge: "B" },
+  reaction: { key: "reaction", label: "Reaction", badge: "R" }
+};
 const ROLE_ORDER = ["any", "commander", "helmsman", "navigator", "engineer", "gunner", "medic", "cook"];
 const ROLE_LABEL = { any: "Any Station", commander: "Commander", helmsman: "Helmsman", navigator: "Navigator", engineer: "Engineer", gunner: "Gunner",
   medic: "Medic", cook: "Cook" };
@@ -167,9 +174,12 @@ class ShipHud {
       // Action economy (John, 2026-10-25): a used Action greys out that station's other Actions.
       const gate = a.offline ? { ok: true } : canUse(ship, a.actor, a.role, a.activity);
       const who = (a.actor?.type === "character") ? ` — ${esc(a.actor.name)}` : "";
-      const tip = `<strong>${esc(a.activity.name)}</strong> (${ROLE_LABEL[a.role] ?? a.role})${who}${a.offline ? " — <strong>OFFLINE</strong>" : ""}${gate.ok ? "" : ` — <em>${esc(gate.why)}</em>`}<br>${esc(cost)}`;
-      return `<button type="button" class="nsh-act${a.offline ? " nsh-off" : ""}${gate.ok ? "" : " nsh-used"}" data-nsh="act" data-index="${i}" ${(a.offline || !gate.ok) ? "disabled" : ""}
-        data-tooltip="${esc(tip)}" style="background-image:url('${a.item.img}')"><span class="nsh-act-name">${esc(a.activity.name)}${a.tag ? ` · ${esc(a.tag)}` : ""}</span></button>`;
+      // Issue #5 (playtest 2026-12-06): show which slot the option uses. Bonus Actions and Reactions get a
+      // corner badge; every tooltip names its slot.
+      const kind = KIND[a.activity.activation?.type] ?? KIND.action;
+      const tip = `<strong>${esc(a.activity.name)}</strong> (${ROLE_LABEL[a.role] ?? a.role})${who} · <em>${kind.label}</em>${a.offline ? " — <strong>OFFLINE</strong>" : ""}${gate.ok ? "" : ` — <em>${esc(gate.why)}</em>`}<br>${esc(cost)}`;
+      return `<button type="button" class="nsh-act nsh-kind-${kind.key}${a.offline ? " nsh-off" : ""}${gate.ok ? "" : " nsh-used"}" data-nsh="act" data-index="${i}" ${(a.offline || !gate.ok) ? "disabled" : ""}
+        data-tooltip="${esc(tip)}" style="background-image:url('${a.item.img}')">${kind.badge ? `<span class="nsh-kind">${kind.badge}</span>` : ""}<span class="nsh-act-name">${esc(a.activity.name)}${a.tag ? ` · ${esc(a.tag)}` : ""}</span></button>`;
     };
 
     // A ship the GM runs (no crew record) is named by its token's disposition (John, 2026-10-25).

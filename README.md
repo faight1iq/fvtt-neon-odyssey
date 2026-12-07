@@ -9,7 +9,7 @@ A Foundry VTT (v13) module for the dnd5e system (5.3+): Neon Odyssey classes, sp
 1. In Foundry's Setup screen, open **Add-on Modules → Install Module**.
 2. Paste this manifest URL and install:
    `https://github.com/faight1iq/fvtt-neon-odyssey/releases/latest/download/module.json`
-3. Install the required modules Foundry lists: libWrapper, Tagger, Monk's Active Tiles, Token Magic FX, Stairways, and the rest named in the module's dependencies.
+3. Install the required modules Foundry lists: libWrapper, Tagger, Monk's Active Tiles, Token Magic FX, Tile Scroll, Token Attacher, Stairways, and the rest named in the module's dependencies.
 4. Enable the module in your dnd5e world.
 
 ## Run Twelve Easy Parsecs
