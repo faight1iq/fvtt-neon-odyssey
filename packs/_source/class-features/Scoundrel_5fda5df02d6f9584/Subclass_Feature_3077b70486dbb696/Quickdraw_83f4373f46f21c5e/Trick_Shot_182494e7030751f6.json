@@ -23,7 +23,124 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactTrickShot01": {
+        "_id": "NOactTrickShot01",
+        "type": "save",
+        "name": "Drop It",
+        "img": "icons/magic/control/hypnosis-mesmerism-eye.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Dirty Trick, cost 2d6 of your Cheap Shot dice. When you deal Cheap Shot damage with a Ranged weapon, the target must succeed on a Constitution saving throw (DC 8 + Dexterity modifier + Proficiency Bonus) or drop one item of your choice it is holding. It lands at the creature's feet."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.dex.mod"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "effects": []
+      },
+      "NOactTrickShot02": {
+        "_id": "NOactTrickShot02",
+        "type": "utility",
+        "name": "Fan the Hammer",
+        "img": "icons/weapons/guns/gun-pistol-flintlock-white.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Dirty Trick, cost 1d6 of your Cheap Shot dice. When you deal Cheap Shot damage with a Ranged weapon, target a second creature you can see within 30 feet of the first. Roll half the number of Cheap Shot damage dice for your level (round up); the second creature takes that much damage of the weapon's type."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

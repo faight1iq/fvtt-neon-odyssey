@@ -23,7 +23,75 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactHeadsDown01": {
+        "_id": "NOactHeadsDown01",
+        "type": "save",
+        "name": "Heads Down",
+        "img": "icons/skills/ranged/target-bullseye-arrow-blue.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "When you hit a creature with an attack roll, the target makes a Wisdom saving throw against your Dirty Trick save DC (8 + Dexterity modifier + Proficiency Bonus). On a failed save it has Disadvantage on attack rolls and ability checks until the start of your next turn. Apply the Disadvantage by hand."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ],
+          "max": "max(1, @abilities.dex.mod)"
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.dex.mod"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "effects": []
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

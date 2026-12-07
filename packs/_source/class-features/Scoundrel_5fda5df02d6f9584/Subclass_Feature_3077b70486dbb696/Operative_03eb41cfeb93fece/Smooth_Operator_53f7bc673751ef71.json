@@ -23,7 +23,135 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactSmoothOp01": {
+        "_id": "NOactSmoothOp01",
+        "type": "utility",
+        "name": "Grace Under Pressure",
+        "img": "icons/magic/control/silhouette-hold-beam-blue.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "When a creature you can see succeeds on a Wisdom (Perception) check to find you, or when you fail a Charisma (Deception or Persuasion) check, roll a d20 and force the check to use the new number instead."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "sr",
+              "type": "recoverAll"
+            },
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ],
+          "max": "1"
+        },
+        "roll": {
+          "formula": "1d20",
+          "name": "Replacement roll",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactSmoothOp02": {
+        "_id": "NOactSmoothOp02",
+        "type": "utility",
+        "name": "One Shot, One Kill",
+        "img": "icons/weapons/guns/gun-pistol-flintlock-silver.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "When you hit or miss with a weapon attack or an Unarmed Strike. On a hit, activate Sap in addition to a different mastery property you are using. On a miss, activate Graze. Uses equal your Dexterity modifier (minimum 1). A Short Rest regains one use; a Long Rest regains all. Short Rest recovery of one use is by hand."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "sr",
+              "type": "formula",
+              "formula": "1"
+            },
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ],
+          "max": "max(1, @abilities.dex.mod)"
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

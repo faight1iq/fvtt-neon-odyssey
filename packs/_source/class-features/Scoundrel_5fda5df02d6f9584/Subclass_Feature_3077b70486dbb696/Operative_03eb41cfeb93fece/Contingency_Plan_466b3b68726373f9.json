@@ -23,7 +23,175 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactContPlan001": {
+        "_id": "NOactContPlan001",
+        "type": "utility",
+        "name": "Anticipated Tactics",
+        "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "At the start of your turn, no action required: you gain the effect of the Foresight spell until the end of your next turn. Not magical. Apply the spell effect by hand."
+        },
+        "duration": {
+          "value": "2",
+          "units": "round",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactContPlan002": {
+        "_id": "NOactContPlan002",
+        "type": "utility",
+        "name": "Exit Strategy",
+        "img": "icons/magic/air/air-burst-spiral-blue-gray.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Bonus Action: gain the effect of the Mislead spell for 1 hour, no components or Concentration; you can end it at any time (no action). Requires a Holoprojector on your person. Apply the spell effect by hand."
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactContPlan003": {
+        "_id": "NOactContPlan003",
+        "type": "utility",
+        "name": "The Best Defense",
+        "img": "icons/magic/fire/explosion-fireball-large-orange.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Bonus Action: a device creates one spell effect of your choice: Chain Lightning, Cloudkill (1 minute, no Concentration, stationary cloud), Cone of Cold, Fireball, or Psychic Storm. Save DC is 8 + Dexterity modifier + Proficiency Bonus. Requires a Ranged weapon or a Grenade on your person. Apply the effect by hand."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ],
+          "max": "1"
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
