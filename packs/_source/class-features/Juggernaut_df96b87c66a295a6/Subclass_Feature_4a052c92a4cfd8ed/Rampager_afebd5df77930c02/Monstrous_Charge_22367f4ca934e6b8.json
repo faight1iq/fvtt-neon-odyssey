@@ -23,7 +23,71 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactChargeToss00": {
+        "_id": "NOactChargeToss00",
+        "type": "save",
+        "name": "Toss Aside",
+        "img": "icons/magic/defensive/armor-stone-skin.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "While your Surge is active, when you enter a Hostile creature's space, it makes a Strength save or is pushed 5 feet away and has the Prone condition. A creature makes this save only once per turn. Crash Through and Shattered Chains are passive; apply them by hand."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.str.mod + @prof"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "effects": []
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
