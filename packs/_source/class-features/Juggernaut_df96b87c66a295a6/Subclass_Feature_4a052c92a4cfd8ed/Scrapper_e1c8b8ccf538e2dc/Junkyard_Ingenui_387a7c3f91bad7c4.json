@@ -23,7 +23,121 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactDragline0000": {
+        "_id": "NOactDragline0000",
+        "type": "save",
+        "name": "Dragline",
+        "img": "icons/tools/hand/wrench-steel-grey.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Activated as part of the Bonus Action to activate or maintain your Surge. Range equal to your Speed. A creature up to one size larger than you that fails the save is Grappled and pulled to the nearest unoccupied space to you. Objects are pulled automatically. If the target is larger than you or a point on a surface, you can pull yourself to it instead."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.str.mod + @prof"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": []
+        },
+        "effects": []
+      },
+      "NOactBoombounce00": {
+        "_id": "NOactBoombounce00",
+        "type": "utility",
+        "name": "Boombounce",
+        "img": "icons/tools/hand/wrench-steel-grey.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Activated as part of the Bonus Action to activate or maintain your Surge. Jump as if you had a running start with double jump distance. Up to your Strength modifier (minimum one) allies within 10 feet jump the same distance."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        },
+        "effects": []
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

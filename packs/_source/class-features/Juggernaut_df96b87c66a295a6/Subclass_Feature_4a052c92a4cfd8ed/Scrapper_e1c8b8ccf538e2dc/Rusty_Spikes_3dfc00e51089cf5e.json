@@ -23,7 +23,61 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactRustySpikes0": {
+        "_id": "NOactRustySpikes0",
+        "type": "utility",
+        "name": "Rusty Spikes",
+        "img": "icons/tools/hand/wrench-steel-grey.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "When a creature hits you with an attack roll, reduce the damage you take by 2d6. If the attack was melee, the attacker takes Piercing damage equal to the amount prevented."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "name": "Damage Reduction",
+          "formula": "2d6",
+          "prompt": false,
+          "visible": true
+        },
+        "effects": []
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
