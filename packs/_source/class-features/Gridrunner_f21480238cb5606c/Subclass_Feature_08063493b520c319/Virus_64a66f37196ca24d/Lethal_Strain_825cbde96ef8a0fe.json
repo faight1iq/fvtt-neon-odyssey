@@ -23,7 +23,85 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactLethalStrai": {
+        "_id": "NOactLethalStrai",
+        "type": "damage",
+        "name": "Lethal Strain",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "Or as part of the Bonus Action you use to activate Malware"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Choose up to two creatures you can see within 100 feet that are affected by your Malware. Each takes 2d6 Force damage. Each time you use this feature again on the same target before its Malware effect expires, the damage that target takes increases by 1d6 (add by hand)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false,
+          "units": "ft",
+          "value": "100"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false,
+            "count": "2",
+            "type": "creature",
+            "special": ""
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 1,
+                "formula": ""
+              }
+            }
+          ]
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

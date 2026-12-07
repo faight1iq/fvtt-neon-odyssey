@@ -23,11 +23,129 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactHotfixDecry": {
+        "_id": "NOactHotfixDecry",
+        "type": "utility",
+        "name": "Hotfix: Decrypt",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "You or a willing ally within 30 feet casts a spell"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Provided you are holding your hyperpad. The spell's damage ignores damage Resistance."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": []
+      },
+      "NOactHotfixRefac": {
+        "_id": "NOactHotfixRefac",
+        "type": "utility",
+        "name": "Hotfix: Refactor",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "You or a willing ally within 30 feet casts a spell"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Provided you are holding your hyperpad. A Touch spell gains a range of 30 feet. An instantaneous area spell changes to: from you, a 30-foot Cone, 10-foot Emanation, or 30-foot Line (5 feet wide); or from a point you can see within 60 feet, a 10-foot Sphere or 10-foot-radius, 30-foot-high Cylinder. The caster makes all other decisions."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": []
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "max(1, @abilities.int.mod)",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",
