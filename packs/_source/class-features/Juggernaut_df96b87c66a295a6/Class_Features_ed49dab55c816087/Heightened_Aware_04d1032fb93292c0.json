@@ -35,7 +35,50 @@
     "enchant": {},
     "identifier": "heightened-awareness"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Heightened Awareness",
+      "img": "icons/creatures/mammals/wolf-howl-moon-forest-blue.webp",
+      "_id": "CaV1VYMaVjjPceJs",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.init.roll.mode",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>You have Advantage on Initiative rolls.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!04d1032fb93292c0.CaV1VYMaVjjPceJs"
+    }
+  ],
   "folder": "ed49dab55c816087",
   "flags": {
     "dnd5e": {

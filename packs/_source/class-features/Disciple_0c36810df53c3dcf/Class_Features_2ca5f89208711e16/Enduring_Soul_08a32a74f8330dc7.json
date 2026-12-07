@@ -102,7 +102,56 @@
     "enchant": {},
     "identifier": "enduring-soul"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Enduring Soul",
+      "img": "icons/skills/wounds/injury-pain-body-orange.webp",
+      "_id": "Js4phYMTL714onqn",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "flags.dnd5e.diamondSoul",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>You have proficiency in all saving throws.</p><p>When you fail a saving throw, you can expend 1 Essence Point to reroll it, and you must use the new roll. (Not automated)</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!08a32a74f8330dc7.Js4phYMTL714onqn"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

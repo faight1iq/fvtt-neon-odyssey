@@ -127,7 +127,50 @@
     "enchant": {},
     "identifier": "kinetic-impact"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Disrupt Momentum",
+      "img": "icons/skills/melee/strike-axe-blood-red.webp",
+      "_id": "bg9jWpPRIJ0Q2vPY",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk",
+          "mode": 2,
+          "value": "-15",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": 1,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Hit by Kinetic Impact, this creature's Speed is reduced by 15 feet until the start of the attacker's next turn. A creature can be affected by only one Disrupt Momentum at a time.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!29b00f40e376ce94.bg9jWpPRIJ0Q2vPY"
+    }
+  ],
   "folder": "ed49dab55c816087",
   "flags": {
     "dnd5e": {

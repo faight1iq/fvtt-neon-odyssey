@@ -36,7 +36,56 @@
     "enchant": {},
     "identifier": "unhindered-flow"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Unhindered Flow",
+      "img": "icons/magic/nature/root-vine-entangle-foot-green.webp",
+      "_id": "OEYjH4cLYd0VPaKm",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk",
+          "mode": 2,
+          "value": "@scale.disciple.unarmored-movement",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null,
+        "combat": null
+      },
+      "description": "<p>Your Speed increases while you aren't wearing armor or wielding a Shield, as shown on the Disciple Features table. Disable this effect while you wear armor or wield a Shield.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!26f1b17d15f552f9.OEYjH4cLYd0VPaKm"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

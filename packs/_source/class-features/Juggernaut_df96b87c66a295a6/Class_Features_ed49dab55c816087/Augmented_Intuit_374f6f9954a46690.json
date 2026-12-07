@@ -35,7 +35,80 @@
     "enchant": {},
     "identifier": "augmented-intuition"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Augmented Intuition",
+      "img": "icons/creatures/birds/raptor-owl-flying-moon.webp",
+      "_id": "ufbJRsGGW3REMmJm",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.skills.acr.bonuses.check",
+          "mode": 2,
+          "value": "max(0, @abilities.str.mod - @mod)",
+          "priority": null
+        },
+        {
+          "key": "system.skills.itm.bonuses.check",
+          "mode": 2,
+          "value": "max(0, @abilities.str.mod - @mod)",
+          "priority": null
+        },
+        {
+          "key": "system.skills.med.bonuses.check",
+          "mode": 2,
+          "value": "max(0, @abilities.str.mod - @mod)",
+          "priority": null
+        },
+        {
+          "key": "system.skills.prc.bonuses.check",
+          "mode": 2,
+          "value": "max(0, @abilities.str.mod - @mod)",
+          "priority": null
+        },
+        {
+          "key": "system.skills.ste.bonuses.check",
+          "mode": 2,
+          "value": "max(0, @abilities.str.mod - @mod)",
+          "priority": null
+        },
+        {
+          "key": "system.skills.sur.bonuses.check",
+          "mode": 2,
+          "value": "max(0, @abilities.str.mod - @mod)",
+          "priority": null
+        }
+      ],
+      "disabled": true,
+      "duration": {
+        "startTime": 0,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>While your Surge is active, you can make Acrobatics, Intimidation, Medicine, Perception, Stealth and Survival checks as Strength checks. Enable this effect while your Surge is active: it adds the difference between your Strength modifier and the skill's usual modifier when Strength is higher.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!374f6f9954a46690.ufbJRsGGW3REMmJm"
+    }
+  ],
   "folder": "ed49dab55c816087",
   "flags": {
     "dnd5e": {

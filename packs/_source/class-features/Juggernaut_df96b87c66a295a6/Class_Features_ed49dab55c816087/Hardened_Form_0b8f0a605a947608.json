@@ -35,7 +35,50 @@
     "enchant": {},
     "identifier": "hardened-form"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Hardened Form",
+      "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+      "_id": "2nOM7nl6sd6UAxA1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.ac.calc",
+          "mode": 5,
+          "value": "unarmoredBarb",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>While you aren't wearing armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!0b8f0a605a947608.2nOM7nl6sd6UAxA1"
+    }
+  ],
   "folder": "ed49dab55c816087",
   "flags": {
     "dnd5e": {

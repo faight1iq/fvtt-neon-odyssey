@@ -338,7 +338,52 @@
       }
     ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Rebuked",
+      "img": "icons/magic/symbols/star-rising-purple.webp",
+      "_id": "iUeSbfduM7K8XrCF",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>This creature has the Frightened and Incapacitated conditions for 1 minute. For that duration, it tries to move as far from the Oracle as it can on its turns. The effect ends early if the creature takes any damage, if the Oracle has the Incapacitated condition, or if the Oracle dies.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "frightened",
+        "incapacitated"
+      ],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2bbd34470a134428.iUeSbfduM7K8XrCF"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

@@ -123,7 +123,86 @@
     "enchant": {},
     "identifier": "surge"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Surge",
+      "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+      "_id": "G5XZTi4zYTFiHVll",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.bonuses.mwak.damage",
+          "mode": 2,
+          "value": "+@scale.juggernaut.rage-damage",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dr.value",
+          "mode": 2,
+          "value": "bludgeoning",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dr.value",
+          "mode": 2,
+          "value": "piercing",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dr.value",
+          "mode": 2,
+          "value": "slashing",
+          "priority": null
+        },
+        {
+          "key": "system.abilities.str.check.roll.mode",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.abilities.str.save.roll.mode",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": true,
+      "duration": {
+        "startTime": null,
+        "rounds": 10,
+        "seconds": 600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Resistance to three damage types of your choice from Bludgeoning, Fire, Lightning, Piercing, Radiant and Slashing (this effect gives Bludgeoning, Piercing and Slashing; edit it on the actor to choose others).</p><p>A bonus to the damage of attacks using Strength (Surge Damage column).</p><p>Advantage on Strength checks and Strength saving throws.</p><p>You can't maintain Concentration, and you can't cast spells.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fa01d24a971076d9.G5XZTi4zYTFiHVll"
+    }
+  ],
   "folder": "ed49dab55c816087",
   "flags": {
     "dnd5e": {

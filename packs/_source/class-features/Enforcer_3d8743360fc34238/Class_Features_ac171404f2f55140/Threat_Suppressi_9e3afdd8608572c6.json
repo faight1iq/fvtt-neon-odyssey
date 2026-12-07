@@ -121,7 +121,45 @@
     "enchant": {},
     "identifier": "threat-suppression"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Suppressed",
+      "img": "icons/magic/holy/projectiles-blades-salvo-yellow.webp",
+      "_id": "iY8KgqafX22tiBVw",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>This creature has the Frightened condition for 1 minute or until it takes any damage. While Frightened in this way, it can do only one of the following on its turns: move, take an action, or take a Bonus Action.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "frightened"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!9e3afdd8608572c6.iY8KgqafX22tiBVw"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

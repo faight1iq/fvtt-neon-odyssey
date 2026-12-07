@@ -36,7 +36,50 @@
     "enchant": {},
     "identifier": "upper-hand"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Upper Hand",
+      "img": "icons/skills/ranged/target-bullseye-arrow-glowing.webp",
+      "_id": "TIw25thHBYEPdKR1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "flags.dnd5e.reliableTalent",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!f380f839829b052a.TIw25thHBYEPdKR1"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

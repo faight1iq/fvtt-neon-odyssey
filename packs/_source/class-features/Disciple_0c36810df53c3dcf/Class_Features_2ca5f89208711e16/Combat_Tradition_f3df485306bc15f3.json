@@ -205,7 +205,74 @@
     "enchant": {},
     "identifier": "combat-tradition"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Dexterous Attacks & Combat Tradition Damage",
+      "img": "icons/skills/melee/maneuver-sword-katana-yellow.webp",
+      "_id": "VnV6opO1b3apq6wt",
+      "type": "enchantment",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.properties",
+          "mode": 2,
+          "value": "fin",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.custom.enabled",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.custom.formula",
+          "mode": 5,
+          "value": "@scale.disciple.die + @mod",
+          "priority": null
+        },
+        {
+          "key": "name",
+          "mode": 5,
+          "value": "{} (Combat Tradition)",
+          "priority": null
+        }
+      ],
+      "disabled": true,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p><strong>Combat Tradition Die.</strong> You can roll your Combat Tradition die in place of the normal damage of your Unarmed Strike or Disciple weapons.</p><p><strong>Dexterous Attacks.</strong> You can use your Dexterity modifier instead of your Strength modifier for the attack and damage rolls of your Unarmed Strikes and Disciple weapons.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!f3df485306bc15f3.VnV6opO1b3apq6wt"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

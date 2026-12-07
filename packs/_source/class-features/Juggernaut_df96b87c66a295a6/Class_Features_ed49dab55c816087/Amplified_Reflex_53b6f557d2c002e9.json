@@ -34,7 +34,56 @@
     "enchant": {},
     "identifier": "amplified-reflexes"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Amplified Reflexes",
+      "img": "icons/skills/wounds/injury-face-impact-orange.webp",
+      "_id": "lTOwmIJoE8GLm1oy",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.dex.save.roll.mode",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>You have Advantage on Dexterity saving throws unless you have the &amp;Reference[Incapacitated] condition.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!53b6f557d2c002e9.lTOwmIJoE8GLm1oy"
+    }
+  ],
   "folder": "ed49dab55c816087",
   "flags": {},
   "_stats": {

@@ -36,7 +36,50 @@
     "enchant": {},
     "identifier": "balanced-guard"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Balanced Guard",
+      "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+      "_id": "m2RCcVkc0YkCXNEb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.ac.calc",
+          "mode": 5,
+          "value": "unarmoredMonk",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>While you aren't wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!c39f5c64901b2362.m2RCcVkc0YkCXNEb"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

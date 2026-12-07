@@ -313,7 +313,80 @@
     "enchant": {},
     "identifier": "monk-s-focus"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Patient Defense (Essence Point)",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "_id": "UYHRNxrU74xiUJAy",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": 1,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>You took the Disengage and Dodge actions as a Bonus Action.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "dodging"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2e97ebedb3280594.UYHRNxrU74xiUJAy"
+    },
+    {
+      "name": "Disengaged",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "_id": "92bFICMzRpJmnO56",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": 1,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>You took the Disengage action as a Bonus Action.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2e97ebedb3280594.92bFICMzRpJmnO56"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

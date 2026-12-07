@@ -134,7 +134,46 @@
     "enchant": {},
     "identifier": "doom-anathema"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Rebuked",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "_id": "OftTd0Eiwnls76cX",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>This creature has the Frightened and Incapacitated conditions for 1 minute. For that duration, it tries to move as far from the Oracle as it can on its turns. The effect ends early if the creature takes any damage, if the Oracle has the Incapacitated condition, or if the Oracle dies. Radiant damage from Doom Anathema doesn't end it.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "frightened",
+        "incapacitated"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1f4eee180318893d.OftTd0Eiwnls76cX"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

@@ -98,7 +98,50 @@
     "enchant": {},
     "identifier": "zone-of-safety"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Zone of Safety",
+      "img": "icons/magic/defensive/barrier-shield-dome-deflect-teal.webp",
+      "_id": "WOJ5r71FCDRmElea",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.bonuses.abilities.save",
+          "mode": 2,
+          "value": "max(1, @abilities.cha.mod)",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>You and your allies in your aura gain a bonus to saving throws equal to your Charisma modifier (minimum bonus of +1).</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!c7a5af0c1ba960eb.WOJ5r71FCDRmElea"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

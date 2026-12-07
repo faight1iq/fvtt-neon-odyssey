@@ -102,7 +102,50 @@
     "enchant": {},
     "identifier": "fearless-conviction"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Fearless Conviction",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "_id": "cJtDumOL6RUzrBHA",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.ci.value",
+          "mode": 2,
+          "value": "frightened",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>While in an Enforcer's Zone of Safety, this creature has Immunity to the Frightened condition.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!a66f19c4e8972412.cJtDumOL6RUzrBHA"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

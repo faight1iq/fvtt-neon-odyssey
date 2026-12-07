@@ -112,7 +112,50 @@
     "enchant": {},
     "identifier": "unbound-psyche"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Unbound Psyche",
+      "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+      "_id": "WtiHwWONdmCOeSDR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.bonuses.spell.dc",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": true,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>The spell save DC of your Esper spells increases by 1. (Automated; the bonus applies to all your spells.)</p><p>You have Advantage on the attack rolls of Esper spells you cast. (Not automated)</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!3a287ffc8d996c63.WtiHwWONdmCOeSDR"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

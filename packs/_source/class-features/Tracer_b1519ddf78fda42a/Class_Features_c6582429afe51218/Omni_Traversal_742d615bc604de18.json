@@ -35,7 +35,68 @@
     "enchant": {},
     "identifier": "omni-traversal"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Omni-Traversal",
+      "img": "icons/skills/movement/feet-winged-sandals-tan.webp",
+      "_id": "J9RWCSmYGnP0fkn1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.climb",
+          "mode": 4,
+          "value": "@attributes.movement.walk",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.swim",
+          "mode": 4,
+          "value": "@attributes.movement.walk",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Your Speed increases by 10 feet while you aren't wearing Heavy armor, and you have a Climb Speed and a Swim Speed equal to your Speed. Disable this effect while you wear Heavy armor.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!742d615bc604de18.J9RWCSmYGnP0fkn1"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {
