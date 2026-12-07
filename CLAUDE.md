@@ -1,0 +1,80 @@
+# Neon Odyssey for Foundry VTT: instructions for Claude
+
+A Foundry VTT v13 module for the dnd5e system (5.3+): Neon Odyssey rules content, the Ardent Velocity starship
+engine, and the adventure Twelve Easy Parsecs (solo 5LGT-1, party 5LGT-2). See README.md.
+
+## Where things are on John's PC
+- The checkout `D:\Storage\My Files\Code\GitHub\fvtt-neon-odyssey` **is** the installed module: Foundry's
+  `Data\modules\fvtt-neon-odyssey` is a symbolic link to it. A change here is live in Foundry the next time it loads.
+- Foundry Data: `%LOCALAPPDATA%\FoundryVTT\Data`. John's dev world: `Data\worlds\neon-oddyssey` (spelled with two d's).
+- Releases: publishing a GitHub release runs `.github/workflows/release.yml`, which stamps the version and builds
+  `module.zip`. **Only John publishes releases.** Don't create tags or releases, and don't edit the version in
+  `module.json`.
+
+## Rules for every change
+- Compendium packs (`packs/<name>/`) are compiled LevelDB. **Never edit `.ldb`/`.log` files by hand.**
+  - Until story #11 lands there is no pack source. A story that needs to change compendium content waits for #11
+    (block it: **Blocked by:** #11).
+  - After #11: the JSON under `packs/_source/<pack>/` is the source of record. Edit the JSON, then rebuild the packs
+    with the command #11 documents here, and commit the source and the rebuilt packs together.
+  - Foundry must be closed to build packs (it locks them). The runner only starts while Foundry is closed; a session
+    that finds Foundry open anyway blocks with **Blocked on:** foundry.
+- **The world folder is read-only.** Read world data (for example ship actors in `neon-oddyssey`) by unpacking it to
+  a temporary folder outside the checkout; never write to the world. Content John wants in the module goes into the
+  module's packs.
+- Document IDs in packs stay stable: never regenerate an `_id` that already exists, since worlds and adventures
+  point at them.
+- Image and other asset paths in module content point inside the module (`modules/fvtt-neon-odyssey/...`), never into
+  a world.
+- Check before committing: every changed `.json` parses; every changed `.mjs`/`.js` passes `node --check`; the packs
+  build without errors.
+- Plain, literal language in code comments, commit messages and issue comments. No slang.
+- Commit messages name the story (`#7 ...`) and end with the Co-Authored-By trailer for the model that wrote them.
+
+## Unattended runner
+`tools/runner/no-runner.ps1` runs from Windows Task Scheduler every 5 minutes (register once with
+`tools\runner\register-task.ps1`). It picks one story, starts a fresh `claude -p` session for it, and moves on when
+that session ends. The session's prompt says: work story #n from start to finish following this section.
+
+### Working one story
+1. Read the issue and its comments. Comment `**Runner:** started on <model>.` on it.
+2. From an up-to-date `main` (`git pull --ff-only`), create `feature/<n>-<short-slug>`.
+3. Do the work the story asks for, and nothing beyond it. If you find other problems, file them as new issues
+   (labels `story` and a priority) instead of fixing them here.
+4. Run the checks in "Rules for every change".
+5. Commit on the branch, merge it into `main` with `--ff-only` (rebase first if needed), push `main`, and delete the
+   branch locally and on GitHub.
+6. Close the issue with a closing comment: what changed (files and pack documents), how it was checked, what John
+   should look at in Foundry, and one line naming the model this session ran on.
+7. Add one line to `docs/handoff.md` (date, story number, what changed, anything left for John), in the same commit
+   as the work or a follow-up commit before closing.
+8. Final line of your output, exactly: `RUNNER_CLOSED`.
+
+### When the story can't be finished
+- **It needs a decision or something only John can supply:** comment what is needed, as specific questions, starting
+  `**Runner:**`; add the `needs-human` label; leave the tree clean on `main` (push any partial work to its feature
+  branch and name the branch in the comment). Final line: `RUNNER_BLOCKED`.
+- **It waits on other issues:** add a **Blocked by:** #a, #b line to the body and the `blocked` label. The runner
+  clears it when those close. Final line: `RUNNER_BLOCKED`.
+- **It is too large for one session:** split it. Create split-off issues (labels `story`, the same priority) whose
+  bodies start with **Split from:** #n and carry the full spec for their part; comment the split on #n; work the
+  first part in this session. Close #n when every part is filed and the first part is done.
+
+### Story order, waiting and blocking
+- The runner works open issues labeled `story` that have none of `blocked`, `needs-human`, `spike` or `deferred`.
+- Order: P0 to P3 (no priority last), `next` first within a priority, then the lowest number.
+- A story that must wait for others carries **After:** #a, #b on its own line (numbers only). Never write order in
+  prose ("runs after #5"); the runner converts it, but write the After line yourself.
+- `blocked` means waiting: **Blocked by:** #n (issues) or **Blocked on:** foundry|dirty|branch|project (the PC).
+  `needs-human` means John must answer; the runner never clears it.
+- Pause: open any issue labeled `pause-runner` (closing it resumes), or run `tools\runner\pause.ps1 "reason"`
+  (`resume.ps1` resumes). The story in progress is finished first.
+
+### Models
+Sonnet by default. A story labeled `opus` runs on Opus. A Sonnet session that fails, ends without its result line, or
+leaves the story `needs-human` is rerun once on Opus.
+
+### Runner watchdog
+A session with no activity (comments, commits, file writes) for 30 minutes, or running 180 minutes, is stopped. Its
+branch is WIP-committed and pushed, a **Resume:** line naming the branch is added to the story, and the story is
+rerun on Opus. A resumed session checks out that branch and carries on from it.
