@@ -23,7 +23,76 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactGrittyInt10": {
+        "_id": "NOactGrittyInt10",
+        "type": "save",
+        "name": "Gritty Interrogation",
+        "img": "icons/skills/ranged/target-bullseye-archer-orange.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Influence action: make a Charisma (Intimidation or Persuasion) check against a creature within 60 feet that can hear you. The target makes a Wisdom save against a DC equal to your check total (set the DC by hand). On a failure it is Charmed or Frightened (your choice) for 1 minute and repeats the save at the end of each of its turns. Charmed ends early if you damage it. You cannot use this on the same creature again until you finish a Long Rest (tracked by hand)."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "override": false,
+          "value": "60"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "damage": {
+          "parts": [],
+          "onSave": "none"
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": ""
+          }
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
