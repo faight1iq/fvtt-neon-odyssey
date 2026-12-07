@@ -1,3 +1,5 @@
+// RETIRED (story #13): v1 component build from the Paradox spreadsheet. It wrote src/packs/ (gone) and packs/starship-components.
+// Replaced by packs/_source/starship-components (edit the JSON there, then npm run build:packs).
 // Builds the "Starship Components" compendium from the Paradox 5E Starships spreadsheet.
 //
 // Usage (from the module root):

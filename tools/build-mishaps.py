@@ -1,3 +1,5 @@
+# RETIRED (story #13): builds tools/mishaps-data-v2.json from the Paradox mishap files. Its default input path (MISHAP_REF) is a temporary
+# folder on another machine. The mishap actors live in packs/_source/actors; do not regenerate over them. Kept for the record.
 """Paradox 5E starship mishaps, v2: one shared library of mishap features that scale from the
 owning actor (proficiency bonus, spellcasting-ability DC), and 160 mishap actors composed from it.
 

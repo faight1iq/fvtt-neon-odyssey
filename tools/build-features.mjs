@@ -1,4 +1,11 @@
 #!/usr/bin/env node
+// OVERWRITES the class-features, classes, origins and feats packs. Writes LevelDB in packs/ directly and replaces item text,
+// so it would replace later edits in packs/_source. Refuses to run without --overwrite-packs. Run it only as its own story:
+// npm run unpack:packs first, run it, then npm run unpack:packs again and commit the source.
+if ( !process.argv.includes("--overwrite-packs") ) {
+  console.error("Refusing to run: this tool overwrites the packs. See the header; pass --overwrite-packs to run it.");
+  process.exit(1);
+}
 // Rebuild the Neon Odyssey class features, subclass features, species traits and origin feats from the books
 // (dev/source-inventory/features.json, from tools/extract-features.py). Pass 1: text, SRD stand-ins, grant
 // levels, proficiencies.
@@ -7,7 +14,7 @@
 //   node tools/build-features.mjs [--packs packs] [--dry-run]
 //   node tools/features-audit.mjs
 //
-// Close Foundry first. Requires classic-level (cd tools && npm install).
+// Close Foundry first. Requires classic-level (npm install in the repository root).
 //
 //   * Text: every matched item's description becomes the book's text (run-in headings in bold, dice rollable).
 //     The old descriptions, including dnd5e's GM-only "Foundry Note" blocks, are dropped. Item ids, activities,

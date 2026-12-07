@@ -40,6 +40,25 @@ engine, and the adventure Twelve Easy Parsecs (solo 5LGT-1, party 5LGT-2). See R
 - Plain, literal language in code comments, commit messages and issue comments. No slang.
 - Commit messages name the story (`#7 ...`) and end with the Co-Authored-By trailer for the model that wrote them.
 
+## Generators (`tools/`)
+Dependencies live in the root `package.json` only (`npm install` at the repository root). The packs' source of record is
+`packs/_source`; a generator that rewrites whole documents would overwrite later edits, so none runs as part of an
+ordinary story.
+
+| Tool | Builds | State | How to run |
+|---|---|---|---|
+| `pack-source.mjs` | LevelDB packs from `packs/_source`, and the reverse | live | `npm run build:packs` / `npm run unpack:packs` |
+| `extract-equipment.py` | `dev/source-inventory/equipment.json` from the Outrunner's Handbook PDF | live (needs pdfplumber and the PDF) | `python tools/extract-equipment.py <pdf>` |
+| `extract-features.py` | `dev/source-inventory/features.json` from the two book PDFs | live (same needs) | `python tools/extract-features.py <handbook.pdf> <overdrive.pdf>` |
+| `equipment-coverage.mjs`, `features-audit.mjs` | read-only reports in `dev/source-inventory/` (read the LevelDB packs, Foundry closed) | live | `node tools/equipment-coverage.mjs`, `node tools/features-audit.mjs` |
+| `equipment-mechanics.mjs`, `equipment-text.mjs`, `*-review.json` | helpers and review lists used by the two build tools | live (not run alone) | none |
+| `build-equipment.mjs` | equipment items and rules journals into the packs (LevelDB) | live, **overwrites**; refuses without `--overwrite-packs`; run only as its own story | `npm run unpack:packs` first, then `node tools/build-equipment.mjs --overwrite-packs`, then unpack again and commit |
+| `build-features.mjs` | class features, subclass features, species traits, origin feats | live, **overwrites**; same guard | same, with `build-features.mjs` |
+| `build-starship-components.mjs`, `build_starship_components_v2.py`, `import-starship-components-v2.js` | starship components (v1, v2 JSON, console import) | retired | edit `packs/_source/starship-components` |
+| `build-mishaps.py` | mishap data JSON | retired (input path was on another machine) | edit `packs/_source/actors` |
+| `build-second-resource-rush.js`, `apply-loadouts.js`, `apply-trim.js` | ship actors, loadouts (Foundry console scripts) | retired | edit `packs/_source/actors` (story #2) |
+| `fleet-sim.js`, `fighter-duel.js`, `radar-duel.js`, `hud-dump.json`, `*.json` data | combat simulators (console) and data dumps | not generators; unchanged | Foundry console |
+
 ## Unattended runner
 `tools/runner/no-runner.ps1` runs from Windows Task Scheduler every 5 minutes (register once with
 `tools\runner\register-task.ps1`). It picks one story, starts a fresh `claude -p` session for it, and moves on when

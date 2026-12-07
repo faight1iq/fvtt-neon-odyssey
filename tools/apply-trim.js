@@ -1,3 +1,5 @@
+// RETIRED (story #13): Foundry console script that trimmed ship loadouts (2026-10-12). A one-time change; ship data now
+// lives in packs/_source/actors. Do not run. Kept for the record.
 // Trim the SRR loadouts the way John trimmed the Assault Scout (2026-10-12):
 // side/aft Small guns -> Tiny (no crew, no station), side Torpedo Racks -> Small Torpedo Tubes,
 // no deflector, magazines matched to weapon sizes, Cramped, spare Bunk Rooms / Laundry dropped,

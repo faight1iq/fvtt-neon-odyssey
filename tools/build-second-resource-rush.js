@@ -1,3 +1,5 @@
+// RETIRED (story #13): Foundry console script that replaces the Second Resource Rush ships (Actors) by name. Ship actors are to come from
+// packs/_source/actors (story #2). Running it would overwrite later edits. Kept for the record.
 // Second Resource Rush (2101–2201) ships from John's Paradox table. Re-runnable: replaces ships of the
 // same name in Actors > Starships > Second Resource Rush. Usage (GM console):
 //   const src = await fetch("modules/fvtt-neon-odyssey/tools/build-second-resource-rush.js").then(r => r.text());

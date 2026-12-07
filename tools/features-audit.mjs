@@ -4,7 +4,7 @@
 //
 //   node tools/features-audit.mjs [--packs packs] [--out dev/source-inventory/features-coverage.md]
 //
-// Close Foundry first (or point --packs at a copy). Requires classic-level (cd tools && npm install).
+// Close Foundry first (or point --packs at a copy). Requires classic-level (npm install in the repository root).
 //
 // Checks
 //   1. Missing: every class feature, class option, subclass feature, species trait and origin feat in the books is

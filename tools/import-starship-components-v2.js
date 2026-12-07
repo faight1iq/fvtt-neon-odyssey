@@ -1,3 +1,5 @@
+// RETIRED (story #13): Foundry console script that replaces compendium items by id. It would overwrite later edits and writes the pack,
+// not packs/_source. Edit packs/_source/starship-components and run npm run build:packs instead.
 // Import the Design Studio components (tools/starship-components-v2.json) into the
 // "Starship Components" compendium. Run as a GM in the browser console or a script macro.
 // Re-runnable: v2 items keep fixed ids and are replaced; v1 items are moved under "Legacy" once.

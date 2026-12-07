@@ -5,7 +5,7 @@
 //     [--inventory dev/source-inventory/equipment.json] [--pack packs/equipment]
 //     [--out dev/source-inventory/equipment-coverage.md] [--json dev/source-inventory/equipment-coverage.json]
 //
-// Requires classic-level (cd tools && npm install). Close Foundry first, or point --pack at a copy:
+// Requires classic-level (npm install in the repository root). Close Foundry first, or point --pack at a copy:
 // LevelDB allows only one reader.
 //
 // Writes three tables: items missing from the pack; pack items with wrong or incomplete data; pack items

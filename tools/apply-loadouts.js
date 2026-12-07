@@ -1,3 +1,5 @@
+// RETIRED (story #13): Foundry console script that rewrote ship loadouts (2026-10-12). A one-time change; ship data now
+// lives in packs/_source/actors. Do not run. Kept for the record.
 // Apply John's SRR loadouts (2026-10-12). Backs each ship up to "Loadout Backups" first.
 // Replaces weapons, magazines and cargo (and armor/shields when listed), adds Small Ammunition
 // Magazines (1 per Small ammo weapon), a Torpedo Magazine per launcher, Bunk Rooms for missing

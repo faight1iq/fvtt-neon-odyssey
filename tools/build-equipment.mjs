@@ -1,4 +1,11 @@
 #!/usr/bin/env node
+// OVERWRITES the equipment and rules packs. Writes LevelDB in packs/ directly and rebuilds every matched item from the book,
+// so it would replace later edits in packs/_source. Refuses to run without --overwrite-packs. Run it only as its own story:
+// npm run unpack:packs first, run it, then npm run unpack:packs again and commit the source.
+if ( !process.argv.includes("--overwrite-packs") ) {
+  console.error("Refusing to run: this tool overwrites the packs. See the header; pass --overwrite-packs to run it.");
+  process.exit(1);
+}
 // Build the Neon Odyssey part of the "equipment" compendium, and the equipment rules journals, from the source
 // inventory. Replaces the lost build-equipment.js.
 //
@@ -6,7 +13,7 @@
 //   node tools/build-equipment.mjs [--dry-run]                       # 2. inventory -> packs/equipment, packs/rules
 //   node tools/equipment-coverage.mjs                                # 3. audit the result
 //
-// Close Foundry first: LevelDB allows one process at a time. Requires classic-level (cd tools && npm install).
+// Close Foundry first: LevelDB allows one process at a time. Requires classic-level (npm install in the repository root).
 //
 // What it changes:
 //   * Every Neon Odyssey item that has a source entry is rebuilt from the book: price, weight, stats, properties,

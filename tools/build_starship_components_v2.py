@@ -1,3 +1,5 @@
+# RETIRED (story #13): turns the Design Studio workbook into tools/starship-components-v2.json for the console importer. The pack now lives
+# in packs/_source/starship-components; do not re-import over it. Kept for the record.
 """Neon Odyssey starship components v2: build compendium items from the Design Studio workbook.
 
 Source: tools/design-studio-xlsx.json (the Google Sheet "Neon Odyssey Starship Design Studio",
