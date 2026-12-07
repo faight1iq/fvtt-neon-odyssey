@@ -23,11 +23,141 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactEgoDeath0000": {
+        "_id": "NOactEgoDeath0000",
+        "type": "save",
+        "name": "Ego Death",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "magic",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Magic action: a creature you can see within 60 feet makes a Wisdom save. On a failure it has the Charmed or Frightened condition (your choice) and repeats the save at the end of each of its turns; after 1 minute it succeeds automatically."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false,
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOeffEgoDeath0000",
+            "onSave": false
+          },
+          {
+            "_id": "NOeffEgoDeathFr000",
+            "onSave": false
+          }
+        ],
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      "NOactPersonaShift0": {
+        "_id": "NOactPersonaShift0",
+        "type": "utility",
+        "name": "Persona Shift",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "magic",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "A creature you are in telepathic contact with has the Charmed or Frightened condition: end one of those conditions and immediately use Ego Death, restoring an expended use of it if necessary (reduce the spent uses on this feature by 1 first if none remain)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": []
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",
@@ -39,7 +169,68 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOeffEgoDeath0000",
+      "name": "Ego Death",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "changes": [],
+      "duration": {
+        "seconds": 60
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [
+        "charmed"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!af1fa900d9640aa5.NOeffEgoDeath0000"
+    },
+    {
+      "_id": "NOeffEgoDeathFr000",
+      "name": "Ego Death (Frightened)",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "changes": [],
+      "duration": {
+        "seconds": 60
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [
+        "frightened"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!af1fa900d9640aa5.NOeffEgoDeathFr000"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

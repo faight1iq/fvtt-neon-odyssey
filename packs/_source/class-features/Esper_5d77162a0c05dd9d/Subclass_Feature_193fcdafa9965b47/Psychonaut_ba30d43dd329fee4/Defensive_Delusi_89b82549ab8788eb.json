@@ -39,7 +39,41 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOeffDefDelusion0",
+      "name": "Defensive Delusion",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.traits.dr.value",
+          "mode": 2,
+          "value": "psychic",
+          "priority": null
+        }
+      ],
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compatibleCoreVersion": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!89b82549ab8788eb.NOeffDefDelusion0"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0
