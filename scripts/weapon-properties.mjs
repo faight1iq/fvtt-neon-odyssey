@@ -24,6 +24,10 @@ export const NO_WEAPON_PROPERTIES = {
 Hooks.once("init", () => {
   const D = CONFIG.DND5E;
   if ( !D?.itemProperties ) return;
+  // Shells are their own ammunition type (Bullets use dnd5e's firearmBullet). Power Cell weapons name a type no
+  // consumable has, so an attack doesn't use up a whole cell: their shots are the weapon's uses (Reload property).
+  const ammo = D.consumableTypes?.ammo?.subtypes;
+  if ( ammo && !ammo.shell ) ammo.shell = "Shells";
   for ( const [key, p] of Object.entries(NO_WEAPON_PROPERTIES) ) {
     D.itemProperties[key] = { ...p, reference: RULES_PAGE };
     D.validProperties?.weapon?.add?.(key);
