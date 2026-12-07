@@ -1,0 +1,59 @@
+{
+  "_doc": "Entries the source leaves unreadable, ambiguous or self-contradictory. tools/equipment-coverage.mjs lists them under 'Needs review'. 'items' are inventory items (by name) whose data can't be fully confirmed; 'source' are printing errors the build interprets one way.",
+  "items": {
+    "Bottle": {
+      "page": 155,
+      "note": "Has an entry ($5) but no row in the Outrunning Gear table, so the book gives no weight (built with 0). The entry also prints \"holds up to 11/2 pints\" (probably 1 1/2); copied as printed."
+    },
+    "Plasma Grenade": {
+      "page": 157,
+      "note": "Explosives table prints the weight as \"1 1b.\"; read as 1 lb."
+    },
+    "Shotgun": {
+      "page": 149,
+      "note": "Scatter: the book says to \"roll the weapon's damage\" but not whether the ability modifier is added (Burst says explicitly that it isn't). The Scatter activity rolls the damage die only; add the modifier if you rule it applies."
+    },
+    "Scatterblast": {
+      "page": 149,
+      "note": "Same Scatter question as the Shotgun."
+    },
+    "Deflection Circuitry": {
+      "page": 151,
+      "note": "The Reaction is on the sheet with its 1d4 AC roll, but the charge comes from the weapon's Power Cell, which the module item can't reach: spend it from the weapon's uses by hand."
+    }
+  },
+  "source": {
+    "Throwing Blade": {
+      "page": 150,
+      "note": "Properties print \"Thrown, Range (20/60)\" where every other thrown weapon has \"Thrown (Range 20/60)\"; read as Thrown (Range 20/60)."
+    },
+    "Breach Rifle": {
+      "page": 149,
+      "note": "\"Two Handed\" printed without the hyphen; read as Two-Handed."
+    },
+    "Light Machine Gun": {
+      "page": 149,
+      "note": "\"Range 200/800, Bullets\" uses a comma where the other weapons use a semicolon; no effect on the data."
+    },
+    "Laser Rifle": {
+      "page": 160,
+      "note": "The Variant: Power Cell Charges sidebar says \"Laser Rife (10 shots per Power Cell)\"; the weapon table gives Reload (25 Shots). The table is used; the sidebar text is copied as printed."
+    },
+    "Collapsible Pole": {
+      "page": 154,
+      "note": "Gear table price printed without the note symbol (\"25\"); the entry gives $25."
+    },
+    "Textile Tools": {
+      "page": 153,
+      "note": "Craft list names Climbing Kit, Clothing and Satchel; the gear chapter has Climbing Gear and Clothes, and no Satchel. Copied as printed."
+    },
+    "Musician's Instrument": {
+      "page": 153,
+      "note": "Variant list mixes ';' and ',' between sub-variants (keys, stringed); read as separate priced variants."
+    },
+    "Weapon and Armor Modules": {
+      "page": 151,
+      "note": "The playtest prints only a sample of modules (\"Weapon and Armor Modules Preview\"): 5 weapon modules and 5 armor modules. All are in the inventory."
+    }
+  }
+}
