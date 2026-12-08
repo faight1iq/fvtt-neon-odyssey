@@ -118,7 +118,52 @@
   "_id": "phbsplTongues000",
   "type": "spell",
   "img": "icons/environment/settlement/pyramid.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Universal Communication",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/environment/settlement/pyramid.webp",
+      "_id": "bmESvtHHL0Su7gn4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.languages.custom",
+          "mode": 2,
+          "value": ";all spoken or signed languages",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplTongues000.bmESvtHHL0Su7gn4"
+    }
+  ],
   "folder": "SXgCPNiu33kax27M",
   "sort": 100098,
   "ownership": {

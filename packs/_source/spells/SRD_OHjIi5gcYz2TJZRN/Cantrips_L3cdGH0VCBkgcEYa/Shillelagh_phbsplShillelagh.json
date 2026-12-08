@@ -259,7 +259,352 @@
   "_id": "phbsplShillelagh",
   "type": "spell",
   "img": "icons/magic/nature/root-vine-coiled-crook.webp",
-  "effects": [],
+  "effects": [
+    {
+      "type": "enchantment",
+      "name": "Shillelagh (1d8)",
+      "img": "icons/magic/nature/root-vine-coiled-crook.webp",
+      "disabled": false,
+      "_id": "QPsqj6jfS0iXSrTs",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.damage.base.denomination",
+          "mode": 5,
+          "value": "8",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.types",
+          "mode": 2,
+          "value": "force",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.number",
+          "mode": 5,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "name",
+          "mode": 5,
+          "value": "{} Shillelagh",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.custom.enabled",
+          "mode": 5,
+          "value": "0",
+          "priority": null
+        },
+        {
+          "key": "activities[attack].attack.ability",
+          "mode": 5,
+          "value": "none",
+          "priority": null
+        },
+        {
+          "key": "activities[attack].attack.bonus",
+          "mode": 2,
+          "value": "max(@abilities.str.mod, @attributes.spell.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.bonus",
+          "mode": 2,
+          "value": "max(@abilities.str.mod, @attributes.spell.mod)",
+          "priority": null
+        }
+      ],
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725554262842,
+        "modifiedTime": 1726584452200,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplShillelagh.QPsqj6jfS0iXSrTs"
+    },
+    {
+      "type": "enchantment",
+      "name": "Shillelagh (1d10)",
+      "img": "icons/magic/nature/root-vine-coiled-crook.webp",
+      "disabled": false,
+      "system": {},
+      "changes": [
+        {
+          "key": "system.damage.base.denomination",
+          "mode": 5,
+          "value": "10",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.types",
+          "mode": 2,
+          "value": "force",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.number",
+          "mode": 5,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "name",
+          "mode": 5,
+          "value": "{} (Shillelagh)",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.custom.enabled",
+          "mode": 5,
+          "value": "0",
+          "priority": null
+        },
+        {
+          "key": "activities[attack].attack.ability",
+          "mode": 5,
+          "value": "none",
+          "priority": null
+        },
+        {
+          "key": "activities[attack].attack.bonus",
+          "mode": 2,
+          "value": "max(@abilities.str.mod, @attributes.spell.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.bonus",
+          "mode": 2,
+          "value": "max(@abilities.str.mod, @attributes.spell.mod)",
+          "priority": null
+        }
+      ],
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725555103514,
+        "modifiedTime": 1726584435031,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_id": "Oy8fnNNzPmehxXio",
+      "_key": "!items.effects!phbsplShillelagh.Oy8fnNNzPmehxXio"
+    },
+    {
+      "type": "enchantment",
+      "name": "Shillelagh (1d12)",
+      "img": "icons/magic/nature/root-vine-coiled-crook.webp",
+      "disabled": false,
+      "system": {},
+      "changes": [
+        {
+          "key": "system.damage.base.denomination",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.types",
+          "mode": 2,
+          "value": "force",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.number",
+          "mode": 5,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "name",
+          "mode": 5,
+          "value": "{} (Shillelagh)",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.custom.enabled",
+          "mode": 5,
+          "value": "0",
+          "priority": null
+        },
+        {
+          "key": "activities[attack].attack.ability",
+          "mode": 5,
+          "value": "none",
+          "priority": null
+        },
+        {
+          "key": "activities[attack].attack.bonus",
+          "mode": 2,
+          "value": "max(@abilities.str.mod, @attributes.spell.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.bonus",
+          "mode": 2,
+          "value": "max(@abilities.str.mod, @attributes.spell.mod)",
+          "priority": null
+        }
+      ],
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725555133416,
+        "modifiedTime": 1726584462623,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_id": "advnpQaBnsbuv02y",
+      "_key": "!items.effects!phbsplShillelagh.advnpQaBnsbuv02y"
+    },
+    {
+      "type": "enchantment",
+      "name": "Shillelagh (2d6)",
+      "img": "icons/magic/nature/root-vine-coiled-crook.webp",
+      "disabled": false,
+      "system": {},
+      "changes": [
+        {
+          "key": "system.damage.base.denomination",
+          "mode": 5,
+          "value": "6",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.types",
+          "mode": 2,
+          "value": "force",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.number",
+          "mode": 5,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "name",
+          "mode": 5,
+          "value": "{} (Shillelagh)",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.custom.enabled",
+          "mode": 5,
+          "value": "0",
+          "priority": null
+        },
+        {
+          "key": "activities[attack].attack.ability",
+          "mode": 5,
+          "value": "none",
+          "priority": null
+        },
+        {
+          "key": "activities[attack].attack.bonus",
+          "mode": 2,
+          "value": "max(@abilities.str.mod, @attributes.spell.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.damage.base.bonus",
+          "mode": 2,
+          "value": "max(@abilities.str.mod, @attributes.spell.mod)",
+          "priority": null
+        }
+      ],
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725555207760,
+        "modifiedTime": 1726584473481,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_id": "X9xoN8qHUiCc4SZR",
+      "_key": "!items.effects!phbsplShillelagh.X9xoN8qHUiCc4SZR"
+    }
+  ],
   "folder": "L3cdGH0VCBkgcEYa",
   "sort": 112500,
   "ownership": {

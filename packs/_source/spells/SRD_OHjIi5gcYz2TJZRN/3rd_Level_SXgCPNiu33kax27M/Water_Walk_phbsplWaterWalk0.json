@@ -121,7 +121,45 @@
   "_id": "phbsplWaterWalk0",
   "type": "spell",
   "img": "icons/creatures/amphibians/frog-water-teal.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Water Walking",
+      "origin": null,
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/creatures/amphibians/frog-water-teal.webp",
+      "_id": "WAJx0fqTCcBPRDUJ",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>An affected target must take a Bonus Action to pass from the liquid’s surface into the liquid itself and vice versa, but if the target falls into the liquid, the target passes through the surface into the liquid below.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplWaterWalk0.WAJx0fqTCcBPRDUJ"
+    }
+  ],
   "folder": "SXgCPNiu33kax27M",
   "sort": 100013,
   "ownership": {

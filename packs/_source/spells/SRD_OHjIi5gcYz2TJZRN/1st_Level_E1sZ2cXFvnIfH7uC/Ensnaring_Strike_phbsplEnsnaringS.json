@@ -221,7 +221,47 @@
   "_id": "phbsplEnsnaringS",
   "type": "spell",
   "img": "icons/magic/nature/root-vines-grow-brown.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Ensnared",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/nature/root-vine-entangled-hand.webp",
+      "_id": "tFGMG3cjQTEeAhv2",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p><span style=\"font-family:Signika, sans-serif\">The target has the &amp;Reference[restrained apply=false] condition until the spell ends.</span></p><p><span style=\"font-family:Signika, sans-serif\">While Restrained, the target takes [[/damage 1d6 type=piercing]] (plus 1d6 per spell slot level above 1) damage at the start of each of its turns. The target or a creature within reach of it can take an action to make a [[/check ability=str skill=ath]] check against your spell save DC. On a success, the spell ends.</span></p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "restrained"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": 1725050339054,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplEnsnaringS.tFGMG3cjQTEeAhv2"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 3500000,
   "ownership": {

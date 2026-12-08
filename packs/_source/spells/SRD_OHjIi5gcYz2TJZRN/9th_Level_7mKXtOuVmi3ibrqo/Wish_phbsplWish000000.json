@@ -123,7 +123,52 @@
   "_id": "phbsplWish000000",
   "type": "spell",
   "img": "icons/magic/symbols/star-solid-gold.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Wish Stress",
+      "img": "icons/magic/symbols/star-solid-gold.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "f16Ek2U8XKeGL7vB",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.str.value",
+          "mode": 3,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Each time you cast a spell until you finish a Long Rest, you take [[/damage 1d10 type=necrotic]] damage per level of that spell. This damage can’t be reduced or prevented in any way. In addition, your Strength score becomes 3 for [[/r 2d4]] days.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725392477694,
+        "modifiedTime": 1725392659017,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplWish000000.f16Ek2U8XKeGL7vB"
+    }
+  ],
   "folder": "7mKXtOuVmi3ibrqo",
   "sort": 100007,
   "ownership": {

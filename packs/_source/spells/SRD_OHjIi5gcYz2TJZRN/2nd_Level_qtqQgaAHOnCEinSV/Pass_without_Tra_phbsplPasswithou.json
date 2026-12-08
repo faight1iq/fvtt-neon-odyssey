@@ -117,7 +117,52 @@
   "_id": "phbsplPasswithou",
   "type": "spell",
   "img": "icons/creatures/mammals/humanoid-cat-skulking-teal.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Concealed",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/nature/stealth-hide-beast-eyes-green.webp",
+      "_id": "MDdoug4Lfu8klZRO",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.skills.ste.bonuses.check",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "<p>While in the aura, you and each creature you choose have a +10 bonus to [[/check ability=dex skill=ste]] checks and leave no tracks.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplPasswithou.MDdoug4Lfu8klZRO"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 1400000,
   "ownership": {

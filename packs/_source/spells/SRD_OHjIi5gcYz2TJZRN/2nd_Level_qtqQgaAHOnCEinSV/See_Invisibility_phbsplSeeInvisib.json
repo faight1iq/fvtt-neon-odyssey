@@ -119,7 +119,58 @@
   "_id": "phbsplSeeInvisib",
   "type": "spell",
   "img": "icons/magic/perception/orb-eye-scrying.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "See Invisibility",
+      "origin": null,
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/perception/orb-eye-scrying.webp",
+      "_id": "BRwB0T8buWhJAuDx",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.senses.special",
+          "mode": 2,
+          "value": ";Invisible creatures",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.senses.special",
+          "mode": 2,
+          "value": ";Ethereal Plane",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplSeeInvisib.BRwB0T8buWhJAuDx"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 800000,
   "ownership": {

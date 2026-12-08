@@ -115,7 +115,45 @@
   "_id": "phbsplDeathWard0",
   "type": "spell",
   "img": "icons/magic/death/skull-horned-worn-fire-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Protection from Death",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 28800,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/death/skull-horned-worn-fire-blue.webp",
+      "_id": "mLUL8mRFsCzleR5d",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>The first time the target would drop to 0 Hit Points before the spell ends, the target instead drops to 1 Hit Point, and the spell ends.</p><p>If the spell is still in effect when the target is subjected to an effect that would kill it instantly without dealing damage, that effect is negated against the target, and the spell ends.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplDeathWard0.mLUL8mRFsCzleR5d"
+    }
+  ],
   "folder": "KZh1w82NkLZIhCZC",
   "sort": 2800000,
   "ownership": {

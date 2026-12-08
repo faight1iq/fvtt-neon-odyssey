@@ -139,7 +139,115 @@
   "_id": "phbsplFleshtoSto",
   "type": "spell",
   "img": "icons/magic/earth/strike-body-stone-crumble.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Turning to Stone",
+      "img": "icons/magic/defensive/armor-stone-skin.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "Xt8AUh0PfYhGYBvY",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>A &amp;Reference[Restrained apply=false] target makes another [[/save ability=con format=long]] at the end of each of its turns. If it successfully saves against this spell three times, the spell ends. If it fails its saves three times, it is turned to stone and has the &amp;Reference[Petrified] condition for the duration. </p>",
+      "tint": "#ffffff",
+      "statuses": [
+        "restrained"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1724708938829,
+        "modifiedTime": 1724709521609,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplFleshtoSto.Xt8AUh0PfYhGYBvY"
+    },
+    {
+      "name": "Unable to Move",
+      "img": "icons/magic/life/heart-broken-red.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "sFyjp6wt9bjyIl9W",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk",
+          "mode": 3,
+          "value": "0",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.fly",
+          "mode": 3,
+          "value": "0",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.swim",
+          "mode": 3,
+          "value": "0",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.climb",
+          "mode": 3,
+          "value": "0",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.burrow",
+          "mode": 3,
+          "value": "0",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>On a successful save, its Speed is 0 until the start of your next turn.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1724709070719,
+        "modifiedTime": 1724709944544,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplFleshtoSto.sFyjp6wt9bjyIl9W"
+    }
+  ],
   "folder": "wVQHIWzXxtinDvrK",
   "sort": 1100000,
   "ownership": {

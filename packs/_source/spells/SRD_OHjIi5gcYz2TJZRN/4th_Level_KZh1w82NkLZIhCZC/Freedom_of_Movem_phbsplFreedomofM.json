@@ -125,7 +125,76 @@
   "_id": "phbsplFreedomofM",
   "type": "spell",
   "img": "icons/magic/water/elemental-water.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Unrestricted Movement",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "img": "icons/skills/movement/feet-bladed-boots-fire.webp",
+      "_id": "bcTPZ6dJ4kHwaBRD",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.ci.value",
+          "mode": 2,
+          "value": "paralyzed",
+          "priority": null
+        },
+        {
+          "key": "system.traits.ci.value",
+          "mode": 2,
+          "value": "restrained",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.swim",
+          "mode": 4,
+          "value": "@attributes.movement.walk",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.ignoredDifficultTerrain",
+          "mode": 2,
+          "value": "all",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.350",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.0",
+        "createdTime": null,
+        "modifiedTime": 1759794006820,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplFreedomofM.bcTPZ6dJ4kHwaBRD"
+    }
+  ],
   "folder": "KZh1w82NkLZIhCZC",
   "sort": 2000000,
   "ownership": {

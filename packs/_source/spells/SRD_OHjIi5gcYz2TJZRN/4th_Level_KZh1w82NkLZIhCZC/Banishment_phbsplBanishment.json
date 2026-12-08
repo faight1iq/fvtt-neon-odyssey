@@ -124,7 +124,47 @@
   "_id": "phbsplBanishment",
   "type": "spell",
   "img": "icons/magic/unholy/barrier-fire-pink.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Banished",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/creatures/unholy/demon-fire-horned-clawed.webp",
+      "_id": "nwne4bDtD4pSWWPM",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>While there, the target has the &amp;Reference[Incapacitated apply=false] condition. When the spell ends, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied.</p><p>If the target is an Aberration, a Celestial, an Elemental, a Fey, or a Fiend, the target doesn’t return if the spell lasts for 1 minute. The target is instead transported to a random location on a plane (DM’s choice) associated with its creature type.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "incapacitated"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplBanishment.nwne4bDtD4pSWWPM"
+    }
+  ],
   "folder": "KZh1w82NkLZIhCZC",
   "sort": 3600000,
   "ownership": {

@@ -123,7 +123,52 @@
   "_id": "phbsplEnthrall00",
   "type": "spell",
   "img": "icons/skills/trades/music-singing-voice-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Distracted",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/symbols/question-stone-yellow.webp",
+      "_id": "Na1yaiXqMUEtCXGy",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.skills.prc.bonuses.check",
+          "mode": 2,
+          "value": "-10",
+          "priority": null
+        }
+      ],
+      "description": "<p><span style=\"font-family:Signika, sans-serif\">The target has a −10 penalty to [[/check ability=wis skill=prc]] checks and Passive Perception until the spell ends.</span></p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplEnthrall00.Na1yaiXqMUEtCXGy"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 3600000,
   "ownership": {

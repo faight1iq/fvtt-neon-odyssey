@@ -130,7 +130,47 @@
   "_id": "phbsplDominateMo",
   "type": "spell",
   "img": "icons/magic/control/hypnosis-mesmerism-watch.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Dominated",
+      "img": "systems/dnd5e/icons/svg/statuses/charmed.svg",
+      "origin": null,
+      "transfer": false,
+      "_id": "aAbTb2vkRQiBp9Oz",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Whenever the target takes damage, it repeats the [[/save ability=wis]] save, ending the spell on itself on a success.</p>",
+      "tint": "#ffffff",
+      "statuses": [
+        "charmed"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725297126094,
+        "modifiedTime": 1725297791681,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplDominateMo.aAbTb2vkRQiBp9Oz"
+    }
+  ],
   "folder": "Ah58grvingdL45yE",
   "sort": 101563,
   "ownership": {

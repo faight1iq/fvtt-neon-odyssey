@@ -118,7 +118,52 @@
   "_id": "phbsplSpeakwithA",
   "type": "spell",
   "img": "icons/creatures/mammals/dog-husky-white-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Bestial Communication",
+      "origin": null,
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "seconds": 600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/creatures/mammals/dog-husky-white-blue.webp",
+      "_id": "lHx55SIuimKR3ALR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.languages.custom",
+          "mode": 2,
+          "value": ";comprehend and verbally communicate with Beasts",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplSpeakwithA.lHx55SIuimKR3ALR"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 300000,
   "ownership": {

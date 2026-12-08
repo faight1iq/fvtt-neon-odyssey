@@ -116,7 +116,52 @@
   "_id": "phbsplDarkvision",
   "type": "spell",
   "img": "icons/magic/perception/eye-winged-pink.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Darkvision",
+      "origin": null,
+      "duration": {
+        "startTime": null,
+        "seconds": 28800,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "_id": "ZWNC1jxea2RuIRVc",
+      "changes": [
+        {
+          "key": "system.attributes.senses.darkvision",
+          "mode": 4,
+          "value": "120",
+          "priority": null
+        }
+      ],
+      "description": "<p>For the duration, a willing creature you touch has &amp;Reference[darkvision] with a range of 150 feet.</p>",
+      "transfer": false,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "_stats": {
+        "compendiumSource": "Compendium.dnd5e.spells.Item.hJ6ZiA3fpoY8v9cp.ActiveEffect.9qaZQFN5xP8Gig8f",
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "img": "icons/magic/perception/eye-winged-pink.webp",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_key": "!items.effects!phbsplDarkvision.ZWNC1jxea2RuIRVc"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 4100000,
   "ownership": {

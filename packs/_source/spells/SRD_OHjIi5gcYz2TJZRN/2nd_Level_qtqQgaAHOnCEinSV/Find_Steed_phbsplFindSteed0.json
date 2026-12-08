@@ -278,7 +278,52 @@
   "_id": "phbsplFindSteed0",
   "type": "spell",
   "img": "icons/commodities/claws/claw-blue-grey.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Flying Steed",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/svg/wing.svg",
+      "_id": "SgNNVLaKxZOVKyKx",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly",
+          "mode": 4,
+          "value": "60",
+          "priority": null
+        }
+      ],
+      "description": "<p>The steed has a Fly speed of 60ft. when summoned by a level 4+ spell.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplFindSteed0.SgNNVLaKxZOVKyKx"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 3500000,
   "ownership": {

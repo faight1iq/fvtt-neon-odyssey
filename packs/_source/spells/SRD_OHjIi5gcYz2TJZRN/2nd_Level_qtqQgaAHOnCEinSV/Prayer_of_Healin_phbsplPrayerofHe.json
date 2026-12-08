@@ -126,7 +126,45 @@
   "_id": "phbsplPrayerofHe",
   "type": "spell",
   "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Healed by Prayer",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+      "_id": "BrBVse9ezicC6IVW",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>A creature can’t be affected by the @UUID[Compendium.dnd5e.spells24.Item.phbsplPrayerofHe] spell again until that creature finishes a Long Rest.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplPrayerofHe.BrBVse9ezicC6IVW"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 1300000,
   "ownership": {

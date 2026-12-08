@@ -124,7 +124,47 @@
   "_id": "phbsplSleep00000",
   "type": "spell",
   "img": "icons/magic/control/hypnosis-mesmerism-pendulum.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Sleeping",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/control/sleep-bubble-purple.webp",
+      "_id": "04Wa4xUzjA31kPno",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>The target has the &amp;Reference[incapacitated apply=false] condition until the end of its next turn, at which point it must repeat the save. If the target fails the second save, the target has the &amp;Reference[unconscious] condition for the duration. The spell ends on a target if it takes damage or someone within 5 feet of it takes an action to shake it out of the spell’s effect.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "incapacitated"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplSleep00000.04Wa4xUzjA31kPno"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 400000,
   "ownership": {

@@ -137,7 +137,54 @@
   "_id": "phbsplShiningSmi",
   "type": "spell",
   "img": "icons/skills/melee/strike-sword-dagger-runes-yellow.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Shining",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+      "_id": "pBjrcT286iCAQrjm",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.ci.value",
+          "mode": 2,
+          "value": "invisible",
+          "priority": null
+        }
+      ],
+      "description": "<p>Until the spell ends, the target sheds &amp;Reference[BrightLight] in a 5-foot radius, attack rolls against it have Advantage, and it can’t benefit from the &amp;Reference[Invisible] condition.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "marked"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": 1725650522091,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplShiningSmi.pBjrcT286iCAQrjm"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 600000,
   "ownership": {

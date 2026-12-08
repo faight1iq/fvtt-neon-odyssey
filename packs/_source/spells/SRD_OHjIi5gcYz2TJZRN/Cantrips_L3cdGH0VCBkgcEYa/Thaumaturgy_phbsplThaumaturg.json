@@ -123,7 +123,58 @@
   "_id": "phbsplThaumaturg",
   "type": "spell",
   "img": "icons/environment/people/cleric-orange.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Booming Voice",
+      "img": "icons/environment/people/cleric-orange.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "WUkq6HS8v9DK6fQz",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.skills.itm.roll.mode",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": 60,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Your voice booms up to three times as loud as normal for 1 minute. For the duration, you have Advantage on [[/check ability=cha skill=itm]] checks.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.9",
+        "createdTime": 1760127609488,
+        "modifiedTime": 1760127840291,
+        "lastModifiedBy": "dnd5ebuilder0000"
+      },
+      "_key": "!items.effects!phbsplThaumaturg.WUkq6HS8v9DK6fQz"
+    }
+  ],
   "folder": "L3cdGH0VCBkgcEYa",
   "sort": 100391,
   "ownership": {

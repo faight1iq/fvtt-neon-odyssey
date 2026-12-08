@@ -503,7 +503,126 @@
   "_id": "phbsplAlterSelf0",
   "type": "spell",
   "img": "icons/magic/control/silhouette-hold-change-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Aquatic Adaptation",
+      "img": "icons/creatures/fish/fish-bluefin-yellow-blue.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "6SL9vuAkx7nAfS5D",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.swim",
+          "mode": 4,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>You can breathe underwater and gain a Swim Speed equal to your Speed.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725048208451,
+        "modifiedTime": 1725048922411,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplAlterSelf0.6SL9vuAkx7nAfS5D"
+    },
+    {
+      "name": "Altered Appearance",
+      "img": "icons/creatures/magical/spirit-undead-ghost-blue.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "1jrUeJtfZMGhJOZa",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725048980878,
+        "modifiedTime": 1725049328488,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplAlterSelf0.1jrUeJtfZMGhJOZa"
+    },
+    {
+      "name": "Natural Weapon",
+      "img": "icons/creatures/abilities/fang-tooth-blood-red.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "baEBDez6IgWNpkSX",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>When you use your Unarmed Strike to deal damage with that new growth, it deals 1d6 damage of the type in parentheses instead of dealing the normal damage for your Unarmed Strike, and you use your spellcasting ability modifier for the attack and damage rolls rather than using Strength.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725049566534,
+        "modifiedTime": 1725049699059,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplAlterSelf0.baEBDez6IgWNpkSX"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 5600000,
   "ownership": {

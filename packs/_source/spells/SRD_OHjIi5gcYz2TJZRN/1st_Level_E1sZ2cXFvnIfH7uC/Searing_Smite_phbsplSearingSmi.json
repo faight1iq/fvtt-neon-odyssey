@@ -224,7 +224,45 @@
   "_id": "phbsplSearingSmi",
   "type": "spell",
   "img": "icons/weapons/hammers/hammer-double-glowing-yellow.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Seared",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/fire/flame-burning-skull-orange.webp",
+      "_id": "A0tTvLeRetrC708K",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>At the start of each of its turns until the spell ends, the target takes [[/damage 1d6 type=fire]] damage and then makes a [[/save ability=con]] saving throw. On a failed save, the spell continues. On a successful save, the spell ends.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplSearingSmi.A0tTvLeRetrC708K"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 800000,
   "ownership": {

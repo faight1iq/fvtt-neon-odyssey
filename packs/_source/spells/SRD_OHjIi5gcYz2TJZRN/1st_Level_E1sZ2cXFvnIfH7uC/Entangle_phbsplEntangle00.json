@@ -127,7 +127,47 @@
   "_id": "phbsplEntangle00",
   "type": "spell",
   "img": "icons/magic/nature/root-vine-entangle-foot-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Restrained",
+      "origin": null,
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "systems/dnd5e/icons/svg/statuses/restrained.svg",
+      "_id": "wn7K2m4XhXhItgPT",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>A Restrained creature can take an action to make a [[/check ability=str skill=ath]] check against your spell save DC. On a success, it frees itself from the grasping plants and is no longer Restrained by them.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "restrained"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplEntangle00.wn7K2m4XhXhItgPT"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 3400000,
   "ownership": {

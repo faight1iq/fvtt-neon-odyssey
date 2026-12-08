@@ -266,7 +266,53 @@
   "_id": "phbsplHuntersMar",
   "type": "spell",
   "img": "icons/skills/targeting/crosshair-scope-sniper-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Hunter's Mark",
+      "img": "icons/skills/targeting/crosshair-scope-sniper-green.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "vPkln6UeePHnbLr4",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": 3600,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Until the spell ends, the caster deals an extra [[/damage 1d6 force]] damage to the target whenever they hit it with an attack roll.</p>",
+      "tint": "#ffffff",
+      "statuses": [
+        "marked"
+      ],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.0",
+        "createdTime": 1755019302366,
+        "modifiedTime": 1755019416980,
+        "lastModifiedBy": "dnd5ebuilder0000"
+      },
+      "_key": "!items.effects!phbsplHuntersMar.vPkln6UeePHnbLr4"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 1900000,
   "ownership": {

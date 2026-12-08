@@ -123,7 +123,47 @@
   "_id": "phbsplDominateBe",
   "type": "spell",
   "img": "icons/creatures/mammals/bull-horns-eyes-glowin-orange.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Dominated",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/creatures/mammals/bull-horns-eyes-glowin-orange.webp",
+      "_id": "PuOL8FylatY9CFzr",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>Whenever the &amp;Reference[Charmed apply=false] target takes damage, it repeats the [[/save ability=wis]] save, ending the spell on itself on a success.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplDominateBe.PuOL8FylatY9CFzr"
+    }
+  ],
   "folder": "KZh1w82NkLZIhCZC",
   "sort": 2500000,
   "ownership": {

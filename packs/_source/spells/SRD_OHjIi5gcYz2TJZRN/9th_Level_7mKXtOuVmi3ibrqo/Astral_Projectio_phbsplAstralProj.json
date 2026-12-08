@@ -118,7 +118,47 @@
   "_id": "phbsplAstralProj",
   "type": "spell",
   "img": "icons/magic/light/orbs-hand-gray.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Suspended Animation",
+      "img": "icons/magic/time/hourglass-brown-orange.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "SRez59EeCZRy66QS",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Each target’s body is left behind in a state of suspended animation; it has the &amp;Reference[Unconscious apply=false] condition, doesn’t need food or air, and doesn’t age.</p>",
+      "tint": "#ffffff",
+      "statuses": [
+        "unconscious"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725372000223,
+        "modifiedTime": 1725372505585,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplAstralProj.SRez59EeCZRy66QS"
+    }
+  ],
   "folder": "7mKXtOuVmi3ibrqo",
   "sort": 100000,
   "ownership": {

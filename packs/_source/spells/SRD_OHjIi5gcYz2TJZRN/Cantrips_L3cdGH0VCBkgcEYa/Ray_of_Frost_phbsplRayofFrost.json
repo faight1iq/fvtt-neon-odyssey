@@ -153,7 +153,76 @@
   "_id": "phbsplRayofFrost",
   "type": "spell",
   "img": "icons/magic/water/projectile-icecicle-glowing.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Reduced Movement",
+      "img": "icons/magic/water/projectile-icecicle-glowing.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "7dnnwBMWLykrVJub",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk",
+          "mode": 2,
+          "value": "-10",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.swim",
+          "mode": 2,
+          "value": "-10",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.climb",
+          "mode": 2,
+          "value": "-10",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.fly",
+          "mode": 2,
+          "value": "-10",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.burrow",
+          "mode": 2,
+          "value": "-10",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>The target's Speed is reduced by 10 feet until the start of your next turn.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725489565438,
+        "modifiedTime": 1725489699864,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplRayofFrost.7dnnwBMWLykrVJub"
+    }
+  ],
   "folder": "L3cdGH0VCBkgcEYa",
   "sort": 200000,
   "ownership": {

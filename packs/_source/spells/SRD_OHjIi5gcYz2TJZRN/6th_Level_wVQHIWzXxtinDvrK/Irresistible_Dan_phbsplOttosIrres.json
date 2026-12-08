@@ -138,7 +138,84 @@
   "_id": "phbsplOttosIrres",
   "type": "spell",
   "img": "icons/magic/control/voodoo-doll-pain-damage-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Irresistible Dance",
+      "img": "systems/dnd5e/icons/svg/statuses/charmed.svg",
+      "origin": null,
+      "transfer": false,
+      "_id": "MpToumiJ2o3S16K7",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>While &amp;Reference[Charmed apply=false], the target dances comically, must use all its movement to dance in place, and has Disadvantage on Dexterity saving throws and attack rolls, and other creatures have Advantage on attack rolls against it. On each of its turns, the target can take an action to collect itself and repeat the [[/save ability=wis]] save, ending the spell on itself on a success.</p>",
+      "tint": "#ffffff",
+      "statuses": [
+        "charmed"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1724789517489,
+        "modifiedTime": 1724789668232,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplOttosIrres.MpToumiJ2o3S16K7"
+    },
+    {
+      "name": "Short Dance",
+      "img": "icons/magic/time/clock-analog-gray.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "UhFtBDEZEDpVgz9G",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": 1,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>The target dances comically until the end of its next turn, during which it must spend all its movement to dance in place.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1724789679356,
+        "modifiedTime": 1724789813441,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplOttosIrres.UhFtBDEZEDpVgz9G"
+    }
+  ],
   "folder": "wVQHIWzXxtinDvrK",
   "sort": 112500,
   "ownership": {

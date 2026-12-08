@@ -129,7 +129,48 @@
   "_id": "phbsplTashasHide",
   "type": "spell",
   "img": "icons/magic/control/fear-fright-white.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Uncontrollable Laughter",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/control/silhouette-fall-slip-prone.webp",
+      "_id": "5nrcjxzmy3FCLCkV",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>has the &amp;Reference[prone apply=false] and &amp;Reference[incapacitated apply=false] conditions for the duration. During that time, it laughs uncontrollably if it’s capable of laughter, and it can’t end the Prone condition on itself.</p><p>At the end of each of its turns and each time it takes damage, it makes another [[/save ability=wis dc=@attributes.spell.dc]] saving throw. The target has Advantage on the save if the save is triggered by damage. On a successful save, the spell ends.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "incapacitated",
+        "prone"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplTashasHide.5nrcjxzmy3FCLCkV"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 200000,
   "ownership": {

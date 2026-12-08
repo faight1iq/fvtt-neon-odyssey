@@ -133,7 +133,45 @@
   "_id": "phbsplRegenerate",
   "type": "spell",
   "img": "icons/magic/life/cross-explosion-burst-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Regenerating",
+      "img": "icons/magic/life/cross-yellow-green.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "O73gdwM6cCbr9LXn",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>For the duration, the target regains [[/healing 1 type=healing]]{1 Hit Point} at the start of each of its turns, and any severed body parts regrow after 2 minutes.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1724966450239,
+        "modifiedTime": 1724966609573,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplRegenerate.O73gdwM6cCbr9LXn"
+    }
+  ],
   "folder": "KUmEGi1UTkDfIq2g",
   "sort": 800000,
   "ownership": {

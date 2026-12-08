@@ -147,7 +147,47 @@
   "_id": "phbsplGeas000000",
   "type": "spell",
   "img": "icons/equipment/head/hat-pointed-leather-black-glowing.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Under Orders",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 2592000,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/skills/wounds/anatomy-organ-brain-pink-red.webp",
+      "_id": "TXwfzpj9bERo0X1r",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>While &amp;Reference[Charmed apply=false], the creature takes [[/damage 5d10 type=psyhic]] damage if it acts in a manner directly counter to your command. It takes this damage no more than once each day.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplGeas000000.TXwfzpj9bERo0X1r"
+    }
+  ],
   "folder": "CVQSlAw6FuNmVfET",
   "sort": 1900000,
   "ownership": {

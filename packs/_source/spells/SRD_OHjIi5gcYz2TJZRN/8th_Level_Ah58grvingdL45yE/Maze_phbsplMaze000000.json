@@ -127,7 +127,45 @@
   "_id": "phbsplMaze000000",
   "type": "spell",
   "img": "icons/creatures/mammals/bull-horns-eyes-glowin-orange.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Banished",
+      "img": "icons/sundries/misc/lock-steel-blue.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "y7cYsJ0DCzXt4Tvy",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 600,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>The target can take a Study action to try to escape. When it does so, it makes a [[/check ability=int skill=inv dc=20]] check. If it succeeds, it escapes, and the spell ends.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1725308416485,
+        "modifiedTime": 1725308621852,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplMaze000000.y7cYsJ0DCzXt4Tvy"
+    }
+  ],
   "folder": "Ah58grvingdL45yE",
   "sort": 100049,
   "ownership": {

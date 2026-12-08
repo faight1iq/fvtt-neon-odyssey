@@ -368,7 +368,47 @@
   "_id": "phbsplOtilukesFr",
   "type": "spell",
   "img": "icons/magic/water/projectile-ice-snowball.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Trapped in Ice",
+      "img": "icons/magic/water/barrier-ice-water-cube.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "JC3QmmHnM4YKj9ek",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Creatures that were swimming on the surface of frozen water are trapped in the ice and have the &amp;Reference[Restrained apply=false] condition. A trapped creature can take an action to make a [[/check ability=str skill=ath]] check against your spell save DC to break free.</p>",
+      "tint": "#ffffff",
+      "statuses": [
+        "restrained"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1724781444555,
+        "modifiedTime": 1724782761235,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplOtilukesFr.JC3QmmHnM4YKj9ek"
+    }
+  ],
   "folder": "wVQHIWzXxtinDvrK",
   "sort": 150000,
   "ownership": {

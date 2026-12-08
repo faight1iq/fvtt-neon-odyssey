@@ -124,7 +124,47 @@
   "_id": "phbsplHoldMonste",
   "type": "spell",
   "img": "icons/magic/control/encase-creature-monster-hold.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Paralyzed",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "systems/dnd5e/icons/svg/statuses/paralyzed.svg",
+      "_id": "vC7qgyy8cjgi3t0T",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>At the end of each of its turns, the target repeats the [[/save ability=wis]] save, ending the spell on itself on a success.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "paralyzed"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplHoldMonste.vC7qgyy8cjgi3t0T"
+    }
+  ],
   "folder": "CVQSlAw6FuNmVfET",
   "sort": 1600000,
   "ownership": {

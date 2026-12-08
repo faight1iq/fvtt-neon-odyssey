@@ -125,7 +125,52 @@
   "_id": "phbsplRarysTelep",
   "type": "spell",
   "img": "icons/skills/social/diplomacy-handshake-gray.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Bonded Telepathy",
+      "img": "icons/skills/social/diplomacy-handshake-gray.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "6DciPRMecBWvJCZq",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.languages.custom",
+          "mode": 2,
+          "value": ";Bonded telepathy",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1724428622825,
+        "modifiedTime": 1724429807547,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplRarysTelep.6DciPRMecBWvJCZq"
+    }
+  ],
   "folder": "CVQSlAw6FuNmVfET",
   "sort": 600000,
   "ownership": {

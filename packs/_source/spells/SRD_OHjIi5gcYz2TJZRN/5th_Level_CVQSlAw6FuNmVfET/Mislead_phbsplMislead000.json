@@ -139,7 +139,47 @@
   "_id": "phbsplMislead000",
   "type": "spell",
   "img": "icons/magic/control/fear-fright-mask-orange.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Invisible",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "systems/dnd5e/icons/svg/statuses/invisible.svg",
+      "_id": "3mTWrCYjgS8jIDRU",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>The &amp;Reference[invisible apply=false] immediately after you make an attack roll, deals damage, or casts a spell.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "invisible"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": "Compendium.dnd5e.spells24.Item.phbsplInvisibili.ActiveEffect.9svfDetqjhsFP3ey",
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplMislead000.3mTWrCYjgS8jIDRU"
+    }
+  ],
   "folder": "CVQSlAw6FuNmVfET",
   "sort": 1100000,
   "ownership": {

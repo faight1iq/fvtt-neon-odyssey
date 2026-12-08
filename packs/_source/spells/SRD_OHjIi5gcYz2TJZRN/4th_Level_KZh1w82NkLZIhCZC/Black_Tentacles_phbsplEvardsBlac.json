@@ -148,7 +148,47 @@
   "_id": "phbsplEvardsBlac",
   "type": "spell",
   "img": "icons/creatures/tentacles/tentacles-suctioncups-pink.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Restrained",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "systems/dnd5e/icons/svg/statuses/restrained.svg",
+      "_id": "NDytclFrNmC418CS",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>A &amp;Reference[Restrained apply=false] creature can take an action to make a [[/check ability=str skill=ath dc=@attributes.spell.dc]] check against your spell save DC, ending the condition on itself on a success.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "restrained"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplEvardsBlac.NDytclFrNmC418CS"
+    }
+  ],
   "folder": "KZh1w82NkLZIhCZC",
   "sort": 2400000,
   "ownership": {

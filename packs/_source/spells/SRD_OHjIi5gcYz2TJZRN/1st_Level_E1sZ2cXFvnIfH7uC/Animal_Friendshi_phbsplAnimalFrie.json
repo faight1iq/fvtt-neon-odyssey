@@ -126,7 +126,47 @@
   "_id": "phbsplAnimalFrie",
   "type": "spell",
   "img": "icons/creatures/abilities/paw-glowing-yellow.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Charmed",
+      "origin": null,
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "seconds": 86400,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "systems/dnd5e/icons/svg/statuses/charmed.svg",
+      "_id": "55NWwccKvMKQPL4h",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p><span style=\"font-family:Signika, sans-serif\">The target has the &amp;Reference[charmed apply=false] condition for the duration. If you or one of your allies deals damage to the target, the spells ends.</span></p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplAnimalFrie.55NWwccKvMKQPL4h"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 5600000,
   "ownership": {

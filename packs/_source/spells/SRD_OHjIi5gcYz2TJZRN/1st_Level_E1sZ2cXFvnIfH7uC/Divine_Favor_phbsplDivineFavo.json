@@ -124,7 +124,58 @@
   "_id": "phbsplDivineFavo",
   "type": "spell",
   "img": "icons/skills/melee/weapons-crossed-swords-yellow-teal.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Divine Favor",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/holy/projectiles-blades-salvo-yellow.webp",
+      "_id": "xvEfaqPYJUNKaM58",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.bonuses.mwak.damage",
+          "mode": 2,
+          "value": "1d4[radiant]",
+          "priority": null
+        },
+        {
+          "key": "system.bonuses.rwak.damage",
+          "mode": 2,
+          "value": "1d4[radiant]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplDivineFavo.xvEfaqPYJUNKaM58"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 3700000,
   "ownership": {

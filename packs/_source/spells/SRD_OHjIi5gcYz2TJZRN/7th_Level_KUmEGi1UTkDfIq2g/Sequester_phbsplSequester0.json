@@ -124,7 +124,48 @@
   "_id": "phbsplSequester0",
   "type": "spell",
   "img": "icons/containers/chest/chest-reinforced-box-brown.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Sequestered",
+      "img": "icons/magic/control/debuff-chains-orb-movement-blue.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "DWu3UoqOICFFQA1W",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>If the target is a creature, it enters a state of suspended animation; it has the &amp;Reference[Unconscious apply=false] condition, doesn’t age, and doesn’t need food, water, or air. This spell also ends if the target takes any damage.</p>",
+      "tint": "#ffffff",
+      "statuses": [
+        "invisible",
+        "unconscious"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1724970035225,
+        "modifiedTime": 1724970321949,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplSequester0.DWu3UoqOICFFQA1W"
+    }
+  ],
   "folder": "KUmEGi1UTkDfIq2g",
   "sort": 500000,
   "ownership": {

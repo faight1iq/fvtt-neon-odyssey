@@ -118,7 +118,55 @@
   "_id": "phbsplSilence000",
   "type": "spell",
   "img": "icons/magic/control/debuff-chains-orb-movement-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Silenced",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/magic/control/encase-creature-humanoid-hold.webp",
+      "_id": "kjbKMAk1y5VUyEoT",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.di.value",
+          "mode": 2,
+          "value": "thunder",
+          "priority": null
+        }
+      ],
+      "description": "<p>Any creature or object entirely inside the Sphere has Immunity to Thunder damage, and creatures have the Deafened condition while entirely inside it. Casting a spell that includes a Verbal component is impossible there.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "deafened",
+        "silenced"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplSilence000.kjbKMAk1y5VUyEoT"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 500000,
   "ownership": {

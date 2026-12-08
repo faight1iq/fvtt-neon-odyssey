@@ -115,7 +115,52 @@
   "_id": "phbsplProtection",
   "type": "spell",
   "img": "icons/skills/toxins/cup-glass-poisoned-held.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Poison Protection",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/equipment/head/mask-plague-leather-brown.webp",
+      "_id": "zTci2V6Iij0r0IIg",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.dr.value",
+          "mode": 2,
+          "value": "poison",
+          "priority": null
+        }
+      ],
+      "description": "<p><span style=\"font-family:Signika, sans-serif\">For the duration, the target has Advantage on saving throws to avoid or end the Poisoned condition, and it has Resistance to Poison damage.</span></p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplProtection.zTci2V6Iij0r0IIg"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 1200000,
   "ownership": {

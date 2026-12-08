@@ -34,7 +34,58 @@
   "_id": "phbftAlert000000",
   "type": "feat",
   "img": "icons/creatures/eyes/human-single-brown.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Alert",
+      "img": "icons/creatures/eyes/human-single-brown.webp",
+      "_id": "uvZy4Zzi0oPd54qs",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "flags.dnd5e.initiativeAlert",
+          "mode": 2,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.2.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbftAlert000000.uvZy4Zzi0oPd54qs"
+    }
+  ],
   "folder": "oiuEK0ApBXj704L9",
   "sort": 100000,
   "ownership": {

@@ -120,7 +120,58 @@
   "_id": "phbsplFly0000000",
   "type": "spell",
   "img": "icons/creatures/birds/songbird-yellow-flying.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Flight",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/creatures/abilities/wings-birdlike-blue.webp",
+      "_id": "EHFLuTHqI6cXn1zb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly",
+          "mode": 4,
+          "value": "60",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.hover",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplFly0000000.EHFLuTHqI6cXn1zb"
+    }
+  ],
   "folder": "SXgCPNiu33kax27M",
   "sort": 2000000,
   "ownership": {

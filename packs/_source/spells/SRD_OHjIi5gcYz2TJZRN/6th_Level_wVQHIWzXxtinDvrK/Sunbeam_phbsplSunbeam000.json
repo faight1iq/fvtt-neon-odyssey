@@ -232,7 +232,47 @@
   "_id": "phbsplSunbeam000",
   "type": "spell",
   "img": "icons/magic/light/beam-rays-orange-large.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Blinded",
+      "img": "systems/dnd5e/icons/svg/statuses/blinded.svg",
+      "origin": null,
+      "transfer": false,
+      "_id": "RZmnRyi6pyjIRN1i",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>The target has the &amp;Reference[Blinded apply=false] condition until the start of your next turn.</p>",
+      "tint": "#ffffff",
+      "statuses": [
+        "blinded"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": 1724798213021,
+        "modifiedTime": 1724798277064,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplSunbeam000.RZmnRyi6pyjIRN1i"
+    }
+  ],
   "folder": "wVQHIWzXxtinDvrK",
   "sort": 100782,
   "ownership": {

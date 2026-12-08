@@ -120,7 +120,47 @@
   "_id": "phbsplInvisibili",
   "type": "spell",
   "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Invisible",
+      "origin": null,
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": 3600,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "systems/dnd5e/icons/svg/statuses/invisible.svg",
+      "_id": "9svfDetqjhsFP3ey",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>The spell ends early immediately after the target makes an attack roll, deals damage, or casts a spell.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "invisible"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplInvisibili.9svfDetqjhsFP3ey"
+    }
+  ],
   "folder": "qtqQgaAHOnCEinSV",
   "sort": 2700000,
   "ownership": {

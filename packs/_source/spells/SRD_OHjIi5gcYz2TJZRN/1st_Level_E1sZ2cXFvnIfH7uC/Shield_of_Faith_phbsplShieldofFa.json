@@ -121,7 +121,52 @@
   "_id": "phbsplShieldofFa",
   "type": "spell",
   "img": "icons/magic/holy/barrier-shield-winged-cross.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Shimmering Field",
+      "origin": null,
+      "duration": {
+        "startTime": null,
+        "seconds": 600,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "_id": "LObm7lj1VH4fF1Al",
+      "changes": [
+        {
+          "key": "system.attributes.ac.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "<p>The target gains a +2 bonus to AC for the duration.</p>",
+      "transfer": false,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "_stats": {
+        "compendiumSource": "Compendium.dnd5e.spells.Item.jZ6JNykRtdQ90MOo.ActiveEffect.FKDbXBUs6VJlf8ZY",
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "img": "icons/magic/defensive/shield-barrier-blue.webp",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_key": "!items.effects!phbsplShieldofFa.LObm7lj1VH4fF1Al"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 600000,
   "ownership": {

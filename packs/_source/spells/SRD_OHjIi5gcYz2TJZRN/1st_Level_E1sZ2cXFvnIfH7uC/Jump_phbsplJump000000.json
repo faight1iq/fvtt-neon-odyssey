@@ -119,7 +119,45 @@
   "_id": "phbsplJump000000",
   "type": "spell",
   "img": "icons/creatures/mammals/deer-movement-leap-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Jump",
+      "origin": null,
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {},
+      "img": "icons/skills/movement/feet-winged-boots-blue.webp",
+      "_id": "Esyd01OZ3NCv8gtp",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>Once on each of its turns until the spell ends, that creature can jump up to 30 feet by spending 10 feet of movement.</p>",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!phbsplJump000000.Esyd01OZ3NCv8gtp"
+    }
+  ],
   "folder": "E1sZ2cXFvnIfH7uC",
   "sort": 1400000,
   "ownership": {
