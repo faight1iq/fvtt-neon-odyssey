@@ -248,6 +248,8 @@ function Invoke-ClaudeSession([int]$N, [string]$Model, [string]$LogPath) {
     $started = Get-Date
     $proc = Start-Process -FilePath (Get-Command claude).Source -ArgumentList $quoted -NoNewWindow -PassThru `
         -RedirectStandardOutput $outFile -RedirectStandardError $errFile
+    # Reading Handle opens the process handle while it runs; without it Windows PowerShell 5.1 loses the exit code.
+    $procHandle = $proc.Handle
     $last = $started; $stopReason = $null
     while (-not $proc.WaitForExit(60000)) {
         $seen = Get-SessionActivity $N $started
@@ -256,7 +258,7 @@ function Invoke-ClaudeSession([int]$N, [string]$Model, [string]$LogPath) {
         if ($d.Action -eq 'Stop') { $stopReason = $d.Reason; Stop-Tree $proc.Id; break }
     }
     if (-not $stopReason) { $proc.WaitForExit() }
-    $code = if ($stopReason) { 1 } else { $proc.ExitCode }
+    $code = if ($stopReason) { 1 } elseif ($null -eq $proc.ExitCode) { 'unknown' } else { $proc.ExitCode }
     $out = @(Get-Content $outFile -ErrorAction SilentlyContinue) + @(Get-Content $errFile -ErrorAction SilentlyContinue)
     $out | Out-File -FilePath $LogPath -Encoding utf8 -Append
     Remove-Item $outFile, $errFile -ErrorAction SilentlyContinue
@@ -348,7 +350,7 @@ for ($i = 1; $i -le $MaxStories; $i++) {
     $leftovers = git -C $Repo status --porcelain --untracked-files=no
     if ($result -eq 'NO RESULT LINE') { Note "Story #$n ended with no result line (exit $code); see $(Split-Path $Log -Leaf)." }
     if ($leftovers) { Note "Story #$n left uncommitted changes: $(($leftovers | ForEach-Object { $_.Trim() }) -join '; ')." }
-    if ($code -ne 0 -and $result -ne $WatchdogResult) { 'Claude exited with an error; stopping.' | Out-File -FilePath $Log -Encoding utf8 -Append; break }
+    if ($code -ne 'unknown' -and $code -ne 0 -and $result -ne $WatchdogResult) { 'Claude exited with an error; stopping.' | Out-File -FilePath $Log -Encoding utf8 -Append; break }
 
     # Put a session left on a branch back on main so the next story starts clean.
     if ((git -C $Repo rev-parse --abbrev-ref HEAD) -ne 'main' -and -not (git -C $Repo status --porcelain --untracked-files=no)) {
