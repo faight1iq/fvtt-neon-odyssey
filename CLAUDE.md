@@ -54,6 +54,7 @@ ordinary story.
 | `equipment-mechanics.mjs`, `equipment-text.mjs`, `*-review.json` | helpers and review lists used by the two build tools | live (not run alone) | none |
 | `build-equipment.mjs` | equipment items and rules journals into the packs (LevelDB) | live, **overwrites**; refuses without `--overwrite-packs`; run only as its own story | `npm run unpack:packs` first, then `node tools/build-equipment.mjs --overwrite-packs`, then unpack again and commit |
 | `build-features.mjs` | class features, subclass features, species traits, origin feats | live, **overwrites**; same guard | same, with `build-features.mjs` |
+| `prof-actions-to-pack.mjs` | the Proficiency Actions (activities, cost flags, description table) on the Crew Role items in `packs/_source/class-features`, from `scripts/proficiency-actions.mjs` | live; replaces only its own activities (ids `NOpa...`) and table | `node tools/prof-actions-to-pack.mjs`, then `node tools/pack-source.mjs build class-features` |
 | `build-starship-components.mjs`, `build_starship_components_v2.py`, `import-starship-components-v2.js` | starship components (v1, v2 JSON, console import) | retired | edit `packs/_source/starship-components` |
 | `build-mishaps.py` | mishap data JSON | retired (input path was on another machine) | edit `packs/_source/actors` |
 | `build-second-resource-rush.js`, `apply-loadouts.js`, `apply-trim.js` | ship actors, loadouts (Foundry console scripts) | retired | edit `packs/_source/actors` (story #2) |

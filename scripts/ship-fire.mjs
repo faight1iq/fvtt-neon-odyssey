@@ -242,7 +242,7 @@ Hooks.on("dnd5e.postUseActivity", activity => {
     if ( !sols.length ) return ui.notifications.warn(`${shooter.name}: no weapon has an enemy ship in its arc and range.`);
     const firedSet = firedThisRound(ship);
     for ( const s of sols ) s.fired = firedSet.has(s.item.id);
-    // The character at the Gunnery Station (null = the ship's own crew); a paired skill gives Advantage.
+    // The character at the Gunnery Station (null = the ship's own crew).
     const crewActor = activity.item.actor;
     const gunner = usesOwnStats(crewActor, ship) ? crewActor : null;
     const chk = stationCheck(ship, gunner, "gunner");

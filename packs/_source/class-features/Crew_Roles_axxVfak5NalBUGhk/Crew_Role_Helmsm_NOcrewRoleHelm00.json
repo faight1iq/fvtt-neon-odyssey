@@ -10,69 +10,10 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p><em>Movement.</em> <strong>Station check:</strong> Dexterity + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Sleight of Hand or Acrobatics.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Maneuver</strong></td><td style=\"text-align:center\">1</td><td>Spend the ship's Speed on moves and turns (see Ranges and Movement). Once per round.</td></tr><tr><td><strong>Attack Position</strong></td><td style=\"text-align:center\">2</td><td>Choose one of your ship’s facings: your gunners firing weapons on that facing have advantage until the beginning of your next turn.</td></tr><tr><td><strong>Roll with the Punch</strong></td><td style=\"text-align:center\">2 (reaction)</td><td>Helm station check when the ship is hit, DC 8 + the damage dealt: on a success, the ship takes half the damage (rounded up).</td></tr><tr><td><strong>Crazy Ivan</strong></td><td style=\"text-align:center\">3</td><td><strong>Maneuverable</strong> ships only. Helm station check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap.</td></tr><tr><td><strong>Flee</strong></td><td style=\"text-align:center\">4</td><td>Each enemy may make one opportunity attack against the ship, at disadvantage. The ship escapes at the end of that turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p>",
+      "value": "<p><em>Movement.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Maneuver</strong></td><td style=\"text-align:center\">Start · 0</td><td>Automatic at the start of the ship’s turn, before anyone acts: Speed refills and the ship moves one hex forward. Spend the rest on moves and turns during the turn. No Helmsman, no Maneuver.</td></tr><tr><td><strong>Attack Position</strong></td><td style=\"text-align:center\">2</td><td>Choose one of your ship’s facings: your gunners firing weapons on that facing have advantage until the beginning of your next turn.</td></tr><tr><td><strong>Roll with the Punch</strong></td><td style=\"text-align:center\">2 (reaction)</td><td>Station check when the ship is hit, DC 8 + the damage dealt: on a success, the ship takes half the damage (rounded up).</td></tr><tr><td><strong>Crazy Ivan</strong></td><td style=\"text-align:center\">3</td><td><strong>Maneuverable</strong> ships only. Station check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap.</td></tr><tr><td><strong>Flee</strong></td><td style=\"text-align:center\">4</td><td>Each enemy may make one opportunity attack against the ship, at disadvantage. The ship escapes at the end of that turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><!-- proficiency-actions --><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Barrel Roll</strong></td><td><em>You fly the way you tumble.</em> Gain 1 Tempo, and the ship gains +2 AC until the start of its next turn.</td></tr><tr><td>Animal Handling</td><td><strong>Ride It</strong></td><td><em>The ship bucks like something alive, and you ride it like one.</em> Gain 1 Tempo; the ship gains +1 AC until its next turn, and it can change facing once this turn without spending movement.</td></tr><tr><td>Athletics</td><td><strong>Bully on the Pitch</strong></td><td><em>You have an innate understanding of how to use size and speed to gain advantage in a scrap.</em> Gain 1 Tempo, and the ship's Speed increases by 1 this turn.</td></tr><tr><td>Computer Interface</td><td><strong>Flight Plan</strong></td><td><em>You program the evasion in advance.</em> Gain 1 Tempo; the first attack that hits the ship before your next turn deals half damage.</td></tr><tr><td>Deception</td><td><strong>Feint</strong></td><td><em>Go left, mean right.</em> Gain 1 Tempo; the enemy ship's next action against your ship costs it 1 additional Tempo.</td></tr><tr><td>History</td><td><strong>Textbook Maneuver</strong></td><td><em>Page 40, the Varn Pivot.</em> Gain 1 Tempo, and the ship can take Attack Position without spending Tempo this turn.</td></tr><tr><td>Insight</td><td><strong>Predict the Pilot</strong></td><td><em>You see their move before they make it.</em> Gain 1 Tempo; before your next turn, your ship can move 1 space at any time, even during another ship's turn.</td></tr><tr><td>Intimidation</td><td><strong>Game of Chicken</strong></td><td><em>Straight at them.</em> Gain 1 Tempo; on its next turn, the enemy ship must end its movement farther from your ship than it started, or lose 2 Tempo.</td></tr><tr><td>Perception</td><td><strong>Spot the Gap</strong></td><td><em>There's room. Barely.</em> Gain 2 Tempo.</td></tr><tr><td>Sleight of Hand</td><td><strong>Feather Touch</strong></td><td><em>The smallest input, exactly when it matters.</em> Gain 1 Tempo, and the ship can change its facing once this turn without spending movement.</td></tr><tr><td>Stealth</td><td><strong>Running Dark</strong></td><td><em>Lights off, engines quiet, coast.</em> Gain 1 Tempo; until the ship's next turn, attacks against it take a penalty equal to your PB.</td></tr><tr><td>Survival</td><td><strong>Hunter's Instinct</strong></td><td><em>You've chased things before.</em> Gain 1 Tempo; choose an enemy ship. Each time it moves before your next turn, your ship can move 1 space toward it or away from it, without spending Tempo.</td></tr></tbody></table><!-- /proficiency-actions -->",
       "chat": ""
     },
     "activities": {
-      "NOcaManeuver0000": {
-        "_id": "NOcaManeuver0000",
-        "type": "utility",
-        "name": "Maneuver",
-        "sort": 100000,
-        "activation": {
-          "type": "bonus",
-          "value": 1,
-          "override": false
-        },
-        "description": {
-          "chatFlavor": "<strong>Cost: 1.</strong> Spend the ship's Speed on moves and turns (see Ranges and Movement). Once per round."
-        },
-        "img": null,
-        "consumption": {
-          "scaling": {
-            "allowed": false
-          },
-          "spellSlot": true,
-          "targets": []
-        },
-        "duration": {
-          "units": "inst",
-          "concentration": false,
-          "override": false
-        },
-        "effects": [],
-        "flags": {},
-        "range": {
-          "units": "self",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "contiguous": false,
-            "stationary": false,
-            "units": "ft"
-          },
-          "affects": {
-            "choice": false
-          },
-          "override": false,
-          "prompt": true
-        },
-        "uses": {
-          "spent": 0,
-          "recovery": []
-        },
-        "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
-        },
-        "roll": {
-          "prompt": false,
-          "visible": false
-        }
-      },
       "NOcaAttackPositi": {
         "_id": "NOcaAttackPositi",
         "type": "utility",
@@ -143,7 +84,7 @@
           "override": false
         },
         "description": {
-          "chatFlavor": "<strong>Cost: 2 (reaction).</strong> Helm station check when the ship is hit, DC 8 + the damage dealt: on a success, the ship takes half the damage (rounded up)."
+          "chatFlavor": "<strong>Cost: 2 (reaction).</strong> station check when the ship is hit, DC 8 + the damage dealt: on a success, the ship takes half the damage (rounded up)."
         },
         "img": null,
         "consumption": {
@@ -202,7 +143,7 @@
           "override": false
         },
         "description": {
-          "chatFlavor": "<strong>Cost: 3.</strong> <strong>Maneuverable</strong> ships only. Helm station check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap."
+          "chatFlavor": "<strong>Cost: 3.</strong> <strong>Maneuverable</strong> ships only. station check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap."
         },
         "img": null,
         "consumption": {
@@ -308,6 +249,762 @@
           "prompt": false,
           "visible": false
         }
+      },
+      "NOpaHlmBarrelRol": {
+        "_id": "NOpaHlmBarrelRol",
+        "type": "utility",
+        "name": "Barrel Roll",
+        "sort": 201000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Acrobatics), bonus action, no Tempo.</strong> Acrobatics check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and the ship gains +2 AC until the start of its next turn. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmBarrelRol"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmRideIt000": {
+        "_id": "NOpaHlmRideIt000",
+        "type": "utility",
+        "name": "Ride It",
+        "sort": 202000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Animal Handling), bonus action, no Tempo.</strong> Animal Handling check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the ship gains +1 AC until its next turn, and it can change facing once this turn without spending movement. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmRideIt000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmBully0000": {
+        "_id": "NOpaHlmBully0000",
+        "type": "utility",
+        "name": "Bully on the Pitch",
+        "sort": 203000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Athletics), bonus action, no Tempo.</strong> Athletics check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and the ship's Speed increases by 1 this turn. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmBully0000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmFlightPln": {
+        "_id": "NOpaHlmFlightPln",
+        "type": "utility",
+        "name": "Flight Plan",
+        "sort": 204000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Computer Interface), bonus action, no Tempo.</strong> Computer Interface check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the first attack that hits the ship before your next turn deals half damage. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmFlightPln"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmFeint0000": {
+        "_id": "NOpaHlmFeint0000",
+        "type": "utility",
+        "name": "Feint",
+        "sort": 205000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Deception), bonus action, no Tempo.</strong> Deception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the enemy ship's next action against your ship costs it 1 additional Tempo. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmFeint0000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmTextbook0": {
+        "_id": "NOpaHlmTextbook0",
+        "type": "utility",
+        "name": "Textbook Maneuver",
+        "sort": 206000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (History), bonus action, no Tempo.</strong> History check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and the ship can take Attack Position without spending Tempo this turn. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmTextbook0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmPredict00": {
+        "_id": "NOpaHlmPredict00",
+        "type": "utility",
+        "name": "Predict the Pilot",
+        "sort": 207000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Insight), bonus action, no Tempo.</strong> Insight check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; before your next turn, your ship can move 1 space at any time, even during another ship's turn. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmPredict00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmChicken00": {
+        "_id": "NOpaHlmChicken00",
+        "type": "utility",
+        "name": "Game of Chicken",
+        "sort": 208000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Intimidation), bonus action, no Tempo.</strong> Intimidation check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; on its next turn, the enemy ship must end its movement farther from your ship than it started, or lose 2 Tempo. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmChicken00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmSpotGap00": {
+        "_id": "NOpaHlmSpotGap00",
+        "type": "utility",
+        "name": "Spot the Gap",
+        "sort": 209000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Perception), bonus action, no Tempo.</strong> Perception check against the ship's Tempo (minimum 8). On a success: Gain 2 Tempo. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmSpotGap00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmFeather00": {
+        "_id": "NOpaHlmFeather00",
+        "type": "utility",
+        "name": "Feather Touch",
+        "sort": 210000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Sleight of Hand), bonus action, no Tempo.</strong> Sleight of Hand check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and the ship can change its facing once this turn without spending movement. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmFeather00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmRunDark00": {
+        "_id": "NOpaHlmRunDark00",
+        "type": "utility",
+        "name": "Running Dark",
+        "sort": 211000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Stealth), bonus action, no Tempo.</strong> Stealth check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; until the ship's next turn, attacks against it take a penalty equal to your PB. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmRunDark00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaHlmHunter000": {
+        "_id": "NOpaHlmHunter000",
+        "type": "utility",
+        "name": "Hunter's Instinct",
+        "sort": 212000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Survival), bonus action, no Tempo.</strong> Survival check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; choose an enemy ship. Each time it moves before your next turn, your ship can move 1 space toward it or away from it, without spending Tempo. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaHlmHunter000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
       }
     },
     "source": {
@@ -335,9 +1032,6 @@
     "fvtt-neon-odyssey": {
       "crewRole": "helmsman",
       "costs": {
-        "NOcaManeuver0000": {
-          "tempo": 1
-        },
         "NOcaAttackPositi": {
           "tempo": 2
         },
@@ -349,8 +1043,57 @@
         },
         "NOcaFlee00000000": {
           "tempo": 4
+        },
+        "NOpaHlmBarrelRol": {
+          "tempo": 0,
+          "prof": "NOpaHlmBarrelRol"
+        },
+        "NOpaHlmRideIt000": {
+          "tempo": 0,
+          "prof": "NOpaHlmRideIt000"
+        },
+        "NOpaHlmBully0000": {
+          "tempo": 0,
+          "prof": "NOpaHlmBully0000"
+        },
+        "NOpaHlmFlightPln": {
+          "tempo": 0,
+          "prof": "NOpaHlmFlightPln"
+        },
+        "NOpaHlmFeint0000": {
+          "tempo": 0,
+          "prof": "NOpaHlmFeint0000"
+        },
+        "NOpaHlmTextbook0": {
+          "tempo": 0,
+          "prof": "NOpaHlmTextbook0"
+        },
+        "NOpaHlmPredict00": {
+          "tempo": 0,
+          "prof": "NOpaHlmPredict00"
+        },
+        "NOpaHlmChicken00": {
+          "tempo": 0,
+          "prof": "NOpaHlmChicken00"
+        },
+        "NOpaHlmSpotGap00": {
+          "tempo": 0,
+          "prof": "NOpaHlmSpotGap00"
+        },
+        "NOpaHlmFeather00": {
+          "tempo": 0,
+          "prof": "NOpaHlmFeather00"
+        },
+        "NOpaHlmRunDark00": {
+          "tempo": 0,
+          "prof": "NOpaHlmRunDark00"
+        },
+        "NOpaHlmHunter000": {
+          "tempo": 0,
+          "prof": "NOpaHlmHunter000"
         }
-      }
+      },
+      "roleVersion": 2
     }
   },
   "effects": [],

@@ -104,6 +104,59 @@ export async function endHelmTurn(actor, name = actor?.name) {
   return `<strong>${esc(name)}</strong>: ${st.speed} Speed unused → +${back} Tempo (${st.tempo} → ${st.tempo + back}).`;
 }
 
+/**
+ * Whether someone is at the ship's helm (John, 2026-12-08). A ship with characters aboard needs one of them on
+ * the Helmsman, Pilot or Copilot station; a ship run by its own crew (no characters) has a helm if it has
+ * Propulsion.
+ */
+export function hasHelmsman(actor) {
+  const base = baseActor(actor) ?? actor;
+  const crew = Object.values(base?.flags?.[MODULE_ID]?.crew ?? {});
+  if ( crew.length ) return crew.some(roles => (roles ?? []).some(r => ["helmsman", "pilot", "copilot"].includes(r)));
+  return roleAvailable(actor, "helmsman");
+}
+
+/**
+ * Start of a ship's turn (John, 2026-12-08): before anyone acts, the ship Maneuvers for free. Its Speed refills
+ * and it moves one hex forward. No Helmsman, no Maneuver: the ship has no Speed this turn. Propulsion Offline,
+ * a Disabled ship or a Speed of 0 also mean no Maneuver. Returns a chat line.
+ */
+export async function startHelmTurn(actor, tokenDoc = null, name = tokenDoc?.name ?? actor?.name) {
+  if ( !actor ) return null;
+  const esc = foundry.utils.escapeHTML;
+  const no = why => `<strong>${esc(name)}</strong>: ${why}, so no Maneuver and no Speed this turn.`;
+  if ( !hasHelmsman(actor) ) return no("no one is at the helm");
+  if ( roleOffline(actor, "helmsman") ) return no("Propulsion is Offline");
+  const dis = disabledReason(actor);
+  if ( dis ) return no(`the ship is Disabled (${dis})`);
+  const f = actor.flags?.[MODULE_ID] ?? {};
+  const raw = Number.isFinite(Number(f.speed)) ? Number(f.speed) : Number(actor.system?.attributes?.movement?.[f.movementKey ?? "fly"]);
+  if ( Number.isFinite(raw) && (raw < 1) ) return no("it has a Speed of 0");
+  await refillSpeed(actor);
+  const tok = tokenDoc ?? sectorToken(actor);
+  const r = await steer(actor, tok, "forward");
+  const speed = shipSpeed(actor);
+  if ( !r?.ok ) return `<strong>${esc(name)}</strong> Maneuvers: Speed ${speed}. ${esc(r?.error ?? "It couldn't move forward.")}`;
+  return `<strong>${esc(name)}</strong> Maneuvers: Speed ${speed}, one hex forward (1 Speed spent).`;
+}
+
+/** Queue the Maneuver for the encounter's current combatant, if it is a ship (not a torpedo). */
+function startTurnManeuver(combat) {
+  const c = combat?.combatant;
+  const actor = c?.token?.actor ?? c?.actor;
+  if ( !c || (actor?.type !== "vehicle") || isTorpedo(c.token) ) return;
+  const key = `${combat.id}.${combat.round}.${combat.turn}`;
+  if ( startTurnManeuver.done === key ) return;     // a second update for the same turn
+  startTurnManeuver.done = key;
+  enqueue(async () => {
+    const line = await startHelmTurn(actor, c.token ?? null, c.token?.name ?? actor.name);
+    if ( line ) await ChatMessage.implementation.create({
+      content: `<div class="no-crew-card"><p>${line}</p></div>`,
+      speaker: { alias: "Helm" }, flags: { [MODULE_ID]: { crewResult: true } }
+    });
+  });
+}
+
 /* -------------------------------------------- */
 /*  Systems                                     */
 /* -------------------------------------------- */
@@ -489,10 +542,10 @@ export function crewBonus(actor, role) {
   return blank(b[roleKey]) ? quality : Number(b[roleKey]);
 }
 
-/* Station checks (John, 2026-11-01; replaces "stations are tools"): d20 + the character's best paired skill
- * for the station (the skill modifier: ability + proficiency/expertise) + the station bonus + the ship's PB.
- * No Advantage from paired skills. A station with no paired skills (Deck Hand) uses its ability modifier.
- * A ship's own crew (no characters, or a Crew item set) uses crew quality in place of the skill modifier.
+/* Station checks (John, 2026-12-08; replaces paired skills): anyone can crew any station and do the job.
+ * d20 + the character's Proficiency Bonus + the station bonus + the ship's PB; every character counts as
+ * proficient at every station. Skills no longer decide station checks; they unlock Proficiency Actions.
+ * A ship's own crew (no characters, or a Crew item set) uses crew quality in place of the character's PB.
  * The station bonus is flags["fvtt-neon-odyssey"].stationBonus[role] on the ship (default 0). */
 export const STATION_ABILITY = { commander: "cha", helmsman: "dex", pilot: "dex", copilot: "dex", navigator: "wis",
   engineer: "int", gunner: "dex", deck: "con", medic: "wis", cook: "con" };
@@ -519,19 +572,11 @@ export function stationBonusOf(ship, role) {
   const key = (role === "pilot" || role === "copilot") ? "helmsman" : role;
   return Number(b?.[key] ?? b?.[role]) || 0;
 }
-/** A character's best paired skill for a station: { key, label, total }. No paired skills: the station's ability. */
+/** What a character adds to a station check (John, 2026-12-08): their Proficiency Bonus, at every station.
+ * Kept under its old name so the callers (station checks, gunnery attacks) need no change. */
 export function stationSkill(actor, role) {
-  const keys = STATION_SKILLS[role] ?? [];
-  let best = null;
-  for ( const k of keys ) {
-    const sk = actor?.system?.skills?.[k];
-    if ( !sk ) continue;
-    const total = Number(sk.total ?? sk.mod) || 0;
-    if ( !best || (total > best.total) ) best = { key: k, label: CONFIG.DND5E.skills[k]?.label ?? k, total };
-  }
-  if ( best ) return best;
-  const ab = STATION_ABILITY[role] ?? "dex";
-  return { key: ab, label: ab.toUpperCase(), total: Number(actor?.system?.abilities?.[ab]?.mod) || 0 };
+  const pb = Number(actor?.system?.attributes?.prof) || 0;
+  return { key: "prof", label: "Proficiency", total: pb };
 }
 function stationCheckBase(ship, crewActor, role) {
   const spb = shipProf(ship);
@@ -745,7 +790,7 @@ async function steer(actor, tokenDoc, move) {
   if ( !actor ) return { ok: false, error: "No ship." };
   const name = tokenDoc?.name ?? actor.name;
   if ( roleOffline(actor, "helmsman") ) return { ok: false, error: `${name}: Propulsion is Offline.` };
-  if ( mustManeuver(actor) ) return { ok: false, error: `${name}: the Helmsman must use Maneuver before the ship can move this turn.` };
+  if ( mustManeuver(actor) ) return { ok: false, error: `${name} moves only after its Maneuver at the start of its turn.` };
   const st = getState(actor);
   const forward = move === "forward";
   const cost = forward ? nextForwardCost(st.bands) : nextFacingCost(st.facings);
@@ -1173,8 +1218,13 @@ export function baseTempo(actor) {
   return { tempo: crew + pb, crew, pb, from };
 }
 
-Hooks.on("combatStart", async combat => {
-  if ( !game.user.isGM ) return;
+Hooks.on("combatStart", combat => {
+  if ( !isActiveGM() ) return;
+  // Through the serial queue: the first turn's automatic Maneuver (queued by updateCombat, which Foundry
+  // fires right after this hook) must run after the encounter's Speed reset below.
+  enqueue(() => encounterStart(combat));
+});
+async function encounterStart(combat) {
   const seen = new Set();
   const lines = [];
   for ( const c of combat.combatants ) {
@@ -1187,17 +1237,17 @@ Hooks.on("combatStart", async combat => {
     // The Cook's Hot Meal before the encounter (John, 2026-10-26): +2 Tempo, +4 on a 20+.
     const meal = Number(actor.getFlag(MODULE_ID, "hotMeal")) || 0;
     if ( meal ) { b.tempo += meal; await actor.unsetFlag(MODULE_ID, "hotMeal"); }
-    // Speed is 0 until the Helmsman's Maneuver (John, 2026-10-25).
+    // Speed is 0 until the ship's first turn, when it Maneuvers (John, 2026-12-08).
     await setState(actor, { tempo: b.tempo, speed: 0, bands: 0, facings: 0, helm: 0 });
     lines.push(`<p><strong>${foundry.utils.escapeHTML(c.token?.name ?? actor.name)}</strong>: Tempo <strong>${b.tempo}</strong> (${b.crew} ${b.from} + ${b.pb} ship${meal ? ` + ${meal} Hot Meal` : ""}).</p>`);
   }
   if ( lines.length ) {
     await ChatMessage.implementation.create({
-      content: `<div class="no-crew-card"><h3>Encounter start: base Tempo</h3>${lines.join("")}<p><em>Strain carries over. A surprised ship can be set to Tempo 0 with its HUD arrows or the bridge Reset. Ships move only after the Helmsman's Maneuver; half the Speed left at the end of a ship's turn (rounded up) goes back to Tempo.</em></p></div>`,
+      content: `<div class="no-crew-card"><h3>Encounter start: base Tempo</h3>${lines.join("")}<p><em>Strain carries over. A surprised ship can be set to Tempo 0 with its HUD arrows or the bridge Reset. Each ship Maneuvers automatically at the start of its turn (Speed refills and it moves one hex forward) if someone is at the helm; half the Speed left at the end of a ship's turn (rounded up) goes back to Tempo.</em></p></div>`,
       speaker: { alias: "Encounter" }, flags: { [MODULE_ID]: { crewResult: true } }
     });
   }
-});
+}
 
 /* -------------------------------------------- */
 /*  End of a ship's turn: unused Speed → Tempo  */
@@ -1211,6 +1261,9 @@ Hooks.on("updateCombat", (combat, changes, options) => {
   if ( !("turn" in changes) && !("round" in changes) ) return;
   if ( options?.direction === -1 ) return;          // stepping back through the tracker
   const prev = combat.previous;
+  // The new current ship Maneuvers at the start of its turn (John, 2026-12-08). Queued after the previous
+  // ship's end of turn, so a ship that acts twice in a row (one combatant) still ends, then starts.
+  queueMicrotask(() => startTurnManeuver(combat));
   if ( !prev?.combatantId || !(prev.round >= 1) ) return;
   const c = combat.combatants.get(prev.combatantId);
   const actor = c?.token?.actor ?? c?.actor;

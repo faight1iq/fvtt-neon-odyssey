@@ -10,7 +10,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p>Any crewed station can take these actions. On its turn, every station either Gains Tempo or takes one of its actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Gain Tempo</strong></td><td style=\"text-align:center\">+Prof.</td><td>Choose any skill you can justify and describe how it readies the ship. DC = current Tempo (minimum 8). On a success, add 2 Tempo. On a failure, add 1 Strain. A critical adds 1 Tempo; a fumble adds 1 Strain.</td></tr><tr><td><strong>Correct</strong></td><td style=\"text-align:center\">—</td><td>Leave your station: you can’t Correct after acting there this turn, and you take no Action, Bonus Action or Reaction there until your ship’s next turn. Make the check the Mishap names. When the Mishap reaches 0 HP, remove its token and Strain by the Mishap's tier (Minor 2, Standard 5, Major 10, Critical 15, Catastrophic 25).</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Shore Up</strong> (Action, 1 Tempo; deck crew only). Brace bulkheads and patch breaches: remove 1 Strain.</p><p><strong>Fire Suppression</strong> (Action, 2 Tempo; deck crew only). Without leaving your station, knock one Fire on the ship down a level (Catastrophic, Critical, Major, Fire, Minor, out): the Fire you have targeted, else the worst one. Fire spreads, so put it out first.</p>",
+      "value": "<p>Any crewed station can take these actions. On its turn, every station either Gains Tempo or takes one of its actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Gain Tempo</strong></td><td style=\"text-align:center\">+Prof.</td><td>Choose any skill you can justify and describe how it readies the ship. DC = current Tempo (minimum 8). On a success, add 2 Tempo. On a failure, add 1 Strain. A critical adds 1 Tempo; a fumble adds 1 Strain.</td></tr><tr><td><strong>Correct</strong></td><td style=\"text-align:center\">—</td><td>Leave your station: you can’t Correct after acting there this turn, and you take no Action, Bonus Action or Reaction there until your ship’s next turn. Make the check the Mishap names. When the Mishap reaches 0 HP, remove its token and Strain by the Mishap's tier (Minor 2, Standard 5, Major 10, Critical 15, Catastrophic 25).</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Shore Up</strong> (Action, 1 Tempo; deck crew only). Brace bulkheads and patch breaches: remove 1 Strain.</p><p><strong>Fire Suppression</strong> (Action, 2 Tempo; deck crew only). Without leaving your station, knock one Fire on the ship down a level (Catastrophic, Critical, Major, Fire, Minor, out): the Fire you have targeted, else the worst one. Fire spreads, so put it out first.</p><!-- proficiency-actions --><h3>Deck Hand Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station as a Deck Hand (Any Station alone). Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Rigging Run</strong></td><td><em>You swing, vault and slide from one emergency to the next.</em> Gain 1 Tempo and reduce Strain by your Dexterity modifier (minimum 1).</td></tr><tr><td>Animal Handling</td><td><strong>Easy, Girl</strong></td><td><em>You talk the ship down like a spooked horse.</em> Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).</td></tr><tr><td>Athletics</td><td><strong>Stay Put!</strong></td><td><em>You use your body to manhandle something that is threatening to break loose.</em> Gain 2 Tempo and reduce Strain by 1.</td></tr><tr><td>History</td><td><strong>Old Ship's Bones</strong></td><td><em>You know where this class of ship always breaks, and you get there first.</em> Gain 1 Tempo and reduce Strain by 2.</td></tr><tr><td>Insight</td><td><strong>Gut Feeling</strong></td><td><em>You fix it before it breaks.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Investigation</td><td><strong>Find the Leak</strong></td><td><em>Follow the hiss to the source.</em> Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 2).</td></tr><tr><td>Perception</td><td><strong>Loose Bolt</strong></td><td><em>You spot the weak plate before it goes.</em> Gain 1 Tempo; the next time the ship takes damage this round, reduce that damage by twice your PB.</td></tr><tr><td>Performance</td><td><strong>Work Song</strong></td><td><em>Everybody pulls on three.</em> Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1).</td></tr><tr><td>Survival</td><td><strong>Make Do</strong></td><td><em>Duct tape and a prayer.</em> Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).</td></tr></tbody></table><!-- /proficiency-actions -->",
       "chat": ""
     },
     "activities": {
@@ -249,6 +249,573 @@
           "prompt": false,
           "visible": false
         }
+      },
+      "NOpaDeckRigging0": {
+        "_id": "NOpaDeckRigging0",
+        "type": "utility",
+        "name": "Rigging Run",
+        "sort": 201000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Acrobatics), bonus action, no Tempo.</strong> Acrobatics check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Dexterity modifier (minimum 1). On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaDeckRigging0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaDeckEasyGirl": {
+        "_id": "NOpaDeckEasyGirl",
+        "type": "utility",
+        "name": "Easy, Girl",
+        "sort": 202000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Animal Handling), bonus action, no Tempo.</strong> Animal Handling check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1). On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaDeckEasyGirl"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaDeckStayPut0": {
+        "_id": "NOpaDeckStayPut0",
+        "type": "utility",
+        "name": "Stay Put!",
+        "sort": 203000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Athletics), bonus action, no Tempo.</strong> Athletics check against the ship's Tempo (minimum 8). On a success: Gain 2 Tempo and reduce Strain by 1. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaDeckStayPut0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaDeckBones000": {
+        "_id": "NOpaDeckBones000",
+        "type": "utility",
+        "name": "Old Ship's Bones",
+        "sort": 204000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (History), bonus action, no Tempo.</strong> History check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by 2. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaDeckBones000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaDeckGutFeel0": {
+        "_id": "NOpaDeckGutFeel0",
+        "type": "utility",
+        "name": "Gut Feeling",
+        "sort": 205000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Insight), bonus action, no Tempo.</strong> Insight check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by 1. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaDeckGutFeel0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaDeckLeak0000": {
+        "_id": "NOpaDeckLeak0000",
+        "type": "utility",
+        "name": "Find the Leak",
+        "sort": 206000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Investigation), bonus action, no Tempo.</strong> Investigation check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 2). On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaDeckLeak0000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaDeckLooseBlt": {
+        "_id": "NOpaDeckLooseBlt",
+        "type": "utility",
+        "name": "Loose Bolt",
+        "sort": 207000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Perception), bonus action, no Tempo.</strong> Perception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the next time the ship takes damage this round, reduce that damage by twice your PB. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaDeckLooseBlt"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaDeckWorkSong": {
+        "_id": "NOpaDeckWorkSong",
+        "type": "utility",
+        "name": "Work Song",
+        "sort": 208000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Performance), bonus action, no Tempo.</strong> Performance check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1). On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaDeckWorkSong"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaDeckMakeDo00": {
+        "_id": "NOpaDeckMakeDo00",
+        "type": "utility",
+        "name": "Make Do",
+        "sort": 209000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Survival), bonus action, no Tempo.</strong> Survival check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1). On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaDeckMakeDo00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
       }
     },
     "source": {
@@ -288,8 +855,45 @@
         },
         "NOcaFireSuppress": {
           "tempo": 2
+        },
+        "NOpaDeckRigging0": {
+          "tempo": 0,
+          "prof": "NOpaDeckRigging0"
+        },
+        "NOpaDeckEasyGirl": {
+          "tempo": 0,
+          "prof": "NOpaDeckEasyGirl"
+        },
+        "NOpaDeckStayPut0": {
+          "tempo": 0,
+          "prof": "NOpaDeckStayPut0"
+        },
+        "NOpaDeckBones000": {
+          "tempo": 0,
+          "prof": "NOpaDeckBones000"
+        },
+        "NOpaDeckGutFeel0": {
+          "tempo": 0,
+          "prof": "NOpaDeckGutFeel0"
+        },
+        "NOpaDeckLeak0000": {
+          "tempo": 0,
+          "prof": "NOpaDeckLeak0000"
+        },
+        "NOpaDeckLooseBlt": {
+          "tempo": 0,
+          "prof": "NOpaDeckLooseBlt"
+        },
+        "NOpaDeckWorkSong": {
+          "tempo": 0,
+          "prof": "NOpaDeckWorkSong"
+        },
+        "NOpaDeckMakeDo00": {
+          "tempo": 0,
+          "prof": "NOpaDeckMakeDo00"
         }
-      }
+      },
+      "roleVersion": 2
     }
   },
   "effects": [],

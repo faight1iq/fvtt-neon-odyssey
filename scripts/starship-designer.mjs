@@ -371,8 +371,8 @@ function isShipWeapon(activity) {
   return actor.getFlag("core", "sheetClass") === `${MODULE_ID}.StarshipSheet` || !!item.flags[MODULE_ID];
 }
 
-// Attack roll (John, 2026-11-01): the gunner's best Gunner paired skill (Perception or Survival, the skill
-// modifier) + the station bonus + the ship's PB. A ship's own crew, or one with a Crew item, uses crew quality
+// Attack roll (John, 2026-12-08): the gunner's Proficiency Bonus (stationSkill) + the station bonus + the
+// ship's PB. A ship's own crew, or one with a Crew item, uses crew quality
 // in place of the skill modifier.
 Hooks.on("dnd5e.postBuildAttackRollConfig", (process, config) => {
   const activity = process.subject;

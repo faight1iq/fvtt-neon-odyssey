@@ -23,6 +23,8 @@ const GAIN_TEMPO_MIN_GAIN = 1;
 /** Gain Tempo: Tempo added on a success (John, 2026-10-25: a fixed number, not PB). */
 const GAIN_TEMPO_AMOUNT = 2;
 const PACK_ID = `${MODULE_ID}.class-features`;
+/** Version of the Crew Role items in the pack (flags.roleVersion); older copies on actors are replaced. */
+export const ROLE_VERSION = 2;
 const FEATURE_TYPE = "crewRole";
 
 /** Station key -> compendium item id of its Crew Role feature. */
@@ -262,9 +264,12 @@ export async function reconcileActor(actor, scene, moved = null) {
   // Save the assignment on the ship (John, 2026-10-25), so the sector map knows who crews what.
   await recordCrew(scene, actor, wanted);
 
+  // Copies made before the current Crew Role items (ROLE_VERSION) are replaced: they lack the Proficiency
+  // Actions and still carry the Maneuver button (John, 2026-12-08).
   const owned = actor.items.filter(i => i.getFlag(MODULE_ID, "crewRole"));
-  const toDelete = owned.filter(i => !wanted.has(i.getFlag(MODULE_ID, "crewRole"))).map(i => i.id);
-  const have = new Set(owned.map(i => i.getFlag(MODULE_ID, "crewRole")));
+  const stale = i => (Number(i.getFlag(MODULE_ID, "roleVersion")) || 1) < ROLE_VERSION;
+  const toDelete = owned.filter(i => !wanted.has(i.getFlag(MODULE_ID, "crewRole")) || stale(i)).map(i => i.id);
+  const have = new Set(owned.filter(i => !stale(i)).map(i => i.getFlag(MODULE_ID, "crewRole")));
   const missing = [...wanted].filter(k => !have.has(k));
 
   if ( toDelete.length ) await actor.deleteEmbeddedDocuments("Item", toDelete);

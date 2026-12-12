@@ -10,7 +10,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p><em>Galley and damage control.</em> <strong>Station check:</strong> Constitution + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Survival or Persuasion.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Hot Meal</strong></td><td style=\"text-align:center\">— (before)</td><td>Before an encounter: a Galley station check, DC 12. On a success the ship starts its next encounter with +2 Tempo, +4 on a 20 or more.</td></tr><tr><td><strong>Fire Team</strong></td><td style=\"text-align:center\">1</td><td>Correct one Fire, Explosion or Habitat Mishap without leaving your station, with Advantage.</td></tr><tr><td><strong>Coffee and Cussing</strong></td><td style=\"text-align:center\">1 (bonus)</td><td>One crew member who failed a Gain Tempo this round rerolls it, keeping the new result.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p>",
+      "value": "<p><em>Galley and damage control.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Hot Meal</strong></td><td style=\"text-align:center\">— (before)</td><td>Before an encounter: a station check, DC 12. On a success the ship starts its next encounter with +2 Tempo, +4 on a 20 or more.</td></tr><tr><td><strong>Fire Team</strong></td><td style=\"text-align:center\">1</td><td>Correct one Fire, Explosion or Habitat Mishap without leaving your station, with Advantage.</td></tr><tr><td><strong>Cussing Fit</strong></td><td style=\"text-align:center\">1 (bonus)</td><td>One crew member who failed a Gain Tempo this round rerolls it, keeping the new result.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><!-- proficiency-actions --><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Athletics</td><td><strong>If You Can't Stand the Heat</strong></td><td><em>Kitchens are hot, sweaty places of suffering, and you thrive there.</em> Gain 1 Tempo, and you are fire resistant until the end of your next turn.</td></tr><tr><td>History</td><td><strong>Grandmother's Recipe</strong></td><td><em>Some meals are older than the ship.</em> Gain 2 Tempo.</td></tr><tr><td>Insight</td><td><strong>Mom's Cooking</strong></td><td><em>You know who's having a bad day.</em> Gain 1 Tempo; the crew member with the lowest HP gets Comfort Food.</td></tr><tr><td>Medicine</td><td><strong>Chicken Soup</strong></td><td><em>It actually works.</em> Gain 1 Tempo; one crew member gets Comfort Food and regains 1d6 Hit Points.</td></tr><tr><td>Nature</td><td><strong>Fresh Ingredients</strong></td><td><em>Real food, not paste.</em> Gain 1 Tempo; one crew member gets a provision of your choice, doubled: Coffee adds 2d4, Comfort Food gives twice the temporary Hit Points, and Sugar Rush also gains 1 more Tempo.</td></tr><tr><td>Perception</td><td><strong>Nose for Trouble</strong></td><td><em>You smell it before the sensors do.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Performance</td><td><strong>Dinner Theater</strong></td><td><em>Morale is a menu item.</em> Gain 1 Tempo; two crew members each add 1d4 to their next Station Check this round.</td></tr><tr><td>Persuasion</td><td><strong>Second Helpings</strong></td><td>Gain 1 Tempo; one crew member gets a provision of your choice now, and another of your choice at the start of the next round (it replaces the first).</td></tr><tr><td>Sleight of Hand</td><td><strong>Plate Spinning</strong></td><td><em>Somehow everyone gets fed mid-firefight.</em> Gain 1 Tempo; two crew members each get a provision of your choice (they can differ).</td></tr><tr><td>Survival</td><td><strong>Go Go Juice</strong></td><td><em>You hand it out on the way past.</em> Gain 1 Tempo; up to PB crew members each get Coffee. No move needed.</td></tr></tbody></table><!-- /proficiency-actions -->",
       "chat": ""
     },
     "activities": {
@@ -25,7 +25,7 @@
           "override": false
         },
         "description": {
-          "chatFlavor": "<strong>Cost: No cost (before the encounter).</strong> Before an encounter: a Galley station check, DC 12. On a success the ship starts its next encounter with +2 Tempo, +4 on a 20 or more."
+          "chatFlavor": "<strong>Cost: No cost (before the encounter).</strong> Before an encounter: a station check, DC 12. On a success the ship starts its next encounter with +2 Tempo, +4 on a 20 or more."
         },
         "img": "icons/consumables/food/bowl-stew-tofu-potato-red.webp",
         "consumption": {
@@ -135,7 +135,7 @@
       "NOcaCoffeeCuss00": {
         "_id": "NOcaCoffeeCuss00",
         "type": "utility",
-        "name": "Coffee and Cussing",
+        "name": "Cussing Fit",
         "sort": 100000,
         "activation": {
           "type": "bonus",
@@ -160,6 +160,636 @@
         },
         "effects": [],
         "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookHeat0000": {
+        "_id": "NOpaCookHeat0000",
+        "type": "utility",
+        "name": "If You Can't Stand the Heat",
+        "sort": 201000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Athletics), bonus action, no Tempo.</strong> Athletics check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and you are fire resistant until the end of your next turn. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookHeat0000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookGrandma0": {
+        "_id": "NOpaCookGrandma0",
+        "type": "utility",
+        "name": "Grandmother's Recipe",
+        "sort": 202000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (History), bonus action, no Tempo.</strong> History check against the ship's Tempo (minimum 8). On a success: Gain 2 Tempo. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookGrandma0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookMoms0000": {
+        "_id": "NOpaCookMoms0000",
+        "type": "utility",
+        "name": "Mom's Cooking",
+        "sort": 203000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Insight), bonus action, no Tempo.</strong> Insight check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the crew member with the lowest HP gets Comfort Food. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookMoms0000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookSoup0000": {
+        "_id": "NOpaCookSoup0000",
+        "type": "utility",
+        "name": "Chicken Soup",
+        "sort": 204000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Medicine), bonus action, no Tempo.</strong> Medicine check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one crew member gets Comfort Food and regains 1d6 Hit Points. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookSoup0000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookFresh000": {
+        "_id": "NOpaCookFresh000",
+        "type": "utility",
+        "name": "Fresh Ingredients",
+        "sort": 205000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Nature), bonus action, no Tempo.</strong> Nature check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one crew member gets a provision of your choice, doubled: Coffee adds 2d4, Comfort Food gives twice the temporary Hit Points, and Sugar Rush also gains 1 more Tempo. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookFresh000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookNose0000": {
+        "_id": "NOpaCookNose0000",
+        "type": "utility",
+        "name": "Nose for Trouble",
+        "sort": 206000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Perception), bonus action, no Tempo.</strong> Perception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by 1. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookNose0000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookTheater0": {
+        "_id": "NOpaCookTheater0",
+        "type": "utility",
+        "name": "Dinner Theater",
+        "sort": 207000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Performance), bonus action, no Tempo.</strong> Performance check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; two crew members each add 1d4 to their next Station Check this round. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookTheater0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookSeconds0": {
+        "_id": "NOpaCookSeconds0",
+        "type": "utility",
+        "name": "Second Helpings",
+        "sort": 208000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Persuasion), bonus action, no Tempo.</strong> Persuasion check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one crew member gets a provision of your choice now, and another of your choice at the start of the next round (it replaces the first). On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookSeconds0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookPlates00": {
+        "_id": "NOpaCookPlates00",
+        "type": "utility",
+        "name": "Plate Spinning",
+        "sort": 209000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Sleight of Hand), bonus action, no Tempo.</strong> Sleight of Hand check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; two crew members each get a provision of your choice (they can differ). On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookPlates00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaCookGoGoJuic": {
+        "_id": "NOpaCookGoGoJuic",
+        "type": "utility",
+        "name": "Go Go Juice",
+        "sort": 210000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Survival), bonus action, no Tempo.</strong> Survival check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; up to PB crew members each get Coffee. No move needed. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaCookGoGoJuic"
+          }
+        },
         "range": {
           "units": "self",
           "override": false
@@ -225,8 +855,49 @@
         },
         "NOcaCoffeeCuss00": {
           "tempo": 1
+        },
+        "NOpaCookHeat0000": {
+          "tempo": 0,
+          "prof": "NOpaCookHeat0000"
+        },
+        "NOpaCookGrandma0": {
+          "tempo": 0,
+          "prof": "NOpaCookGrandma0"
+        },
+        "NOpaCookMoms0000": {
+          "tempo": 0,
+          "prof": "NOpaCookMoms0000"
+        },
+        "NOpaCookSoup0000": {
+          "tempo": 0,
+          "prof": "NOpaCookSoup0000"
+        },
+        "NOpaCookFresh000": {
+          "tempo": 0,
+          "prof": "NOpaCookFresh000"
+        },
+        "NOpaCookNose0000": {
+          "tempo": 0,
+          "prof": "NOpaCookNose0000"
+        },
+        "NOpaCookTheater0": {
+          "tempo": 0,
+          "prof": "NOpaCookTheater0"
+        },
+        "NOpaCookSeconds0": {
+          "tempo": 0,
+          "prof": "NOpaCookSeconds0"
+        },
+        "NOpaCookPlates00": {
+          "tempo": 0,
+          "prof": "NOpaCookPlates00"
+        },
+        "NOpaCookGoGoJuic": {
+          "tempo": 0,
+          "prof": "NOpaCookGoGoJuic"
         }
-      }
+      },
+      "roleVersion": 2
     }
   },
   "effects": [],

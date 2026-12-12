@@ -10,7 +10,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p><em>Information, positioning, and electronic warfare.</em> <strong>Station check:</strong> Wisdom + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Stealth or Deception.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Scan</strong></td><td style=\"text-align:center\">1</td><td>Learn one enemy's AC, Strain, Active Mishaps, or weapon ranges.</td></tr><tr><td><strong>Target Lock</strong></td><td style=\"text-align:center\">2</td><td>Gunners firing into one arc (bow, stern, port, or starboard) have advantage this round.</td></tr><tr><td><strong>Evasive Plot</strong></td><td style=\"text-align:center\">2</td><td>Attacks from one arc have disadvantage until your next turn.</td></tr><tr><td><strong>Electronic Warfare</strong></td><td style=\"text-align:center\">3</td><td>Target an enemy ship within Extreme range (5 hexes or closer). Navigation station check against DC 10 + the target's current Tempo. On a success, choose one: the target loses 3 Tempo; the target gains 3 Strain; or one of its stations has disadvantage until the end of its next turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Countermeasures</strong> (Reaction, 1 Tempo). When a missile attack or a torpedo targets the ship: the missile attack has Disadvantage, or the ship has Advantage on its Dexterity saving throw against the torpedo.</p>",
+      "value": "<p><em>Information, positioning, and electronic warfare.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Scan</strong></td><td style=\"text-align:center\">1</td><td>Learn one enemy's AC, Strain, Active Mishaps, or weapon ranges.</td></tr><tr><td><strong>Target Lock</strong></td><td style=\"text-align:center\">2</td><td>Gunners firing into one arc (bow, stern, port, or starboard) have advantage this round.</td></tr><tr><td><strong>Evasive Plot</strong></td><td style=\"text-align:center\">2</td><td>Attacks from one arc have disadvantage until your next turn.</td></tr><tr><td><strong>Electronic Warfare</strong></td><td style=\"text-align:center\">3</td><td>Target an enemy ship within Extreme range (5 hexes or closer). Station check against DC 10 + the target's current Tempo. On a success, choose one: the target loses 3 Tempo; the target gains 3 Strain; or one of its stations has disadvantage until the end of its next turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Countermeasures</strong> (Reaction, 1 Tempo). When a missile attack or a torpedo targets the ship: the missile attack has Disadvantage, or the ship has Advantage on its Dexterity saving throw against the torpedo.</p><!-- proficiency-actions --><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Threading the Needle</strong></td><td><em>You find the line nobody else sees.</em> Gain 1 Tempo; the ship gains +1 AC and its Speed increases by 1 until its next turn.</td></tr><tr><td>Arcana</td><td><strong>Ley-Line Sailing</strong></td><td><em>You plot along currents most charts don't show.</em> Gain 1 Tempo; the next damage the ship takes this round is reduced by your Intelligence modifier + PB.</td></tr><tr><td>Deception</td><td><strong>False Echo</strong></td><td><em>A second ship on their screens, just like yours.</em> Gain 1 Tempo; the next attack against the ship this round has a 50% chance to target the decoy instead and miss.</td></tr><tr><td>History</td><td><strong>Old Star Charts</strong></td><td><em>You remember a route nobody uses anymore.</em> Gain 1 Tempo, and the ship has half cover (+2 AC) until its next turn.</td></tr><tr><td>Insight</td><td><strong>Bluff Detector</strong></td><td><em>You filter their noise out of your sensors.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Intimidation</td><td><strong>Show of Force</strong></td><td><em>You paint them with every sensor you have.</em> Gain 1 Tempo; the enemy ship can't gain Tempo on its next turn.</td></tr><tr><td>Investigation</td><td><strong>Triangulate</strong></td><td><em>Three readings and a hunch.</em> Gain 1 Tempo; choose an enemy ship. Your ship's next hit against it this round deals extra damage equal to your Intelligence modifier.</td></tr><tr><td>Nature</td><td><strong>Read the Void</strong></td><td><em>Solar wind, gravity wells and nebulae are weather, and you ride the weather instead of fighting it.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Perception</td><td><strong>Sensor Sweep</strong></td><td><em>Nothing hides from a patient scan.</em> Gain 1 Tempo; your ship's next attack this round adds your Wisdom modifier to the attack roll.</td></tr><tr><td>Persuasion</td><td><strong>Traffic Control</strong></td><td><em>You talk the local traffic into clearing you a lane.</em> Gain 2 Tempo.</td></tr><tr><td>Stealth</td><td><strong>Ghost Signature</strong></td><td><em>On their screens you are a rock, then nothing.</em> Gain 1 Tempo; choose one enemy ship. Your ship is hidden from it until your ship attacks, or until that ship succeeds on a Perception check against your check total.</td></tr><tr><td>Technology Toolkit</td><td><strong>Signal Boost</strong></td><td>Gain 1 Tempo; your ship's next hit this round deals extra damage equal to your Intelligence modifier.</td></tr></tbody></table><!-- /proficiency-actions -->",
       "chat": ""
     },
     "activities": {
@@ -202,7 +202,7 @@
           "override": false
         },
         "description": {
-          "chatFlavor": "<strong>Cost: 3.</strong> Target an enemy ship within Extreme range (5 hexes or closer). Navigation station check against DC 10 + the target's current Tempo. On a success, choose one: the target loses 3 Tempo; the target gains 3 Strain; or one of its stations has disadvantage until the end of its next turn."
+          "chatFlavor": "<strong>Cost: 3.</strong> Target an enemy ship within Extreme range (5 hexes or closer). station check against DC 10 + the target's current Tempo. On a success, choose one: the target loses 3 Tempo; the target gains 3 Strain; or one of its stations has disadvantage until the end of its next turn."
         },
         "img": null,
         "consumption": {
@@ -219,6 +219,762 @@
         },
         "effects": [],
         "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavNeedle000": {
+        "_id": "NOpaNavNeedle000",
+        "type": "utility",
+        "name": "Threading the Needle",
+        "sort": 201000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Acrobatics), bonus action, no Tempo.</strong> Acrobatics check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the ship gains +1 AC and its Speed increases by 1 until its next turn. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavNeedle000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavLeyLine00": {
+        "_id": "NOpaNavLeyLine00",
+        "type": "utility",
+        "name": "Ley-Line Sailing",
+        "sort": 202000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Arcana), bonus action, no Tempo.</strong> Arcana check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the next damage the ship takes this round is reduced by your Intelligence modifier + PB. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavLeyLine00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavFalseEcho": {
+        "_id": "NOpaNavFalseEcho",
+        "type": "utility",
+        "name": "False Echo",
+        "sort": 203000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Deception), bonus action, no Tempo.</strong> Deception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the next attack against the ship this round has a 50% chance to target the decoy instead and miss. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavFalseEcho"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavStarChart": {
+        "_id": "NOpaNavStarChart",
+        "type": "utility",
+        "name": "Old Star Charts",
+        "sort": 204000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (History), bonus action, no Tempo.</strong> History check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and the ship has half cover (+2 AC) until its next turn. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavStarChart"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavBluffDet0": {
+        "_id": "NOpaNavBluffDet0",
+        "type": "utility",
+        "name": "Bluff Detector",
+        "sort": 205000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Insight), bonus action, no Tempo.</strong> Insight check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by 1. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavBluffDet0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavShowForce": {
+        "_id": "NOpaNavShowForce",
+        "type": "utility",
+        "name": "Show of Force",
+        "sort": 206000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Intimidation), bonus action, no Tempo.</strong> Intimidation check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the enemy ship can't gain Tempo on its next turn. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavShowForce"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavTriangul0": {
+        "_id": "NOpaNavTriangul0",
+        "type": "utility",
+        "name": "Triangulate",
+        "sort": 207000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Investigation), bonus action, no Tempo.</strong> Investigation check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; choose an enemy ship. Your ship's next hit against it this round deals extra damage equal to your Intelligence modifier. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavTriangul0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavReadVoid0": {
+        "_id": "NOpaNavReadVoid0",
+        "type": "utility",
+        "name": "Read the Void",
+        "sort": 208000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Nature), bonus action, no Tempo.</strong> Nature check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by 1. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavReadVoid0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavSweep0000": {
+        "_id": "NOpaNavSweep0000",
+        "type": "utility",
+        "name": "Sensor Sweep",
+        "sort": 209000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Perception), bonus action, no Tempo.</strong> Perception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; your ship's next attack this round adds your Wisdom modifier to the attack roll. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavSweep0000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavTraffic00": {
+        "_id": "NOpaNavTraffic00",
+        "type": "utility",
+        "name": "Traffic Control",
+        "sort": 210000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Persuasion), bonus action, no Tempo.</strong> Persuasion check against the ship's Tempo (minimum 8). On a success: Gain 2 Tempo. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavTraffic00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavGhostSig0": {
+        "_id": "NOpaNavGhostSig0",
+        "type": "utility",
+        "name": "Ghost Signature",
+        "sort": 211000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Stealth), bonus action, no Tempo.</strong> Stealth check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; choose one enemy ship. Your ship is hidden from it until your ship attacks, or until that ship succeeds on a Perception check against your check total. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavGhostSig0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaNavSignalBst": {
+        "_id": "NOpaNavSignalBst",
+        "type": "utility",
+        "name": "Signal Boost",
+        "sort": 212000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Technology Toolkit), bonus action, no Tempo.</strong> Technology Toolkit check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; your ship's next hit this round deals extra damage equal to your Intelligence modifier. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/tools/navigation/compass-plain-blue.webp",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaNavSignalBst"
+          }
+        },
         "range": {
           "units": "self",
           "override": false
@@ -287,8 +1043,57 @@
         },
         "NOcaElectronicWa": {
           "tempo": 3
+        },
+        "NOpaNavNeedle000": {
+          "tempo": 0,
+          "prof": "NOpaNavNeedle000"
+        },
+        "NOpaNavLeyLine00": {
+          "tempo": 0,
+          "prof": "NOpaNavLeyLine00"
+        },
+        "NOpaNavFalseEcho": {
+          "tempo": 0,
+          "prof": "NOpaNavFalseEcho"
+        },
+        "NOpaNavStarChart": {
+          "tempo": 0,
+          "prof": "NOpaNavStarChart"
+        },
+        "NOpaNavBluffDet0": {
+          "tempo": 0,
+          "prof": "NOpaNavBluffDet0"
+        },
+        "NOpaNavShowForce": {
+          "tempo": 0,
+          "prof": "NOpaNavShowForce"
+        },
+        "NOpaNavTriangul0": {
+          "tempo": 0,
+          "prof": "NOpaNavTriangul0"
+        },
+        "NOpaNavReadVoid0": {
+          "tempo": 0,
+          "prof": "NOpaNavReadVoid0"
+        },
+        "NOpaNavSweep0000": {
+          "tempo": 0,
+          "prof": "NOpaNavSweep0000"
+        },
+        "NOpaNavTraffic00": {
+          "tempo": 0,
+          "prof": "NOpaNavTraffic00"
+        },
+        "NOpaNavGhostSig0": {
+          "tempo": 0,
+          "prof": "NOpaNavGhostSig0"
+        },
+        "NOpaNavSignalBst": {
+          "tempo": 0,
+          "prof": "NOpaNavSignalBst"
         }
-      }
+      },
+      "roleVersion": 2
     }
   },
   "effects": [],

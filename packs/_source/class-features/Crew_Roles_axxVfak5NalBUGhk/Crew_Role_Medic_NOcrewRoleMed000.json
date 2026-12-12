@@ -10,7 +10,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p><em>Casualty care.</em> <strong>Station check:</strong> Wisdom + your PB + the ship’s PB (station bonus). Advantage if you are also proficient in Medicine or Insight.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Triage</strong></td><td style=\"text-align:center\">1</td><td>Correct one Crew Injury Mishap anywhere on the ship without leaving your station, with Advantage. On a success, remove it and its Strain as usual.</td></tr><tr><td><strong>Stim Shot</strong></td><td style=\"text-align:center\">1 (bonus)</td><td>One crew member ignores the penalties of an Impaired system for 1 minute (10 rounds), including a station disabled by a Crew Injury. They take 1 Strain when it wears off.</td></tr><tr><td><strong>Casualty Control</strong></td><td style=\"text-align:center\">1 (reaction)</td><td>When a hit would place a Crew Injury Mishap, reduce it one tier. A Minor one becomes no Mishap.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p>",
+      "value": "<p><em>Casualty care.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Triage</strong></td><td style=\"text-align:center\">1</td><td>Correct one Crew Injury Mishap anywhere on the ship without leaving your station, with Advantage. On a success, remove it and its Strain as usual.</td></tr><tr><td><strong>Stim Shot</strong></td><td style=\"text-align:center\">1 (bonus)</td><td>One crew member ignores the penalties of an Impaired system for 1 minute (10 rounds), including a station disabled by a Crew Injury. They take 1 Strain when it wears off.</td></tr><tr><td><strong>Casualty Control</strong></td><td style=\"text-align:center\">1 (reaction)</td><td>When a hit would place a Crew Injury Mishap, reduce it one tier. A Minor one becomes no Mishap.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><!-- proficiency-actions --><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Computer Interface</td><td><strong>Biomonitor</strong></td><td>Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Intelligence modifier.</td></tr><tr><td>History</td><td><strong>Field Records</strong></td><td><em>You've treated this injury before, in a worse place.</em> Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Intelligence modifier.</td></tr><tr><td>Insight</td><td><strong>Bedside Manner</strong></td><td><em>Steady voice, steady hands.</em> Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Wisdom modifier.</td></tr><tr><td>Investigation</td><td><strong>Diagnosis</strong></td><td><em>It isn't what it looks like.</em> Gain 1 Tempo; one crew member gains temporary Hit Points equal to your Intelligence modifier + PB.</td></tr><tr><td>Medicine</td><td><strong>Put Pressure on It, I'll Be Right There!</strong></td><td><em>You shout the instructions over the comm and run.</em> Gain 1 Tempo; one injured crew member anywhere aboard regains 1 Hit Point, and you can move to that crew member's location as a free action.</td></tr><tr><td>Nature</td><td><strong>Home Remedy</strong></td><td><em>Something from the hydroponics bay.</em> Gain 1 Tempo, and one crew member regains Hit Points equal to your Wisdom modifier + PB.</td></tr><tr><td>Perception</td><td><strong>Spot the Bleeder</strong></td><td>Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Wisdom modifier.</td></tr><tr><td>Persuasion</td><td><strong>Calm Down</strong></td><td><em>Breathe. Again.</em> Gain 1 Tempo; one crew member adds your Charisma modifier to their next Station Check this round.</td></tr><tr><td>Religion</td><td><strong>Not Yet, You Don't!</strong></td><td>Gain 1 Tempo; choose a crew member. The next time they would drop to 0 Hit Points before your next turn, they drop to 1 instead.</td></tr><tr><td>Technology Toolkit</td><td><strong>Auto-Doc</strong></td><td><em>You hook a crew member to the auto-doc.</em> Gain 1 Tempo; at the start of each of the ship's turns for the next minute, they regain Hit Points equal to your PB.</td></tr></tbody></table><!-- /proficiency-actions -->",
       "chat": ""
     },
     "activities": {
@@ -190,6 +190,636 @@
           "prompt": false,
           "visible": false
         }
+      },
+      "NOpaMedBiomon000": {
+        "_id": "NOpaMedBiomon000",
+        "type": "utility",
+        "name": "Biomonitor",
+        "sort": 201000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Computer Interface), bonus action, no Tempo.</strong> Computer Interface check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Intelligence modifier. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedBiomon000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaMedRecords00": {
+        "_id": "NOpaMedRecords00",
+        "type": "utility",
+        "name": "Field Records",
+        "sort": 202000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (History), bonus action, no Tempo.</strong> History check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Intelligence modifier. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedRecords00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaMedBedside00": {
+        "_id": "NOpaMedBedside00",
+        "type": "utility",
+        "name": "Bedside Manner",
+        "sort": 203000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Insight), bonus action, no Tempo.</strong> Insight check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Wisdom modifier. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedBedside00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaMedDiagnosis": {
+        "_id": "NOpaMedDiagnosis",
+        "type": "utility",
+        "name": "Diagnosis",
+        "sort": 204000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Investigation), bonus action, no Tempo.</strong> Investigation check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one crew member gains temporary Hit Points equal to your Intelligence modifier + PB. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedDiagnosis"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaMedPressure0": {
+        "_id": "NOpaMedPressure0",
+        "type": "utility",
+        "name": "Put Pressure on It, I'll Be Right There!",
+        "sort": 205000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Medicine), bonus action, no Tempo.</strong> Medicine check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one injured crew member anywhere aboard regains 1 Hit Point, and you can move to that crew member's location as a free action. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedPressure0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaMedRemedy000": {
+        "_id": "NOpaMedRemedy000",
+        "type": "utility",
+        "name": "Home Remedy",
+        "sort": 206000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Nature), bonus action, no Tempo.</strong> Nature check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and one crew member regains Hit Points equal to your Wisdom modifier + PB. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedRemedy000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaMedBleeder00": {
+        "_id": "NOpaMedBleeder00",
+        "type": "utility",
+        "name": "Spot the Bleeder",
+        "sort": 207000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Perception), bonus action, no Tempo.</strong> Perception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Wisdom modifier. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedBleeder00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaMedCalmDown0": {
+        "_id": "NOpaMedCalmDown0",
+        "type": "utility",
+        "name": "Calm Down",
+        "sort": 208000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Persuasion), bonus action, no Tempo.</strong> Persuasion check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; one crew member adds your Charisma modifier to their next Station Check this round. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedCalmDown0"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaMedNotYet000": {
+        "_id": "NOpaMedNotYet000",
+        "type": "utility",
+        "name": "Not Yet, You Don't!",
+        "sort": 209000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Religion), bonus action, no Tempo.</strong> Religion check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; choose a crew member. The next time they would drop to 0 Hit Points before your next turn, they drop to 1 instead. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedNotYet000"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOpaMedAutoDoc00": {
+        "_id": "NOpaMedAutoDoc00",
+        "type": "utility",
+        "name": "Auto-Doc",
+        "sort": 210000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "description": {
+          "chatFlavor": "<strong>Proficiency Action (Technology Toolkit), bonus action, no Tempo.</strong> Technology Toolkit check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; at the start of each of the ship's turns for the next minute, they regain Hit Points equal to your PB. On a failure, only the Bonus Action is spent."
+        },
+        "img": "icons/svg/heal.svg",
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "fvtt-neon-odyssey": {
+            "profAction": "NOpaMedAutoDoc00"
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
       }
     },
     "source": {
@@ -225,8 +855,49 @@
         },
         "NOcaCasualtyCtrl": {
           "tempo": 1
+        },
+        "NOpaMedBiomon000": {
+          "tempo": 0,
+          "prof": "NOpaMedBiomon000"
+        },
+        "NOpaMedRecords00": {
+          "tempo": 0,
+          "prof": "NOpaMedRecords00"
+        },
+        "NOpaMedBedside00": {
+          "tempo": 0,
+          "prof": "NOpaMedBedside00"
+        },
+        "NOpaMedDiagnosis": {
+          "tempo": 0,
+          "prof": "NOpaMedDiagnosis"
+        },
+        "NOpaMedPressure0": {
+          "tempo": 0,
+          "prof": "NOpaMedPressure0"
+        },
+        "NOpaMedRemedy000": {
+          "tempo": 0,
+          "prof": "NOpaMedRemedy000"
+        },
+        "NOpaMedBleeder00": {
+          "tempo": 0,
+          "prof": "NOpaMedBleeder00"
+        },
+        "NOpaMedCalmDown0": {
+          "tempo": 0,
+          "prof": "NOpaMedCalmDown0"
+        },
+        "NOpaMedNotYet000": {
+          "tempo": 0,
+          "prof": "NOpaMedNotYet000"
+        },
+        "NOpaMedAutoDoc00": {
+          "tempo": 0,
+          "prof": "NOpaMedAutoDoc00"
         }
-      }
+      },
+      "roleVersion": 2
     }
   },
   "effects": [],

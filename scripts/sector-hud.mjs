@@ -21,7 +21,8 @@
 import { MODULE_ID, systemOffline, countsTowardOffline, getState, shipSpeed, nextFacingCost, nextForwardCost, shipSystems, activeMishaps, roleOffline,
   roleAvailable, crewOf, userCrew, crewBonus, stationCheck, sectorToken, sectorScene, pickSectorScene, bridgeScene, isBridgeScene, isSectorScene, viewScene, request,
   useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey } from "./ship-state.mjs";
-import { ROLE_ITEMS } from "./crew-stations.mjs";
+import { ROLE_ITEMS, ROLE_VERSION } from "./crew-stations.mjs";
+import { profActionOf, showProfAction } from "./proficiency-run.mjs";
 import { blockRect } from "./ship-hud.mjs";
 import "./asteroids.mjs";
 
@@ -81,6 +82,12 @@ function actionsFor(tokenDoc, info) {
     for ( const item of items ) {
       const role = item.getFlag(MODULE_ID, "crewRole");
       for ( const activity of item.system.activities ) {
+        // Maneuver is automatic at the start of the ship's turn (John, 2026-12-08); older copies of the
+        // Helmsman item still carry it as an activity.
+        if ( activity.name === "Maneuver" ) continue;
+        // Proficiency Actions: player characters proficient in the skill (John, 2026-12-08).
+        const prof = profActionOf(activity);
+        if ( prof && !showProfAction(prof, actor, ship, roles) ) continue;
         if ( out.some(o => o.actor === actor && o.item.getFlag(MODULE_ID, "crewRole") === role && o.activity.id === activity.id) ) continue;
         // Any Station buttons say whose they are (several crew each have Gain Tempo and Correct).
         const mainRole = roles.find(r => r !== "any");
@@ -97,9 +104,10 @@ async function ensureShipRoles(tokenDoc) {
   const ship = tokenDoc.actor;
   if ( !game.user.isGM || !ship ) return;
   const wanted = ROLE_ORDER.filter(r => roleAvailable(ship, r));
-  const have = new Set(ship.items.map(i => i.getFlag(MODULE_ID, "crewRole")).filter(Boolean));
+  const stale = i => (Number(i.getFlag(MODULE_ID, "roleVersion")) || 1) < ROLE_VERSION;
+  const have = new Set(ship.items.filter(i => !stale(i)).map(i => i.getFlag(MODULE_ID, "crewRole")).filter(Boolean));
   const missing = wanted.filter(r => !have.has(r) && ROLE_ITEMS[r]);
-  const extra = ship.items.filter(i => i.getFlag(MODULE_ID, "crewRole") && !wanted.includes(i.getFlag(MODULE_ID, "crewRole"))).map(i => i.id);
+  const extra = ship.items.filter(i => i.getFlag(MODULE_ID, "crewRole") && (!wanted.includes(i.getFlag(MODULE_ID, "crewRole")) || stale(i))).map(i => i.id);
   if ( extra.length ) await ship.deleteEmbeddedDocuments("Item", extra);
   if ( !missing.length ) return;
   const pack = game.packs.get(PACK_ID);
@@ -150,7 +158,7 @@ class ShipHud {
     const max = shipSpeed(ship);
     const canAdjust = game.user.isGM || info.mode === "crew";
     const propOff = roleOffline(ship, "helmsman");
-    const noHelm = !propOff && mustManeuver(ship);   // in combat: Maneuver first (John, 2026-10-25)
+    const noHelm = !propOff && mustManeuver(ship);   // in combat: the ship moves after its start-of-turn Maneuver (John, 2026-12-08)
     const actions = actionsFor(t, info);
     const systems = shipSystems(ship);
     const shields = ship.flags?.[MODULE_ID]?.shield?.charges;
@@ -166,7 +174,7 @@ class ShipHud {
 
     const moveBtn = (move, icon, label, cost) => `
       <button type="button" class="nsh-move nsh-mv-${move}${propOff ? " nsh-off" : ""}" data-nsh="steer" data-move="${move}"
-        ${(propOff || noHelm || st.speed < cost) ? "disabled" : ""} data-tooltip="${label}: ${cost} Speed${propOff ? " (Propulsion Offline)" : noHelm ? " (use Maneuver first)" : ""}">
+        ${(propOff || noHelm || st.speed < cost) ? "disabled" : ""} data-tooltip="${label}: ${cost} Speed${propOff ? " (Propulsion Offline)" : noHelm ? " (the ship Maneuvers at the start of its turn)" : ""}">
         <i class="fa-solid ${icon}"></i><span class="nsh-cost">${cost}</span></button>`;
 
     const actionBtn = (a, i) => {
@@ -202,7 +210,7 @@ class ShipHud {
         ${stat("tempo", "Tempo", st.tempo)}
         ${stat("strain", "Strain", st.strain)}
         ${stat("speed", "Speed", st.speed, `<span class="nsh-max">/${max}</span>`,
-          game.user.isGM ? `<a class="nsh-refill" data-nsh="refill" data-tooltip="GM: refill Speed to ${max} (as if Maneuver were used)"><i class="fa-solid fa-rotate"></i></a>` : "")}
+          game.user.isGM ? `<a class="nsh-refill" data-nsh="refill" data-tooltip="GM: refill Speed to ${max} (as at the start-of-turn Maneuver)"><i class="fa-solid fa-rotate"></i></a>` : "")}
       </div>
       <div class="nsh-side">
         ${bridgeScene(ship) ? `<button type="button" class="nsh-side-btn" data-nsh="bridge" data-tooltip="Go to Bridge"><i class="fa-solid fa-display"></i></button>` : ""}
