@@ -23,6 +23,7 @@ import { MODULE_ID, systemOffline, countsTowardOffline, getState, shipSpeed, nex
   useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey } from "./ship-state.mjs";
 import { ROLE_ITEMS, ROLE_VERSION } from "./crew-stations.mjs";
 import { profActionOf, showProfAction } from "./proficiency-run.mjs";
+import { PROF_SKILL_LABELS } from "./proficiency-actions.mjs";
 import { blockRect } from "./ship-hud.mjs";
 import "./asteroids.mjs";
 
@@ -85,9 +86,26 @@ function actionsFor(tokenDoc, info) {
         // Maneuver is automatic at the start of the ship's turn (John, 2026-12-08); older copies of the
         // Helmsman item still carry it as an activity.
         if ( activity.name === "Maneuver" ) continue;
-        // Proficiency Actions: player characters proficient in the skill (John, 2026-12-08).
+        // Shore Up and Fire Suppression are deck crew work: other crew no longer get greyed-out copies, which
+        // pushed the later stations' buttons past the HUD's 27 slots (2026-12-12).
+        if ( (info.mode === "crew") && ["Shore Up", "Fire Suppression"].includes(activity.name) && !roles.every(r => r === "any") ) continue;
+        // Proficiency Actions: player characters proficient in the skill (John, 2026-12-08). One button per
+        // crew member opens a list of theirs, so they don't push the station actions off the HUD.
+        // Gain Tempo and Correct go into the same list on a crewed ship: with them as buttons, a six-person crew
+        // ran past the 9 x 3 limit and the Gunner and Deck Hand lost their buttons (2026-12-12).
         const prof = profActionOf(activity);
-        if ( prof && !showProfAction(prof, actor, ship, roles) ) continue;
+        const folded = (info.mode === "crew") && (role === "any") && ["Gain Tempo", "Correct"].includes(activity.name);
+        if ( prof || folded ) {
+          if ( prof && !showProfAction(prof, actor, ship, roles) ) continue;
+          if ( out.some(o => o.actor === actor && o.profGroup?.some(g => g.activity.id === activity.id && g.role === role)) ) continue;
+          let group = out.find(o => o.actor === actor && o.profGroup);
+          if ( !group ) {
+            group = { actor, item, activity, role, tag: "", offline: false, profGroup: [] };
+            out.push(group);
+          }
+          group.profGroup.push({ item, activity, role, offline: roleOffline(ship, role) });
+          continue;
+        }
         if ( out.some(o => o.actor === actor && o.item.getFlag(MODULE_ID, "crewRole") === role && o.activity.id === activity.id) ) continue;
         // Any Station buttons say whose they are (several crew each have Gain Tempo and Correct).
         const mainRole = roles.find(r => r !== "any");
@@ -96,7 +114,61 @@ function actionsFor(tokenDoc, info) {
       }
     }
   }
+  // Still past the 9 x 3 limit (a big crew): fold Reactions into each crew member's list, then Bonus Actions,
+  // so every station keeps a button instead of the last stations dropping off.
+  if ( info.mode === "crew" ) {
+    for ( const kind of ["reaction", "bonus"] ) {
+      if ( out.length <= MAX_ACTIONS ) break;
+      for ( let i = out.length - 1; i >= 0; i-- ) {
+        const o = out[i];
+        if ( o.profGroup || (o.activity.activation?.type !== kind) ) continue;
+        let group = out.find(g => g.actor === o.actor && g.profGroup);
+        if ( !group ) {
+          group = { actor: o.actor, item: o.item, activity: o.activity, role: o.role, tag: "", offline: false, profGroup: [] };
+          out.splice(i + 1, 0, group);
+        }
+        group.profGroup.unshift({ item: o.item, activity: o.activity, role: o.role, offline: o.offline });
+        out.splice(i, 1);
+      }
+    }
+  }
+  // Each crew member's "More" button sits after their own buttons.
+  for ( const group of out.filter(o => o.profGroup) ) {
+    out.splice(out.indexOf(group), 1);
+    let last = -1;
+    out.forEach((o, i) => { if ( o.actor === group.actor ) last = i; });
+    out.splice(last + 1, 0, group);
+  }
   return out.slice(0, MAX_ACTIONS);
+}
+
+/** A crew member's Proficiency Actions, as a list of buttons; resolves to the chosen { item, activity, role }. */
+async function pickProfAction(entry, ship) {
+  const list = entry.profGroup.filter(g => !g.offline);
+  const rows = list.map((g, i) => {
+    const gate = canUse(ship, entry.actor, g.role, g.activity);
+    const prof = profActionOf(g.activity);
+    const flavor = prof ? `Proficiency Action (${PROF_SKILL_LABELS[prof.skill] ?? prof.skill}), Bonus Action against Tempo: ${prof.text}`
+      : strip(g.activity.description?.chatFlavor).replace(/\s+/g, " ").trim();
+    const why = gate.ok ? "" : ` <em>(${esc(gate.why)})</em>`;
+    return `<button type="button" data-pick="${i}" ${gate.ok ? "" : "disabled"} style="display:block;width:100%;text-align:left;margin:2px 0;height:auto;line-height:1.3;padding:4px 6px"><strong>${esc(g.activity.name)}</strong>${why}<br><small>${esc(flavor)}</small></button>`;
+  }).join("");
+  return new Promise(resolve => {
+    let done = false;
+    const dlg = new foundry.applications.api.DialogV2({
+      window: { title: `${entry.actor.name}: more actions` },
+      content: rows,
+      buttons: [{ action: "cancel", label: "Cancel", default: true }],
+      submit: () => { if ( !done ) { done = true; resolve(null); } }
+    });
+    dlg.addEventListener("render", () => {
+      dlg.element.querySelectorAll("[data-pick]").forEach(b => b.addEventListener("click", () => {
+        done = true; resolve(list[Number(b.dataset.pick)]); dlg.close();
+      }));
+    }, { once: true });
+    dlg.addEventListener("close", () => { if ( !done ) { done = true; resolve(null); } }, { once: true });
+    dlg.render({ force: true });
+  });
 }
 
 /** Enemy ships carry Crew Role items of their own, for the roles their systems allow (GM). */
@@ -178,6 +250,14 @@ class ShipHud {
         <i class="fa-solid ${icon}"></i><span class="nsh-cost">${cost}</span></button>`;
 
     const actionBtn = (a, i) => {
+      if ( a.profGroup ) {
+        const gate = canUse(ship, a.actor, a.role, a.activity);
+        const ok = a.profGroup.some(g => !g.offline && canUse(ship, a.actor, g.role, g.activity).ok);
+        const names = a.profGroup.map(g => esc(g.activity.name)).join(", ");
+        const tip = `<strong>More actions</strong>: ${esc(a.actor.name)}<br>${names}`;
+        return `<button type="button" class="nsh-act${ok ? "" : " nsh-used"}" data-nsh="act" data-index="${i}" ${ok ? "" : "disabled"}
+          data-tooltip="${esc(tip)}" style="background-image:url('${a.actor.img}')"><span class="nsh-act-name">More · ${esc(a.actor.name.split(" ").pop())}</span></button>`;
+      }
       const cost = strip(a.activity.description?.chatFlavor).replace(/\s+/g, " ").trim();
       // Action economy (John, 2026-10-25): a used Action greys out that station's other Actions.
       const gate = a.offline ? { ok: true } : canUse(ship, a.actor, a.role, a.activity);
@@ -272,8 +352,13 @@ class ShipHud {
         return res;
       }
       case "act": {
-        const entry = this._actions?.[Number(a.dataset.index)];
+        let entry = this._actions?.[Number(a.dataset.index)];
         if ( !entry || entry.offline ) return;
+        if ( entry.profGroup ) {
+          const picked = await pickProfAction(entry, ship);
+          if ( !picked ) return;
+          entry = { ...entry, ...picked, profGroup: null };
+        }
         const gate = canUse(ship, entry.actor, entry.role, entry.activity);
         if ( !gate.ok ) return ui.notifications.warn(`${entry.activity.name}: ${gate.why}.`);
         const key = crewKey(ship, entry.actor, entry.role);

@@ -187,6 +187,7 @@ Hooks.on("createChatMessage", message => {
     if ( nat === 20 ) { cost.tempoGain += 1; bits.push("natural 20, +1 Tempo"); }
     await applyCost(scene, cost, { actor, ship, label: `${a.name}: ${roll.total} vs DC ${dc} (${bits.join("; ")})` });
     const rest = fullyAutomated(a) ? "" : `<p><strong>Apply:</strong> ${esc(a.text)}</p>`;
+    if ( !lines.length && !rest ) return;  // the cost card already says everything
     await ChatMessage.implementation.create({
       content: `<div class="no-crew-card"><h3>${esc(a.name)}</h3>${lines.map(l => `<p>${l}</p>`).join("")}${rest}</div>`,
       speaker: actor ? ChatMessage.implementation.getSpeaker({ actor }) : { alias: ship?.name ?? "Bridge" },

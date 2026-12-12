@@ -124,7 +124,10 @@ export function hasHelmsman(actor) {
 export async function startHelmTurn(actor, tokenDoc = null, name = tokenDoc?.name ?? actor?.name) {
   if ( !actor ) return null;
   const esc = foundry.utils.escapeHTML;
-  const no = why => `<strong>${esc(name)}</strong>: ${why}, so no Maneuver and no Speed this turn.`;
+  const no = async why => {
+    if ( getState(actor).speed ) await setState(actor, { speed: 0 });
+    return `<strong>${esc(name)}</strong>: ${why}, so no Maneuver and no Speed this turn.`;
+  };
   if ( !hasHelmsman(actor) ) return no("no one is at the helm");
   if ( roleOffline(actor, "helmsman") ) return no("Propulsion is Offline");
   const dis = disabledReason(actor);
