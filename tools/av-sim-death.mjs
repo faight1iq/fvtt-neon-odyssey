@@ -4,7 +4,7 @@
 // Corrects Mishaps, and it comes back online when the count drops. Mishap HP by tier 4/8/12/20/32, clearing one
 // removes 2/5/10/15/25 Strain (module values). Ballistic weapons and missiles draw on magazines of their size; a
 // missile attack can be met with Countermeasures (Navigator, 1 Tempo: Disadvantage).
-// Usage: node tools/av-sim-death.mjs [fights per row, default 2000]
+// Usage: node tools/av-sim-death.mjs [fights per row, default 2000] [two]   (two: against 2 Scout Destroyers)
 // Older header from the Brine sim follows.
 // reports hit rates, rounds to Disable, Tempo and Strain. Two rule sets:
 //   old: Station Check = skill modifier (PC) or crew rating + ship PB; Maneuver = Bonus Action, 1 Tempo; no Proficiency Actions
@@ -351,7 +351,49 @@ function row(rating, far, n) {
     ehHit: Math.round(100 * r.ehHits / Math.max(1, r.ehShots)), sdHit: Math.round(100 * r.sdHits / Math.max(1, r.sdShots)),
     ehDeflectorLeft: +(r.deflLeft / n).toFixed(1), sdMissilesFired: +(r.missiles / n).toFixed(1), countermeasures: +(r.counter / n).toFixed(1) };
 }
+// ---- two Scout Destroyers against the Eleventh Hour (John, 2026-12-13) ----
+// The Eleventh Hour wins when both Scouts are dead; the Scouts win when the Eleventh Hour is dead.
+function duel2(rating, far) {
+  const [ehDef, sdDef] = ships(rating);
+  const A = makeCustom(ehDef, "A", { q: 0, r: 2, f: 0 });
+  // The Scouts start side by side ahead of the Eleventh Hour, facing it: 4 hexes (or 9) out, two hexes apart.
+  const B1 = makeCustom({ ...sdDef, name: "Scout 1" }, "B", far ? { q: -1, r: -6, f: 3 } : { q: -1, r: -1, f: 3 });
+  const B2 = makeCustom({ ...sdDef, name: "Scout 2" }, "B", far ? { q: 1, r: -7, f: 3 } : { q: 1, r: -2, f: 3 });
+  const all = [A, B1, B2];
+  const order = all.map(s => ({ s, i: d20() + s.dexmod + rnd() })).sort((a, b) => b.i - a.i).map(x => x.s);
+  let round = 0;
+  const over = () => A.dead || (B1.dead && B2.dead);
+  while ( round < 30 && !over() ) {
+    round++;
+    for ( const s of order ) { shipTurn(s, s === A ? [B1, B2] : [A], "new"); if ( over() ) break; }
+  }
+  return { win: A.dead ? "sd" : (B1.dead && B2.dead) ? "eh" : "draw", round, A, scouts: [B1, B2] };
+}
+function row2(rating, far, n) {
+  SEED = 4242;
+  const r = { eh: 0, sd: 0, draw: 0, rounds: [], ehStrainWin: [], killsWhenLost: 0, firstKillRound: [], ehDisabled: 0, ehShots: 0, ehHits: 0, sdShots: 0, sdHits: 0, ehMish: 0, deflLeft: 0 };
+  for ( let i = 0; i < n; i++ ) {
+    const b = duel2(rating, far);
+    r[b.win]++;
+    if ( b.win !== "draw" ) r.rounds.push(b.round);
+    if ( b.win === "eh" ) r.ehStrainWin.push(b.A.strain / b.A.hp);
+    if ( b.win === "sd" ) r.killsWhenLost += b.scouts.filter(x => x.dead).length;
+    if ( b.A.everDisabled ) r.ehDisabled++;
+    r.ehShots += b.A.stats.shots; r.ehHits += b.A.stats.hits; r.ehMish += b.A.stats.mishaps; r.deflLeft += b.A.deflector;
+    for ( const x of b.scouts ) { r.sdShots += x.stats.shots; r.sdHits += x.stats.hits; }
+  }
+  const avg = a => a.length ? +(a.reduce((x, y) => x + y, 0) / a.length).toFixed(1) : 0;
+  const pct = x => Math.round(100 * x / n);
+  const sorted = [...r.rounds].sort((a, b) => a - b);
+  return { scoutCrew: rating === 4 ? "Regular +4" : "Veteran +6", start: far ? "9 hexes" : "4 hexes",
+    ehWins: pct(r.eh), scoutsWin: pct(r.sd), draws30: pct(r.draw), rounds: avg(r.rounds), roundsP90: sorted[Math.floor(sorted.length * 0.9)] ?? 0,
+    ehStrainPctWhenWinning: Math.round(100 * avg(r.ehStrainWin)), scoutsKilledWhenEhLoses: r.sd ? +(r.killsWhenLost / r.sd).toFixed(2) : 0,
+    ehEverDisabled: pct(r.ehDisabled), ehMishaps: +(r.ehMish / n).toFixed(1), ehDeflectorLeft: +(r.deflLeft / n).toFixed(1),
+    ehHit: Math.round(100 * r.ehHits / Math.max(1, r.ehShots)), scoutHit: Math.round(100 * r.sdHits / Math.max(1, r.sdShots)) };
+}
+
 const N = Number(process.argv[2]) || 2000;
 const out = [];
-for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row(rating, far, N));
+if ( process.argv[3] === "two" ) { for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row2(rating, far, N)); }
+else for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row(rating, far, N));
 console.log(JSON.stringify(out, null, 1));
