@@ -137,10 +137,10 @@ export async function startHelmTurn(actor, tokenDoc = null, name = tokenDoc?.nam
   if ( Number.isFinite(raw) && (raw < 1) ) return no("it has a Speed of 0");
   await refillSpeed(actor);
   const tok = tokenDoc ?? sectorToken(actor);
-  const r = await steer(actor, tok, "forward");
+  const r = await steer(actor, tok, "forward", { free: true });
   const speed = shipSpeed(actor);
   if ( !r?.ok ) return `<strong>${esc(name)}</strong> Maneuvers: Speed ${speed}. ${esc(r?.error ?? "It couldn't move forward.")}`;
-  return `<strong>${esc(name)}</strong> Maneuvers: Speed ${speed}, one hex forward (1 Speed spent).`;
+  return `<strong>${esc(name)}</strong> Maneuvers: Speed ${speed}, one hex forward on momentum (no Speed spent).`;
 }
 
 /** Queue the Maneuver for the encounter's current combatant, if it is a ship (not a torpedo). */
@@ -900,14 +900,16 @@ async function soakAblative(ship, damage) {
  * Refused when Propulsion is Offline or the Speed isn't there. With no sector-map token (a ship only
  * on a bridge) the Speed is still spent and the bridge radar follows (see crew-stations.mjs).
  */
-async function steer(actor, tokenDoc, move) {
+async function steer(actor, tokenDoc, move, { free = false } = {}) {
   if ( !actor ) return { ok: false, error: "No ship." };
   const name = tokenDoc?.name ?? actor.name;
   if ( roleOffline(actor, "helmsman") ) return { ok: false, error: `${name}: Propulsion is Offline.` };
   if ( mustManeuver(actor) ) return { ok: false, error: `${name} moves only after its Maneuver at the start of its turn.` };
   const st = getState(actor);
   const forward = move === "forward";
-  const cost = forward ? nextForwardCost(st.bands) : nextFacingCost(st.facings);
+  // The start-of-turn Maneuver is momentum (John, 2026-12-13): free, and it doesn't count toward the escalating
+  // cost of the hexes moved later in the turn.
+  const cost = free ? 0 : (forward ? nextForwardCost(st.bands) : nextFacingCost(st.facings));
   if ( st.speed < cost ) {
     return { ok: false, error: `${name}: ${forward ? `hex ${st.bands + 1}` : `facing change ${st.facings + 1}`} this round costs ${cost} Speed; ${st.speed} left.` };
   }
@@ -936,7 +938,7 @@ async function steer(actor, tokenDoc, move) {
       await tokenDoc.update({ rotation: ((snapped + deg) % 360 + 360) % 360 }, { neonOdysseyHelm: true });
     }
   }
-  await setState(actor, { speed: st.speed - cost, bands: st.bands + (forward ? 1 : 0), facings: st.facings + (forward ? 0 : 1) });
+  await setState(actor, free ? { speed: st.speed } : { speed: st.speed - cost, bands: st.bands + (forward ? 1 : 0), facings: st.facings + (forward ? 0 : 1) });
   Hooks.callAll(`${MODULE_ID}.shipSteered`, actor, move);
   return { ok: true, cost };
 }
