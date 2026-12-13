@@ -282,6 +282,9 @@ function fleet(hpMode, mtScale) {
   const sc = pir("Scylla", 16, { ablative: 5, ablativeRegen: 2 });
   const ch = pir("Charybdis", 15, { stationBonus: { gunner: 1 } });
   for ( const s of [eh, sc, ch] ) { if ( mtScale === "half-items" ) s.mt = MT_HALF[s.name]; s.hp = hpOf(s.base, s.mt); }
+  if ( hpMode === "final" ) {   // the Foundry actors after the rebuild (HP = hull HP + MT)
+    Object.assign(eh, { hp: 36, mt: 10 }); Object.assign(sc, { hp: 33, mt: 9 }); Object.assign(ch, { hp: 32, mt: 8 });
+  }
   return [eh, sc, ch];
 }
 
@@ -291,11 +294,16 @@ function fleet(hpMode, mtScale) {
 // Ion warhead adds an Electrical Mishap on a hit. Success: it misses and keeps chasing; spent after 3 misses or 3
 // turns. Shoot it Down: inside Short range, a gunner whose gun faces it may attack it as a Reaction (AC 16; a hit
 // for 5 or more destroys it).
+let TRAVEL = false;
 const TORP = { Small: { dice: "2d6", dc: 15, tier: "Minor" }, Medium: { dice: "4d6", dc: 14, tier: "Standard" } };
 function torpedoTurn(t, stats) {
   const target = t.target;
   if ( t.gone || target.disabled ) return;
   t.turns++;
+  if ( t.dist !== undefined ) {
+    t.dist = Math.max(1, t.dist - 4);
+    if ( t.dist > 2 ) { if ( t.turns >= 3 ) t.gone = true; return; }   // still closing, outside Short range
+  }
   // Shoot it Down: each of the target's gunners with a gun facing the torpedo's approach, once each per torpedo turn.
   const face = facingHit(target, t.launcher);
   for ( const c of target.crew.filter(c => c.role === "gunner" && !c.torpReact) ) {
@@ -334,7 +342,7 @@ function battle(hpMode, mtScale, torpSize = null, stats = null) {
     round++;
     for ( const c of A.crew ) c.torpReact = false;
     for ( const s of order ) {
-      if ( torpSize && (round === 1) && (s.side === "B") && !s.disabled ) { pay(s, 1); torps.push({ launcher: s, target: A, size: torpSize, turns: 0, misses: 0, gone: false }); }
+      if ( torpSize && (round === 1) && (s.side === "B") && !s.disabled ) { pay(s, 1); torps.push({ launcher: s, target: A, size: torpSize, turns: 0, misses: 0, gone: false, dist: TRAVEL ? Math.max(1, hexDist(s, A) - 1) : undefined }); }
       shipTurn(s, s.side === "A" ? [B1, B2] : [A], "new");
       if ( over() ) break;
       // Each torpedo moves right after its launcher.
@@ -368,6 +376,7 @@ function run(hpMode, mtScale, n, torpSize = null) {
 
 const n = Number(process.argv[2]) || 2000;
 const rows = [];
-if ( process.argv[3] === "old" ) { for ( const mt of [1, 0.5] ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, mt, n)); }
+if ( process.argv[3] === "final" ) { TRAVEL = true; for ( const torp of [null, "Medium"] ) rows.push(run("final", "half-items", n, torp)); }
+else if ( process.argv[3] === "old" ) { for ( const mt of [1, 0.5] ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, mt, n)); }
 else for ( const torp of [null, "Small", "Medium"] ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, "half-items", n, torp));
 console.log(JSON.stringify(rows, null, 1));
