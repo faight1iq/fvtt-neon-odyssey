@@ -7,9 +7,10 @@ engine, and the adventure Twelve Easy Parsecs (solo 5LGT-1, party 5LGT-2). See R
 - The checkout `D:\Storage\My Files\Code\GitHub\fvtt-neon-odyssey` **is** the installed module: Foundry's
   `Data\modules\fvtt-neon-odyssey` is a symbolic link to it. A change here is live in Foundry the next time it loads.
 - Foundry Data: `%LOCALAPPDATA%\FoundryVTT\Data`. John's dev world: `Data\worlds\neon-oddyssey` (spelled with two d's).
-- Releases: publishing a GitHub release runs `.github/workflows/release.yml`, which stamps the version and builds
-  `module.zip`. **Only John publishes releases.** Don't create tags or releases, and don't edit the version in
-  `module.json`.
+- Releases: publishing a GitHub release runs `.github/workflows/release.yml`, which stamps the version from the tag
+  and builds `module.zip`. Tags follow `YYMMDD.HH.MM` (for example 261213.11.50). When John says to build and ship a
+  release, do it end to end: build, commit, push, publish the release, and confirm the workflow passed. Don't edit
+  the version in `module.json`; the workflow stamps it.
 
 ## Rules for every change
 - Compendium packs (`packs/<name>/`) are compiled LevelDB. **Never edit `.ldb`/`.log` files by hand.**
