@@ -39,6 +39,7 @@ const ROLE_ORDER = ["any", "commander", "helmsman", "navigator", "engineer", "gu
 const ROLE_LABEL = { any: "Any Station", commander: "Commander", helmsman: "Helmsman", navigator: "Navigator", engineer: "Engineer", gunner: "Gunner",
   medic: "Medic", cook: "Cook" };
 /** Action buttons under the ship: at most 9 columns and 3 rows (John, 2026-10-25). */
+const GUN_ACTIONS = new Set(["Fire", "Aimed Shot", "Empowered Shot", "Let 'em Have It!"]);
 const ACTION_COLUMNS = 9;
 const MAX_ACTIONS = ACTION_COLUMNS * 3;
 const esc = s => foundry.utils.escapeHTML?.(String(s ?? "")) ?? String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -361,6 +362,18 @@ class ShipHud {
         }
         const gate = canUse(ship, entry.actor, entry.role, entry.activity);
         if ( !gate.ok ) return ui.notifications.warn(`${entry.activity.name}: ${gate.why}.`);
+        // A gun action with nothing in arc and range would spend its Tempo and then find no target
+        // (2026-12-12 playtest): check first and spend nothing.
+        const fire = game.modules.get(MODULE_ID).fire;
+        if ( fire && (entry.role === "gunner") && GUN_ACTIONS.has(entry.activity.name) ) {
+          const tok = t;
+          if ( tok ) {
+            let sols = fire.firingSolutions(tok);
+            if ( entry.activity.name === "Let 'em Have It!" ) { const done = fire.firedThisRound(ship); sols = sols.filter(x => !done.has(x.item.id)); }
+            const tubes = entry.activity.name === "Fire" ? (fire.launchOptions?.(tok) ?? []) : [];
+            if ( !sols.length && !tubes.length ) return ui.notifications.warn(`${tok.name}: no weapon has an enemy ship in its arc and range. No Tempo spent.`);
+          }
+        }
         const key = crewKey(ship, entry.actor, entry.role);
         const used = await useForShip(ship, entry.activity);
         if ( !used ) return;   // cancelled
