@@ -272,6 +272,17 @@ function gunFor(ship, tok) {
   return null;
 }
 
+/* ---------- Warning siren (John, 2026-12-13) ---------- */
+// A torpedo's turn plays a short air-raid siren for everyone: quiet, but audible.
+const SIREN = `modules/${MODULE_ID}/assets/sounds/torpedo-siren.ogg`;
+const SIREN_VOLUME = 0.35;
+function playSiren() {
+  try {
+    const AH = foundry.audio?.AudioHelper ?? globalThis.AudioHelper;
+    AH?.play({ src: SIREN, volume: SIREN_VOLUME, autoplay: true, loop: false }, true);
+  } catch(err) { console.warn(`${MODULE_ID} | torpedo siren`, err); }
+}
+
 /* ---------- GM: the torpedo's own turn ---------- */
 let busy = false;
 Hooks.on("updateCombat", (combat, changes) => {
@@ -293,6 +304,7 @@ async function torpedoTurns(combat) {
       try {
         const data = foundry.utils.deepClone(tok.getFlag(MODULE_ID, "torpedo"));
         if ( data.launchRound !== combat.round ) {
+          playSiren();
           data.turns += 1;
           await tok.setFlag(MODULE_ID, "torpedo", data);
           await moveAndStrike(tok);

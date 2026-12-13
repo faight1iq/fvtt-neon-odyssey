@@ -15,6 +15,7 @@ import { crewBonus, crewQualitySet, usesOwnStats, isHired, hiredRating, fireCont
 import "./sector-hud.mjs";
 import "./radar-link.mjs";
 import "./ship-fire.mjs";
+import "./ship-stack.mjs";
 
 export const MODULE_ID = "fvtt-neon-odyssey";
 export { SLOT_DEFS, FACINGS, GUNNER_FACINGS, LOCATIONS, needsStation, needsSeat, locationLabel };
