@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Plasma Bolter (Huge): Ranged weapon attack, range Short–Long. Hit: 15d4 radiant damage. Disadvantage on attacks at PB.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Plasma Bolter (Huge)</td></tr><tr><th>Delivery</th><td>Bolter</td></tr><tr><th>Energy</th><td>Plasma</td></tr><tr><th>Size</th><td>Huge</td></tr><tr><th>Damage</th><td>15d4</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>4</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>900000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+4</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-125</td></tr><tr><th>cost</th><td>900000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Plasma Bolter (Huge): Ranged weapon attack, range Short–Long. Hit: 15d4 radiant damage. Disadvantage on attacks at PB.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Plasma Bolter (Huge)</td></tr><tr><th>Delivery</th><td>Bolter</td></tr><tr><th>Energy</th><td>Plasma</td></tr><tr><th>Size</th><td>Huge</td></tr><tr><th>Damage</th><td>15d4</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>4</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>900000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+4</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-125</td></tr><tr><th>cost</th><td>900000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -163,7 +163,6 @@
         "id": "725-Plasma Bolter (Huge)",
         "slot": "weapon",
         "stats": {
-          "mt": 1,
           "crew": 4,
           "power": -6,
           "compartments": -125,
@@ -180,7 +179,7 @@
           "Range": "Short–Long",
           "Crew": 4,
           "Power Req": 6,
-          "Mishap": -2,
+          "Mishap": -1,
           "Cost": 900000,
           "Desc Name": "725 Plasma Bolter (Huge)",
           "Description": "Plasma Bolter (Huge): Ranged weapon attack, range Short–Long. Hit: 15d4 radiant damage. Disadvantage on attacks at PB.",
@@ -196,8 +195,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Huge",
-        "powerRate": 1,
-        "mtSheet": -1
+        "powerRate": 1
       },
       "rangeBand": "Short–Long",
       "crew": 4

@@ -5,7 +5,7 @@
   "img": "icons/svg/shield.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Armor</th><td>Reactive Plating, Reinforced +2</td></tr><tr><th>Category</th><td>Medium</td></tr><tr><th>Base AC</th><td>14</td></tr><tr><th>Max DEX</th><td>14</td></tr><tr><th>Bonus AC</th><td>2</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>240000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>ac</th><td>+16</td></tr><tr><th>mt</th><td>-1</td></tr><tr><th>power</th><td>-1</td></tr><tr><th>cost</th><td>240000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Explosion, Defect, Vulnerability</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Armor</th><td>Reactive Plating, Reinforced +2</td></tr><tr><th>Category</th><td>Medium</td></tr><tr><th>Base AC</th><td>14</td></tr><tr><th>Max DEX</th><td>14</td></tr><tr><th>Bonus AC</th><td>2</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>240000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>ac</th><td>+16</td></tr><tr><th>power</th><td>-1</td></tr><tr><th>cost</th><td>240000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Explosion, Defect, Vulnerability</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -61,7 +61,6 @@
         "slot": "armor",
         "stats": {
           "ac": 16,
-          "mt": 1,
           "power": -1,
           "cost": 240000
         },
@@ -73,7 +72,7 @@
           "Max DEX": 14,
           "Bonus AC": 2,
           "Power Req": 1,
-          "Mishap": -2,
+          "Mishap": -1,
           "Cost": 240000,
           "Desc Name": "reactive",
           "Mishap List": "Explosion,Defect,Vulnerability",
@@ -84,8 +83,7 @@
           "Defect",
           "Vulnerability"
         ],
-        "hudSystem": "armor",
-        "mtSheet": -1
+        "hudSystem": "armor"
       }
     }
   },

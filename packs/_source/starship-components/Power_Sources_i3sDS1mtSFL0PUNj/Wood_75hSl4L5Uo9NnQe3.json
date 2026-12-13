@@ -5,7 +5,7 @@
   "img": "icons/svg/lightning.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Power Source</th><td>Wood</td></tr><tr><th>Power</th><td>4</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>STR</th><td>14</td></tr><tr><th>Daily Burn Rate</th><td>24</td></tr><tr><th>Crew</th><td>3</td></tr><tr><th>Cost</th><td>4000</td></tr><tr><th>Fuel Size</th><td>4</td></tr><tr><th>30 day supply</th><td>12 squares</td></tr><tr><th>Descriptive Name</th><td>wood</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>str</th><td>+14</td></tr><tr><th>crew</th><td>+3</td></tr><tr><th>power</th><td>+4</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>4000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Fire, Explosion, Crew-Injury, Fuel-Issue, Loss-of-Power, Overpower, Fuel-Depletion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Power Source</th><td>Wood</td></tr><tr><th>Power</th><td>4</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>STR</th><td>14</td></tr><tr><th>Daily Burn Rate</th><td>24</td></tr><tr><th>Crew</th><td>3</td></tr><tr><th>Cost</th><td>4000</td></tr><tr><th>Fuel Size</th><td>4</td></tr><tr><th>30 day supply</th><td>12 squares</td></tr><tr><th>Descriptive Name</th><td>wood</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>str</th><td>+14</td></tr><tr><th>crew</th><td>+3</td></tr><tr><th>power</th><td>+4</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>4000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Fire, Explosion, Crew-Injury, Fuel-Issue, Loss-of-Power, Overpower, Fuel-Depletion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -64,13 +64,12 @@
           "crew": 3,
           "power": 4,
           "compartments": -0.125,
-          "cost": 4000,
-          "mt": 0.5
+          "cost": 4000
         },
         "info": {
           "Power Source": "Wood",
           "Power": 4,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "STR": 14,
           "Daily Burn Rate": 24,
           "Crew": 3,
@@ -90,8 +89,7 @@
           "Overpower",
           "Fuel-Depletion"
         ],
-        "hudSystem": "power",
-        "mtSheet": null
+        "hudSystem": "power"
       }
     }
   },

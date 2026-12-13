@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Torpedo Rack (Medium): four tubes that launch Medium torpedoes together as one salvo at a chosen target. Each tube holds one torpedo, loaded and ready. Mount on a Medium ship or larger.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Torpedo Rack (Medium)</td></tr><tr><th>Delivery</th><td>Launcher</td></tr><tr><th>Energy</th><td>Torpedo</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Range</th><td>Launch</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>15000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-6</td></tr><tr><th>cost</th><td>15000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Torpedo Rack (Medium): four tubes that launch Medium torpedoes together as one salvo at a chosen target. Each tube holds one torpedo, loaded and ready. Mount on a Medium ship or larger.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Torpedo Rack (Medium)</td></tr><tr><th>Delivery</th><td>Launcher</td></tr><tr><th>Energy</th><td>Torpedo</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Range</th><td>Launch</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>15000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-6</td></tr><tr><th>cost</th><td>15000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -150,8 +150,7 @@
         "stats": {
           "crew": 1,
           "compartments": -6,
-          "cost": 15000,
-          "mt": 0.5
+          "cost": 15000
         },
         "info": {
           "ID": "1112-Torpedo Rack (Medium)",
@@ -162,7 +161,7 @@
           "Range": "Launch",
           "Crew": 1,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 15000,
           "Desc Name": "1112 Torpedo Rack (Medium)",
           "Description": "Torpedo Rack (Medium): four tubes that launch Medium torpedoes together as one salvo at a chosen target. Each tube holds one torpedo, loaded and ready. Mount on a Medium ship or larger.",
@@ -181,8 +180,7 @@
           "tubes": 4,
           "minShip": "Medium"
         },
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "Launch",
       "crew": 1

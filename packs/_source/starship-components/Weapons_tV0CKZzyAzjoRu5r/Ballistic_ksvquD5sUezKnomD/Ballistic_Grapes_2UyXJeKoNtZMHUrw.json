@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Ballistic Grapeshot (Medium): Ranged weapon attack, range PB. Hit: 3d4 piercing damage. Can target up to 3 Small-or-smaller targets in range.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ballistic Grapeshot (Medium)</td></tr><tr><th>Delivery</th><td>Grapeshot</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>3d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>9375</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>9375</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Ballistic Grapeshot (Medium): Ranged weapon attack, range PB. Hit: 3d4 piercing damage. Can target up to 3 Small-or-smaller targets in range.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ballistic Grapeshot (Medium)</td></tr><tr><th>Delivery</th><td>Grapeshot</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>3d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>9375</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>9375</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -165,8 +165,7 @@
         "stats": {
           "crew": 1,
           "compartments": -8,
-          "cost": 9375,
-          "mt": 0.5
+          "cost": 9375
         },
         "info": {
           "ID": "103-Ballistic Grapeshot (Medium)",
@@ -179,7 +178,7 @@
           "Range": "PB",
           "Crew": 1,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 9375,
           "Desc Name": "103 Ballistic Grapeshot (Medium)",
           "Description": "Ballistic Grapeshot (Medium): Ranged weapon attack, range PB. Hit: 3d4 piercing damage. Can target up to 3 Small-or-smaller targets in range.",
@@ -199,8 +198,7 @@
           "size": "Medium",
           "cost": 1
         },
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "PB",
       "crew": 1

@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Ion Spear (Gargantuan): Ranged weapon attack, range PB–Medium. Hit: 29d4 lightning damage. On a hit, add a Catastrophic Electrical mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ion Spear (Gargantuan)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Ion</td></tr><tr><th>Size</th><td>Gargantuan</td></tr><tr><th>Damage</th><td>29d4</td></tr><tr><th>Damage Type</th><td>Lightning</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>8</td></tr><tr><th>Power Req</th><td>12</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>3000000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+8</td></tr><tr><th>power</th><td>-12</td></tr><tr><th>compartments</th><td>-453</td></tr><tr><th>cost</th><td>3000000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Ion Spear (Gargantuan): Ranged weapon attack, range PB–Medium. Hit: 29d4 lightning damage. On a hit, add a Catastrophic Electrical mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ion Spear (Gargantuan)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Ion</td></tr><tr><th>Size</th><td>Gargantuan</td></tr><tr><th>Damage</th><td>29d4</td></tr><tr><th>Damage Type</th><td>Lightning</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>8</td></tr><tr><th>Power Req</th><td>12</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>3000000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+8</td></tr><tr><th>power</th><td>-12</td></tr><tr><th>compartments</th><td>-453</td></tr><tr><th>cost</th><td>3000000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -163,7 +163,6 @@
         "id": "516-Ion Spear (Gargantuan)",
         "slot": "weapon",
         "stats": {
-          "mt": 1,
           "crew": 8,
           "power": -12,
           "compartments": -453,
@@ -180,7 +179,7 @@
           "Range": "PB–Medium",
           "Crew": 8,
           "Power Req": 12,
-          "Mishap": -2,
+          "Mishap": -1,
           "Cost": 3000000,
           "Desc Name": "516 Ion Spear (Gargantuan)",
           "Description": "Ion Spear (Gargantuan): Ranged weapon attack, range PB–Medium. Hit: 29d4 lightning damage. On a hit, add a Catastrophic Electrical mishap to the area of the ship that was hit.",
@@ -196,8 +195,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Gargantuan",
-        "powerRate": 1.5,
-        "mtSheet": -1
+        "powerRate": 1.5
       },
       "rangeBand": "PB–Medium",
       "crew": 8

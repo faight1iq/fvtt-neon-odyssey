@@ -5,7 +5,7 @@
   "img": "icons/svg/sound.svg",
   "system": {
     "description": {
-      "value": "<p>Faster-than-light neutrino messaging (Paradox, 2130).</p><table class=\"no-comp\"><tbody><tr><th>Communications</th><td>Neutrino Comm</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>CHA</th><td>14</td></tr><tr><th>Feature</th><td>FTL messaging</td></tr><tr><th>Power Req</th><td>3</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>40000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>cha</th><td>+14</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-3</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>40000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Electrical, Defect, Radiation</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Faster-than-light neutrino messaging (Paradox, 2130).</p><table class=\"no-comp\"><tbody><tr><th>Communications</th><td>Neutrino Comm</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>CHA</th><td>14</td></tr><tr><th>Feature</th><td>FTL messaging</td></tr><tr><th>Power Req</th><td>3</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>40000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>cha</th><td>+14</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-3</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>40000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Electrical, Defect, Radiation</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "104-Neutrino Comm",
         "slot": "comms",
         "stats": {
-          "mt": 1,
           "cha": 14,
           "crew": 1,
           "power": -3,
@@ -74,7 +73,7 @@
           "CHA": 14,
           "Feature": "FTL messaging",
           "Power Req": 3,
-          "Mishap": -2,
+          "Mishap": -1,
           "Crew": 1,
           "Cost": 40000,
           "Description": "Faster-than-light neutrino messaging (Paradox, 2130).",
@@ -88,8 +87,7 @@
           "Defect",
           "Radiation"
         ],
-        "hudSystem": "command",
-        "mtSheet": -1
+        "hudSystem": "command"
       }
     }
   },

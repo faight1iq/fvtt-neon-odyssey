@@ -5,7 +5,7 @@
   "img": "icons/svg/sound.svg",
   "system": {
     "description": {
-      "value": "<p>Standard radio transceiver.</p><table class=\"no-comp\"><tbody><tr><th>Communications</th><td>Radio</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>CHA</th><td>10</td></tr><tr><th>Feature</th><td>—</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>cha</th><td>+10</td></tr><tr><th>cost</th><td>500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Standard radio transceiver.</p><table class=\"no-comp\"><tbody><tr><th>Communications</th><td>Radio</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>CHA</th><td>10</td></tr><tr><th>Feature</th><td>—</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>cha</th><td>+10</td></tr><tr><th>cost</th><td>500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -61,8 +61,7 @@
         "slot": "comms",
         "stats": {
           "cha": 10,
-          "cost": 500,
-          "mt": 0.5
+          "cost": 500
         },
         "info": {
           "ID": "101-Radio",
@@ -71,7 +70,7 @@
           "CHA": 10,
           "Feature": "—",
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Crew": 0,
           "Cost": 500,
           "Description": "Standard radio transceiver.",
@@ -83,8 +82,7 @@
           "Electrical",
           "Defect"
         ],
-        "hudSystem": "command",
-        "mtSheet": null
+        "hudSystem": "command"
       }
     }
   },

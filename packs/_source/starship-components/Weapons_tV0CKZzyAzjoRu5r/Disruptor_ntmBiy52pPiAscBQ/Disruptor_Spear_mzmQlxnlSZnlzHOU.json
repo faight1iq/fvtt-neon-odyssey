@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Disruptor Spear (Medium): Ranged weapon attack, range PB–Medium. Hit: 4d4 necrotic damage. On a hit, add a Standard Corrosion mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Disruptor Spear (Medium)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Disruptor</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Necrotic</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>5</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>30000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-5</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>30000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Disruptor Spear (Medium): Ranged weapon attack, range PB–Medium. Hit: 4d4 necrotic damage. On a hit, add a Standard Corrosion mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Disruptor Spear (Medium)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Disruptor</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Necrotic</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>5</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>30000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-5</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>30000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -166,8 +166,7 @@
           "crew": 1,
           "power": -5,
           "compartments": -8,
-          "cost": 30000,
-          "mt": 0.5
+          "cost": 30000
         },
         "info": {
           "ID": "613-Disruptor Spear (Medium)",
@@ -180,7 +179,7 @@
           "Range": "PB–Medium",
           "Crew": 1,
           "Power Req": 5,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 30000,
           "Desc Name": "613 Disruptor Spear (Medium)",
           "Description": "Disruptor Spear (Medium): Ranged weapon attack, range PB–Medium. Hit: 4d4 necrotic damage. On a hit, add a Standard Corrosion mishap to the area of the ship that was hit.",
@@ -195,8 +194,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Medium",
-        "powerRate": 1.5,
-        "mtSheet": null
+        "powerRate": 1.5
       },
       "rangeBand": "PB–Medium",
       "crew": 1

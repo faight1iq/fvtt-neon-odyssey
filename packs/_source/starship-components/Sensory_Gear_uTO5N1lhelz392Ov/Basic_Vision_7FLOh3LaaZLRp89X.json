@@ -5,7 +5,7 @@
   "img": "icons/svg/eye.svg",
   "system": {
     "description": {
-      "value": "<p>Standard optical cameras and viewports.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Basic Vision</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>WIS</th><td>10</td></tr><tr><th>Sense</th><td>—</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>wis</th><td>+10</td></tr><tr><th>cost</th><td>500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Break, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Standard optical cameras and viewports.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Basic Vision</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>WIS</th><td>10</td></tr><tr><th>Sense</th><td>—</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>wis</th><td>+10</td></tr><tr><th>cost</th><td>500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Break, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -61,8 +61,7 @@
         "slot": "sensory",
         "stats": {
           "wis": 10,
-          "cost": 500,
-          "mt": 0.5
+          "cost": 500
         },
         "info": {
           "ID": "101-Basic Vision",
@@ -71,7 +70,7 @@
           "WIS": 10,
           "Sense": "—",
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Crew": 0,
           "Cost": 500,
           "Description": "Standard optical cameras and viewports.",
@@ -83,8 +82,7 @@
           "Break",
           "Defect"
         ],
-        "hudSystem": "navigation",
-        "mtSheet": null
+        "hudSystem": "navigation"
       }
     }
   },

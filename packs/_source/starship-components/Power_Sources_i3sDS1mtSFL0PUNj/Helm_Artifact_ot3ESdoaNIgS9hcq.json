@@ -5,7 +5,7 @@
   "img": "icons/svg/lightning.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Power Source</th><td>Helm (Artifact)</td></tr><tr><th>Power</th><td>36</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>STR</th><td>24</td></tr><tr><th>Daily Burn Rate</th><td>1</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>360000</td></tr><tr><th>Fuel Size</th><td>1</td></tr><tr><th>Descriptive Name</th><td>spell</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>str</th><td>+24</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>+36</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>360000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Power Source</th><td>Helm (Artifact)</td></tr><tr><th>Power</th><td>36</td></tr><tr><th>Mishap</th><td>-1.5</td></tr><tr><th>STR</th><td>24</td></tr><tr><th>Daily Burn Rate</th><td>1</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>360000</td></tr><tr><th>Fuel Size</th><td>1</td></tr><tr><th>Descriptive Name</th><td>spell</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>str</th><td>+24</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>+36</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>360000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "606-Helm (Artifact)",
         "slot": "power",
         "stats": {
-          "mt": 1.5,
           "str": 24,
           "crew": 1,
           "power": 36,
@@ -70,7 +69,7 @@
         "info": {
           "Power Source": "Helm (Artifact)",
           "Power": 36,
-          "Mishap": -3,
+          "Mishap": -1.5,
           "STR": 24,
           "Daily Burn Rate": 1,
           "Crew": 1,
@@ -88,8 +87,7 @@
           "Wild-Magic"
         ],
         "hudSystem": "power",
-        "systemRole": "helmsman",
-        "mtSheet": -1
+        "systemRole": "helmsman"
       }
     }
   },

@@ -5,7 +5,7 @@
   "img": "icons/svg/wing.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Propulsion</th><td>Ion Drive</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Speed Bonus</th><td>4</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>DEX</th><td>12</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>600</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>speed</th><td>+4</td></tr><tr><th>dex</th><td>+12</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>600</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Electrical, Power Hungry</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Propulsion</th><td>Ion Drive</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Speed Bonus</th><td>4</td></tr><tr><th>Mishap</th><td>-1.5</td></tr><tr><th>DEX</th><td>12</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>600</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>speed</th><td>+4</td></tr><tr><th>dex</th><td>+12</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>600</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Electrical, Power Hungry</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "211-Ion Drive",
         "slot": "propulsion",
         "stats": {
-          "mt": 1.5,
           "speed": 4,
           "dex": 12,
           "crew": 1,
@@ -72,7 +71,7 @@
           "Propulsion": "Ion Drive",
           "Power Req": 6,
           "Speed Bonus": 4,
-          "Mishap": -3,
+          "Mishap": -1.5,
           "DEX": 12,
           "Crew": 1,
           "Cost": 600,
@@ -87,8 +86,7 @@
           "Electrical",
           "Power Hungry"
         ],
-        "hudSystem": "propulsion",
-        "mtSheet": -1
+        "hudSystem": "propulsion"
       }
     }
   },

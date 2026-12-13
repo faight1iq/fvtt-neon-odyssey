@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Ballistic Bolter (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d4 piercing damage. Disadvantage on attacks at PB.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ballistic Bolter (Tiny)</td></tr><tr><th>Delivery</th><td>Bolter</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>500</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Ballistic Bolter (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d4 piercing damage. Disadvantage on attacks at PB.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ballistic Bolter (Tiny)</td></tr><tr><th>Delivery</th><td>Bolter</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>500</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -164,8 +164,7 @@
         "slot": "weapon",
         "stats": {
           "compartments": -1,
-          "cost": 500,
-          "mt": 0.5
+          "cost": 500
         },
         "info": {
           "ID": "111-Ballistic Bolter (Tiny)",
@@ -178,7 +177,7 @@
           "Range": "Short–Long",
           "Crew": 0,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 500,
           "Desc Name": "111 Ballistic Bolter (Tiny)",
           "Description": "Ballistic Bolter (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d4 piercing damage. Disadvantage on attacks at PB.",
@@ -197,8 +196,7 @@
           "size": "Tiny",
           "cost": 1
         },
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "Short–Long",
       "crew": 0

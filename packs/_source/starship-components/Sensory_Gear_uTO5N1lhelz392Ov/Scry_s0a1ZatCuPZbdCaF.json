@@ -5,7 +5,7 @@
   "img": "icons/svg/eye.svg",
   "system": {
     "description": {
-      "value": "<p>Arcane scrying focus.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Scry</td></tr><tr><th>Category</th><td>Magic</td></tr><tr><th>WIS</th><td>18</td></tr><tr><th>Sense</th><td>Remote viewing of a known target</td></tr><tr><th>Power Req</th><td>4</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>200000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>wis</th><td>+18</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-4</td></tr><tr><th>cost</th><td>200000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Backlash, Psychic-Blast</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Arcane scrying focus.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Scry</td></tr><tr><th>Category</th><td>Magic</td></tr><tr><th>WIS</th><td>18</td></tr><tr><th>Sense</th><td>Remote viewing of a known target</td></tr><tr><th>Power Req</th><td>4</td></tr><tr><th>Mishap</th><td>-1.5</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>200000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>wis</th><td>+18</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-4</td></tr><tr><th>cost</th><td>200000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Backlash, Psychic-Blast</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "110-Scry",
         "slot": "sensory",
         "stats": {
-          "mt": 1.5,
           "wis": 18,
           "crew": 1,
           "power": -4,
@@ -73,7 +72,7 @@
           "WIS": 18,
           "Sense": "Remote viewing of a known target",
           "Power Req": 4,
-          "Mishap": -3,
+          "Mishap": -1.5,
           "Crew": 1,
           "Cost": 200000,
           "Description": "Arcane scrying focus.",
@@ -86,8 +85,7 @@
           "Backlash",
           "Psychic-Blast"
         ],
-        "hudSystem": "navigation",
-        "mtSheet": -1
+        "hudSystem": "navigation"
       }
     }
   },

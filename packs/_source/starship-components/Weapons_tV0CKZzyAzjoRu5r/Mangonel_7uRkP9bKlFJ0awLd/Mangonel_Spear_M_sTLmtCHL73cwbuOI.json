@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Mangonel Spear (Medium): Ranged weapon attack, range PB–Medium. Hit: 4d4 slashing damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Mangonel Spear (Medium)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Mangonel</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Slashing</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>7500</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>7500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Weapon-Break, Swivel-Lock</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Mangonel Spear (Medium): Ranged weapon attack, range PB–Medium. Hit: 4d4 slashing damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Mangonel Spear (Medium)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Mangonel</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Slashing</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>7500</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>7500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Weapon-Break, Swivel-Lock</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -165,8 +165,7 @@
         "stats": {
           "crew": 1,
           "compartments": -8,
-          "cost": 7500,
-          "mt": 0.5
+          "cost": 7500
         },
         "info": {
           "ID": "233-Mangonel Spear (Medium)",
@@ -179,7 +178,7 @@
           "Range": "PB–Medium",
           "Crew": 1,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 7500,
           "Desc Name": "233 Mangonel Spear (Medium)",
           "Description": "Mangonel Spear (Medium): Ranged weapon attack, range PB–Medium. Hit: 4d4 slashing damage.",
@@ -195,8 +194,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Medium",
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "PB–Medium",
       "crew": 1

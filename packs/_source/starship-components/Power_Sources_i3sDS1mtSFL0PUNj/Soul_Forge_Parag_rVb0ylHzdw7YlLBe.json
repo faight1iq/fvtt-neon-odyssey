@@ -5,7 +5,7 @@
   "img": "icons/svg/lightning.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Power Source</th><td>Soul Forge (Paragon)</td></tr><tr><th>Power</th><td>24</td></tr><tr><th>Mishap</th><td>-4</td></tr><tr><th>STR</th><td>24</td></tr><tr><th>Daily Burn Rate</th><td>4</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>240000</td></tr><tr><th>Fuel Size</th><td>1</td></tr><tr><th>Descriptive Name</th><td>soul forge</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-2</td></tr><tr><th>str</th><td>+24</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>+24</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>240000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Loss-of-Power, Psychic-Blast</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Power Source</th><td>Soul Forge (Paragon)</td></tr><tr><th>Power</th><td>24</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>STR</th><td>24</td></tr><tr><th>Daily Burn Rate</th><td>4</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>240000</td></tr><tr><th>Fuel Size</th><td>1</td></tr><tr><th>Descriptive Name</th><td>soul forge</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>str</th><td>+24</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>+24</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>240000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Loss-of-Power, Psychic-Blast</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "503-Soul Forge (Paragon)",
         "slot": "power",
         "stats": {
-          "mt": 2,
           "str": 24,
           "crew": 1,
           "power": 24,
@@ -70,7 +69,7 @@
         "info": {
           "Power Source": "Soul Forge (Paragon)",
           "Power": 24,
-          "Mishap": -4,
+          "Mishap": -2,
           "STR": 24,
           "Daily Burn Rate": 4,
           "Crew": 1,
@@ -87,8 +86,7 @@
           "Loss-of-Power",
           "Psychic-Blast"
         ],
-        "hudSystem": "power",
-        "mtSheet": -2
+        "hudSystem": "power"
       }
     }
   },

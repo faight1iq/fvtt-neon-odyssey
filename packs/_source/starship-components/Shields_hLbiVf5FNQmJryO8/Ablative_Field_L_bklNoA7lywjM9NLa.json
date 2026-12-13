@@ -5,7 +5,7 @@
   "img": "icons/svg/ice-shield.svg",
   "system": {
     "description": {
-      "value": "<p>Ablative Field, Light (Medium): At the start of combat the ship gains 10 temporary hit points. Damage is taken from them first. At the start of each of the ship's turns it regains 3 temporary hit points (equal to the field's power requirement), up to 10. Restored to full after the fight. A ship mounts one ablative field.</p><table class=\"no-comp\"><tbody><tr><th>Shield</th><td>Ablative Field, Light (Medium)</td></tr><tr><th>Type</th><td>Ablative</td></tr><tr><th>Grade</th><td>Light</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Shield AC</th><td>0</td></tr><tr><th>Charges per Facing</th><td>0</td></tr><tr><th>Ablative HP</th><td>10</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>3</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>25000</td></tr><tr><th>Regen per Turn</th><td>3</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-3</td></tr><tr><th>compartments</th><td>-16</td></tr><tr><th>cost</th><td>25000</td></tr><tr><th>ablativeHp</th><td>+10</td></tr><tr><th>ablativeRegen</th><td>+3</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Overpower, Power Hungry</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Ablative Field, Light (Medium): At the start of combat the ship gains 10 temporary hit points. Damage is taken from them first. At the start of each of the ship's turns it regains 3 temporary hit points (equal to the field's power requirement), up to 10. Restored to full after the fight. A ship mounts one ablative field.</p><table class=\"no-comp\"><tbody><tr><th>Shield</th><td>Ablative Field, Light (Medium)</td></tr><tr><th>Type</th><td>Ablative</td></tr><tr><th>Grade</th><td>Light</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Shield AC</th><td>0</td></tr><tr><th>Charges per Facing</th><td>0</td></tr><tr><th>Ablative HP</th><td>10</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>3</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>25000</td></tr><tr><th>Regen per Turn</th><td>3</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-3</td></tr><tr><th>compartments</th><td>-16</td></tr><tr><th>cost</th><td>25000</td></tr><tr><th>ablativeHp</th><td>+10</td></tr><tr><th>ablativeRegen</th><td>+3</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Overpower, Power Hungry</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -64,8 +64,7 @@
           "compartments": -16,
           "cost": 25000,
           "ablativeHp": 10,
-          "ablativeRegen": 3,
-          "mt": 0.5
+          "ablativeRegen": 3
         },
         "info": {
           "ID": "203-Ablative Field, Light (Medium)",
@@ -78,7 +77,7 @@
           "Ablative HP": 10,
           "Crew": 0,
           "Power Req": 3,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 25000,
           "Desc Name": "203 Ablative Field, Light (Medium)",
           "Description": "Ablative Field, Light (Medium): At the start of combat the ship gains 10 temporary hit points. Damage is taken from them first. At the start of each of the ship's turns it regains 3 temporary hit points (equal to the field's power requirement), up to 10. Restored to full after the fight. A ship mounts one ablative field.",
@@ -93,8 +92,7 @@
         ],
         "hudSystem": "shields",
         "size": "Medium",
-        "powerRate": 0.5,
-        "mtSheet": null
+        "powerRate": 0.5
       }
     }
   },

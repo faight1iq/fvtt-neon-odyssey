@@ -5,7 +5,7 @@
   "img": "icons/svg/clockwork.svg",
   "system": {
     "description": {
-      "value": "<p>Slide rules, charts and a navigator with a pencil.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Manual / Analog</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>8</td></tr><tr><th>Feature</th><td>No computer; the crew does the math</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>100</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+8</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>cost</th><td>100</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Slide rules, charts and a navigator with a pencil.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Manual / Analog</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>8</td></tr><tr><th>Feature</th><td>No computer; the crew does the math</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>100</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+8</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>cost</th><td>100</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -62,8 +62,7 @@
         "stats": {
           "int": 8,
           "crew": 1,
-          "cost": 100,
-          "mt": 0.5
+          "cost": 100
         },
         "info": {
           "ID": "101-Manual / Analog",
@@ -72,7 +71,7 @@
           "INT": 8,
           "Feature": "No computer; the crew does the math",
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Crew": 1,
           "Cost": 100,
           "Description": "Slide rules, charts and a navigator with a pencil.",
@@ -84,8 +83,7 @@
           "Crew-Injury",
           "Defect"
         ],
-        "hudSystem": "command",
-        "mtSheet": null
+        "hudSystem": "command"
       }
     }
   },

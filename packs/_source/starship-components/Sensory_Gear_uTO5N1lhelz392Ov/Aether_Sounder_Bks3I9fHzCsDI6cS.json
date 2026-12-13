@@ -5,7 +5,7 @@
   "img": "icons/svg/eye.svg",
   "system": {
     "description": {
-      "value": "<p>Charts aether flows for navigation (Neon Odyssey).</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Aether Sounder</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>WIS</th><td>14</td></tr><tr><th>Sense</th><td>Reads aether currents and storms</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>15000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>wis</th><td>+14</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>15000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Electrical, Defect, Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Charts aether flows for navigation (Neon Odyssey).</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Aether Sounder</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>WIS</th><td>14</td></tr><tr><th>Sense</th><td>Reads aether currents and storms</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>15000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>wis</th><td>+14</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>15000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Electrical, Defect, Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "107-Aether Sounder",
         "slot": "sensory",
         "stats": {
-          "mt": 1,
           "wis": 14,
           "crew": 1,
           "power": -2,
@@ -73,7 +72,7 @@
           "WIS": 14,
           "Sense": "Reads aether currents and storms",
           "Power Req": 2,
-          "Mishap": -2,
+          "Mishap": -1,
           "Crew": 1,
           "Cost": 15000,
           "Description": "Charts aether flows for navigation (Neon Odyssey).",
@@ -87,8 +86,7 @@
           "Defect",
           "Break"
         ],
-        "hudSystem": "navigation",
-        "mtSheet": -1
+        "hudSystem": "navigation"
       }
     }
   },

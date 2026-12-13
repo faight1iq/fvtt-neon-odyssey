@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Face Melter Missile (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d6 acid damage. One attack roll; on a miss it detonates harmlessly. Uses ammo. On a hit, add a Minor Corrosion mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Face Melter Missile (Tiny)</td></tr><tr><th>Delivery</th><td>Missile</td></tr><tr><th>Energy</th><td>Warhead</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Acid</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>1250</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Face Melter Missile (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d6 acid damage. One attack roll; on a miss it detonates harmlessly. Uses ammo. On a hit, add a Minor Corrosion mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Face Melter Missile (Tiny)</td></tr><tr><th>Delivery</th><td>Missile</td></tr><tr><th>Energy</th><td>Warhead</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Acid</td></tr><tr><th>Range</th><td>Short–Long</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>1250</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -164,8 +164,7 @@
         "slot": "weapon",
         "stats": {
           "compartments": -1,
-          "cost": 1250,
-          "mt": 0.5
+          "cost": 1250
         },
         "info": {
           "ID": "911-Face Melter Missile (Tiny)",
@@ -178,7 +177,7 @@
           "Range": "Short–Long",
           "Crew": 0,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 1250,
           "Desc Name": "911 Face Melter Missile (Tiny)",
           "Description": "Face Melter Missile (Tiny): Ranged weapon attack, range Short–Long. Hit: 1d6 acid damage. One attack roll; on a miss it detonates harmlessly. Uses ammo. On a hit, add a Minor Corrosion mishap to the area of the ship that was hit.",
@@ -197,8 +196,7 @@
           "size": "Tiny",
           "cost": 6
         },
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "Short–Long",
       "crew": 0

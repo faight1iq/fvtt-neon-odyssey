@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Mangonel Grapeshot (Tiny): Ranged weapon attack, range PB. Hit: 1d3 slashing damage. Can target up to 3 Small-or-smaller targets in range.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Mangonel Grapeshot (Tiny)</td></tr><tr><th>Delivery</th><td>Grapeshot</td></tr><tr><th>Energy</th><td>Mangonel</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d3</td></tr><tr><th>Damage Type</th><td>Slashing</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>225</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>225</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Weapon-Break, Swivel-Lock</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Mangonel Grapeshot (Tiny): Ranged weapon attack, range PB. Hit: 1d3 slashing damage. Can target up to 3 Small-or-smaller targets in range.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Mangonel Grapeshot (Tiny)</td></tr><tr><th>Delivery</th><td>Grapeshot</td></tr><tr><th>Energy</th><td>Mangonel</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d3</td></tr><tr><th>Damage Type</th><td>Slashing</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>225</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>225</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Weapon-Break, Swivel-Lock</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -164,8 +164,7 @@
         "slot": "weapon",
         "stats": {
           "compartments": -1,
-          "cost": 225,
-          "mt": 0.5
+          "cost": 225
         },
         "info": {
           "ID": "221-Mangonel Grapeshot (Tiny)",
@@ -178,7 +177,7 @@
           "Range": "PB",
           "Crew": 0,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 225,
           "Desc Name": "221 Mangonel Grapeshot (Tiny)",
           "Description": "Mangonel Grapeshot (Tiny): Ranged weapon attack, range PB. Hit: 1d3 slashing damage. Can target up to 3 Small-or-smaller targets in range.",
@@ -193,8 +192,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Tiny",
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "PB",
       "crew": 0

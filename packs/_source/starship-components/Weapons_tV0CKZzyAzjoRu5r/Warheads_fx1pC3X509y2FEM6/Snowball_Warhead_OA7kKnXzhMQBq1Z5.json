@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Snowball Warhead (Large): fits a Torpedo (Large). When its torpedo ends its move at Point Blank of its target, it makes one attack. Hit: 7d6 cold damage. The torpedo detonates, hit or miss. On a hit, add a Major Freeze mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Snowball Warhead (Large)</td></tr><tr><th>Delivery</th><td>Warhead</td></tr><tr><th>Energy</th><td>Snowball</td></tr><tr><th>Size</th><td>Large</td></tr><tr><th>Damage</th><td>7d6</td></tr><tr><th>Damage Type</th><td>Cold</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>156250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>156250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Snowball Warhead (Large): fits a Torpedo (Large). When its torpedo ends its move at Point Blank of its target, it makes one attack. Hit: 7d6 cold damage. The torpedo detonates, hit or miss. On a hit, add a Major Freeze mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Snowball Warhead (Large)</td></tr><tr><th>Delivery</th><td>Warhead</td></tr><tr><th>Energy</th><td>Snowball</td></tr><tr><th>Size</th><td>Large</td></tr><tr><th>Damage</th><td>7d6</td></tr><tr><th>Damage Type</th><td>Cold</td></tr><tr><th>Range</th><td>PB</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>156250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>156250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -163,7 +163,6 @@
         "id": "1023-Snowball Warhead (Large)",
         "slot": "weapon",
         "stats": {
-          "mt": 1,
           "compartments": -2,
           "cost": 156250
         },
@@ -178,7 +177,7 @@
           "Range": "PB",
           "Crew": 0,
           "Power Req": 0,
-          "Mishap": -2,
+          "Mishap": -1,
           "Cost": 156250,
           "Desc Name": "1023 Snowball Warhead (Large)",
           "Description": "Snowball Warhead (Large): fits a Torpedo (Large). When its torpedo ends its move at Point Blank of its target, it makes one attack. Hit: 7d6 cold damage. The torpedo detonates, hit or miss. On a hit, add a Major Freeze mishap to the area of the ship that was hit.",
@@ -191,8 +190,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Large",
-        "powerRate": 0,
-        "mtSheet": -1
+        "powerRate": 0
       },
       "rangeBand": "PB",
       "crew": 0

@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>MLA (Small): Ranged weapon attack, range Long–Extreme. Hit: 1d6 piercing damage. Ignores armor. Loading.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>MLA (Small)</td></tr><tr><th>Delivery</th><td>MLA</td></tr><tr><th>Energy</th><td>MLA</td></tr><tr><th>Size</th><td>Small</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>Long–Extreme</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>1875</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>1875</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>MLA (Small): Ranged weapon attack, range Long–Extreme. Hit: 1d6 piercing damage. Ignores armor. Loading.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>MLA (Small)</td></tr><tr><th>Delivery</th><td>MLA</td></tr><tr><th>Energy</th><td>MLA</td></tr><tr><th>Size</th><td>Small</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>Long–Extreme</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>1875</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>1875</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -166,8 +166,7 @@
           "crew": 1,
           "power": -2,
           "compartments": -2,
-          "cost": 1875,
-          "mt": 0.5
+          "cost": 1875
         },
         "info": {
           "ID": "122-MLA (Small)",
@@ -180,7 +179,7 @@
           "Range": "Short–Extreme",
           "Crew": 1,
           "Power Req": 2,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 1875,
           "Desc Name": "122 MLA (Small)",
           "Description": "MLA (Small): Ranged weapon attack, range Long–Extreme. Hit: 1d6 piercing damage. Ignores armor. Loading.",
@@ -196,8 +195,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Small",
-        "powerRate": 1,
-        "mtSheet": null
+        "powerRate": 1
       },
       "rangeBand": "Short–Extreme",
       "crew": 1

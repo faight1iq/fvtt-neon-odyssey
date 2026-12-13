@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Phaser Lance (Huge): Ranged weapon attack, range PB–Short. Hit: 13d6 radiant damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Phaser Lance (Huge)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Phaser</td></tr><tr><th>Size</th><td>Huge</td></tr><tr><th>Damage</th><td>13d6</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>4</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Cost</th><td>750000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+4</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-125</td></tr><tr><th>cost</th><td>750000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Phaser Lance (Huge): Ranged weapon attack, range PB–Short. Hit: 13d6 radiant damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Phaser Lance (Huge)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Phaser</td></tr><tr><th>Size</th><td>Huge</td></tr><tr><th>Damage</th><td>13d6</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>4</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>750000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+4</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-125</td></tr><tr><th>cost</th><td>750000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -163,7 +163,6 @@
         "id": "735-Phaser Lance (Huge)",
         "slot": "weapon",
         "stats": {
-          "mt": 1,
           "crew": 4,
           "power": -6,
           "compartments": -125,
@@ -180,7 +179,7 @@
           "Range": "PB–Short",
           "Crew": 4,
           "Power Req": 6,
-          "Mishap": -2,
+          "Mishap": -1,
           "Cost": 750000,
           "Desc Name": "735 Phaser Lance (Huge)",
           "Description": "Phaser Lance (Huge): Ranged weapon attack, range PB–Short. Hit: 13d6 radiant damage.",
@@ -196,8 +195,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Huge",
-        "powerRate": 1,
-        "mtSheet": -1
+        "powerRate": 1
       },
       "rangeBand": "PB–Short",
       "crew": 4

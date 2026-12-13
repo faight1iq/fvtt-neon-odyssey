@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Laser Spear (Medium): Ranged weapon attack, range PB–Medium. Hit: 4d4 radiant damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Laser Spear (Medium)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Laser</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>3</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>25000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-3</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>25000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Laser Spear (Medium): Ranged weapon attack, range PB–Medium. Hit: 4d4 radiant damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Laser Spear (Medium)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Laser</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>3</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>25000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-3</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>25000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -166,8 +166,7 @@
           "crew": 1,
           "power": -3,
           "compartments": -8,
-          "cost": 25000,
-          "mt": 0.5
+          "cost": 25000
         },
         "info": {
           "ID": "443-Laser Spear (Medium)",
@@ -180,7 +179,7 @@
           "Range": "PB–Medium",
           "Crew": 1,
           "Power Req": 3,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 25000,
           "Desc Name": "443 Laser Spear (Medium)",
           "Description": "Laser Spear (Medium): Ranged weapon attack, range PB–Medium. Hit: 4d4 radiant damage.",
@@ -195,8 +194,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Medium",
-        "powerRate": 1,
-        "mtSheet": null
+        "powerRate": 1
       },
       "rangeBand": "PB–Medium",
       "crew": 1

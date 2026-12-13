@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Arcane Projector Mk2: A spellcaster crewing the projector casts a spell of 2nd level or lower through it, out to Short range. Damage and effects are as the spell; save spells use the target ship's ability scores. Refresh 2–6.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Arcane Projector Mk2</td></tr><tr><th>Delivery</th><td>Projector</td></tr><tr><th>Energy</th><td>Arcane</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>As spell</td></tr><tr><th>Damage Type</th><td>As spell</td></tr><tr><th>Range</th><td>Short</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>Cost</th><td>10000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>10000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Backlash, Wild-Magic, Psychic-Blast</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Arcane Projector Mk2: A spellcaster crewing the projector casts a spell of 2nd level or lower through it, out to Short range. Damage and effects are as the spell; save spells use the target ship's ability scores. Refresh 2–6.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Arcane Projector Mk2</td></tr><tr><th>Delivery</th><td>Projector</td></tr><tr><th>Energy</th><td>Arcane</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>As spell</td></tr><tr><th>Damage Type</th><td>As spell</td></tr><tr><th>Range</th><td>Short</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1.5</td></tr><tr><th>Cost</th><td>10000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>10000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Backlash, Wild-Magic, Psychic-Blast</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -148,7 +148,6 @@
         "id": "803-Arcane Projector Mk2",
         "slot": "weapon",
         "stats": {
-          "mt": 1.5,
           "crew": 1,
           "power": -2,
           "compartments": -1,
@@ -165,7 +164,7 @@
           "Range": "Short",
           "Crew": 1,
           "Power Req": 2,
-          "Mishap": -3,
+          "Mishap": -1.5,
           "Cost": 10000,
           "Desc Name": "803 Arcane Projector Mk2",
           "Description": "Arcane Projector Mk2: A spellcaster crewing the projector casts a spell of 2nd level or lower through it, out to Short range. Damage and effects are as the spell; save spells use the target ship's ability scores. Refresh 2–6.",
@@ -179,8 +178,7 @@
           "Psychic-Blast"
         ],
         "hudSystem": "weapons",
-        "size": "Tiny",
-        "mtSheet": -1
+        "size": "Tiny"
       },
       "rangeBand": "Short",
       "crew": 1

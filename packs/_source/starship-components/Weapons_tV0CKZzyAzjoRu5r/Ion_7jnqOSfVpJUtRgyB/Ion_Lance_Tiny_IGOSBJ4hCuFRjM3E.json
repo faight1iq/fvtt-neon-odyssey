@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Ion Lance (Tiny): Ranged weapon attack, range PB–Short. Hit: 1d6 lightning damage. On a hit, add a Minor Electrical mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ion Lance (Tiny)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Ion</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Lightning</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>1250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Electrical, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Ion Lance (Tiny): Ranged weapon attack, range PB–Short. Hit: 1d6 lightning damage. On a hit, add a Minor Electrical mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ion Lance (Tiny)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Ion</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Lightning</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>1250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Electrical, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -165,8 +165,7 @@
         "stats": {
           "power": -2,
           "compartments": -1,
-          "cost": 1250,
-          "mt": 0.5
+          "cost": 1250
         },
         "info": {
           "ID": "501-Ion Lance (Tiny)",
@@ -179,7 +178,7 @@
           "Range": "PB–Short",
           "Crew": 0,
           "Power Req": 2,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 1250,
           "Desc Name": "501 Ion Lance (Tiny)",
           "Description": "Ion Lance (Tiny): Ranged weapon attack, range PB–Short. Hit: 1d6 lightning damage. On a hit, add a Minor Electrical mishap to the area of the ship that was hit.",
@@ -194,8 +193,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Tiny",
-        "powerRate": 1.5,
-        "mtSheet": null
+        "powerRate": 1.5
       },
       "rangeBand": "PB–Short",
       "crew": 0

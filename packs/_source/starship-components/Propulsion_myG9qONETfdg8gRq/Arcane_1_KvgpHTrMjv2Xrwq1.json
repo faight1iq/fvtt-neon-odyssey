@@ -5,7 +5,7 @@
   "img": "icons/svg/wing.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Propulsion</th><td>Arcane 1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Speed Bonus</th><td>4</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>DEX</th><td>19</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>10000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>speed</th><td>+4</td></tr><tr><th>dex</th><td>+19</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>10000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Propulsion</th><td>Arcane 1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Speed Bonus</th><td>4</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>DEX</th><td>19</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>10000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>speed</th><td>+4</td></tr><tr><th>dex</th><td>+19</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>10000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -65,14 +65,13 @@
           "crew": 1,
           "power": -2,
           "compartments": -0.125,
-          "cost": 10000,
-          "mt": 0.5
+          "cost": 10000
         },
         "info": {
           "Propulsion": "Arcane 1",
           "Power Req": 2,
           "Speed Bonus": 4,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "DEX": 19,
           "Crew": 1,
           "Cost": 10000,
@@ -87,8 +86,7 @@
           "Backlash",
           "Wild-Magic"
         ],
-        "hudSystem": "propulsion",
-        "mtSheet": null
+        "hudSystem": "propulsion"
       }
     }
   },

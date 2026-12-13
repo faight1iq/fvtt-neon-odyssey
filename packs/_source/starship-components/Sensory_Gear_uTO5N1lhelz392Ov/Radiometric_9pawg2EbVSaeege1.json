@@ -5,7 +5,7 @@
   "img": "icons/svg/eye.svg",
   "system": {
     "description": {
-      "value": "<p>Reads emissions from reactors, drives and weapons.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Radiometric</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>WIS</th><td>13</td></tr><tr><th>Sense</th><td>Detects power and radiation signatures</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>8000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>wis</th><td>+13</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>8000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Electrical, Defect, Radiation</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Reads emissions from reactors, drives and weapons.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Radiometric</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>WIS</th><td>13</td></tr><tr><th>Sense</th><td>Detects power and radiation signatures</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>8000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>wis</th><td>+13</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>8000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Electrical, Defect, Radiation</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -63,8 +63,7 @@
           "wis": 13,
           "crew": 1,
           "power": -2,
-          "cost": 8000,
-          "mt": 0.5
+          "cost": 8000
         },
         "info": {
           "ID": "105-Radiometric",
@@ -73,7 +72,7 @@
           "WIS": 13,
           "Sense": "Detects power and radiation signatures",
           "Power Req": 2,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Crew": 1,
           "Cost": 8000,
           "Description": "Reads emissions from reactors, drives and weapons.",
@@ -87,8 +86,7 @@
           "Defect",
           "Radiation"
         ],
-        "hudSystem": "navigation",
-        "mtSheet": null
+        "hudSystem": "navigation"
       }
     }
   },

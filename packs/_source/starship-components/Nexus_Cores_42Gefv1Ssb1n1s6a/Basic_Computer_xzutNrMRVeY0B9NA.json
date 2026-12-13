@@ -5,7 +5,7 @@
   "img": "icons/svg/clockwork.svg",
   "system": {
     "description": {
-      "value": "<p>Standard shipboard computer.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Basic Computer</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>10</td></tr><tr><th>Feature</th><td>—</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+10</td></tr><tr><th>power</th><td>-1</td></tr><tr><th>cost</th><td>1000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Standard shipboard computer.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Basic Computer</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>10</td></tr><tr><th>Feature</th><td>—</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+10</td></tr><tr><th>power</th><td>-1</td></tr><tr><th>cost</th><td>1000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -62,8 +62,7 @@
         "stats": {
           "int": 10,
           "power": -1,
-          "cost": 1000,
-          "mt": 0.5
+          "cost": 1000
         },
         "info": {
           "ID": "102-Basic Computer",
@@ -72,7 +71,7 @@
           "INT": 10,
           "Feature": "—",
           "Power Req": 1,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Crew": 0,
           "Cost": 1000,
           "Description": "Standard shipboard computer.",
@@ -84,8 +83,7 @@
           "Electrical",
           "Defect"
         ],
-        "hudSystem": "command",
-        "mtSheet": null
+        "hudSystem": "command"
       }
     }
   },

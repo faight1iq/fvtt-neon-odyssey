@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Point Defense Cannon (Medium): automated close-in turret, no gunner. Ranged weapon attack against ships in its facing, range PB–Short. Hit: 4d4 piercing damage. Uses ammo. Defense: against missiles and torpedoes coming from its facing, the ship makes its saves against Missile Rack volleys with advantage, and missile and torpedo attack rolls against it have disadvantage. Does not stack with another Point Defense on the same facing, and does not work while that facing is disabled.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Point Defense Cannon (Medium)</td></tr><tr><th>Delivery</th><td>Point Defense</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>18750</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>18750</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Point Defense Cannon (Medium): automated close-in turret, no gunner. Ranged weapon attack against ships in its facing, range PB–Short. Hit: 4d4 piercing damage. Uses ammo. Defense: against missiles and torpedoes coming from its facing, the ship makes its saves against Missile Rack volleys with advantage, and missile and torpedo attack rolls against it have disadvantage. Does not stack with another Point Defense on the same facing, and does not work while that facing is disabled.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Point Defense Cannon (Medium)</td></tr><tr><th>Delivery</th><td>Point Defense</td></tr><tr><th>Energy</th><td>Ballistic</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Piercing</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>18750</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>18750</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Weapon-Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -164,8 +164,7 @@
         "slot": "weapon",
         "stats": {
           "compartments": -8,
-          "cost": 18750,
-          "mt": 0.5
+          "cost": 18750
         },
         "info": {
           "ID": "1303-Point Defense Cannon (Medium)",
@@ -178,7 +177,7 @@
           "Range": "PB–Short",
           "Crew": 0,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 18750,
           "Desc Name": "1303 Point Defense Cannon (Medium)",
           "Description": "Point Defense Cannon (Medium): automated close-in turret, no gunner. Ranged weapon attack against ships in its facing, range PB–Short. Hit: 4d4 piercing damage. Uses ammo. Defense: against missiles and torpedoes coming from its facing, the ship makes its saves against Missile Rack volleys with advantage, and missile and torpedo attack rolls against it have disadvantage. Does not stack with another Point Defense on the same facing, and does not work while that facing is disabled.",
@@ -198,8 +197,7 @@
           "size": "Medium",
           "cost": 1
         },
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "PB–Short",
       "crew": 0

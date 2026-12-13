@@ -5,7 +5,7 @@
   "img": "icons/svg/shield.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Armor</th><td>Brynzium Carapace, Reinforced +1</td></tr><tr><th>Category</th><td>Heavy</td></tr><tr><th>Base AC</th><td>17</td></tr><tr><th>Max DEX</th><td>10</td></tr><tr><th>STR Req</th><td>16</td></tr><tr><th>Acrobatics</th><td>Disadvantage</td></tr><tr><th>Bonus AC</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>50000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>ac</th><td>+18</td></tr><tr><th>cost</th><td>50000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Defect, Vulnerability</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Armor</th><td>Brynzium Carapace, Reinforced +1</td></tr><tr><th>Category</th><td>Heavy</td></tr><tr><th>Base AC</th><td>17</td></tr><tr><th>Max DEX</th><td>10</td></tr><tr><th>STR Req</th><td>16</td></tr><tr><th>Acrobatics</th><td>Disadvantage</td></tr><tr><th>Bonus AC</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>50000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>ac</th><td>+18</td></tr><tr><th>cost</th><td>50000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Defect, Vulnerability</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -61,8 +61,7 @@
         "slot": "armor",
         "stats": {
           "ac": 18,
-          "cost": 50000,
-          "mt": 0.5
+          "cost": 50000
         },
         "info": {
           "ID": "137-Brynzium Carapace, Reinforced +1",
@@ -74,7 +73,7 @@
           "Acrobatics": "Disadvantage",
           "Bonus AC": 1,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 50000,
           "Desc Name": "brynzium-plated",
           "Mishap List": "Defect,Vulnerability",
@@ -84,8 +83,7 @@
           "Defect",
           "Vulnerability"
         ],
-        "hudSystem": "armor",
-        "mtSheet": null
+        "hudSystem": "armor"
       }
     }
   },

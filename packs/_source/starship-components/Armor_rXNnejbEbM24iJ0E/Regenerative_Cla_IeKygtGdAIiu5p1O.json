@@ -5,7 +5,7 @@
   "img": "icons/svg/shield.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Armor</th><td>Regenerative Cladding, Reinforced +1</td></tr><tr><th>Category</th><td>Light</td></tr><tr><th>Base AC</th><td>12</td></tr><tr><th>Max DEX</th><td>20</td></tr><tr><th>Bonus AC</th><td>1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>64500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>ac</th><td>+13</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>64500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Defect, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Armor</th><td>Regenerative Cladding, Reinforced +1</td></tr><tr><th>Category</th><td>Light</td></tr><tr><th>Base AC</th><td>12</td></tr><tr><th>Max DEX</th><td>20</td></tr><tr><th>Bonus AC</th><td>1</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>64500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>ac</th><td>+13</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>64500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Defect, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -62,8 +62,7 @@
         "stats": {
           "ac": 13,
           "power": -2,
-          "cost": 64500,
-          "mt": 0.5
+          "cost": 64500
         },
         "info": {
           "ID": "109-Regenerative Cladding, Reinforced +1",
@@ -73,7 +72,7 @@
           "Max DEX": 20,
           "Bonus AC": 1,
           "Power Req": 2,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 64500,
           "Desc Name": "regenerating",
           "Mishap List": "Defect,Electrical",
@@ -83,8 +82,7 @@
           "Defect",
           "Electrical"
         ],
-        "hudSystem": "armor",
-        "mtSheet": null
+        "hudSystem": "armor"
       }
     }
   },

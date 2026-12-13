@@ -5,7 +5,7 @@
   "img": "icons/svg/clockwork.svg",
   "system": {
     "description": {
-      "value": "<p>An Omicronian machine-person woven into the ship (Paradox).</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Omicronian Mind</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>20</td></tr><tr><th>Feature</th><td>Machine-person; can act as two crew members</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>600000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>int</th><td>+20</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>600000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>An Omicronian machine-person woven into the ship (Paradox).</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Omicronian Mind</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>20</td></tr><tr><th>Feature</th><td>Machine-person; can act as two crew members</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-1.5</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>600000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+20</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>600000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "107-Omicronian Mind",
         "slot": "nexus",
         "stats": {
-          "mt": 1.5,
           "int": 20,
           "power": -6,
           "compartments": -1,
@@ -73,7 +72,7 @@
           "INT": 20,
           "Feature": "Machine-person; can act as two crew members",
           "Power Req": 6,
-          "Mishap": -3,
+          "Mishap": -1.5,
           "Crew": 0,
           "Cost": 600000,
           "Description": "An Omicronian machine-person woven into the ship (Paradox).",
@@ -85,8 +84,7 @@
           "Electrical",
           "Overpower"
         ],
-        "hudSystem": "command",
-        "mtSheet": -1
+        "hudSystem": "command"
       }
     }
   },

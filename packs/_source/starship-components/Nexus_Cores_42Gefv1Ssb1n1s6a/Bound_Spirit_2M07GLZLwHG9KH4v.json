@@ -5,7 +5,7 @@
   "img": "icons/svg/clockwork.svg",
   "system": {
     "description": {
-      "value": "<p>A spirit bound into the ship as its mind.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Bound Spirit</td></tr><tr><th>Category</th><td>Magic</td></tr><tr><th>INT</th><td>16</td></tr><tr><th>Feature</th><td>Advantage on Arcana; the spirit can speak</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>150000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>int</th><td>+16</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>150000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Backlash, Wild-Magic, Psychic-Blast</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>A spirit bound into the ship as its mind.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Bound Spirit</td></tr><tr><th>Category</th><td>Magic</td></tr><tr><th>INT</th><td>16</td></tr><tr><th>Feature</th><td>Advantage on Arcana; the spirit can speak</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1.5</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>150000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+16</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>150000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Backlash, Wild-Magic, Psychic-Blast</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "109-Bound Spirit",
         "slot": "nexus",
         "stats": {
-          "mt": 1.5,
           "int": 16,
           "power": -2,
           "cost": 150000
@@ -72,7 +71,7 @@
           "INT": 16,
           "Feature": "Advantage on Arcana; the spirit can speak",
           "Power Req": 2,
-          "Mishap": -3,
+          "Mishap": -1.5,
           "Crew": 0,
           "Cost": 150000,
           "Description": "A spirit bound into the ship as its mind.",
@@ -85,8 +84,7 @@
           "Wild-Magic",
           "Psychic-Blast"
         ],
-        "hudSystem": "command",
-        "mtSheet": -1
+        "hudSystem": "command"
       }
     }
   },

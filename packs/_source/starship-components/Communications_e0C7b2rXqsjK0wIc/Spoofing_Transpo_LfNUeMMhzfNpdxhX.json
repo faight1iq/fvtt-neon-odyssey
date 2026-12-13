@@ -5,7 +5,7 @@
   "img": "icons/svg/sound.svg",
   "system": {
     "description": {
-      "value": "<p>Broadcasts a forged ship ID and IFF.</p><table class=\"no-comp\"><tbody><tr><th>Communications</th><td>Spoofing Transponder</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>CHA</th><td>14</td></tr><tr><th>Feature</th><td>Advantage on Deception (false identity)</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>20000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>cha</th><td>+14</td></tr><tr><th>power</th><td>-1</td></tr><tr><th>cost</th><td>20000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Broadcasts a forged ship ID and IFF.</p><table class=\"no-comp\"><tbody><tr><th>Communications</th><td>Spoofing Transponder</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>CHA</th><td>14</td></tr><tr><th>Feature</th><td>Advantage on Deception (false identity)</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>20000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>cha</th><td>+14</td></tr><tr><th>power</th><td>-1</td></tr><tr><th>cost</th><td>20000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -62,8 +62,7 @@
         "stats": {
           "cha": 14,
           "power": -1,
-          "cost": 20000,
-          "mt": 0.5
+          "cost": 20000
         },
         "info": {
           "ID": "103-Spoofing Transponder",
@@ -72,7 +71,7 @@
           "CHA": 14,
           "Feature": "Advantage on Deception (false identity)",
           "Power Req": 1,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Crew": 0,
           "Cost": 20000,
           "Description": "Broadcasts a forged ship ID and IFF.",
@@ -84,8 +83,7 @@
           "Electrical",
           "Defect"
         ],
-        "hudSystem": "command",
-        "mtSheet": null
+        "hudSystem": "command"
       }
     }
   },

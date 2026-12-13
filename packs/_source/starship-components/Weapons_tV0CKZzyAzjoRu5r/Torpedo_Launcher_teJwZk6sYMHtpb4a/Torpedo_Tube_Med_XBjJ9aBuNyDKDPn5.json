@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Torpedo Tube (Medium): holds one Medium torpedo, loaded and ready, and launches it at a chosen target. Mount on a Small ship or larger.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Torpedo Tube (Medium)</td></tr><tr><th>Delivery</th><td>Launcher</td></tr><tr><th>Energy</th><td>Torpedo</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Range</th><td>Launch</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>5000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>5000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Torpedo Tube (Medium): holds one Medium torpedo, loaded and ready, and launches it at a chosen target. Mount on a Small ship or larger.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Torpedo Tube (Medium)</td></tr><tr><th>Delivery</th><td>Launcher</td></tr><tr><th>Energy</th><td>Torpedo</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Range</th><td>Launch</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>5000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>5000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Jam, Misfire, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -150,8 +150,7 @@
         "stats": {
           "crew": 1,
           "compartments": -2,
-          "cost": 5000,
-          "mt": 0.5
+          "cost": 5000
         },
         "info": {
           "ID": "1102-Torpedo Tube (Medium)",
@@ -162,7 +161,7 @@
           "Range": "Launch",
           "Crew": 1,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 5000,
           "Desc Name": "1102 Torpedo Tube (Medium)",
           "Description": "Torpedo Tube (Medium): holds one Medium torpedo, loaded and ready, and launches it at a chosen target. Mount on a Small ship or larger.",
@@ -181,8 +180,7 @@
           "tubes": 1,
           "minShip": "Small"
         },
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "Launch",
       "crew": 1

@@ -5,7 +5,7 @@
   "img": "icons/svg/mage-shield.svg",
   "system": {
     "description": {
-      "value": "<p>Deflector Generator (Tiny): Projects forward, aft, port and starboard deflector shields. While a facing has charges, the ship gains +5 AC against attacks from that 90° quarter. Each attack from that quarter whose total meets or beats the ship's base AC spends 1 charge from that facing, whether the shield turns it aside or not. Each facing holds 3 charges. A facing at 0 charges is down until the Engineer raises it again. Track charges on the bridge HUD. A ship mounts one deflector generator.</p><table class=\"no-comp\"><tbody><tr><th>Shield</th><td>Deflector Generator (Tiny)</td></tr><tr><th>Type</th><td>Deflector</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Shield AC</th><td>5</td></tr><tr><th>Charges per Facing</th><td>3</td></tr><tr><th>Ablative HP</th><td>0</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>2000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>2000</td></tr><tr><th>shieldAc</th><td>+5</td></tr><tr><th>shieldCharges</th><td>+3</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Overpower, Power Hungry</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Deflector Generator (Tiny): Projects forward, aft, port and starboard deflector shields. While a facing has charges, the ship gains +5 AC against attacks from that 90° quarter. Each attack from that quarter whose total meets or beats the ship's base AC spends 1 charge from that facing, whether the shield turns it aside or not. Each facing holds 3 charges. A facing at 0 charges is down until the Engineer raises it again. Track charges on the bridge HUD. A ship mounts one deflector generator.</p><table class=\"no-comp\"><tbody><tr><th>Shield</th><td>Deflector Generator (Tiny)</td></tr><tr><th>Type</th><td>Deflector</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Shield AC</th><td>5</td></tr><tr><th>Charges per Facing</th><td>3</td></tr><tr><th>Ablative HP</th><td>0</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>2000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-2</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>2000</td></tr><tr><th>shieldAc</th><td>+5</td></tr><tr><th>shieldCharges</th><td>+3</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Overpower, Power Hungry</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -64,8 +64,7 @@
           "compartments": -2,
           "cost": 2000,
           "shieldAc": 5,
-          "shieldCharges": 3,
-          "mt": 0.5
+          "shieldCharges": 3
         },
         "info": {
           "ID": "101-Deflector Generator (Tiny)",
@@ -77,7 +76,7 @@
           "Ablative HP": 0,
           "Crew": 0,
           "Power Req": 2,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 2000,
           "Desc Name": "101 Deflector Generator (Tiny)",
           "Description": "Deflector Generator (Tiny): Projects forward, aft, port and starboard deflector shields. While a facing has charges, the ship gains +5 AC against attacks from that 90° quarter. Each attack from that quarter whose total meets or beats the ship's base AC spends 1 charge from that facing, whether the shield turns it aside or not. Each facing holds 3 charges. A facing at 0 charges is down until the Engineer raises it again. Track charges on the bridge HUD. A ship mounts one deflector generator.",
@@ -91,8 +90,7 @@
         ],
         "hudSystem": "shields",
         "size": "Tiny",
-        "powerRate": 1,
-        "mtSheet": null
+        "powerRate": 1
       }
     }
   },

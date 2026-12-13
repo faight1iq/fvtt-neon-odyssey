@@ -5,7 +5,7 @@
   "img": "icons/svg/sound.svg",
   "system": {
     "description": {
-      "value": "<p>Entangled communications pair (Paradox archive).</p><table class=\"no-comp\"><tbody><tr><th>Communications</th><td>Matched-Pair Node</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>CHA</th><td>16</td></tr><tr><th>Feature</th><td>Instant link to its twin node; cannot be intercepted</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>150000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>cha</th><td>+16</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>150000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Entangled communications pair (Paradox archive).</p><table class=\"no-comp\"><tbody><tr><th>Communications</th><td>Matched-Pair Node</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>CHA</th><td>16</td></tr><tr><th>Feature</th><td>Instant link to its twin node; cannot be intercepted</td></tr><tr><th>Power Req</th><td>2</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>150000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>cha</th><td>+16</td></tr><tr><th>power</th><td>-2</td></tr><tr><th>cost</th><td>150000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Break</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "106-Matched-Pair Node",
         "slot": "comms",
         "stats": {
-          "mt": 1,
           "cha": 16,
           "power": -2,
           "cost": 150000
@@ -72,7 +71,7 @@
           "CHA": 16,
           "Feature": "Instant link to its twin node; cannot be intercepted",
           "Power Req": 2,
-          "Mishap": -2,
+          "Mishap": -1,
           "Crew": 0,
           "Cost": 150000,
           "Description": "Entangled communications pair (Paradox archive).",
@@ -84,8 +83,7 @@
           "Electrical",
           "Break"
         ],
-        "hudSystem": "command",
-        "mtSheet": -1
+        "hudSystem": "command"
       }
     }
   },

@@ -5,7 +5,7 @@
   "img": "icons/svg/clockwork.svg",
   "system": {
     "description": {
-      "value": "<p>A sentient machine mind (Neon Odyssey Isotron).</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Isotron Core</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>18</td></tr><tr><th>Feature</th><td>Sentient AI; can act as one crew member</td></tr><tr><th>Power Req</th><td>4</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>200000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>int</th><td>+18</td></tr><tr><th>power</th><td>-4</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>200000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>A sentient machine mind (Neon Odyssey Isotron).</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Isotron Core</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>18</td></tr><tr><th>Feature</th><td>Sentient AI; can act as one crew member</td></tr><tr><th>Power Req</th><td>4</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>200000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+18</td></tr><tr><th>power</th><td>-4</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>200000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "106-Isotron Core",
         "slot": "nexus",
         "stats": {
-          "mt": 1,
           "int": 18,
           "power": -4,
           "compartments": -1,
@@ -73,7 +72,7 @@
           "INT": 18,
           "Feature": "Sentient AI; can act as one crew member",
           "Power Req": 4,
-          "Mishap": -2,
+          "Mishap": -1,
           "Crew": 0,
           "Cost": 200000,
           "Description": "A sentient machine mind (Neon Odyssey Isotron).",
@@ -86,8 +85,7 @@
           "Defect",
           "Overpower"
         ],
-        "hudSystem": "command",
-        "mtSheet": -1
+        "hudSystem": "command"
       }
     }
   },

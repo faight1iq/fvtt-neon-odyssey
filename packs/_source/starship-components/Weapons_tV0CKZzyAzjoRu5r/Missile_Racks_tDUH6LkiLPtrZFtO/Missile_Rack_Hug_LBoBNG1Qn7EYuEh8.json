@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Missile Rack (Huge): a broadside launcher that fires a volley of 6 Huge missiles into its facing (90°). Every ship in that facing at PB, Short or Medium range makes a DC 13 Dexterity saving throw, taking 13d6 thunder damage on a failed save, or half as much on a success. Guided: friendly ships make the save with advantage. Holds 2 volleys. After each volley the rack must recharge (5–6) before it fires again; an empty rack reloads 2 more from a Missile Rack Magazine (Huge) as part of that recharge.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Missile Rack (Huge)</td></tr><tr><th>Delivery</th><td>Rack</td></tr><tr><th>Energy</th><td>Warhead</td></tr><tr><th>Size</th><td>Huge</td></tr><tr><th>Damage</th><td>13d6</td></tr><tr><th>Damage Type</th><td>Thunder</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>2250000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-378</td></tr><tr><th>cost</th><td>2250000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Missile Rack (Huge): a broadside launcher that fires a volley of 6 Huge missiles into its facing (90°). Every ship in that facing at PB, Short or Medium range makes a DC 13 Dexterity saving throw, taking 13d6 thunder damage on a failed save, or half as much on a success. Guided: friendly ships make the save with advantage. Holds 2 volleys. After each volley the rack must recharge (5–6) before it fires again; an empty rack reloads 2 more from a Missile Rack Magazine (Huge) as part of that recharge.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Missile Rack (Huge)</td></tr><tr><th>Delivery</th><td>Rack</td></tr><tr><th>Energy</th><td>Warhead</td></tr><tr><th>Size</th><td>Huge</td></tr><tr><th>Damage</th><td>13d6</td></tr><tr><th>Damage Type</th><td>Thunder</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>2250000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-378</td></tr><tr><th>cost</th><td>2250000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Explosion</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -174,8 +174,7 @@
         "stats": {
           "crew": 1,
           "compartments": -378,
-          "cost": 2250000,
-          "mt": 0.5
+          "cost": 2250000
         },
         "info": {
           "ID": "1205-Missile Rack (Huge)",
@@ -188,7 +187,7 @@
           "Range": "PB–Medium",
           "Crew": 1,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 2250000,
           "Desc Name": "1205 Missile Rack (Huge)",
           "Description": "Missile Rack (Huge): a broadside launcher that fires a volley of 6 Huge missiles into its facing (90°). Every ship in that facing at PB, Short or Medium range makes a DC 13 Dexterity saving throw, taking 13d6 thunder damage on a failed save, or half as much on a success. Guided: friendly ships make the save with advantage. Holds 2 volleys. After each volley the rack must recharge (5–6) before it fires again; an empty rack reloads 2 more from a Missile Rack Magazine (Huge) as part of that recharge.",
@@ -210,8 +209,7 @@
           "range": "PB–Medium",
           "recharge": 5
         },
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "PB–Medium",
       "crew": 1

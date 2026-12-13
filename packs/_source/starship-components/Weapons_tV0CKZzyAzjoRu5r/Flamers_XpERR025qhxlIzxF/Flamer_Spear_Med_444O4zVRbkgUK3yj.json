@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Flamer Spear (Medium): Cone out to Short range. Each ship in the cone makes a DEX saving throw (DC 8 + gunner's proficiency bonus + ship's DEX modifier), taking 4d4 fire damage on a failure or half as much on a success. Napalm: a ship that fails the save catches fire. Add a Standard Fire mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Flamer Spear (Medium)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Flamers</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Fire</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>15000</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>15000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire, Explosion, Misfire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Flamer Spear (Medium): Cone out to Short range. Each ship in the cone makes a DEX saving throw (DC 8 + gunner's proficiency bonus + ship's DEX modifier), taking 4d4 fire damage on a failure or half as much on a success. Napalm: a ship that fails the save catches fire. Add a Standard Fire mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Flamer Spear (Medium)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Flamers</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d4</td></tr><tr><th>Damage Type</th><td>Fire</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>15000</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>15000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire, Explosion, Misfire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -165,8 +165,7 @@
         "stats": {
           "crew": 1,
           "compartments": -8,
-          "cost": 15000,
-          "mt": 0.5
+          "cost": 15000
         },
         "info": {
           "ID": "313-Flamer Spear (Medium)",
@@ -179,7 +178,7 @@
           "Range": "PB–Short",
           "Crew": 1,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 15000,
           "Desc Name": "313 Flamer Spear (Medium)",
           "Description": "Flamer Spear (Medium): Cone out to Short range. Each ship in the cone makes a DEX saving throw (DC 8 + gunner's proficiency bonus + ship's DEX modifier), taking 4d4 fire damage on a failure or half as much on a success. Napalm: a ship that fails the save catches fire. Add a Standard Fire mishap to the area of the ship that was hit.",
@@ -195,8 +194,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Medium",
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "PB–Short",
       "crew": 1

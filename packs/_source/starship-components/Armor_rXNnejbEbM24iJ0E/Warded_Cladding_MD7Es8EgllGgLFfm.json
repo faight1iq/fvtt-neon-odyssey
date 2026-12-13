@@ -5,7 +5,7 @@
   "img": "icons/svg/shield.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Armor</th><td>Warded Cladding, Reinforced +2</td></tr><tr><th>Category</th><td>Light</td></tr><tr><th>Base AC</th><td>12</td></tr><tr><th>Max DEX</th><td>20</td></tr><tr><th>Bonus AC</th><td>2</td></tr><tr><th>Power Req</th><td>4</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>Cost</th><td>404500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>ac</th><td>+14</td></tr><tr><th>mt</th><td>-1</td></tr><tr><th>power</th><td>-4</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>404500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Armor</th><td>Warded Cladding, Reinforced +2</td></tr><tr><th>Category</th><td>Light</td></tr><tr><th>Base AC</th><td>12</td></tr><tr><th>Max DEX</th><td>20</td></tr><tr><th>Bonus AC</th><td>2</td></tr><tr><th>Power Req</th><td>4</td></tr><tr><th>Mishap</th><td>-1.5</td></tr><tr><th>Cost</th><td>404500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>ac</th><td>+14</td></tr><tr><th>power</th><td>-4</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>404500</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -61,7 +61,6 @@
         "slot": "armor",
         "stats": {
           "ac": 14,
-          "mt": 1.5,
           "power": -4,
           "compartments": -1,
           "cost": 404500
@@ -74,7 +73,7 @@
           "Max DEX": 20,
           "Bonus AC": 2,
           "Power Req": 4,
-          "Mishap": -3,
+          "Mishap": -1.5,
           "Cost": 404500,
           "Desc Name": "warded",
           "Mishap List": "Backlash,Wild-Magic",
@@ -84,8 +83,7 @@
           "Backlash",
           "Wild-Magic"
         ],
-        "hudSystem": "armor",
-        "mtSheet": -1
+        "hudSystem": "armor"
       }
     }
   },

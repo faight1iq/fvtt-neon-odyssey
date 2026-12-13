@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Blaster Lance (Tiny): Ranged weapon attack, range PB–Short. Hit: 1d6 force damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Blaster Lance (Tiny)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Blaster</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Force</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>1250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-1</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Blaster Lance (Tiny): Ranged weapon attack, range PB–Short. Hit: 1d6 force damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Blaster Lance (Tiny)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Blaster</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d6</td></tr><tr><th>Damage Type</th><td>Force</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>1250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-1</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -165,8 +165,7 @@
         "stats": {
           "power": -1,
           "compartments": -1,
-          "cost": 1250,
-          "mt": 0.5
+          "cost": 1250
         },
         "info": {
           "ID": "401-Blaster Lance (Tiny)",
@@ -179,7 +178,7 @@
           "Range": "PB–Short",
           "Crew": 0,
           "Power Req": 1,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 1250,
           "Desc Name": "401 Blaster Lance (Tiny)",
           "Description": "Blaster Lance (Tiny): Ranged weapon attack, range PB–Short. Hit: 1d6 force damage.",
@@ -193,8 +192,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Tiny",
-        "powerRate": 1,
-        "mtSheet": null
+        "powerRate": 1
       },
       "rangeBand": "PB–Short",
       "crew": 0

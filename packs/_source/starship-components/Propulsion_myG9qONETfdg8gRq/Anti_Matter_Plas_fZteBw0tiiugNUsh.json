@@ -5,7 +5,7 @@
   "img": "icons/svg/wing.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Propulsion</th><td>Anti-Matter Plasma Impulse</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Speed Bonus</th><td>6</td></tr><tr><th>Mishap</th><td>-8</td></tr><tr><th>DEX</th><td>17</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-4</td></tr><tr><th>speed</th><td>+6</td></tr><tr><th>dex</th><td>+17</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>1000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Fire, Explosion, Radiation, Core-Overload, Fuel-Issue</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Propulsion</th><td>Anti-Matter Plasma Impulse</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Speed Bonus</th><td>6</td></tr><tr><th>Mishap</th><td>-4</td></tr><tr><th>DEX</th><td>17</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>speed</th><td>+6</td></tr><tr><th>dex</th><td>+17</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>compartments</th><td>-0.125</td></tr><tr><th>cost</th><td>1000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Loss-of-Control, Loss-of-Speed, Fire, Explosion, Radiation, Core-Overload, Fuel-Issue</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "231-Anti-Matter Plasma Impulse",
         "slot": "propulsion",
         "stats": {
-          "mt": 4,
           "speed": 6,
           "dex": 17,
           "crew": 1,
@@ -72,7 +71,7 @@
           "Propulsion": "Anti-Matter Plasma Impulse",
           "Power Req": 6,
           "Speed Bonus": 6,
-          "Mishap": -8,
+          "Mishap": -4,
           "DEX": 17,
           "Crew": 1,
           "Cost": 1000,
@@ -90,8 +89,7 @@
           "Core-Overload",
           "Fuel-Issue"
         ],
-        "hudSystem": "propulsion",
-        "mtSheet": -4
+        "hudSystem": "propulsion"
       }
     }
   },

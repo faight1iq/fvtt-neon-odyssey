@@ -5,7 +5,7 @@
   "img": "icons/svg/eye.svg",
   "system": {
     "description": {
-      "value": "<p>Sees through illusion, invisibility and shapechange.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Truesight</td></tr><tr><th>Category</th><td>Magic</td></tr><tr><th>WIS</th><td>20</td></tr><tr><th>Sense</th><td>Truesight</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-3</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>500000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>wis</th><td>+20</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>cost</th><td>500000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Sees through illusion, invisibility and shapechange.</p><table class=\"no-comp\"><tbody><tr><th>Sensory Gear</th><td>Truesight</td></tr><tr><th>Category</th><td>Magic</td></tr><tr><th>WIS</th><td>20</td></tr><tr><th>Sense</th><td>Truesight</td></tr><tr><th>Power Req</th><td>6</td></tr><tr><th>Mishap</th><td>-1.5</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>500000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>wis</th><td>+20</td></tr><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-6</td></tr><tr><th>cost</th><td>500000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Backlash, Wild-Magic</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "111-Truesight",
         "slot": "sensory",
         "stats": {
-          "mt": 1.5,
           "wis": 20,
           "crew": 1,
           "power": -6,
@@ -73,7 +72,7 @@
           "WIS": 20,
           "Sense": "Truesight",
           "Power Req": 6,
-          "Mishap": -3,
+          "Mishap": -1.5,
           "Crew": 1,
           "Cost": 500000,
           "Description": "Sees through illusion, invisibility and shapechange.",
@@ -86,8 +85,7 @@
           "Backlash",
           "Wild-Magic"
         ],
-        "hudSystem": "navigation",
-        "mtSheet": -1
+        "hudSystem": "navigation"
       }
     }
   },

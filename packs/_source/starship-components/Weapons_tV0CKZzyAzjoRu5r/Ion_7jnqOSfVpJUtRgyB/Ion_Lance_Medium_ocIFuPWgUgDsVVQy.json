@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Ion Lance (Medium): Ranged weapon attack, range PB–Short. Hit: 4d6 lightning damage. On a hit, add a Standard Electrical mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ion Lance (Medium)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Ion</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d6</td></tr><tr><th>Damage Type</th><td>Lightning</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>5</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>31250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-5</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>31250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Ion Lance (Medium): Ranged weapon attack, range PB–Short. Hit: 4d6 lightning damage. On a hit, add a Standard Electrical mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Ion Lance (Medium)</td></tr><tr><th>Delivery</th><td>Lance</td></tr><tr><th>Energy</th><td>Ion</td></tr><tr><th>Size</th><td>Medium</td></tr><tr><th>Damage</th><td>4d6</td></tr><tr><th>Damage Type</th><td>Lightning</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>1</td></tr><tr><th>Power Req</th><td>5</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>31250</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>power</th><td>-5</td></tr><tr><th>compartments</th><td>-8</td></tr><tr><th>cost</th><td>31250</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Misfire, Targeting-Failure, Electrical, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -166,8 +166,7 @@
           "crew": 1,
           "power": -5,
           "compartments": -8,
-          "cost": 31250,
-          "mt": 0.5
+          "cost": 31250
         },
         "info": {
           "ID": "503-Ion Lance (Medium)",
@@ -180,7 +179,7 @@
           "Range": "PB–Short",
           "Crew": 1,
           "Power Req": 5,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 31250,
           "Desc Name": "503 Ion Lance (Medium)",
           "Description": "Ion Lance (Medium): Ranged weapon attack, range PB–Short. Hit: 4d6 lightning damage. On a hit, add a Standard Electrical mishap to the area of the ship that was hit.",
@@ -196,8 +195,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Medium",
-        "powerRate": 1.5,
-        "mtSheet": null
+        "powerRate": 1.5
       },
       "rangeBand": "PB–Short",
       "crew": 1

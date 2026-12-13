@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Laser Spear (Tiny): Ranged weapon attack, range PB–Medium. Hit: 1d4 radiant damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Laser Spear (Tiny)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Laser</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d4</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-1</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Laser Spear (Tiny): Ranged weapon attack, range PB–Medium. Hit: 1d4 radiant damage.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Laser Spear (Tiny)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Laser</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d4</td></tr><tr><th>Damage Type</th><td>Radiant</td></tr><tr><th>Range</th><td>PB–Medium</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>1</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>power</th><td>-1</td></tr><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Misfire, Targeting-Failure, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -165,8 +165,7 @@
         "stats": {
           "power": -1,
           "compartments": -1,
-          "cost": 1000,
-          "mt": 0.5
+          "cost": 1000
         },
         "info": {
           "ID": "441-Laser Spear (Tiny)",
@@ -179,7 +178,7 @@
           "Range": "PB–Medium",
           "Crew": 0,
           "Power Req": 1,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 1000,
           "Desc Name": "441 Laser Spear (Tiny)",
           "Description": "Laser Spear (Tiny): Ranged weapon attack, range PB–Medium. Hit: 1d4 radiant damage.",
@@ -193,8 +192,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Tiny",
-        "powerRate": 1,
-        "mtSheet": null
+        "powerRate": 1
       },
       "rangeBand": "PB–Medium",
       "crew": 0

@@ -5,7 +5,7 @@
   "img": "icons/svg/aura.svg",
   "system": {
     "description": {
-      "value": "<table class=\"no-comp\"><tbody><tr><th>Descriptor</th><td>Slow</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>speed</th><td>-1</td></tr><tr><th>mt</th><td>+1</td></tr></tbody></table><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<table class=\"no-comp\"><tbody><tr><th>Descriptor</th><td>Slow</td></tr><tr><th>Mishap</th><td>-0.5</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>speed</th><td>-1</td></tr></tbody></table><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,15 +60,14 @@
         "id": "60 Slow",
         "slot": "descriptor",
         "stats": {
-          "speed": -1,
-          "mt": 0.5
+          "speed": -1
         },
         "info": {
-          "Descriptor": "Slow"
+          "Descriptor": "Slow",
+          "Mishap": -0.5
         },
         "mishaps": [],
-        "hudSystem": null,
-        "mtSheet": 1
+        "hudSystem": null
       }
     }
   },

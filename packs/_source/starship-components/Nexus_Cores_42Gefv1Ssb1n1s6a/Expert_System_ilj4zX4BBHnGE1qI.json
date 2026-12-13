@@ -5,7 +5,7 @@
   "img": "icons/svg/clockwork.svg",
   "system": {
     "description": {
-      "value": "<p>Hardened, self-checking decision system.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Expert System</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>16</td></tr><tr><th>Feature</th><td>Advantage on saves against grid spiking</td></tr><tr><th>Power Req</th><td>3</td></tr><tr><th>Mishap</th><td>-2</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>60000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>mt</th><td>-1</td></tr><tr><th>int</th><td>+16</td></tr><tr><th>power</th><td>-3</td></tr><tr><th>cost</th><td>60000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Hardened, self-checking decision system.</p><table class=\"no-comp\"><tbody><tr><th>Nexus Core</th><td>Expert System</td></tr><tr><th>Category</th><td>Tech</td></tr><tr><th>INT</th><td>16</td></tr><tr><th>Feature</th><td>Advantage on saves against grid spiking</td></tr><tr><th>Power Req</th><td>3</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Cost</th><td>60000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>int</th><td>+16</td></tr><tr><th>power</th><td>-3</td></tr><tr><th>cost</th><td>60000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Electrical, Defect, Overpower</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -60,7 +60,6 @@
         "id": "105-Expert System",
         "slot": "nexus",
         "stats": {
-          "mt": 1,
           "int": 16,
           "power": -3,
           "cost": 60000
@@ -72,7 +71,7 @@
           "INT": 16,
           "Feature": "Advantage on saves against grid spiking",
           "Power Req": 3,
-          "Mishap": -2,
+          "Mishap": -1,
           "Crew": 0,
           "Cost": 60000,
           "Description": "Hardened, self-checking decision system.",
@@ -85,8 +84,7 @@
           "Defect",
           "Overpower"
         ],
-        "hudSystem": "command",
-        "mtSheet": -1
+        "hudSystem": "command"
       }
     }
   },

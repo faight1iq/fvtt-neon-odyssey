@@ -205,9 +205,9 @@ export function computeShip(parts, { hitChance = 0.6, tons = 0, troops = 0, dims
       let v = (k === "power") ? partPower(p.c, budget) : num(p.c.stats?.[k]);
       if ( (k === "crew") && (role || (p.station === "none")) ) continue;
       if ( (k === "crew") && automated && (p.c.slot === "shipClass") ) continue;
-      // MT (John, 2026-12-12): each part counts once, whatever its quantity; extra drives are added after
-      // the total is rounded (below).
-      if ( k === "mt" ) { if ( p.c.slot === "propulsion" ) extraDrives += n - 1; if ( v ) t.mt += v; continue; }
+      // MT (John, 2026-12-12): the parts' Mishap values (halved in the data), each part once whatever its
+      // quantity, times -1; extra drives are added after the total is rounded (below).
+      if ( k === "mt" ) { if ( p.c.slot === "propulsion" ) extraDrives += n - 1; t.mt -= num(p.c.info?.Mishap); continue; }
       if ( !v ) continue;
       if ( k === "compartments" ) {
         // A fraction is a share of the class budget (-0.125 = 12.5%), rounded up, at least 1.
@@ -233,8 +233,8 @@ export function computeShip(parts, { hitChance = 0.6, tons = 0, troops = 0, dims
   // Descriptor HP is a percentage of the hull's HP (John, 2026-10-12): Light -10%, Beefy +20%, ...
   // At least 1 HP per Hit Die.
   const baseHp = t.hpBonus + hitDie + (hitDice - 1) * (hitDie / 2 + 0.5) + hitDice * mod(t.con);
-  // MT (John, 2026-12-12): the sum of the parts' contributions (half their Mishap values, decimals allowed),
-  // rounded up, then +1 per extra drive. HP = the hull's HP + MT.
+  // MT (John, 2026-12-12): the sum of the parts' Mishap values x -1 (decimals allowed), rounded up, then +1 per
+  // extra drive. HP = the hull's HP + MT.
   const mt = Math.max(0, Math.ceil(t.mt - 1e-9)) + extraDrives;
   t.mt = mt;
   const hullHp = Math.max(Math.max(1, hitDice), round(baseHp * (1 + t.hpPct)));  // row 57

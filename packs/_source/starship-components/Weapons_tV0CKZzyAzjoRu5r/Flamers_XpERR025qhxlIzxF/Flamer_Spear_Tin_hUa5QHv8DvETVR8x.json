@@ -5,7 +5,7 @@
   "img": "icons/svg/target.svg",
   "system": {
     "description": {
-      "value": "<p>Flamer Spear (Tiny): Cone out to Short range. Each ship in the cone makes a DEX saving throw (DC 8 + gunner's proficiency bonus + ship's DEX modifier), taking 1d4 fire damage on a failure or half as much on a success. Napalm: a ship that fails the save catches fire. Add a Minor Fire mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Flamer Spear (Tiny)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Flamers</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d4</td></tr><tr><th>Damage Type</th><td>Fire</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-1</td></tr><tr><th>Cost</th><td>600</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>600</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Fire, Explosion, Misfire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+      "value": "<p>Flamer Spear (Tiny): Cone out to Short range. Each ship in the cone makes a DEX saving throw (DC 8 + gunner's proficiency bonus + ship's DEX modifier), taking 1d4 fire damage on a failure or half as much on a success. Napalm: a ship that fails the save catches fire. Add a Minor Fire mishap to the area of the ship that was hit.</p><table class=\"no-comp\"><tbody><tr><th>Weapon</th><td>Flamer Spear (Tiny)</td></tr><tr><th>Delivery</th><td>Spear</td></tr><tr><th>Energy</th><td>Flamers</td></tr><tr><th>Size</th><td>Tiny</td></tr><tr><th>Damage</th><td>1d4</td></tr><tr><th>Damage Type</th><td>Fire</td></tr><tr><th>Range</th><td>PB–Short</td></tr><tr><th>Crew</th><td>0</td></tr><tr><th>Power Req</th><td>0</td></tr><tr><th>Mishap</th><td>-0.5</td></tr><tr><th>Cost</th><td>600</td></tr><tr><th>Ammo</th><td>Yes</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>600</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Fire, Explosion, Misfire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
       "chat": ""
     },
     "source": {
@@ -164,8 +164,7 @@
         "slot": "weapon",
         "stats": {
           "compartments": -1,
-          "cost": 600,
-          "mt": 0.5
+          "cost": 600
         },
         "info": {
           "ID": "311-Flamer Spear (Tiny)",
@@ -178,7 +177,7 @@
           "Range": "PB–Short",
           "Crew": 0,
           "Power Req": 0,
-          "Mishap": -1,
+          "Mishap": -0.5,
           "Cost": 600,
           "Desc Name": "311 Flamer Spear (Tiny)",
           "Description": "Flamer Spear (Tiny): Cone out to Short range. Each ship in the cone makes a DEX saving throw (DC 8 + gunner's proficiency bonus + ship's DEX modifier), taking 1d4 fire damage on a failure or half as much on a success. Napalm: a ship that fails the save catches fire. Add a Minor Fire mishap to the area of the ship that was hit.",
@@ -193,8 +192,7 @@
         ],
         "hudSystem": "weapons",
         "size": "Tiny",
-        "powerRate": 0,
-        "mtSheet": null
+        "powerRate": 0
       },
       "rangeBand": "PB–Short",
       "crew": 0
