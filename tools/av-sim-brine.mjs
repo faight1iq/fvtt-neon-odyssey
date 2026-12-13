@@ -128,11 +128,10 @@ function attack(ship, enemy, w, c, rules, opts = {}) {
   const nat = d20(adv);
   const total = nat + checkBonus(ship, c, rules) + (opts.bonus ?? 0);
   ship.stats.shots++;
-  // Deflector (per facing charges): +5 AC while the facing has charges; an attack whose total meets or beats
-  // the base AC spends a charge, deflected or not.
+  // Deflector (John, 2026-12-13): one pool of charges per ship; +5 AC while it has charges; a charge is spent
+  // only when that turns a hit into a miss.
   let ac = enemy.ac + enemy.acBonus;
-  const face = facingHit(enemy, ship);
-  if ( enemy.deflector && (enemy.deflector[face] > 0) ) { ac += 5; if ( total >= enemy.ac + enemy.acBonus ) enemy.deflector[face]--; }
+  if ( enemy.deflector > 0 ) { ac += 5; if ( nat !== 20 && total >= ac - 5 && total < ac ) enemy.deflector--; }
   if ( nat === 1 ) { addStrain(ship, 1); return; }
   if ( nat !== 20 && total < ac ) return;
   ship.stats.hits++;
@@ -254,7 +253,7 @@ function makeCustom(def, side, pos) {
   const s = def;
   const ship = { name: s.name, side, q: pos.q, r: pos.r, f: pos.f, ac: s.ac, hp: s.hp, mt: s.mt, speedMax: s.speed, pb: 2,
     sizeN: 2, dexmod: 5, stationBonus: s.stationBonus ?? {},
-    weapons: s.weapons.map(w => ({ ...w })), deflector: s.deflector ? { bow: 5, port: 5, starboard: 5, aft: 5 } : null,
+    weapons: s.weapons.map(w => ({ ...w })), deflector: s.deflector ? 5 : 0,
     ablative: s.ablative ?? 0, ablativeMax: s.ablative ?? 0, ablativeRegen: s.ablativeRegen ?? 0,
     tempo: 0, strain: 0, speed: 0, bands: 0, turns: 0, mishaps: [], hitsOnArmor: 0,
     crew: s.crew.map(c => ({ ...c, hasProf: c.kind === "pc" })), disabled: false, acBonus: 0,

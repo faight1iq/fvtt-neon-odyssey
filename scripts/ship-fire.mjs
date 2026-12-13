@@ -157,14 +157,16 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
   const roll = Array.isArray(rolls) ? rolls[0] : rolls;
   if ( !roll ) return null;   // e.g. out of ammo
   let ac = (Number(target.actor?.system.attributes?.ac?.value) || 10) + (shieldsUp(target.actor) ? SHIELD_AC : 0) - disruptionAC(target.actor);
-  // The target's Deflector (John, 2026-12-13): +5 AC from a facing that still has charges; a total that meets the
-  // AC without it spends a charge, deflected or not. The GM keeps the charges.
+  const nat0 = roll.dice?.[0]?.total;
+  // The target's Deflector (John, 2026-12-13): +5 AC while it has charges; a charge is spent only when that turns
+  // a hit into a miss. The GM keeps the charges.
   let deflectNote = "";
-  const def = await request({ action: "deflect", uuid: target.uuid, attackerUuid: shooter.uuid, total: roll.total, ac }, { timeout: 30000 });
+  const def = await request({ action: "deflect", uuid: target.uuid, attackerUuid: shooter.uuid, total: roll.total, ac,
+    crit: roll.isCritical ?? (nat0 === 20) }, { timeout: 30000 });
   if ( def?.bonus ) {
     ac += def.bonus;
-    deflectNote = ` (Deflector +${def.bonus} on its ${def.facing}${def.spent ? `, ${def.left} charge${def.left === 1 ? "" : "s"} left` : ""})`;
-  } else if ( def?.facing && (def.left === 0) ) deflectNote = ` (its ${def.facing} Deflector is down)`;
+    deflectNote = def.spent ? ` (the Deflector stops it: ${def.left} charge${def.left === 1 ? "" : "s"} left)` : " (Deflector +5)";
+  } else if ( def?.down ) deflectNote = " (its Deflector is down)";
   const nat = roll.dice?.[0]?.total;
   const crit = roll.isCritical ?? (nat === 20);
   let hit = crit || (!(roll.isFumble ?? (nat === 1)) && (roll.total >= ac));

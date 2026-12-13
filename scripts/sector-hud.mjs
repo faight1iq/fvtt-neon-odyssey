@@ -234,10 +234,10 @@ class ShipHud {
     const noHelm = !propOff && mustManeuver(ship);   // in combat: the ship moves after its start-of-turn Maneuver (John, 2026-12-08)
     const actions = actionsFor(t, info);
     const systems = shipSystems(ship);
-    // Live shields (John, 2026-12-13): the Ablative field and each Deflector facing's charges.
+    // Live shields (John, 2026-12-13): the Ablative field and the Deflector's charges.
     const sh = shieldState(ship);
     const shieldTip = [sh.ablativeMax ? `Ablative ${sh.ablative}/${sh.ablativeMax} (regen ${sh.regen})` : "",
-      sh.charges ? `Deflector +${sh.deflectorAc} AC: bow ${sh.deflector.bow}, port ${sh.deflector.port}, starboard ${sh.deflector.starboard}, aft ${sh.deflector.aft} of ${sh.charges}` : ""]
+      sh.charges ? `Deflector +${sh.deflectorAc} AC: ${sh.deflector} of ${sh.charges} charges${sh.deflector ? "" : " (down)"}` : ""]
       .filter(Boolean).join("<br>");
 
     const stat = (key, label, value, extra = "", after = "") => `

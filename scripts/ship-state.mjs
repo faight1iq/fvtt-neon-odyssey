@@ -812,37 +812,35 @@ function centerOf(tokenDoc) {
 /*  Shields in combat (John, 2026-12-13)         */
 /* -------------------------------------------- */
 // The designer's numbers (flags.shield: ac, charges, ablativeHp, ablativeRegen) become a live pool in
-// flags.shieldState = { ablative, deflector: { bow, port, starboard, aft } }:
-// - Encounter start: the Ablative field is full and every Deflector facing has all its charges.
+// flags.shieldState = { ablative, deflector }:
+// - Encounter start: the Ablative field is full and the Deflector has all its charges.
 // - Start of the ship's turn: the Ablative field regains its regen, up to its maximum.
 // - A hit (weapon, torpedo, or the chat card's Apply Damage): damage comes off the Ablative field first; the
 //   rest is Strain.
-// - Deflector: an attack from a facing that still has charges is against AC + 5; an attack whose total meets
-//   or beats the ship's AC without the Deflector spends one charge of that facing, deflected or not.
+// - Deflector (John, 2026-12-13): one pool of charges for the whole ship. While it has charges the ship's AC is
+//   5 higher; a charge is spent only when that turns a hit into a miss (the attack total meets the AC without
+//   the Deflector but not the AC with it).
 // Offline Shields give neither. Divert Power to Shields (Engineer) is separate and still adds its own +5.
 export const DEFLECTOR_AC = 5;
-const FACING_KEYS = ["bow", "port", "starboard", "aft"];
 export const shieldSpec = ship => ship?.flags?.[MODULE_ID]?.shield ?? {};
 export function shieldState(ship) {
   const spec = shieldSpec(ship), st = ship?.flags?.[MODULE_ID]?.shieldState ?? {};
   const max = Number(spec.ablativeHp) || 0, charges = Number(spec.charges) || 0;
-  const defl = {};
-  for ( const f of FACING_KEYS ) defl[f] = Math.max(0, Math.min(charges, Number(st.deflector?.[f] ?? charges)));
+  const d = (typeof st.deflector === "number") ? st.deflector : charges;
   return { ablative: Math.max(0, Math.min(max, Number(st.ablative ?? max))), ablativeMax: max, regen: Number(spec.ablativeRegen) || 0,
-    deflector: defl, charges, deflectorAc: (Number(spec.ac) || 0) ? DEFLECTOR_AC : 0 };
+    deflector: Math.max(0, Math.min(charges, d)), charges, deflectorAc: (Number(spec.ac) || 0) ? DEFLECTOR_AC : 0 };
 }
 const shieldsWork = ship => shipSystems(ship).has("shields") && !systemOffline(ship, "shields");
 async function setShieldState(ship, patch) {
   const cur = shieldState(ship);
-  await ship.update({ [`flags.${MODULE_ID}.shieldState`]: { ablative: patch.ablative ?? cur.ablative, deflector: { ...cur.deflector, ...(patch.deflector ?? {}) } } });
+  await ship.update({ [`flags.${MODULE_ID}.shieldState`]: { ablative: patch.ablative ?? cur.ablative, deflector: patch.deflector ?? cur.deflector } });
 }
 /** GM: fill the Ablative field and every Deflector facing (encounter start). Returns a chat line or "". */
 export async function refillShields(ship) {
   const st = shieldState(ship);
   if ( !st.ablativeMax && !st.charges ) return "";
-  const defl = Object.fromEntries(FACING_KEYS.map(f => [f, st.charges]));
-  await setShieldState(ship, { ablative: st.ablativeMax, deflector: defl });
-  return [st.ablativeMax ? `Ablative field ${st.ablativeMax}` : "", st.charges ? `Deflector ${st.charges} charges per facing` : ""].filter(Boolean).join(", ");
+  await setShieldState(ship, { ablative: st.ablativeMax, deflector: st.charges });
+  return [st.ablativeMax ? `Ablative field ${st.ablativeMax}` : "", st.charges ? `Deflector ${st.charges} charges` : ""].filter(Boolean).join(", ");
 }
 /** GM: the Ablative field regenerates (start of the ship's turn). Returns a chat line or "". */
 export async function regenShields(ship, name = ship?.name) {
@@ -853,24 +851,19 @@ export async function regenShields(ship, name = ship?.name) {
   await setShieldState(ship, { ablative: next });
   return `<strong>${foundry.utils.escapeHTML(name)}</strong>: Ablative field regenerates ${st.ablative} → ${next} (of ${st.ablativeMax}).`;
 }
-/** The facing of a ship that an attack from `fromDoc` (a token) comes in on. */
-export function facingFrom(targetDoc, fromDoc) {
-  if ( !targetDoc?.parent || !fromDoc?.parent ) return "bow";
-  const a = centerOf(targetDoc), b = centerOf(fromDoc);
-  const brg = (Math.atan2(b.x - a.x, -(b.y - a.y)) * 180 / Math.PI + 360) % 360;
-  const rel = (brg - (Number(targetDoc.rotation) || 0) + 360) % 360;
-  return (rel <= 45 || rel >= 315) ? "bow" : rel < 135 ? "starboard" : rel <= 225 ? "aft" : "port";
-}
-/** GM: the Deflector against one attack. Returns { bonus, facing, spent, left }. */
-async function deflect(ship, targetDoc, attackerDoc, total, baseAc) {
+/**
+ * GM: the Deflector against one attack. Returns { bonus, spent, left }. bonus is +5 while it has charges; a
+ * charge is spent only when the attack total meets the AC without the Deflector but not with it (a natural 20
+ * hits anyway and spends nothing).
+ */
+async function deflect(ship, total, baseAc, crit = false) {
   const st = shieldState(ship);
   if ( !st.charges || !st.deflectorAc || !shieldsWork(ship) ) return { bonus: 0 };
-  const facing = facingFrom(targetDoc, attackerDoc);
-  const left = st.deflector[facing] ?? 0;
-  if ( left <= 0 ) return { bonus: 0, facing, left: 0 };
-  const spent = Number(total) >= Number(baseAc);
-  if ( spent ) await setShieldState(ship, { deflector: { [facing]: left - 1 } });
-  return { bonus: st.deflectorAc, facing, spent, left: spent ? left - 1 : left };
+  if ( st.deflector <= 0 ) return { bonus: 0, left: 0, down: true };
+  const t = Number(total), ac = Number(baseAc);
+  const spent = !crit && (t >= ac) && (t < ac + st.deflectorAc);
+  if ( spent ) await setShieldState(ship, { deflector: st.deflector - 1 });
+  return { bonus: st.deflectorAc, spent, left: spent ? st.deflector - 1 : st.deflector };
 }
 /** Take damage off the Ablative field. Returns { damage (what is left for Strain), line }. */
 async function soakAblative(ship, damage) {
@@ -1211,10 +1204,7 @@ async function handle(data, user) {
       case "suppressFire": return suppressFire(actor, { id: data.id ?? null, by: data.by ?? "Deck crew" });
       case "ewEffect": return ewEffect(actor, { ...data, targetName: doc.documentName === "Token" ? doc.name : actor.name });
       case "preDamage": return preDamage(actor, { ...data, targetName: doc.documentName === "Token" ? doc.name : actor.name });
-      case "deflect": {
-        const attackerDoc = data.attackerUuid ? await fromUuid(data.attackerUuid) : null;
-        return { ok: true, ...(await deflect(actor, doc.documentName === "Token" ? doc : sectorToken(actor), attackerDoc, data.total, data.ac)) };
-      }
+      case "deflect": return { ok: true, ...(await deflect(actor, data.total, data.ac, !!data.crit)) };
       case "countermeasures": return countermeasures(actor, { ...data, targetName: doc.documentName === "Token" ? doc.name : actor.name });
       case "crewCheck": {
         // The crew's Crew Role items went missing (e.g. a character was rebuilt): re-check the bridge stations.

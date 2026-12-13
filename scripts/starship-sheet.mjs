@@ -20,7 +20,7 @@ const STAT_LABELS = {
   ac: "AC", mt: "MT", speed: "Speed", str: "STR", dex: "DEX", con: "CON", int: "INT", wis: "WIS", cha: "CHA",
   hpBonus: "HP", hpPct: "HP", hitDie: "Hit Die d", hitDice: "Hit Dice", crew: "Crew", passengers: "Passengers", berths: "Berths",
   cargo: "Cargo", power: "Power", compartments: "Compartments", cost: "Cost", shieldAc: "Shield AC",
-  shieldCharges: "Charges/facing", ablativeHp: "Ablative HP", ablativeRegen: "Regen"
+  shieldCharges: "Deflector charges", ablativeHp: "Ablative HP", ablativeRegen: "Regen"
 };
 /** Hover text for an installed component: its stat effects, one per line. */
 function partTooltip(c) {
@@ -211,7 +211,7 @@ export class StarshipSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const legacy = legacyParts(actor).map(i => i.name);
     const shield = flags.shield ?? {};
     const shieldLine = [
-      shield.charges ? `Deflector ${shield.acRaised} AC raised, ${shield.charges} charges per facing` : "",
+      shield.charges ? `Deflector ${shield.acRaised} AC raised, ${shield.charges} charges` : "",
       shield.ablativeHp ? `Ablative field ${shield.ablativeHp} HP, regen ${shield.ablativeRegen}` : ""
     ].filter(Boolean).join(" · ");
     const pools = ammoPools(actor);
