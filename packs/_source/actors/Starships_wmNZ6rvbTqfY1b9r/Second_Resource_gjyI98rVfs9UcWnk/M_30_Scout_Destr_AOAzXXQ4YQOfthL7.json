@@ -237,7 +237,7 @@
         "creature": ""
       },
       "price": {
-        "value": 103950,
+        "value": 105450,
         "denomination": "gp"
       },
       "quality": {
@@ -377,12 +377,12 @@
         "v": 2,
         "hitDie": 6,
         "hitDice": 2,
-        "berths": 7,
+        "berths": 17,
         "acrobatics": "",
         "compartments": {
           "budget": 42,
-          "used": 25,
-          "left": 17
+          "used": 28,
+          "left": 14
         },
         "power": {
           "produced": 25,
@@ -409,7 +409,7 @@
             "key": "compartments",
             "ok": true,
             "label": "Compartments",
-            "detail": "17 left (budget 42, used 25)"
+            "detail": "14 left (budget 42, used 28)"
           },
           {
             "key": "power",
@@ -419,9 +419,9 @@
           },
           {
             "key": "berths",
-            "ok": false,
+            "ok": true,
             "label": "Berths",
-            "detail": "SHORT by 10 (berths 7, crew 5 + troops 12)"
+            "detail": "OK (berths 17, crew 5 + troops 12)"
           },
           {
             "key": "armorStr",
@@ -3533,7 +3533,7 @@
           "rules": "2024"
         },
         "identifier": "311-bunk-room",
-        "quantity": 1,
+        "quantity": 2,
         "price": {
           "value": 500,
           "denomination": "gp"
@@ -3804,6 +3804,107 @@
       },
       "_id": "u6uKCgo9shxTti9T",
       "_key": "!actors.items!AOAzXXQ4YQOfthL7.u6uKCgo9shxTti9T"
+    },
+    {
+      "name": "Crew Cabin",
+      "type": "equipment",
+      "img": "icons/svg/house.svg",
+      "system": {
+        "description": {
+          "value": "<p>A small cabin for 2 crew.</p><table class=\"no-comp\"><tbody><tr><th>Berths</th><td>2</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>500</td></tr><tr><th>berths</th><td>+2</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "321-crew-cabin",
+        "quantity": 2,
+        "price": {
+          "value": 500,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Habitats",
+            "id": "321-Crew Cabin",
+            "slot": "habitat",
+            "stats": {
+              "compartments": -1,
+              "cost": 500,
+              "berths": 2
+            },
+            "info": {
+              "ID": "321-Crew Cabin",
+              "Name": "Crew Cabin",
+              "Description": "A small cabin for 2 crew.",
+              "Berths": 2,
+              "Cost": 500,
+              "Mishap List": "Crew-Injury,Fire",
+              "Compartments": 1
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Fire"
+            ],
+            "hudSystem": "habitat"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.jw5xnf4GlRBqCy0n"
+        }
+      },
+      "folder": "ofuuWtC18wy9rpec",
+      "effects": [],
+      "_id": "APvxVGuJhnMQLAhl",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!AOAzXXQ4YQOfthL7.APvxVGuJhnMQLAhl"
     }
   ],
   "effects": [],

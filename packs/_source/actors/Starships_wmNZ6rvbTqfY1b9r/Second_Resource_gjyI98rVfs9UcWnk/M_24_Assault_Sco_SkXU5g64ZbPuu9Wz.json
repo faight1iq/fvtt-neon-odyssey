@@ -237,7 +237,7 @@
         "creature": ""
       },
       "price": {
-        "value": 88950,
+        "value": 89950,
         "denomination": "gp"
       },
       "quality": {
@@ -368,7 +368,7 @@
             "gunner"
           ],
           "name": "Gunnery Station (Standard)",
-          "itemId": "7pnuBNTZr1N6129F",
+          "itemId": "fw6LC9Ozy6QcmRem",
           "location": "command",
           "facing": null
         }
@@ -377,12 +377,12 @@
         "v": 2,
         "hitDie": 6,
         "hitDice": 2,
-        "berths": 6,
+        "berths": 9,
         "acrobatics": "",
         "compartments": {
           "budget": 26,
-          "used": 21,
-          "left": 5
+          "used": 23,
+          "left": 3
         },
         "power": {
           "produced": 20,
@@ -409,7 +409,7 @@
             "key": "compartments",
             "ok": true,
             "label": "Compartments",
-            "detail": "5 left (budget 26, used 21)"
+            "detail": "3 left (budget 26, used 23)"
           },
           {
             "key": "power",
@@ -419,9 +419,9 @@
           },
           {
             "key": "berths",
-            "ok": false,
+            "ok": true,
             "label": "Berths",
-            "detail": "SHORT by 3 (berths 6, crew 5 + troops 4)"
+            "detail": "OK (berths 9, crew 5 + troops 4)"
           },
           {
             "key": "armorStr",
@@ -1292,7 +1292,7 @@
           "rules": "2024"
         },
         "identifier": "321-crew-cabin",
-        "quantity": 3,
+        "quantity": 4,
         "price": {
           "value": 500,
           "denomination": "gp"
@@ -2540,7 +2540,7 @@
           "loadoutKey": 0,
           "station": {
             "location": "command",
-            "itemId": "7pnuBNTZr1N6129F"
+            "itemId": "fw6LC9Ozy6QcmRem"
           }
         }
       },
@@ -2665,113 +2665,6 @@
       },
       "_id": "3RuO7V9ZriNhr4dH",
       "_key": "!actors.items!SkXU5g64ZbPuu9Wz.3RuO7V9ZriNhr4dH"
-    },
-    {
-      "name": "Gunnery Station (Standard)",
-      "type": "equipment",
-      "img": "icons/svg/village.svg",
-      "system": {
-        "description": {
-          "value": "<p>A standard weapon control station.</p><table class=\"no-comp\"><tbody><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>2000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>2000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
-          "chat": ""
-        },
-        "source": {
-          "custom": "Neon Odyssey Starship Design Studio",
-          "revision": 1,
-          "rules": "2024"
-        },
-        "identifier": "212-gunnery-station-standard",
-        "quantity": 1,
-        "price": {
-          "value": 2000,
-          "denomination": "gp"
-        },
-        "weight": {
-          "value": 0,
-          "units": "lb"
-        },
-        "type": {
-          "value": "vehicle",
-          "baseItem": ""
-        },
-        "equipped": true,
-        "activities": {},
-        "uses": {
-          "spent": 0,
-          "recovery": []
-        },
-        "identified": true,
-        "unidentified": {
-          "description": ""
-        },
-        "container": null,
-        "rarity": "",
-        "attunement": "",
-        "attuned": false,
-        "crew": {
-          "value": []
-        },
-        "armor": {
-          "value": null,
-          "dex": null
-        },
-        "proficient": null,
-        "properties": [],
-        "strength": null
-      },
-      "flags": {
-        "fvtt-neon-odyssey": {
-          "component": {
-            "v": 2,
-            "tab": "Habitats",
-            "id": "212-Gunnery Station (Standard)",
-            "slot": "habitat",
-            "stats": {
-              "crew": 1,
-              "compartments": -2,
-              "cost": 2000
-            },
-            "info": {
-              "ID": "212-Gunnery Station (Standard)",
-              "Name": "Gunnery Station (Standard)",
-              "Description": "A standard weapon control station.",
-              "Crew": 1,
-              "Cost": 2000,
-              "Mishap List": "Crew-Injury,Electrical",
-              "Compartments": 2
-            },
-            "mishaps": [
-              "Crew-Injury",
-              "Electrical"
-            ],
-            "hudSystem": "weapons",
-            "stationRoles": [
-              "gunner"
-            ]
-          },
-          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.hn3q9CwdmYQUn27k",
-          "location": "command",
-          "autoStation": true
-        }
-      },
-      "sort": 0,
-      "folder": "iimwbxcVjdKvHPO0",
-      "effects": [],
-      "ownership": {
-        "default": 0,
-        "30L3FC4aX0Mz5BDU": 3
-      },
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.351",
-        "systemId": "dnd5e",
-        "systemVersion": "5.3.3",
-        "lastModifiedBy": null
-      },
-      "_id": "7pnuBNTZr1N6129F",
-      "_key": "!actors.items!SkXU5g64ZbPuu9Wz.7pnuBNTZr1N6129F"
     },
     {
       "name": "Ballistic Bolter (Tiny)",
@@ -3510,6 +3403,213 @@
       },
       "_id": "Besu2ExDAxdKzEtd",
       "_key": "!actors.items!SkXU5g64ZbPuu9Wz.Besu2ExDAxdKzEtd"
+    },
+    {
+      "name": "Officer's Quarters",
+      "type": "equipment",
+      "img": "icons/svg/house.svg",
+      "system": {
+        "description": {
+          "value": "<p>A private cabin with a desk for 1 officer.</p><table class=\"no-comp\"><tbody><tr><th>Berths</th><td>1</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>500</td></tr><tr><th>berths</th><td>+1</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "331-officer-s-quarters",
+        "quantity": 1,
+        "price": {
+          "value": 500,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Habitats",
+            "id": "331-Officer's Quarters",
+            "slot": "habitat",
+            "stats": {
+              "compartments": -1,
+              "cost": 500,
+              "berths": 1
+            },
+            "info": {
+              "ID": "331-Officer's Quarters",
+              "Name": "Officer's Quarters",
+              "Description": "A private cabin with a desk for 1 officer.",
+              "Berths": 1,
+              "Cost": 500,
+              "Mishap List": "Crew-Injury,Fire",
+              "Compartments": 1
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Fire"
+            ],
+            "hudSystem": "habitat"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.PbtGkB1pEPZf7WND"
+        }
+      },
+      "folder": "ofuuWtC18wy9rpec",
+      "effects": [],
+      "_id": "qwdApKKn3mH2lMyk",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!SkXU5g64ZbPuu9Wz.qwdApKKn3mH2lMyk"
+    },
+    {
+      "name": "Gunnery Station (Standard)",
+      "type": "equipment",
+      "img": "icons/svg/village.svg",
+      "system": {
+        "description": {
+          "value": "<p>A standard weapon control station.</p><table class=\"no-comp\"><tbody><tr><th>Crew</th><td>1</td></tr><tr><th>Cost</th><td>2000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>crew</th><td>+1</td></tr><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>2000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Electrical</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "212-gunnery-station-standard",
+        "quantity": 1,
+        "price": {
+          "value": 2000,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Habitats",
+            "id": "212-Gunnery Station (Standard)",
+            "slot": "habitat",
+            "stats": {
+              "crew": 1,
+              "compartments": -2,
+              "cost": 2000
+            },
+            "info": {
+              "ID": "212-Gunnery Station (Standard)",
+              "Name": "Gunnery Station (Standard)",
+              "Description": "A standard weapon control station.",
+              "Crew": 1,
+              "Cost": 2000,
+              "Mishap List": "Crew-Injury,Electrical",
+              "Compartments": 2
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Electrical"
+            ],
+            "hudSystem": "weapons",
+            "stationRoles": [
+              "gunner"
+            ]
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.hn3q9CwdmYQUn27k",
+          "location": "command",
+          "autoStation": true
+        }
+      },
+      "folder": "iimwbxcVjdKvHPO0",
+      "effects": [],
+      "_id": "fw6LC9Ozy6QcmRem",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!SkXU5g64ZbPuu9Wz.fw6LC9Ozy6QcmRem"
     }
   ],
   "effects": [],
