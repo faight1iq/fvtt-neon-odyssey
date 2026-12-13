@@ -20,7 +20,7 @@
 
 import { MODULE_ID, systemOffline, countsTowardOffline, getState, shipSpeed, nextFacingCost, nextForwardCost, shipSystems, activeMishaps, roleOffline,
   roleAvailable, crewOf, userCrew, crewBonus, stationCheck, sectorToken, sectorScene, pickSectorScene, bridgeScene, isBridgeScene, isSectorScene, viewScene, request,
-  useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey, shieldState } from "./ship-state.mjs";
+  useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey, shieldState, shipProf } from "./ship-state.mjs";
 import { ROLE_ITEMS, ROLE_VERSION } from "./crew-stations.mjs";
 import { profActionOf, showProfAction } from "./proficiency-run.mjs";
 import { PROF_SKILL_LABELS } from "./proficiency-actions.mjs";
@@ -42,6 +42,17 @@ const ROLE_LABEL = { any: "Any Station", commander: "Commander", helmsman: "Helm
 const GUN_ACTIONS = new Set(["Fire", "Aimed Shot", "Empowered Shot", "Let 'em Have It!"]);
 const ACTION_COLUMNS = 9;
 const MAX_ACTIONS = ACTION_COLUMNS * 3;
+
+/* Enemy ships (John, 2026-12-13): a Bonus Action Correct, once per ship turn, rolled d20 + the ship's PB against
+ * the Mishap. The turn it was used is kept in flags.npcCorrect ("combat.round.turn"). */
+function npcCorrectKey(ship) {
+  const c = game.combats.find(x => x.started && x.combatants.some(k => (k.token?.actor ?? k.actor) === ship || k.actorId === ship.id));
+  return c ? `${c.id}.${c.round}.${c.turn}` : "";
+}
+function npcCorrectUsed(ship) {
+  const key = npcCorrectKey(ship);
+  return !!key && (ship.getFlag(MODULE_ID, "npcCorrect") === key);
+}
 const esc = s => foundry.utils.escapeHTML?.(String(s ?? "")) ?? String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const strip = html => { const d = document.createElement("div"); d.innerHTML = html ?? ""; return d.textContent ?? ""; };
 
@@ -322,6 +333,9 @@ class ShipHud {
         ${bridgeScene(ship) ? `<button type="button" class="nsh-side-btn" data-nsh="bridge" data-tooltip="Go to Bridge"><i class="fa-solid fa-display"></i></button>` : ""}
         <button type="button" class="nsh-side-btn nsh-sheet" data-nsh="sheet" data-tooltip="${info.mode === "crew" ? "Character sheet" : "Ship sheet"}"><i class="fa-solid fa-id-card"></i></button>
         ${info.mode === "npc" ? `<button type="button" class="nsh-side-btn" data-nsh="bonus" data-tooltip="Crew bonuses"><i class="fa-solid fa-users-gear"></i></button>` : ""}
+        ${info.mode === "npc" ? (() => { const n = activeMishaps(ship).length, used = npcCorrectUsed(ship);
+          return `<button type="button" class="nsh-side-btn nsh-npc-correct${used ? " nsh-used" : ""}" data-nsh="npcCorrect" ${(!n || used) ? "disabled" : ""}
+            data-tooltip="Correct (Bonus Action, once a turn): d20 + the ship's PB (+${shipProf(ship)}) against one Mishap's resist check.${n ? ` ${n} Mishap${n === 1 ? "" : "s"} aboard.` : " No Mishaps."}${used ? " Used this turn." : ""}"><i class="fa-solid fa-screwdriver-wrench"></i></button>`; })() : ""}
         ${dieBtn}
         ${game.user.isGM ? `<button type="button" class="nsh-side-btn" data-nsh="hide" data-tooltip="${hidden ? "Show Mishap icons to players" : "Hide Mishap icons from players"}"><i class="fa-solid ${hidden ? "fa-eye-slash" : "fa-eye"}"></i></button>` : ""}
       </div>
@@ -418,6 +432,15 @@ class ShipHud {
         return this.render?.();
       }
       case "hide": return ship.setFlag(MODULE_ID, "hideMishaps", !ship.flags?.[MODULE_ID]?.hideMishaps);
+      case "npcCorrect": {
+        if ( npcCorrectUsed(ship) ) return ui.notifications.warn(`${ship.name} has already used Correct this turn.`);
+        const cbt = game.combats.find(x => x.started && x.combatants.some(k => k.tokenId === t.id));
+        if ( cbt && (cbt.combatant?.tokenId !== t.id) ) return ui.notifications.warn(`${ship.name} can Correct only on its own turn (Bonus Action).`);
+        const fire = game.modules.get(MODULE_ID).fire;
+        const res = await fire?.runCorrect(ship, "Correct", { bonus: shipProf(ship) });
+        if ( res !== null && res !== undefined ) await ship.setFlag(MODULE_ID, "npcCorrect", npcCorrectKey(ship));
+        return this.render?.();
+      }
     }
   }
 }

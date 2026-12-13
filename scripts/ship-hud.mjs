@@ -421,6 +421,8 @@ async function _build(scene, { full }) {
   if ( !cardTmpl ) missingTemplate("HUD-Component");
   const { componentLibrary } = await import("./starship-designer.mjs");
   const lines = blockLines(ship.actor, await componentLibrary());
+  // Live shield state on the Shields card (John, 2026-12-13), kept current by updateShieldLines.
+  if ( lines.shields?.length ) lines.shields.push(...shieldStatusLines((await import("./ship-state.mjs")).shieldState(ship.actor)));
   const P = cardTmpl?.prototypeToken.flags["token-attacher"]?.pos?.xy;
   const bgTmpl = cardTmpl?.prototypeToken.flags["token-attacher"]?.prototypeAttached?.Tile?.[0];
   const labelTmpl = cardTmpl?.prototypeToken.flags["token-attacher"]?.prototypeAttached?.Drawing?.[0];
@@ -456,7 +458,8 @@ async function _build(scene, { full }) {
       const w = Math.ceil(textWidth(t, TEXT_FONT, fs)) + 6;
       return { x: bx + pad, y: bodyTop + i * lh, shape: { type: "r", width: w, height: lh }, text: t,
         fontFamily: TEXT_FONT, fontSize: fs, textColor: "#ffffff", fillType: CONST.DRAWING_FILL_TYPES.NONE,
-        strokeWidth: 0, flags: { [MODULE_ID]: { hudBuilt: true, hudBlock: key } } };
+        strokeWidth: 0, textColor: list[i].color ?? "#ffffff",
+        flags: { [MODULE_ID]: { hudBuilt: true, hudBlock: key, ...(list[i].shield ? { hudShieldLine: list[i].shield } : {}) } } };
     });
     const made = await scene.createEmbeddedDocuments("Drawing", docs);
     rec.parts.drawings.push(...made.map(d => d.id));
@@ -715,6 +718,29 @@ export function scheduleMishapTokens(scene) {
   clearTimeout(mishapTimers.get(scene.id));
   mishapTimers.set(scene.id, setTimeout(() => serial(() => syncMishapTokens(scene)), 400));
 }
+/** The Shields card's live lines: the Ablative field and the Deflector's charges. */
+function shieldStatusLines(sh) {
+  const out = [];
+  if ( sh.ablativeMax ) out.push({ order: 900, shield: "ablative", color: sh.ablative ? "#9fe3ff" : "#ff7b7b",
+    text: `Ablative: ${sh.ablative}/${sh.ablativeMax} (+${sh.regen}/turn)` });
+  if ( sh.charges ) out.push({ order: 901, shield: "deflector", color: sh.deflector ? "#9fe3ff" : "#ff7b7b",
+    text: `Deflector: ${sh.deflector}/${sh.charges} charges${sh.deflector ? ` (+${sh.deflectorAc} AC)` : " (down)"}` });
+  return out;
+}
+/** Rewrite the Shields card's live lines on every bridge showing this ship (active GM). */
+async function updateShieldLines(actor) {
+  if ( !isGM() ) return;
+  const { shieldState } = await import("./ship-state.mjs");
+  const lines = Object.fromEntries(shieldStatusLines(shieldState(actor)).map(l => [l.shield, l]));
+  for ( const scene of bridgesOf(actor) ) {
+    const upd = scene.drawings.filter(d => d.getFlag(MODULE_ID, "hudShieldLine")).map(d => {
+      const l = lines[d.getFlag(MODULE_ID, "hudShieldLine")];
+      if ( !l || (d.text === l.text && d.textColor === l.color) ) return null;
+      return { _id: d.id, text: l.text, textColor: l.color, "shape.width": Math.ceil(textWidth(l.text, d.fontFamily ?? TEXT_FONT, d.fontSize)) + 6 };
+    }).filter(Boolean);
+    if ( upd.length ) await scene.updateEmbeddedDocuments("Drawing", upd);
+  }
+}
 /** Bridge scenes showing this ship. */
 function bridgesOf(actor) {
   const base = actor?.isToken ? game.actors.get(actor.token?.actorId) : actor;
@@ -724,6 +750,8 @@ function bridgesOf(actor) {
 Hooks.on("updateActor", (actor, changes) => {
   if ( (actor.type !== "vehicle") || !foundry.utils.hasProperty(changes, `flags.${MODULE_ID}`) ) return;
   for ( const s of bridgesOf(actor) ) scheduleMishapTokens(s);
+  if ( foundry.utils.hasProperty(changes, `flags.${MODULE_ID}.shieldState`) || foundry.utils.hasProperty(changes, `flags.${MODULE_ID}.-=shieldState`)
+    || foundry.utils.hasProperty(changes, `flags.${MODULE_ID}.shield`) ) updateShieldLines(actor);
 });
 Hooks.on("canvasReady", () => scheduleMishapTokens(canvas.scene));
 
