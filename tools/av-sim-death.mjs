@@ -4,7 +4,8 @@
 // Corrects Mishaps, and it comes back online when the count drops. Mishap HP by tier 4/8/12/20/32, clearing one
 // removes 2/5/10/15/25 Strain (module values). Ballistic weapons and missiles draw on magazines of their size; a
 // missile attack can be met with Countermeasures (Navigator, 1 Tempo: Disadvantage).
-// Usage: node tools/av-sim-death.mjs [fights per row, default 2000] [two]   (two: against 2 Scout Destroyers)
+// Usage: node tools/av-sim-death.mjs [fights per row, default 2000] [two|as2]   (two: against 2 Scout Destroyers;
+//        as2: against 2 Assault Scouts (CR))
 // Older header from the Brine sim follows.
 // reports hit rates, rounds to Disable, Tempo and Strain. Two rule sets:
 //   old: Station Check = skill modifier (PC) or crew rating + ship PB; Maneuver = Bonus Action, 1 Tempo; no Proficiency Actions
@@ -285,7 +286,7 @@ function makeCustom(def, side, pos) {
   const s = def;
   const ship = { name: s.name, side, q: pos.q, r: pos.r, f: pos.f, ac: s.ac, hp: s.hp, mt: s.mt, speedMax: s.speed, pb: 2,
     sizeN: 2, dexmod: s.dexmod ?? 5, stationBonus: s.stationBonus ?? {}, ammo: { ...(s.ammo ?? {}) },
-    weapons: s.weapons.map(w => ({ ...w })), deflector: s.deflector ? 5 : 0,
+    weapons: s.weapons.map(w => ({ ...w })), deflector: (typeof s.deflector === "number") ? s.deflector : (s.deflector ? 5 : 0),
     ablative: s.ablative ?? 0, ablativeMax: s.ablative ?? 0, ablativeRegen: s.ablativeRegen ?? 0,
     tempo: 0, strain: 0, speed: 0, bands: 0, turns: 0, mishaps: [], hitsOnArmor: 0,
     crew: s.crew.map(c => ({ ...c, hasProf: c.kind === "pc" && !c.noProf })), disabled: false, acBonus: 0,
@@ -353,8 +354,18 @@ function row(rating, far, n) {
 }
 // ---- two Scout Destroyers against the Eleventh Hour (John, 2026-12-13) ----
 // The Eleventh Hour wins when both Scouts are dead; the Scouts win when the Eleventh Hour is dead.
+// Assault Scout (CR), Colonial Republic build (John, 2026-12-13): Blaster weapons (no ammunition), Tiny Deflector
+// (3 charges per facing) and Tiny Light Ablative (2 HP, regen 1).
+function assaultScoutCR(rating) {
+  return { name: "Assault Scout (CR)", ac: 18, hp: 36, mt: 12, speed: 9, dexmod: 5, deflector: 3, ablative: 2, ablativeRegen: 1,
+    weapons: [{ name: "Blaster Bolter (Small)", facing: "bow", range: "Short–Long", dmg: "2d4", delivery: "Bolter", size: "Small" },
+      ...["aft", "port", "starboard"].map(f => ({ name: "Blaster Lance (Tiny)", facing: f, range: "PB–Short", dmg: "1d6", delivery: "Lance", size: "Tiny" }))],
+    crew: ["deck", "commander", "helmsman", "navigator", "engineer", "gunner"].map(NPC(rating)) };
+}
+let ENEMY = "sd";
 function duel2(rating, far) {
-  const [ehDef, sdDef] = ships(rating);
+  const [ehDef, sdDef0] = ships(rating);
+  const sdDef = ENEMY === "as" ? assaultScoutCR(rating) : sdDef0;
   const A = makeCustom(ehDef, "A", { q: 0, r: 2, f: 0 });
   // The Scouts start side by side ahead of the Eleventh Hour, facing it: 4 hexes (or 9) out, two hexes apart.
   const B1 = makeCustom({ ...sdDef, name: "Scout 1" }, "B", far ? { q: -1, r: -6, f: 3 } : { q: -1, r: -1, f: 3 });
@@ -394,6 +405,7 @@ function row2(rating, far, n) {
 
 const N = Number(process.argv[2]) || 2000;
 const out = [];
-if ( process.argv[3] === "two" ) { for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row2(rating, far, N)); }
+if ( process.argv[3] === "as2" ) { ENEMY = "as"; for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row2(rating, far, N)); }
+else if ( process.argv[3] === "two" ) { for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row2(rating, far, N)); }
 else for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row(rating, far, N));
 console.log(JSON.stringify(out, null, 1));
