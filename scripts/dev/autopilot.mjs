@@ -469,7 +469,7 @@ async function fighterTurn(tok) {
 export const START = {
   // John's starting positions (2026-10-26): the fighters come in from long range.
   "M1-34 Assault Destroyer": [{ i: 16, j: 23, rot: 0 }],
-  "S.S. Swiffer": [{ i: 16, j: 24, rot: 0 }],
+  "C1-24 S.S. Swiffer": [{ i: 16, j: 24, rot: 0 }],
   "M1-18 Fighter": [{ i: 11, j: 42 }, { i: 10, j: 43 }, { i: 9, j: 44 }, { i: 11, j: 44 }, { i: 11, j: 45 }].map(p => ({ ...p, rot: 240 }))
 };
 export async function reset({ keepPositions = false } = {}) {
