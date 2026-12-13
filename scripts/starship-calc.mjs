@@ -43,9 +43,9 @@ export const AMMO_COST = { missile: 6, round: 1 };
 
 /** Rows whose stats are not multiplied by quantity (rows 5-9 on the sheet). */
 const NO_QTY = new Set(["shipClass", "material", "descriptor", "shipType"]);
-/** Rows where extra units are redundancy: stats once, +REDUNDANT_MT MT per extra unit. */
+/** Rows where extra units are redundancy: stats once. Extra drives add +REDUNDANT_MT MT each (John, 2026-12-12). */
 const REDUNDANT = new Set(["propulsion", "power"]);
-export const REDUNDANT_MT = 2;
+export const REDUNDANT_MT = 1;
 
 export const FACINGS = ["bow", "port", "starboard", "aft"];
 /** Gunnery Stations can also sit on the bridge (Command & Control): one fire control for the ship. */
@@ -185,7 +185,7 @@ export function computeShip(parts, { hitChance = 0.6, tons = 0, troops = 0, dims
 
   // Row 40 totals.
   const t = Object.fromEntries(SUM_KEYS.map(k => [k, 0]));
-  let produced = 0, needed = 0, used = 0, brigBlocks = 0, bonusComp = 0;
+  let produced = 0, needed = 0, used = 0, brigBlocks = 0, bonusComp = 0, extraDrives = 0;
   const freeStations = {};
   // Automated descriptor (John, 2026-10-12): the hull maintains itself, so there is no deck crew.
   const automated = hasDescriptor(parts, "Automated");
@@ -205,7 +205,9 @@ export function computeShip(parts, { hitChance = 0.6, tons = 0, troops = 0, dims
       let v = (k === "power") ? partPower(p.c, budget) : num(p.c.stats?.[k]);
       if ( (k === "crew") && (role || (p.station === "none")) ) continue;
       if ( (k === "crew") && automated && (p.c.slot === "shipClass") ) continue;
-      if ( (k === "mt") && REDUNDANT.has(p.c.slot) ) v += REDUNDANT_MT * (n - 1);
+      // MT (John, 2026-12-12): each part counts once, whatever its quantity; extra drives are added after
+      // the total is rounded (below).
+      if ( k === "mt" ) { if ( p.c.slot === "propulsion" ) extraDrives += n - 1; if ( v ) t.mt += v; continue; }
       if ( !v ) continue;
       if ( k === "compartments" ) {
         // A fraction is a share of the class budget (-0.125 = 12.5%), rounded up, at least 1.
@@ -231,7 +233,12 @@ export function computeShip(parts, { hitChance = 0.6, tons = 0, troops = 0, dims
   // Descriptor HP is a percentage of the hull's HP (John, 2026-10-12): Light -10%, Beefy +20%, ...
   // At least 1 HP per Hit Die.
   const baseHp = t.hpBonus + hitDie + (hitDice - 1) * (hitDie / 2 + 0.5) + hitDice * mod(t.con);
-  const hp = Math.max(Math.max(1, hitDice), round(baseHp * (1 + t.hpPct)));  // row 57
+  // MT (John, 2026-12-12): the sum of the parts' contributions (half their Mishap values, decimals allowed),
+  // rounded up, then +1 per extra drive. HP = the hull's HP + MT.
+  const mt = Math.max(0, Math.ceil(t.mt - 1e-9)) + extraDrives;
+  t.mt = mt;
+  const hullHp = Math.max(Math.max(1, hitDice), round(baseHp * (1 + t.hpPct)));  // row 57
+  const hp = hullHp + mt;
 
   // Possible Mishaps: the ship type's list plus every installed component's list.
   const mishapNames = [...new Set(parts.flatMap(p => p.c.mishaps ?? []).map(m => MISHAP_ALIASES[m] ?? m))]
