@@ -1,0 +1,2602 @@
+{
+  "name": "BLX-9",
+  "type": "npc",
+  "folder": "gVrjkEDGH3bm8dy3",
+  "img": "modules/fvtt-neon-odyssey/assets/tokens/tep/blx-9.webp",
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 8,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "dex": {
+        "value": 14,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "con": {
+        "value": 12,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "int": {
+        "value": 10,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "wis": {
+        "value": 12,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "cha": {
+        "value": 6,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": 13,
+        "calc": "flat"
+      },
+      "hp": {
+        "value": 11,
+        "max": 11,
+        "temp": 0,
+        "tempmax": 0,
+        "formula": ""
+      },
+      "movement": {
+        "walk": "25",
+        "units": "ft",
+        "hover": false,
+        "ignoredDifficultTerrain": []
+      },
+      "init": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonus": ""
+      },
+      "attunement": {
+        "max": 3
+      },
+      "senses": {
+        "ranges": {
+          "blindsight": null,
+          "darkvision": null,
+          "tremorsense": null,
+          "truesight": null
+        },
+        "units": null,
+        "special": ""
+      },
+      "spellcasting": "",
+      "exhaustion": 0,
+      "concentration": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "save": ""
+        },
+        "limit": 1
+      },
+      "loyalty": {},
+      "hd": {
+        "spent": 0
+      },
+      "death": {
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "success": 0,
+        "failure": 0,
+        "bonuses": {
+          "save": ""
+        }
+      },
+      "price": {
+        "value": null,
+        "denomination": "gp"
+      },
+      "spell": {
+        "level": 0
+      }
+    },
+    "details": {
+      "cr": 0.25,
+      "type": {
+        "value": "construct"
+      },
+      "biography": {
+        "value": "<p>A squat K&amp;R range-safety targeting droid on loan from the test range: a barrel-shaped body, one red optic, two manipulator arms built for gun yokes. It cannot fight outside a gun station and refers to every target as \"the hazard\".</p>",
+        "public": ""
+      },
+      "alignment": "",
+      "ideal": "",
+      "bond": "",
+      "flaw": "",
+      "race": null,
+      "habitat": {
+        "value": [],
+        "custom": ""
+      },
+      "treasure": {
+        "value": []
+      }
+    },
+    "traits": {
+      "size": "sm",
+      "di": {
+        "value": [
+          "poison"
+        ],
+        "custom": "",
+        "bypasses": []
+      },
+      "ci": {
+        "value": [
+          "poisoned",
+          "exhaustion"
+        ],
+        "custom": ""
+      },
+      "dr": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dv": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dm": {
+        "amount": {},
+        "bypasses": []
+      },
+      "languages": {
+        "value": [],
+        "custom": "",
+        "communication": {}
+      },
+      "important": false
+    },
+    "skills": {
+      "prc": {
+        "value": 1,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      }
+    },
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "bonuses": {
+      "mwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "msak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rsak": {
+        "attack": "",
+        "damage": ""
+      },
+      "abilities": {
+        "check": "",
+        "save": "",
+        "skill": ""
+      },
+      "spell": {
+        "dc": ""
+      }
+    },
+    "tools": {},
+    "spells": {
+      "spell1": {
+        "value": 0
+      },
+      "spell2": {
+        "value": 0
+      },
+      "spell3": {
+        "value": 0
+      },
+      "spell4": {
+        "value": 0
+      },
+      "spell5": {
+        "value": 0
+      },
+      "spell6": {
+        "value": 0
+      },
+      "spell7": {
+        "value": 0
+      },
+      "spell8": {
+        "value": 0
+      },
+      "spell9": {
+        "value": 0
+      },
+      "pact": {
+        "value": 0
+      }
+    },
+    "resources": {
+      "legact": {
+        "max": 0,
+        "spent": 0
+      },
+      "legres": {
+        "max": 0,
+        "spent": 0
+      },
+      "lair": {
+        "value": false,
+        "initiative": null,
+        "inside": false
+      }
+    },
+    "source": {
+      "revision": 1,
+      "rules": "2024"
+    }
+  },
+  "prototypeToken": {
+    "name": "BLX-9",
+    "actorLink": true,
+    "disposition": 1,
+    "displayName": 30,
+    "texture": {
+      "src": "modules/fvtt-neon-odyssey/assets/tokens/tep/blx-9-token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "adventure": "5LGT-1",
+      "role": "companion",
+      "crewRole": "Gunner"
+    }
+  },
+  "_id": "U5ZhRfShaBUmx2bJ",
+  "items": [
+    {
+      "name": "Crew Role: Any Station",
+      "type": "feat",
+      "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+      "folder": "axxVfak5NalBUGhk",
+      "system": {
+        "type": {
+          "value": "crewRole",
+          "subtype": ""
+        },
+        "description": {
+          "value": "<p>Any crewed station can take these actions. On its turn, every station either Gains Tempo or takes one of its actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Gain Tempo</strong></td><td style=\"text-align:center\">+Prof.</td><td>Choose any skill you can justify and describe how it readies the ship. DC = current Tempo (minimum 8). On a success, add 2 Tempo. On a failure, add 1 Strain. A critical adds 1 Tempo; a fumble adds 1 Strain.</td></tr><tr><td><strong>Correct</strong></td><td style=\"text-align:center\">—</td><td>Leave your station: you can’t Correct after acting there this turn, and you take no Action, Bonus Action or Reaction there until your ship’s next turn. Make the check the Mishap names. When the Mishap reaches 0 HP, remove its token and Strain by the Mishap's tier (Minor 2, Standard 5, Major 10, Critical 15, Catastrophic 25).</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Shore Up</strong> (Action, 1 Tempo; deck crew only). Brace bulkheads and patch breaches: remove 1 Strain.</p><p><strong>Fire Suppression</strong> (Action, 2 Tempo; deck crew only). Without leaving your station, knock one Fire on the ship down a level (Catastrophic, Critical, Major, Fire, Minor, out): the Fire you have targeted, else the worst one. Fire spreads, so put it out first.</p><h3>Deck Hand Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station as a Deck Hand (Any Station alone). Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Rigging Run</strong></td><td><em>You swing, vault and slide from one emergency to the next.</em> Gain 1 Tempo and reduce Strain by your Dexterity modifier (minimum 1).</td></tr><tr><td>Animal Handling</td><td><strong>Easy, Girl</strong></td><td><em>You talk the ship down like a spooked horse.</em> Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).</td></tr><tr><td>Athletics</td><td><strong>Stay Put!</strong></td><td><em>You use your body to manhandle something that is threatening to break loose.</em> Gain 2 Tempo and reduce Strain by 1.</td></tr><tr><td>History</td><td><strong>Old Ship's Bones</strong></td><td><em>You know where this class of ship always breaks, and you get there first.</em> Gain 1 Tempo and reduce Strain by 2.</td></tr><tr><td>Insight</td><td><strong>Gut Feeling</strong></td><td><em>You fix it before it breaks.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Investigation</td><td><strong>Find the Leak</strong></td><td><em>Follow the hiss to the source.</em> Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 2).</td></tr><tr><td>Perception</td><td><strong>Loose Bolt</strong></td><td><em>You spot the weak plate before it goes.</em> Gain 1 Tempo; the next time the ship takes damage this round, reduce that damage by twice your PB.</td></tr><tr><td>Performance</td><td><strong>Work Song</strong></td><td><em>Everybody pulls on three.</em> Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1).</td></tr><tr><td>Survival</td><td><strong>Make Do</strong></td><td><em>Duct tape and a prayer.</em> Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).</td></tr></tbody></table>",
+          "chat": ""
+        },
+        "activities": {
+          "NOcaGainTempo000": {
+            "_id": "NOcaGainTempo000",
+            "type": "utility",
+            "name": "Gain Tempo",
+            "sort": 100000,
+            "activation": {
+              "type": "special",
+              "value": null,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Gain: +2.</strong> Choose any skill you can justify and describe how it readies the ship. DC = current Tempo (minimum 8). On a success, add 2 Tempo. On a failure, add 1 Strain. A critical adds 1 Tempo; a fumble adds 1 Strain."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaCorrect00000": {
+            "_id": "NOcaCorrect00000",
+            "type": "utility",
+            "name": "Correct",
+            "sort": 200000,
+            "activation": {
+              "type": "special",
+              "value": null,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>No cost.</strong> Leave your station: you can’t Correct after acting there this turn, and you take no Action, Bonus Action or Reaction there until your ship’s next turn. Make the check the Mishap names. When the Mishap reaches 0 HP, remove its token and Strain by the Mishap's tier (Minor 2, Standard 5, Major 10, Critical 15, Catastrophic 25)."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaShoreUp00000": {
+            "_id": "NOcaShoreUp00000",
+            "type": "utility",
+            "name": "Shore Up",
+            "sort": 300000,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Cost: 1.</strong> Remove 1 Strain. Deck crew only."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaFireSuppress": {
+            "_id": "NOcaFireSuppress",
+            "type": "utility",
+            "name": "Fire Suppression",
+            "sort": 400000,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Cost: 2.</strong> From your station, knock one Fire down a level (your targeted Fire, else the worst). Deck crew only."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckRigging0": {
+            "_id": "NOpaDeckRigging0",
+            "type": "utility",
+            "name": "Rigging Run",
+            "sort": 201000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Acrobatics), bonus action, no Tempo.</strong> Acrobatics check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Dexterity modifier (minimum 1). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckRigging0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckEasyGirl": {
+            "_id": "NOpaDeckEasyGirl",
+            "type": "utility",
+            "name": "Easy, Girl",
+            "sort": 202000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Animal Handling), bonus action, no Tempo.</strong> Animal Handling check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckEasyGirl"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckStayPut0": {
+            "_id": "NOpaDeckStayPut0",
+            "type": "utility",
+            "name": "Stay Put!",
+            "sort": 203000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Athletics), bonus action, no Tempo.</strong> Athletics check against the ship's Tempo (minimum 8). On a success: Gain 2 Tempo and reduce Strain by 1. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckStayPut0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckBones000": {
+            "_id": "NOpaDeckBones000",
+            "type": "utility",
+            "name": "Old Ship's Bones",
+            "sort": 204000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (History), bonus action, no Tempo.</strong> History check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by 2. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckBones000"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckGutFeel0": {
+            "_id": "NOpaDeckGutFeel0",
+            "type": "utility",
+            "name": "Gut Feeling",
+            "sort": 205000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Insight), bonus action, no Tempo.</strong> Insight check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by 1. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckGutFeel0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckLeak0000": {
+            "_id": "NOpaDeckLeak0000",
+            "type": "utility",
+            "name": "Find the Leak",
+            "sort": 206000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Investigation), bonus action, no Tempo.</strong> Investigation check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 2). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckLeak0000"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckLooseBlt": {
+            "_id": "NOpaDeckLooseBlt",
+            "type": "utility",
+            "name": "Loose Bolt",
+            "sort": 207000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Perception), bonus action, no Tempo.</strong> Perception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the next time the ship takes damage this round, reduce that damage by twice your PB. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckLooseBlt"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckWorkSong": {
+            "_id": "NOpaDeckWorkSong",
+            "type": "utility",
+            "name": "Work Song",
+            "sort": 208000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Performance), bonus action, no Tempo.</strong> Performance check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckWorkSong"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckMakeDo00": {
+            "_id": "NOpaDeckMakeDo00",
+            "type": "utility",
+            "name": "Make Do",
+            "sort": 209000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Survival), bonus action, no Tempo.</strong> Survival check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckMakeDo00"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          }
+        },
+        "source": {
+          "book": "Paradox 5E",
+          "custom": "Starship Operations",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "advancement": {},
+        "identifier": "crew-role-any-station",
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "items": [],
+          "repeatable": false
+        },
+        "properties": [],
+        "requirements": ""
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "crewRole": "any",
+          "costs": {
+            "NOcaGainTempo000": {
+              "gainTempo": true
+            },
+            "NOcaCorrect00000": {
+              "tempo": 0
+            },
+            "NOcaShoreUp00000": {
+              "tempo": 1,
+              "strainDelta": -1
+            },
+            "NOcaFireSuppress": {
+              "tempo": 2
+            },
+            "NOpaDeckRigging0": {
+              "tempo": 0,
+              "prof": "NOpaDeckRigging0"
+            },
+            "NOpaDeckEasyGirl": {
+              "tempo": 0,
+              "prof": "NOpaDeckEasyGirl"
+            },
+            "NOpaDeckStayPut0": {
+              "tempo": 0,
+              "prof": "NOpaDeckStayPut0"
+            },
+            "NOpaDeckBones000": {
+              "tempo": 0,
+              "prof": "NOpaDeckBones000"
+            },
+            "NOpaDeckGutFeel0": {
+              "tempo": 0,
+              "prof": "NOpaDeckGutFeel0"
+            },
+            "NOpaDeckLeak0000": {
+              "tempo": 0,
+              "prof": "NOpaDeckLeak0000"
+            },
+            "NOpaDeckLooseBlt": {
+              "tempo": 0,
+              "prof": "NOpaDeckLooseBlt"
+            },
+            "NOpaDeckWorkSong": {
+              "tempo": 0,
+              "prof": "NOpaDeckWorkSong"
+            },
+            "NOpaDeckMakeDo00": {
+              "tempo": 0,
+              "prof": "NOpaDeckMakeDo00"
+            }
+          },
+          "roleVersion": 2
+        },
+        "core": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcrewRoleAny000"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcrewRoleAny000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1797183263496,
+        "modifiedTime": 1797183263496,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_id": "pBVR9atfybfEHk3u",
+      "sort": 0
+    },
+    {
+      "name": "Crew Role: Gunner",
+      "type": "feat",
+      "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+      "folder": "axxVfak5NalBUGhk",
+      "system": {
+        "type": {
+          "value": "crewRole",
+          "subtype": ""
+        },
+        "description": {
+          "value": "<p><em>Fire control.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions. Weapon attacks use the same bonus; damage adds the ship’s PB.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Fire</strong></td><td style=\"text-align:center\">1</td><td>Attack with one weapon crewed at this station.</td></tr><tr><td><strong>Suppressing Fire</strong></td><td style=\"text-align:center\">1</td><td>One enemy's next attack has disadvantage.</td></tr><tr><td><strong>Aimed Shot</strong></td><td style=\"text-align:center\">2</td><td>Fire with advantage.</td></tr><tr><td><strong>Empowered Shot</strong></td><td style=\"text-align:center\">4</td><td>Fire with advantage. On a hit, add one extra damage die.</td></tr><tr><td><strong>Let 'em Have It!</strong></td><td style=\"text-align:center\">2 (bonus)</td><td>Fire one weapon slaved to this station that hasn’t fired this round.</td></tr><tr><td><strong>Shoot it Down</strong></td><td style=\"text-align:center\">— (reaction)</td><td>When an enemy torpedo moves to Short range or closer of your ship (whatever its target, so escorts can defend other ships), inside the facing of a weapon crewed at this station, attack it with that weapon. Torpedoes are AC 16 with 5 HP: a hit for 5 or more destroys it before it reaches Point Blank. Once per round. A pilot uses this with the weapons the pilot fires.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Sea Legs</strong></td><td><em>The deck pitches, your aim doesn't.</em> Gain 1 Tempo, and your next hit this turn adds your Dexterity modifier to its damage.</td></tr><tr><td>Athletics</td><td><strong>Golden Arm</strong></td><td><em>You have spent much of your life playing sports. You understand trajectories and ranges better than most.</em> Gain 1 Tempo, and you can make one weapon attack without spending Tempo.</td></tr><tr><td>Computer Interface</td><td><strong>Hard Lock</strong></td><td>Gain 1 Tempo; choose a target. The first hit on it from your ship before your next turn also knocks out one of its systems (weapons, engines or sensors, your choice) until the end of its next turn.</td></tr><tr><td>Deception</td><td><strong>Fake Lock</strong></td><td><em>Paint them, then don't fire.</em> Gain 1 Tempo; the target ship can't take Reactions (such as Countermeasures or Shoot it Down) until its next turn.</td></tr><tr><td>History</td><td><strong>Known Weak Point</strong></td><td><em>Every ship of that class has the same seam.</em> Gain 1 Tempo; your next hit this turn is a critical hit on a roll of 19 or 20.</td></tr><tr><td>Insight</td><td><strong>Lead the Target</strong></td><td><em>You shoot where they're going to be.</em> Gain 1 Tempo, and add your PB to your next attack roll this turn.</td></tr><tr><td>Intimidation</td><td><strong>Warning Shot</strong></td><td><em>Across the bow.</em> Gain 1 Tempo, and the enemy ship loses 1 Tempo. A ship that is outmatched may flee or surrender (GM's call).</td></tr><tr><td>Perception</td><td><strong>Eagle Eye</strong></td><td>Gain 1 Tempo; your next hit this turn deals extra damage equal to your Wisdom modifier.</td></tr><tr><td>Religion</td><td><strong>It Is the Way</strong></td><td><em>You don't need to see it. You fire on faith.</em> Gain 1 Tempo; your next attack this turn adds your Wisdom modifier to the attack roll and to the damage.</td></tr><tr><td>Sleight of Hand</td><td><strong>Quick Hands</strong></td><td><em>Reloads are for people who stop shooting.</em> Gain 1 Tempo; your next weapon attack this turn costs 1 less Tempo (minimum 0).</td></tr><tr><td>Survival</td><td><strong>Patient Shot</strong></td><td><em>Breathe out, then squeeze.</em> Gain 1 Tempo; your next hit this turn deals one extra die of the weapon's damage.</td></tr></tbody></table>",
+          "chat": ""
+        },
+        "activities": {
+          "NOcaFire00000000": {
+            "_id": "NOcaFire00000000",
+            "type": "utility",
+            "name": "Fire",
+            "sort": 100000,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Cost: 1.</strong> Attack with one weapon crewed at this station."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaSuppressingF": {
+            "_id": "NOcaSuppressingF",
+            "type": "utility",
+            "name": "Suppressing Fire",
+            "sort": 200000,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Cost: 1.</strong> One enemy's next attack has disadvantage."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaAimedShot000": {
+            "_id": "NOcaAimedShot000",
+            "type": "utility",
+            "name": "Aimed Shot",
+            "sort": 300000,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Cost: 2.</strong> Fire with advantage."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaEmpoweredSho": {
+            "_id": "NOcaEmpoweredSho",
+            "type": "utility",
+            "name": "Empowered Shot",
+            "sort": 400000,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Cost: 4.</strong> Fire with advantage. On a hit, add one extra damage die."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaShootitDown0": {
+            "_id": "NOcaShootitDown0",
+            "type": "utility",
+            "name": "Shoot it Down",
+            "sort": 500000,
+            "activation": {
+              "type": "reaction",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>No cost (reaction).</strong> When an enemy torpedo moves to Short range or closer of your ship (whatever its target, so escorts can defend other ships), inside the facing of a weapon crewed at this station, attack it with that weapon. Torpedoes are AC 16 with 5 HP: a hit for 5 or more destroys it before it reaches Point Blank. Once per round. A pilot uses this with the weapons the pilot fires."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaLetEmHaveIt0": {
+            "_id": "NOcaLetEmHaveIt0",
+            "type": "utility",
+            "name": "Let 'em Have It!",
+            "sort": 300001,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Cost: 2 (bonus action).</strong> Fire one weapon slaved to this station that hasn’t fired this round."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunSeaLegs00": {
+            "_id": "NOpaGunSeaLegs00",
+            "type": "utility",
+            "name": "Sea Legs",
+            "sort": 201000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Acrobatics), bonus action, no Tempo.</strong> Acrobatics check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and your next hit this turn adds your Dexterity modifier to its damage. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunSeaLegs00"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunGoldenArm": {
+            "_id": "NOpaGunGoldenArm",
+            "type": "utility",
+            "name": "Golden Arm",
+            "sort": 202000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Athletics), bonus action, no Tempo.</strong> Athletics check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and you can make one weapon attack without spending Tempo. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunGoldenArm"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunHardLock0": {
+            "_id": "NOpaGunHardLock0",
+            "type": "utility",
+            "name": "Hard Lock",
+            "sort": 203000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Computer Interface), bonus action, no Tempo.</strong> Computer Interface check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; choose a target. The first hit on it from your ship before your next turn also knocks out one of its systems (weapons, engines or sensors, your choice) until the end of its next turn. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunHardLock0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunFakeLock0": {
+            "_id": "NOpaGunFakeLock0",
+            "type": "utility",
+            "name": "Fake Lock",
+            "sort": 204000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Deception), bonus action, no Tempo.</strong> Deception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the target ship can't take Reactions (such as Countermeasures or Shoot it Down) until its next turn. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunFakeLock0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunWeakPoint": {
+            "_id": "NOpaGunWeakPoint",
+            "type": "utility",
+            "name": "Known Weak Point",
+            "sort": 205000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (History), bonus action, no Tempo.</strong> History check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; your next hit this turn is a critical hit on a roll of 19 or 20. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunWeakPoint"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunLeadTarg0": {
+            "_id": "NOpaGunLeadTarg0",
+            "type": "utility",
+            "name": "Lead the Target",
+            "sort": 206000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Insight), bonus action, no Tempo.</strong> Insight check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and add your PB to your next attack roll this turn. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunLeadTarg0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunWarnShot0": {
+            "_id": "NOpaGunWarnShot0",
+            "type": "utility",
+            "name": "Warning Shot",
+            "sort": 207000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Intimidation), bonus action, no Tempo.</strong> Intimidation check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo, and the enemy ship loses 1 Tempo. A ship that is outmatched may flee or surrender (GM's call). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunWarnShot0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunEagleEye0": {
+            "_id": "NOpaGunEagleEye0",
+            "type": "utility",
+            "name": "Eagle Eye",
+            "sort": 208000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Perception), bonus action, no Tempo.</strong> Perception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; your next hit this turn deals extra damage equal to your Wisdom modifier. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunEagleEye0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunTheWay000": {
+            "_id": "NOpaGunTheWay000",
+            "type": "utility",
+            "name": "It Is the Way",
+            "sort": 209000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Religion), bonus action, no Tempo.</strong> Religion check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; your next attack this turn adds your Wisdom modifier to the attack roll and to the damage. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunTheWay000"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunQuickHand": {
+            "_id": "NOpaGunQuickHand",
+            "type": "utility",
+            "name": "Quick Hands",
+            "sort": 210000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Sleight of Hand), bonus action, no Tempo.</strong> Sleight of Hand check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; your next weapon attack this turn costs 1 less Tempo (minimum 0). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunQuickHand"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaGunPatient00": {
+            "_id": "NOpaGunPatient00",
+            "type": "utility",
+            "name": "Patient Shot",
+            "sort": 211000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Survival), bonus action, no Tempo.</strong> Survival check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; your next hit this turn deals one extra die of the weapon's damage. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaGunPatient00"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          }
+        },
+        "source": {
+          "book": "Paradox 5E",
+          "custom": "Starship Operations",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "advancement": {},
+        "identifier": "crew-role-gunner",
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "items": [],
+          "repeatable": false
+        },
+        "properties": [],
+        "requirements": ""
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "crewRole": "gunner",
+          "costs": {
+            "NOcaFire00000000": {
+              "tempo": 1
+            },
+            "NOcaSuppressingF": {
+              "tempo": 1
+            },
+            "NOcaAimedShot000": {
+              "tempo": 2
+            },
+            "NOcaEmpoweredSho": {
+              "tempo": 4
+            },
+            "NOcaShootitDown0": {
+              "tempo": 0
+            },
+            "NOcaLetEmHaveIt0": {
+              "tempo": 2
+            },
+            "NOpaGunSeaLegs00": {
+              "tempo": 0,
+              "prof": "NOpaGunSeaLegs00"
+            },
+            "NOpaGunGoldenArm": {
+              "tempo": 0,
+              "prof": "NOpaGunGoldenArm"
+            },
+            "NOpaGunHardLock0": {
+              "tempo": 0,
+              "prof": "NOpaGunHardLock0"
+            },
+            "NOpaGunFakeLock0": {
+              "tempo": 0,
+              "prof": "NOpaGunFakeLock0"
+            },
+            "NOpaGunWeakPoint": {
+              "tempo": 0,
+              "prof": "NOpaGunWeakPoint"
+            },
+            "NOpaGunLeadTarg0": {
+              "tempo": 0,
+              "prof": "NOpaGunLeadTarg0"
+            },
+            "NOpaGunWarnShot0": {
+              "tempo": 0,
+              "prof": "NOpaGunWarnShot0"
+            },
+            "NOpaGunEagleEye0": {
+              "tempo": 0,
+              "prof": "NOpaGunEagleEye0"
+            },
+            "NOpaGunTheWay000": {
+              "tempo": 0,
+              "prof": "NOpaGunTheWay000"
+            },
+            "NOpaGunQuickHand": {
+              "tempo": 0,
+              "prof": "NOpaGunQuickHand"
+            },
+            "NOpaGunPatient00": {
+              "tempo": 0,
+              "prof": "NOpaGunPatient00"
+            }
+          },
+          "roleVersion": 2
+        },
+        "core": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcrewRoleGun000"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcrewRoleGun000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1797183263496,
+        "modifiedTime": 1797183263496,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_id": "5yYccsLyTGid7IxT",
+      "sort": 0
+    }
+  ],
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 1,
+    "30L3FC4aX0Mz5BDU": 3,
+    "wOtDLVyMQYwHFcTz": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1796525950456,
+    "modifiedTime": 1796525950456,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  }
+}

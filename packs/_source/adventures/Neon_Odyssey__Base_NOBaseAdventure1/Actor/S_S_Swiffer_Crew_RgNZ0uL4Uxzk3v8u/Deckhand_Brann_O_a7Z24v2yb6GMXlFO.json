@@ -1,0 +1,4798 @@
+{
+  "name": "Deckhand Brann Okoro",
+  "type": "character",
+  "folder": "RgNZ0uL4Uxzk3v8u",
+  "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_volcar.webp",
+  "prototypeToken": {
+    "actorLink": true,
+    "disposition": 1,
+    "texture": {
+      "src": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_volcar.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 30,
+    "name": "Deckhand Brann Okoro",
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "_id": "a7Z24v2yb6GMXlFO",
+  "system": {
+    "currency": {
+      "pp": 0,
+      "gp": 15,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "abilities": {
+      "str": {
+        "value": 16,
+        "proficient": 1,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "dex": {
+        "value": 13,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "con": {
+        "value": 16,
+        "proficient": 1,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "int": {
+        "value": 8,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "wis": {
+        "value": 12,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "cha": {
+        "value": 10,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      }
+    },
+    "bonuses": {
+      "mwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "msak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rsak": {
+        "attack": "",
+        "damage": ""
+      },
+      "abilities": {
+        "check": "",
+        "save": "",
+        "skill": ""
+      },
+      "spell": {
+        "dc": ""
+      }
+    },
+    "skills": {
+      "acr": {
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 1,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ani": {
+        "ability": "wis",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "arc": {
+        "ability": "int",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ath": {
+        "ability": "str",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 1,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "dec": {
+        "ability": "cha",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "his": {
+        "ability": "int",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ins": {
+        "ability": "wis",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "itm": {
+        "ability": "cha",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "inv": {
+        "ability": "int",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "med": {
+        "ability": "wis",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "nat": {
+        "ability": "int",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "prc": {
+        "ability": "wis",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 1,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "prf": {
+        "ability": "cha",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "per": {
+        "ability": "cha",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "rel": {
+        "ability": "int",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "slt": {
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ste": {
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "sur": {
+        "ability": "wis",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "value": 1,
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      }
+    },
+    "tools": {
+      "mechanicstools": {
+        "value": 1,
+        "ability": "int",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "check": ""
+        }
+      },
+      "technologytoolkit": {
+        "value": 1,
+        "ability": "int",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "check": ""
+        }
+      }
+    },
+    "spells": {
+      "spell1": {
+        "value": 0
+      },
+      "spell2": {
+        "value": 0
+      },
+      "spell3": {
+        "value": 0
+      },
+      "spell4": {
+        "value": 0
+      },
+      "spell5": {
+        "value": 0
+      },
+      "spell6": {
+        "value": 0
+      },
+      "spell7": {
+        "value": 0
+      },
+      "spell8": {
+        "value": 0
+      },
+      "spell9": {
+        "value": 0
+      },
+      "pact": {
+        "value": 0
+      }
+    },
+    "attributes": {
+      "ac": {
+        "calc": "unarmoredBarb",
+        "flat": null
+      },
+      "init": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonus": ""
+      },
+      "movement": {
+        "units": null,
+        "hover": false,
+        "ignoredDifficultTerrain": []
+      },
+      "attunement": {
+        "max": 3
+      },
+      "senses": {
+        "ranges": {
+          "blindsight": null,
+          "darkvision": null,
+          "tremorsense": null,
+          "truesight": null
+        },
+        "units": null,
+        "special": ""
+      },
+      "spellcasting": "",
+      "exhaustion": 0,
+      "concentration": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "save": ""
+        },
+        "limit": 1
+      },
+      "loyalty": {},
+      "hp": {
+        "max": null,
+        "temp": 0,
+        "tempmax": 0,
+        "value": 25,
+        "bonuses": {}
+      },
+      "death": {
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "success": 0,
+        "failure": 0,
+        "bonuses": {
+          "save": ""
+        }
+      },
+      "inspiration": false
+    },
+    "bastion": {
+      "name": "",
+      "description": ""
+    },
+    "details": {
+      "biography": {
+        "value": "",
+        "public": ""
+      },
+      "alignment": "",
+      "ideal": "",
+      "bond": "",
+      "flaw": "",
+      "race": "lA2zX9uPKFwZ8LH1",
+      "background": "rTOsKAa30WAMkyyy",
+      "originalClass": "8DFbMab2G9aNGL0v",
+      "xp": {
+        "value": 300
+      },
+      "appearance": "",
+      "trait": ""
+    },
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dr": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dv": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dm": {
+        "amount": {},
+        "bypasses": []
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "languages": {
+        "value": [
+          "common",
+          "dwarvish",
+          "giant"
+        ],
+        "custom": "",
+        "communication": {}
+      },
+      "weaponProf": {
+        "value": [
+          "sim",
+          "mar"
+        ],
+        "custom": "",
+        "mastery": {
+          "value": [
+            "combathammer",
+            "throwingspear"
+          ],
+          "bonus": []
+        }
+      },
+      "armorProf": {
+        "value": [
+          "lgt",
+          "med",
+          "shl"
+        ],
+        "custom": ""
+      }
+    },
+    "resources": {
+      "primary": {
+        "value": 0,
+        "max": 0,
+        "sr": false,
+        "lr": false,
+        "label": ""
+      },
+      "secondary": {
+        "value": 0,
+        "max": 0,
+        "sr": false,
+        "lr": false,
+        "label": ""
+      },
+      "tertiary": {
+        "value": 0,
+        "max": 0,
+        "sr": false,
+        "lr": false,
+        "label": ""
+      }
+    },
+    "favorites": []
+  },
+  "items": [
+    {
+      "_id": "lA2zX9uPKFwZ8LH1",
+      "name": "Volcar",
+      "type": "race",
+      "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_species_volcar.webp",
+      "system": {
+        "description": {
+          "value": "<p>Volcar (VOAL-car) are a species of earth and fire, with fully elemental bodies of lava that they can melt and solidify at will. Able to sustain themselves entirely on minerals, they are a hearty people who thrive on their volcanic homeworld. Many volcar are fascinated by and study cycles, especially the relationship between destruction and renewal. They are often nomadic, following seasons, currents, patterns, and other natural phases. Some prefer more social or political cycles, getting involved in governments or militaries. Their rocky hide runs a variety of earthen shades from dark obsidian to pale limestone, with a humanoid visage that appears like a chiseled statue or a natural rock formation. Glowing lava forms lines and patterns in their exterior and can ignite at a moment’s notice, turning their whole form red- hot and malleable.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "advancement": {
+          "057bd158f55deed4": {
+            "_id": "057bd158f55deed4",
+            "type": "Size",
+            "configuration": {
+              "sizes": [
+                "med"
+              ]
+            },
+            "level": 0,
+            "title": "",
+            "hint": "Medium (about 6–8 feet tall)",
+            "value": {
+              "size": "med"
+            },
+            "flags": {}
+          },
+          "aaef342faeb44c78": {
+            "_id": "aaef342faeb44c78",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.845085a6971c16f3",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.83acbdfecf9a891d",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.5c15683351f2fe58",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.4eb4af9544986c5b",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.origins.Item.e48b2ca0e1485308",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "aRRmvdj4145Z9Vso": "Compendium.fvtt-neon-odyssey.origins.Item.845085a6971c16f3",
+                "40IjOgIli8slwkpb": "Compendium.fvtt-neon-odyssey.origins.Item.83acbdfecf9a891d",
+                "gvp1dnIAG99V5oUb": "Compendium.fvtt-neon-odyssey.origins.Item.5c15683351f2fe58",
+                "UeZi2e5HjaODKwwO": "Compendium.fvtt-neon-odyssey.origins.Item.4eb4af9544986c5b",
+                "bOoMmqiwkgRCJBSy": "Compendium.fvtt-neon-odyssey.origins.Item.e48b2ca0e1485308"
+              }
+            },
+            "level": 0,
+            "title": "Volcar Traits",
+            "flags": {},
+            "hint": ""
+          }
+        },
+        "movement": {
+          "walk": "30",
+          "units": null,
+          "hover": false,
+          "ignoredDifficultTerrain": []
+        },
+        "senses": {
+          "units": null,
+          "special": "",
+          "ranges": {
+            "darkvision": null,
+            "blindsight": null,
+            "tremorsense": null,
+            "truesight": null
+          }
+        },
+        "type": {
+          "value": "elemental",
+          "custom": "",
+          "subtype": "Volcar"
+        },
+        "identifier": "volcar"
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.origins.Item.c2f07fcf4c65c5d8",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "aRRmvdj4145Z9Vso",
+      "name": "Furnace Metabolism",
+      "type": "feat",
+      "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>You don’t gain Exhaustion levels from dehydration, and you can eat minerals and glass as if they were a similar amount of food.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "type": {
+          "value": "race",
+          "subtype": ""
+        },
+        "identifier": "furnace-metabolism",
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "enchant": {},
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.origins.Item.845085a6971c16f3",
+          "advancementOrigin": "lA2zX9uPKFwZ8LH1.aaef342faeb44c78"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.origins.Item.845085a6971c16f3",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "40IjOgIli8slwkpb",
+      "name": "Hot Lava",
+      "type": "feat",
+      "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>You know the Produce Flame cantrip. Constitution is your spellcasting ability for it.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "type": {
+          "value": "race",
+          "subtype": ""
+        },
+        "identifier": "hot-lava",
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "enchant": {},
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.origins.Item.83acbdfecf9a891d",
+          "advancementOrigin": "lA2zX9uPKFwZ8LH1.aaef342faeb44c78"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.origins.Item.83acbdfecf9a891d",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "gvp1dnIAG99V5oUb",
+      "name": "Igneous Hide",
+      "type": "feat",
+      "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>You have Resistance to Fire damage and Poison damage. You also have Advantage on saving throws you make to avoid or end the Petrified condition or the Poisoned condition.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "type": {
+          "value": "race",
+          "subtype": ""
+        },
+        "identifier": "igneous-hide",
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "enchant": {},
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.origins.Item.5c15683351f2fe58",
+          "advancementOrigin": "lA2zX9uPKFwZ8LH1.aaef342faeb44c78"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.origins.Item.5c15683351f2fe58",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "UeZi2e5HjaODKwwO",
+      "name": "Molten Form",
+      "type": "feat",
+      "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>As a Bonus Action, you can melt your rocky body into lava for 1 minute, until you have the Incapacitated condition, or until you end it early (no action required). For the duration, you have Immunity to Fire damage, you can move through spaces as narrow as 1 foot without spending extra movement to do so, and you can move through a creature’s space as if it were Difficult Terrain. When you move through a creature’s space, you can deal [[/r 1d4]] Fire damage to it. A creature takes this damage only once per turn. The damage increases by [[/r 1d4]] when you reach character levels 5 ([[/r 2d4]]), 11 ([[/r 3d4]]), and 17 ([[/r 4d4]]). Your equipment shapes with your molten form and is unharmed by this transformation. Once you use this Bonus Action, you can’t do so again until you finish a Short or Long Rest.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "type": {
+          "value": "race",
+          "subtype": ""
+        },
+        "identifier": "molten-form",
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "enchant": {},
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.origins.Item.4eb4af9544986c5b",
+          "advancementOrigin": "lA2zX9uPKFwZ8LH1.aaef342faeb44c78"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.origins.Item.4eb4af9544986c5b",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "bOoMmqiwkgRCJBSy",
+      "name": "Solidified Obsidian",
+      "type": "feat",
+      "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>When you are hit by an attack roll, you can take a Reaction to add your Proficiency Bonus to your AC against that attack, possibly causing it to miss. You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "type": {
+          "value": "race",
+          "subtype": ""
+        },
+        "identifier": "solidified-obsidian",
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "enchant": {},
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.origins.Item.e48b2ca0e1485308",
+          "advancementOrigin": "lA2zX9uPKFwZ8LH1.aaef342faeb44c78"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.origins.Item.e48b2ca0e1485308",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "name": "Outrunner (Neon Odyssey Background)",
+      "system": {
+        "description": {
+          "value": "<p>The Outrunner is the recommended build-your-own Neon Odyssey background. The book suggests creating your own background from the package below; customize the choices to fit your character’s history. (You may also use any background from the D&amp;D 2024 rules.)</p><p><strong>Package:</strong> two skill proficiencies of your choice; one tool proficiency of your choice; proficiency with the Computer Interface or Technology Toolkit tool; two vehicle proficiencies (Light Planetary recommended); Common plus two other languages; $2,500 to spend on equipment; +2 to one ability score and +1 to another (or +1 to three), your choice; and one Origin feat of your choice.</p><p><em>Foundry note: ability scores, two skills, a tool, languages, and the Origin feat are selectable below. The Computers/Technology skill and vehicle proficiencies are listed here as text until those are added to the system.</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner’s Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "startingEquipment": [
+          {
+            "type": "AND",
+            "requiresProficiency": false,
+            "_id": "jBbYoNZtbWE8sFAK",
+            "group": "",
+            "sort": 100000
+          },
+          {
+            "type": "linked",
+            "count": null,
+            "key": "Compendium.dnd5e.equipment24.Item.phbtulCalligraph",
+            "requiresProficiency": false,
+            "_id": "SJ6L0ftgjWR0IHqf",
+            "group": "jBbYoNZtbWE8sFAK",
+            "sort": 200000
+          },
+          {
+            "type": "linked",
+            "count": null,
+            "key": "Compendium.dnd5e.equipment24.Item.phbagBook0000000",
+            "requiresProficiency": false,
+            "_id": "JyGC1bsbScRwmhwo",
+            "group": "jBbYoNZtbWE8sFAK",
+            "sort": 300000
+          },
+          {
+            "type": "focus",
+            "count": null,
+            "key": "holy",
+            "requiresProficiency": false,
+            "_id": "mqDqagje0Uupgti8",
+            "group": "jBbYoNZtbWE8sFAK",
+            "sort": 350000
+          },
+          {
+            "type": "linked",
+            "count": null,
+            "key": "Compendium.dnd5e.equipment24.Item.phbagRobe0000000",
+            "requiresProficiency": false,
+            "_id": "XjrKVdIBjZzoS9w2",
+            "group": "jBbYoNZtbWE8sFAK",
+            "sort": 600000
+          },
+          {
+            "type": "linked",
+            "count": 10,
+            "key": "Compendium.dnd5e.equipment24.Item.phbagParchment00",
+            "requiresProficiency": false,
+            "_id": "0MPEwCGayquuW846",
+            "group": "jBbYoNZtbWE8sFAK",
+            "sort": 475000
+          }
+        ],
+        "identifier": "outrunner",
+        "advancement": {
+          "5ba5992f035147e8": {
+            "_id": "5ba5992f035147e8",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "cap": 2,
+              "fixed": {
+                "str": 0,
+                "dex": 0,
+                "con": 0,
+                "int": 0,
+                "wis": 0,
+                "cha": 0
+              },
+              "locked": [],
+              "points": 3,
+              "recommendation": null
+            },
+            "value": {
+              "type": "asi",
+              "assignments": {
+                "con": 2,
+                "str": 1
+              }
+            },
+            "level": 0,
+            "title": "Ability Scores",
+            "hint": "Increase one ability score by 2 and a different one by 1, or increase three different scores by 1 (max 20).",
+            "flags": {}
+          },
+          "38c4a85649fc63ca": {
+            "_id": "38c4a85649fc63ca",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "skills:*"
+                  ]
+                },
+                {
+                  "count": 1,
+                  "pool": [
+                    "tool:*"
+                  ]
+                }
+              ]
+            },
+            "value": {
+              "chosen": [
+                "skills:acr",
+                "skills:prc",
+                "tool:mechanicstools"
+              ]
+            },
+            "level": 0,
+            "title": "Background Proficiencies",
+            "hint": "Choose two skills and one tool proficiency.",
+            "flags": {}
+          },
+          "8522c82e9364e1b9": {
+            "_id": "8522c82e9364e1b9",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [
+                "languages:standard:common"
+              ],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "languages:*"
+                  ]
+                }
+              ]
+            },
+            "value": {
+              "chosen": [
+                "languages:standard:common",
+                "languages:dwarvish",
+                "languages:giant"
+              ]
+            },
+            "level": 0,
+            "title": "Languages",
+            "hint": "You know Common and two other languages of your choice.",
+            "flags": {}
+          },
+          "c0e454d408b9c76b": {
+            "_id": "c0e454d408b9c76b",
+            "type": "ItemChoice",
+            "configuration": {
+              "choices": {
+                "0": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "allowDrops": true,
+              "type": "feat",
+              "pool": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.2c9ff8ac5bf592cf"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.3fd2042e46798be5"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.413ab9334b4cc8de"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.5a2bd79ffa8d697e"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.5dcd464a2d3e3879"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.6ee479a288cf6d67"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.724ade27f3642e8c"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.7f69bed4bdd98396"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.8b4345fa4e105e26"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.afa49990bef31c34"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.b5cd5a911257410a"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.cb10de3ea76c9b1b"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.d43bdbb93e6e42dc"
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.feats.Item.e3f84e0fd93021f8"
+                }
+              ],
+              "spell": null,
+              "restriction": {
+                "type": "feat",
+                "subtype": "origin",
+                "list": []
+              }
+            },
+            "value": {
+              "added": {
+                "0": {
+                  "iHYyE26JHGksHqHw": "Compendium.fvtt-neon-odyssey.feats.Item.724ade27f3642e8c"
+                }
+              },
+              "replaced": {}
+            },
+            "title": "Origin Feat",
+            "hint": "Gain one Origin feat of your choice.",
+            "flags": {}
+          },
+          "87e1951dea4a2685": {
+            "_id": "87e1951dea4a2685",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [],
+              "choices": [
+                {
+                  "count": 1,
+                  "pool": [
+                    "tool:computerinterface",
+                    "tool:technologytoolkit"
+                  ]
+                }
+              ]
+            },
+            "value": {
+              "chosen": [
+                "tool:technologytoolkit"
+              ]
+            },
+            "level": 0,
+            "title": "Tech Tool Proficiency",
+            "hint": "Proficiency with the Computer Interface or Technology Toolkit.",
+            "flags": {}
+          }
+        },
+        "wealth": "2500"
+      },
+      "_id": "rTOsKAa30WAMkyyy",
+      "type": "background",
+      "img": "icons/tools/navigation/map-simple-tree.webp",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.origins.Item.NObgOutrunner001",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "iHYyE26JHGksHqHw",
+      "name": "Blazing Origin",
+      "type": "feat",
+      "img": "icons/magic/fire/barrier-wall-flame-ring-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p><em>Origin Feat (Prerequisite: Scorching Homeworld)</em></p><p>You have absorbed the essence of your home’s heated nature or world soul, gaining the following benefits. </p><p><strong>Fire Resistance.</strong> You have Resistance to Fire damage. </p><p><strong>Heat Adapted.</strong> You need only half the normal amount of water for your size to avoid dehydration. If you would start burning, you can make a DC 15 Constitution saving throw. On a success, you don’t start burning.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner’s Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "identifier": "blazing-origin",
+        "type": {
+          "value": "feat",
+          "subtype": "origin"
+        },
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Scorching Homeworld",
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "enchant": {},
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.feats.Item.724ade27f3642e8c",
+          "advancementOrigin": "rTOsKAa30WAMkyyy.c0e454d408b9c76b"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.feats.Item.724ade27f3642e8c",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "8DFbMab2G9aNGL0v",
+      "name": "Juggernaut",
+      "type": "class",
+      "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_juggernaut.webp",
+      "system": {
+        "description": {
+          "value": "<p>Juggernauts are augmented brutes who channel a devastating Surge of primal fury, becoming unstoppable engines of destruction. Juggernaut is the Neon Odyssey expression of the Barbarian.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner’s Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "startingEquipment": [
+          {
+            "type": "AND",
+            "requiresProficiency": false,
+            "_id": "0Yx0DOCxeeNYZw7n",
+            "group": "",
+            "sort": 200000
+          },
+          {
+            "type": "linked",
+            "count": null,
+            "key": "Compendium.dnd5e.equipment24.Item.phbagExplorersPa",
+            "requiresProficiency": false,
+            "_id": "EFPVIxAZ7F488Wt8",
+            "group": "0Yx0DOCxeeNYZw7n",
+            "sort": 300000
+          },
+          {
+            "type": "linked",
+            "count": 4,
+            "key": "Compendium.dnd5e.equipment24.Item.phbwepHandaxe000",
+            "requiresProficiency": false,
+            "_id": "CF9oDnOKVLy0OehZ",
+            "group": "0Yx0DOCxeeNYZw7n",
+            "sort": 400000
+          },
+          {
+            "type": "linked",
+            "count": 1,
+            "key": "Compendium.dnd5e.equipment24.Item.phbwepGreataxe00",
+            "requiresProficiency": false,
+            "_id": "ubIakV0ZwY5Av8bB",
+            "group": "0Yx0DOCxeeNYZw7n",
+            "sort": 600000
+          },
+          {
+            "type": "currency",
+            "count": 15,
+            "key": "gp",
+            "requiresProficiency": false,
+            "_id": "Xc0Dsr2G1lJ6yLsY",
+            "group": "0Yx0DOCxeeNYZw7n",
+            "sort": 700000
+          }
+        ],
+        "identifier": "juggernaut",
+        "levels": 2,
+        "advancement": {
+          "JsGU20wwFmwSQ5He": {
+            "_id": "JsGU20wwFmwSQ5He",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "rage-damage",
+              "type": "number",
+              "distance": {
+                "units": ""
+              },
+              "scale": {
+                "1": {
+                  "value": 2
+                },
+                "9": {
+                  "value": 3
+                },
+                "16": {
+                  "value": 4
+                }
+              }
+            },
+            "value": {},
+            "title": "Rage Damage",
+            "hint": "",
+            "flags": {}
+          },
+          "Hc3cNal60BVZjgi5": {
+            "_id": "Hc3cNal60BVZjgi5",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "mastery",
+              "type": "number",
+              "distance": {
+                "units": ""
+              },
+              "scale": {
+                "1": {
+                  "value": 2
+                },
+                "4": {
+                  "value": 3
+                },
+                "10": {
+                  "value": 4
+                }
+              }
+            },
+            "value": {},
+            "title": "Weapon Masteries Known",
+            "hint": "",
+            "flags": {}
+          },
+          "c07WAYE7J6zHt0yk": {
+            "_id": "c07WAYE7J6zHt0yk",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.fa01d24a971076d9",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.0b8f0a605a947608",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.2042c180cf79dc02",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.dnd5e.equipment24.Item.phbUnarmedStrike",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "gTpgS3h9kIErfWvl": "Compendium.fvtt-neon-odyssey.class-features.Item.fa01d24a971076d9",
+                "hxT61cvmmHhJqVZ9": "Compendium.fvtt-neon-odyssey.class-features.Item.0b8f0a605a947608",
+                "AFgbuVNPv4p3JHKj": "Compendium.fvtt-neon-odyssey.class-features.Item.2042c180cf79dc02",
+                "hYPzPvEPbBHiz7z1": "Compendium.dnd5e.equipment24.Item.phbUnarmedStrike"
+              }
+            },
+            "level": 1,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "vbNdqiHqN2qTbnUw": {
+            "_id": "vbNdqiHqN2qTbnUw",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.53b6f557d2c002e9",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.c4314e28578836a7",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "y05Lj1EnR8BtjA2D": "Compendium.fvtt-neon-odyssey.class-features.Item.53b6f557d2c002e9",
+                "rlqSEPhcflcLPMlC": "Compendium.fvtt-neon-odyssey.class-features.Item.c4314e28578836a7"
+              }
+            },
+            "level": 2,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "MUU3y634K3edUdyL": {
+            "_id": "MUU3y634K3edUdyL",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.374f6f9954a46690",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 3,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "YzgEeP9pAA0c3bbn": {
+            "_id": "YzgEeP9pAA0c3bbn",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {
+                "str": 0,
+                "dex": 0,
+                "con": 0,
+                "int": 0,
+                "wis": 0,
+                "cha": 0
+              },
+              "cap": 2,
+              "locked": [],
+              "recommendation": null
+            },
+            "value": {},
+            "level": 4,
+            "title": "",
+            "hint": "",
+            "flags": {}
+          },
+          "49KNhnvoZJduJaOI": {
+            "_id": "49KNhnvoZJduJaOI",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.5f336775cbb3ba22",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.c79882ec4d429079",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 5,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "ALO7yStJ7IHDxOss": {
+            "_id": "ALO7yStJ7IHDxOss",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.04d1032fb93292c0",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.8a2f06f217eb6498",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 7,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "Xl4k2CTxTMhAZbGt": {
+            "_id": "Xl4k2CTxTMhAZbGt",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {
+                "str": 0,
+                "dex": 0,
+                "con": 0,
+                "int": 0,
+                "wis": 0,
+                "cha": 0
+              },
+              "cap": 2,
+              "locked": [],
+              "recommendation": null
+            },
+            "value": {},
+            "level": 8,
+            "title": "",
+            "flags": {},
+            "hint": ""
+          },
+          "JNtXQqEZhCUM1NLJ": {
+            "_id": "JNtXQqEZhCUM1NLJ",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.29b00f40e376ce94",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 9,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "5S7821U8Dtg9egZu": {
+            "_id": "5S7821U8Dtg9egZu",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.a9b707e3256a382c",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 11,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "5hgfh1Zcyct9PXLy": {
+            "_id": "5hgfh1Zcyct9PXLy",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {
+                "str": 0,
+                "dex": 0,
+                "con": 0,
+                "int": 0,
+                "wis": 0,
+                "cha": 0
+              },
+              "cap": 2,
+              "locked": [],
+              "recommendation": null
+            },
+            "value": {},
+            "level": 12,
+            "title": "",
+            "flags": {},
+            "hint": ""
+          },
+          "zqXib0MKbaqrTTVR": {
+            "_id": "zqXib0MKbaqrTTVR",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.a190f77e78549357",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 13,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "YYXyPXHTKRgnPswF": {
+            "_id": "YYXyPXHTKRgnPswF",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.42cac300f02e0620",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 15,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "SI7lbuRXd2YfXXEi": {
+            "_id": "SI7lbuRXd2YfXXEi",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {
+                "str": 0,
+                "dex": 0,
+                "con": 0,
+                "int": 0,
+                "wis": 0,
+                "cha": 0
+              },
+              "cap": 2,
+              "locked": [],
+              "recommendation": null
+            },
+            "value": {},
+            "level": 16,
+            "title": "",
+            "flags": {},
+            "hint": ""
+          },
+          "e5XIkDQYhqNDImgs": {
+            "_id": "e5XIkDQYhqNDImgs",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.78a4847587f9d164",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 17,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "WlOoBbYeEoCTcD0t": {
+            "_id": "WlOoBbYeEoCTcD0t",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.b34b5031968b5529",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 18,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "vsCiTVHhgLseNJjr": {
+            "_id": "vsCiTVHhgLseNJjr",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.fvtt-neon-odyssey.class-features.Item.54a10146ff486eb1",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 20,
+            "title": "Class Features",
+            "flags": {},
+            "hint": ""
+          },
+          "WB74p7CaIJKZVoNK": {
+            "_id": "WB74p7CaIJKZVoNK",
+            "type": "HitPoints",
+            "configuration": {},
+            "value": {
+              "1": "max",
+              "2": "avg"
+            },
+            "title": "",
+            "flags": {},
+            "hint": ""
+          },
+          "n7u8pfM928PJ8Mkd": {
+            "_id": "n7u8pfM928PJ8Mkd",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [],
+              "choices": [
+                {
+                  "count": 1,
+                  "pool": [
+                    "skills:ani",
+                    "skills:ath",
+                    "skills:itm",
+                    "skills:nat",
+                    "skills:prc",
+                    "skills:sur"
+                  ]
+                }
+              ]
+            },
+            "value": {
+              "chosen": []
+            },
+            "level": 3,
+            "title": "Primal Knowledge",
+            "hint": "You gain proficiency in another skill of your choice from the skill list available to Barbarians at level 1.",
+            "flags": {}
+          },
+          "joUosIRgww6atx7N": {
+            "_id": "joUosIRgww6atx7N",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "",
+              "type": "dice",
+              "distance": {
+                "units": ""
+              },
+              "scale": {
+                "9": {
+                  "number": 1,
+                  "faces": 10,
+                  "modifiers": []
+                },
+                "17": {
+                  "number": 2,
+                  "faces": 10,
+                  "modifiers": []
+                }
+              }
+            },
+            "value": {},
+            "title": "Brutal Strike",
+            "hint": "",
+            "flags": {}
+          },
+          "llft9LHzCcVGZr1R": {
+            "_id": "llft9LHzCcVGZr1R",
+            "type": "Subclass",
+            "configuration": {},
+            "value": {
+              "document": null,
+              "uuid": null
+            },
+            "level": 3,
+            "title": "",
+            "hint": "",
+            "flags": {}
+          },
+          "yRMpy6l9CCzZfkmT": {
+            "_id": "yRMpy6l9CCzZfkmT",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [
+                "saves:str",
+                "saves:con"
+              ],
+              "choices": []
+            },
+            "value": {
+              "chosen": [
+                "saves:str",
+                "saves:con"
+              ]
+            },
+            "level": 1,
+            "title": "Saving Throws Proficiencies",
+            "hint": "",
+            "classRestriction": "primary",
+            "flags": {}
+          },
+          "x68sQAjEcrIug4VO": {
+            "_id": "x68sQAjEcrIug4VO",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "skills:ani",
+                    "skills:ath",
+                    "skills:itm",
+                    "skills:nat",
+                    "skills:prc",
+                    "skills:sur"
+                  ]
+                }
+              ]
+            },
+            "value": {
+              "chosen": [
+                "skills:ath",
+                "skills:sur"
+              ]
+            },
+            "level": 1,
+            "title": "Skill Proficiencies",
+            "hint": "",
+            "classRestriction": "primary",
+            "flags": {}
+          },
+          "Q4crzEug7m7VK51P": {
+            "_id": "Q4crzEug7m7VK51P",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [
+                "weapon:sim",
+                "weapon:mar"
+              ],
+              "choices": []
+            },
+            "value": {
+              "chosen": [
+                "weapon:sim",
+                "weapon:mar"
+              ]
+            },
+            "level": 1,
+            "title": "Weapon Proficiencies",
+            "hint": "",
+            "classRestriction": "primary",
+            "flags": {}
+          },
+          "HKfpwmpBxd4539HK": {
+            "_id": "HKfpwmpBxd4539HK",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [
+                "armor:lgt",
+                "armor:med",
+                "armor:shl"
+              ],
+              "choices": []
+            },
+            "value": {
+              "chosen": [
+                "armor:lgt",
+                "armor:med",
+                "armor:shl"
+              ]
+            },
+            "level": 1,
+            "title": "Armor Training",
+            "hint": "",
+            "classRestriction": "primary",
+            "flags": {}
+          },
+          "yj2VgvjKystoRCK6": {
+            "_id": "yj2VgvjKystoRCK6",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [
+                "weapon:mar"
+              ],
+              "choices": []
+            },
+            "value": {
+              "chosen": []
+            },
+            "level": 1,
+            "title": "Weapon Proficiencies",
+            "hint": "",
+            "classRestriction": "secondary",
+            "flags": {}
+          },
+          "oxhsE5PIGxe6mO4s": {
+            "_id": "oxhsE5PIGxe6mO4s",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "allowReplacements": false,
+              "grants": [
+                "armor:shl"
+              ],
+              "choices": []
+            },
+            "value": {
+              "chosen": []
+            },
+            "level": 1,
+            "title": "Armor Training",
+            "hint": "",
+            "classRestriction": "secondary",
+            "flags": {}
+          },
+          "UJdrH9cjLqpQrLCz": {
+            "_id": "UJdrH9cjLqpQrLCz",
+            "type": "Trait",
+            "configuration": {
+              "mode": "mastery",
+              "allowReplacements": false,
+              "grants": [],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "weapon:*"
+                  ]
+                }
+              ]
+            },
+            "value": {
+              "chosen": [
+                "weapon:combathammer",
+                "weapon:throwingspear"
+              ]
+            },
+            "level": 1,
+            "title": "Weapon Mastery",
+            "hint": "Your training with weapons allows you to use the mastery properties of additional weapons.",
+            "flags": {}
+          },
+          "WYkWGiSyjLN4WC4x": {
+            "_id": "WYkWGiSyjLN4WC4x",
+            "type": "Trait",
+            "configuration": {
+              "mode": "mastery",
+              "allowReplacements": false,
+              "grants": [],
+              "choices": [
+                {
+                  "count": 1,
+                  "pool": [
+                    "weapon:*"
+                  ]
+                }
+              ]
+            },
+            "value": {
+              "chosen": []
+            },
+            "level": 4,
+            "title": "Weapon Mastery",
+            "hint": "Your training with weapons allows you to use the mastery properties of additional weapons.",
+            "flags": {}
+          },
+          "EUfvF7zVF9ooQGUg": {
+            "_id": "EUfvF7zVF9ooQGUg",
+            "type": "Trait",
+            "configuration": {
+              "mode": "mastery",
+              "allowReplacements": false,
+              "grants": [],
+              "choices": [
+                {
+                  "count": 1,
+                  "pool": [
+                    "weapon:*"
+                  ]
+                }
+              ]
+            },
+            "value": {
+              "chosen": []
+            },
+            "level": 10,
+            "title": "Weapon Mastery",
+            "hint": "Your training with weapons allows you to use the mastery properties of additional weapons.",
+            "flags": {}
+          },
+          "6FTnn7DjW37STeW6": {
+            "_id": "6FTnn7DjW37STeW6",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "",
+              "type": "number",
+              "distance": {
+                "units": ""
+              },
+              "scale": {
+                "1": {
+                  "value": 2
+                },
+                "3": {
+                  "value": 3
+                },
+                "6": {
+                  "value": 4
+                },
+                "12": {
+                  "value": 5
+                },
+                "16": {
+                  "value": 6
+                }
+              }
+            },
+            "value": {},
+            "title": "Rages",
+            "hint": "",
+            "flags": {}
+          },
+          "Ab9IuXTuVV9GY2s0": {
+            "type": "AbilityScoreImprovement",
+            "_id": "Ab9IuXTuVV9GY2s0",
+            "configuration": {
+              "cap": 2,
+              "fixed": {
+                "str": 0,
+                "dex": 0,
+                "con": 0,
+                "int": 0,
+                "wis": 0,
+                "cha": 0
+              },
+              "locked": [],
+              "points": 2,
+              "recommendation": "Compendium.dnd5e.feats24.Item.phbBoonofIrresis",
+              "max": null
+            },
+            "value": {},
+            "level": 19,
+            "title": "",
+            "hint": "",
+            "flags": {}
+          }
+        },
+        "spellcasting": {
+          "progression": "none",
+          "ability": "",
+          "preparation": {
+            "formula": ""
+          }
+        },
+        "wealth": "75",
+        "primaryAbility": {
+          "value": [
+            "str"
+          ],
+          "all": true
+        },
+        "hd": {
+          "denomination": "d12",
+          "spent": 0,
+          "additional": ""
+        },
+        "properties": []
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.classes.Item.NOclsJuggernaut0",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "gTpgS3h9kIErfWvl",
+      "name": "Surge",
+      "type": "feat",
+      "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+      "system": {
+        "description": {
+          "value": "<p>You can imbue yourself with a primal power called Surge, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.</p><p>You can enter your Surge the number of times shown for your Juggernaut level in the Surges column of the Juggernaut Features table (currently [[lookup @scale.juggernaut.rages]]). You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.</p><p>While active, your Surge follows the rules below.</p><p><strong>Damage Resistance.</strong> You have Resistance to Bludgeoning, Piercing, and Slashing damage.</p><p><strong>Surge Damage.</strong> When you make an attack using Strength—with either a weapon or an Unarmed Strike—and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Juggernaut, as shown in the Surge Damage column of the Juggernaut Features table.</p><p><strong>Strength Advantage.</strong> You have Advantage on Strength checks and Strength saving throws.</p><p><strong>No Concentration or Spells.</strong> You can't maintain Concentration, and you can't cast spells.</p><p><strong>Duration.</strong> The Surge lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Surge is still active on your next turn, you can extend the Surge for another round by doing one of the following:</p><ul><li>Make an attack roll against an enemy.</li><li>Force an enemy to make a saving throw.</li><li>Take a Bonus Action to extend your Surge.</li></ul><p>Each time the Surge is extended, it lasts until the end of your next turn. You can maintain a Surge for up to 10 minutes.</p><section class=\"secret\" id=\"secret-o72MSFMdhSQC7kYa\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect which automates the Resistance and additional damage. This feature will also automatically recharge your Surge uses on a Short and Long Rest.</p></section>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner’s Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "uses": {
+          "max": "@scale.juggernaut.rages",
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            },
+            {
+              "period": "sr",
+              "type": "formula",
+              "formula": "1"
+            }
+          ],
+          "spent": 0
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "level": 1,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Barbarian",
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "utility",
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "value": "1",
+                  "target": "",
+                  "scaling": {}
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "value": "10",
+              "units": "minute",
+              "special": "",
+              "override": false,
+              "concentration": false
+            },
+            "effects": [
+              {
+                "_id": "G5XZTi4zYTFiHVll",
+                "level": {}
+              }
+            ],
+            "range": {
+              "units": "self",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "count": "",
+                "type": "self",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": false,
+              "override": false
+            },
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "sort": 0,
+            "name": "Expend Rage",
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "enchant": {},
+        "identifier": "surge",
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.class-features.Item.fa01d24a971076d9",
+          "advancementOrigin": "8DFbMab2G9aNGL0v.c07WAYE7J6zHt0yk"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.class-features.Item.fa01d24a971076d9",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "hxT61cvmmHhJqVZ9",
+      "name": "Hardened Form",
+      "type": "feat",
+      "img": "icons/magic/control/buff-strength-muscle-damage-orange.webp",
+      "system": {
+        "description": {
+          "value": "<p>While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner’s Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "level": 1,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Barbarian",
+        "activities": {},
+        "enchant": {},
+        "identifier": "hardened-form",
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.class-features.Item.0b8f0a605a947608",
+          "advancementOrigin": "8DFbMab2G9aNGL0v.c07WAYE7J6zHt0yk"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.class-features.Item.0b8f0a605a947608",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "AFgbuVNPv4p3JHKj",
+      "name": "Weapon Mastery",
+      "type": "feat",
+      "img": "icons/skills/melee/weapons-crossed-swords-yellow-teal.webp",
+      "system": {
+        "description": {
+          "value": "<p>Your training with weapons allows you to use the mastery properties of two kinds of Simple or Martial Melee weapons of your choice, such as Greataxes and Handaxes. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices.</p><p>When you reach certain Juggernaut levels, you gain the ability to use the mastery properties of more kinds of weapons, as shown in the Weapon Mastery column of the Juggernaut Features table.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner’s Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "level": 1,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Barbarian",
+        "activities": {},
+        "enchant": {},
+        "identifier": "weapon-mastery",
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.class-features.Item.2042c180cf79dc02",
+          "advancementOrigin": "8DFbMab2G9aNGL0v.c07WAYE7J6zHt0yk"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.class-features.Item.2042c180cf79dc02",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "hYPzPvEPbBHiz7z1",
+      "name": "Unarmed Strike",
+      "type": "weapon",
+      "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+      "system": {
+        "activities": {
+          "X96HnXRaVti0SXqJ": {
+            "_id": "X96HnXRaVti0SXqJ",
+            "type": "attack",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": null,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "override": false,
+              "units": "self"
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "type": "",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false,
+                "count": "1",
+                "type": "creatureOrObject",
+                "special": ""
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "attack": {
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "melee",
+                "classification": "unarmed"
+              },
+              "ability": "str",
+              "bonus": ""
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            },
+            "name": "",
+            "img": null,
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          },
+          "Z288a0QXgaNbdZmP": {
+            "type": "save",
+            "name": "Grapple/Shove",
+            "_id": "Z288a0QXgaNbdZmP",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": null,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {
+              "chatFlavor": "Grapple or Shove attempt"
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [
+              {
+                "_id": "bdG1d6kwc7F8Gbfg",
+                "onSave": false,
+                "level": {}
+              },
+              {
+                "_id": "SfM8X3xktY0PR0Kz",
+                "onSave": false,
+                "level": {}
+              }
+            ],
+            "range": {
+              "override": false,
+              "units": "self"
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "type": "",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false,
+                "count": "1",
+                "type": "creature",
+                "special": ""
+              },
+              "override": false,
+              "prompt": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "damage": {
+              "parts": [],
+              "onSave": "none"
+            },
+            "save": {
+              "ability": [
+                "str",
+                "dex"
+              ],
+              "dc": {
+                "calculation": "str",
+                "formula": ""
+              }
+            },
+            "img": "",
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "description": {
+          "value": "<p><em>See: &amp;Reference[unarmedstrike]</em></p>",
+          "chat": ""
+        },
+        "identifier": "unarmed-strike",
+        "source": {
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": false,
+        "armor": {
+          "value": null
+        },
+        "cover": null,
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "ammunition": {},
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "types": [
+              "bludgeoning"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "number": 1
+            },
+            "bonus": "1 + @mod"
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "types": [],
+            "custom": {
+              "enabled": false
+            },
+            "scaling": {
+              "number": 1
+            }
+          }
+        },
+        "properties": [],
+        "proficient": 1,
+        "range": {
+          "value": null,
+          "long": null,
+          "reach": null,
+          "units": "ft"
+        },
+        "mastery": "",
+        "crew": {
+          "value": []
+        }
+      },
+      "effects": [
+        {
+          "name": "Grappled",
+          "img": "systems/dnd5e/icons/svg/statuses/grappled.svg",
+          "origin": "Compendium.dnd5e.equipment24.Item.phbUnarmedStrike",
+          "transfer": false,
+          "_id": "bdG1d6kwc7F8Gbfg",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "disabled": false,
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "description": "",
+          "tint": "#ffffff",
+          "statuses": [
+            "grappled"
+          ],
+          "sort": 0,
+          "flags": {
+            "dnd5e": {
+              "riders": {
+                "statuses": []
+              }
+            }
+          },
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "dnd5e",
+            "systemVersion": "5.3.3",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Prone",
+          "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+          "origin": "Compendium.dnd5e.equipment24.Item.phbUnarmedStrike",
+          "transfer": false,
+          "_id": "SfM8X3xktY0PR0Kz",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "disabled": false,
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "description": "",
+          "tint": "#ffffff",
+          "statuses": [
+            "prone"
+          ],
+          "sort": 0,
+          "flags": {
+            "dnd5e": {
+              "riders": {
+                "statuses": []
+              }
+            }
+          },
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "dnd5e",
+            "systemVersion": "5.3.3",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          },
+          "sourceId": "Compendium.dnd5e.equipment24.Item.phbUnarmedStrike",
+          "advancementOrigin": "8DFbMab2G9aNGL0v.c07WAYE7J6zHt0yk"
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": "Compendium.dnd5e.equipment24.Item.phbUnarmedStrike",
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "y05Lj1EnR8BtjA2D",
+      "name": "Amplified Reflexes",
+      "type": "feat",
+      "img": "icons/skills/wounds/injury-face-impact-orange.webp",
+      "system": {
+        "description": {
+          "value": "<p>You gain an uncanny sense of when things aren't as they should be, giving you an edge when you dodge perils. You have Advantage on Dexterity saving throws unless you have the &amp;Reference[Incapacitated] condition.</p><section id=\"secret-gIJELszWrIqRFCxF\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature automates the Advantage on Dexterity saving throws but is not automatically disabled when Incapacitated. It can be temporarily deactivated in the Effects tab.</p></section>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner’s Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "level": 2,
+          "items": [],
+          "repeatable": false
+        },
+        "properties": [],
+        "requirements": "Barbarian",
+        "activities": {},
+        "enchant": {},
+        "identifier": "amplified-reflexes",
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.class-features.Item.53b6f557d2c002e9",
+          "advancementOrigin": "8DFbMab2G9aNGL0v.vbNdqiHqN2qTbnUw"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.class-features.Item.53b6f557d2c002e9",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "rlqSEPhcflcLPMlC",
+      "name": "Unstable Assault",
+      "type": "feat",
+      "img": "icons/skills/melee/blade-tips-triple-bent-white.webp",
+      "system": {
+        "description": {
+          "value": "<p>You can throw aside all concern for defense to attack with increased ferocity. When you make your first attack roll on your turn, you can decide to attack recklessly. Doing so gives you Advantage on attack rolls using Strength until the start of your next turn, but attack rolls against you have Advantage during that time.</p><section id=\"secret-W7MI2ZVKsMQcSW6d\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature includes an Active Effect for tracking whether you are reckless or not but it does not automate Advantage on your attacks or attacks against you.</p></section>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner’s Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "level": 2,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "Barbarian",
+        "activities": {},
+        "enchant": {},
+        "identifier": "unstable-assault",
+        "advancement": {},
+        "crewed": false
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.class-features.Item.c4314e28578836a7",
+          "advancementOrigin": "8DFbMab2G9aNGL0v.vbNdqiHqN2qTbnUw"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.class-features.Item.c4314e28578836a7",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "t1pFvs3oAZFrnDF0",
+      "name": "Combat Hammer",
+      "type": "weapon",
+      "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/combat-hammer.webp",
+      "system": {
+        "description": {
+          "value": "<p><em>Neon Odyssey martial melee weapon.</em> Properties: Powered (1d10; 1d12), Versatile. Mastery: Push.</p><p><strong>Special properties</strong></p><ul><li><strong>Powered</strong> (1d10 / 1d12 two-handed) — activate with a charged Power Cell to change the damage die.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner's Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "identifier": "combat-hammer",
+        "identified": true,
+        "quantity": 1,
+        "weight": {
+          "value": 5,
+          "units": "lb"
+        },
+        "price": {
+          "value": 750,
+          "denomination": "gp"
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "bludgeoning"
+            ],
+            "custom": {
+              "enabled": false
+            },
+            "scaling": {
+              "number": 1
+            },
+            "bonus": ""
+          },
+          "versatile": {
+            "number": 1,
+            "denomination": 10,
+            "types": [],
+            "bonus": "",
+            "custom": {
+              "enabled": false
+            },
+            "scaling": {
+              "number": 1
+            }
+          }
+        },
+        "armor": {
+          "value": null
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "type": {
+          "value": "martialM",
+          "baseItem": "combathammer"
+        },
+        "properties": [
+          "ver",
+          "powered"
+        ],
+        "proficient": null,
+        "ammunition": {},
+        "mastery": "push",
+        "activities": {
+          "CombatHammer0000": {
+            "_id": "CombatHammer0000",
+            "type": "attack",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": "",
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": "5",
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": false,
+              "override": false
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "name": "",
+            "img": "",
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "crew": {
+          "value": []
+        },
+        "unidentified": {
+          "description": ""
+        },
+        "container": null
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.equipment.Item.CombatHammer0000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1796673829784,
+        "lastModifiedBy": "aydGssimF4wx2LV4"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "_id": "TSbJgFZ5jri7W78z",
+      "name": "Throwing Spear",
+      "type": "weapon",
+      "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/equipment/throwing-spear.webp",
+      "system": {
+        "description": {
+          "value": "<p><em>Neon Odyssey simple melee weapon.</em> Properties: Powered (1d8), Thrown (Range 30/120). Mastery: Slow.</p><p><strong>Special properties</strong></p><ul><li><strong>Powered</strong> (1d8) — activate with a charged Power Cell to change the damage die.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Outrunner's Handbook v0.1.1",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "identifier": "throwing-spear",
+        "identified": true,
+        "quantity": 2,
+        "weight": {
+          "value": 2,
+          "units": "lb"
+        },
+        "price": {
+          "value": 250,
+          "denomination": "gp"
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false
+            },
+            "scaling": {
+              "number": 1
+            },
+            "bonus": ""
+          },
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "types": [],
+            "custom": {
+              "enabled": false
+            },
+            "scaling": {
+              "number": 1
+            }
+          }
+        },
+        "armor": {
+          "value": null
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "type": {
+          "value": "simpleM",
+          "baseItem": "throwingspear"
+        },
+        "properties": [
+          "thr",
+          "powered"
+        ],
+        "proficient": null,
+        "ammunition": {},
+        "mastery": "slow",
+        "activities": {
+          "ThrowingSpear000": {
+            "_id": "ThrowingSpear000",
+            "type": "attack",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": "",
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": "5",
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": false,
+              "override": false
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": true,
+              "parts": []
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "name": "",
+            "img": "",
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "crew": {
+          "value": []
+        },
+        "unidentified": {
+          "description": ""
+        },
+        "container": null
+      },
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.equipment.Item.ThrowingSpear000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1796673829818,
+        "lastModifiedBy": "aydGssimF4wx2LV4"
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "name": "Healing Stim",
+      "system": {
+        "description": {
+          "value": "<p>A single-dose injectable of nanite-laced regenerative serum.</p><p><strong>Inject.</strong> As a Bonus Action, you inject yourself or a creature within 5 feet, which regains 2d4 + 2 Hit Points. With an Injector loaded, it can be given from up to 30 feet.</p><p><em>Neon Odyssey analog of the Potion of Healing. Crafted with a Pharma Kit.</em></p>",
+          "chat": ""
+        },
+        "price": {
+          "value": 500,
+          "denomination": "gp"
+        },
+        "source": {
+          "custom": "",
+          "rules": "2024",
+          "license": "CC-BY-4.0",
+          "book": "",
+          "revision": 1
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "quantity": 1,
+        "weight": {
+          "value": 0.5,
+          "units": "lb"
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "autoDestroy": true,
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "types": [],
+            "custom": {
+              "enabled": false
+            },
+            "scaling": {
+              "number": 1
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "potion",
+          "subtype": ""
+        },
+        "properties": [
+          "mgc"
+        ],
+        "activities": {
+          "cNvH4obx5XJ2myYr": {
+            "type": "heal",
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "value": "1",
+                  "target": "",
+                  "scaling": {}
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": "",
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "units": "touch",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": "ft",
+                "stationary": false
+              },
+              "affects": {
+                "count": "1",
+                "type": "creature",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": false,
+              "override": false
+            },
+            "healing": {
+              "number": 2,
+              "denomination": 4,
+              "bonus": "2",
+              "types": [
+                "healing"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": null,
+                "formula": ""
+              }
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "sort": 0,
+            "_id": "cNvH4obx5XJ2myYr",
+            "name": "",
+            "img": "",
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            }
+          }
+        },
+        "identifier": "potion-of-healing"
+      },
+      "type": "consumable",
+      "img": "icons/consumables/potions/potion-tube-corked-red.webp",
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.equipment.Item.NOeqHealingStim0",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1793042355434,
+        "modifiedTime": 1793042355434,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "_id": "Ci0acWaBrb84sY5c",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      }
+    },
+    {
+      "name": "Crew Role: Any Station",
+      "type": "feat",
+      "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+      "folder": "axxVfak5NalBUGhk",
+      "system": {
+        "type": {
+          "value": "crewRole",
+          "subtype": ""
+        },
+        "description": {
+          "value": "<p>Any crewed station can take these actions. On its turn, every station either Gains Tempo or takes one of its actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Gain Tempo</strong></td><td style=\"text-align:center\">+Prof.</td><td>Choose any skill you can justify and describe how it readies the ship. DC = current Tempo (minimum 8). On a success, add 2 Tempo. On a failure, add 1 Strain. A critical adds 1 Tempo; a fumble adds 1 Strain.</td></tr><tr><td><strong>Correct</strong></td><td style=\"text-align:center\">—</td><td>Leave your station: you can’t Correct after acting there this turn, and you take no Action, Bonus Action or Reaction there until your ship’s next turn. Make the check the Mishap names. When the Mishap reaches 0 HP, remove its token and Strain by the Mishap's tier (Minor 2, Standard 5, Major 10, Critical 15, Catastrophic 25).</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Shore Up</strong> (Action, 1 Tempo; deck crew only). Brace bulkheads and patch breaches: remove 1 Strain.</p><p><strong>Fire Suppression</strong> (Action, 2 Tempo; deck crew only). Without leaving your station, knock one Fire on the ship down a level (Catastrophic, Critical, Major, Fire, Minor, out): the Fire you have targeted, else the worst one. Fire spreads, so put it out first.</p><h3>Deck Hand Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station as a Deck Hand (Any Station alone). Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Rigging Run</strong></td><td><em>You swing, vault and slide from one emergency to the next.</em> Gain 1 Tempo and reduce Strain by your Dexterity modifier (minimum 1).</td></tr><tr><td>Animal Handling</td><td><strong>Easy, Girl</strong></td><td><em>You talk the ship down like a spooked horse.</em> Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).</td></tr><tr><td>Athletics</td><td><strong>Stay Put!</strong></td><td><em>You use your body to manhandle something that is threatening to break loose.</em> Gain 2 Tempo and reduce Strain by 1.</td></tr><tr><td>History</td><td><strong>Old Ship's Bones</strong></td><td><em>You know where this class of ship always breaks, and you get there first.</em> Gain 1 Tempo and reduce Strain by 2.</td></tr><tr><td>Insight</td><td><strong>Gut Feeling</strong></td><td><em>You fix it before it breaks.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Investigation</td><td><strong>Find the Leak</strong></td><td><em>Follow the hiss to the source.</em> Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 2).</td></tr><tr><td>Perception</td><td><strong>Loose Bolt</strong></td><td><em>You spot the weak plate before it goes.</em> Gain 1 Tempo; the next time the ship takes damage this round, reduce that damage by twice your PB.</td></tr><tr><td>Performance</td><td><strong>Work Song</strong></td><td><em>Everybody pulls on three.</em> Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1).</td></tr><tr><td>Survival</td><td><strong>Make Do</strong></td><td><em>Duct tape and a prayer.</em> Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).</td></tr></tbody></table>",
+          "chat": ""
+        },
+        "activities": {
+          "NOcaGainTempo000": {
+            "_id": "NOcaGainTempo000",
+            "type": "utility",
+            "name": "Gain Tempo",
+            "sort": 100000,
+            "activation": {
+              "type": "special",
+              "value": null,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Gain: +2.</strong> Choose any skill you can justify and describe how it readies the ship. DC = current Tempo (minimum 8). On a success, add 2 Tempo. On a failure, add 1 Strain. A critical adds 1 Tempo; a fumble adds 1 Strain."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaCorrect00000": {
+            "_id": "NOcaCorrect00000",
+            "type": "utility",
+            "name": "Correct",
+            "sort": 200000,
+            "activation": {
+              "type": "special",
+              "value": null,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>No cost.</strong> Leave your station: you can’t Correct after acting there this turn, and you take no Action, Bonus Action or Reaction there until your ship’s next turn. Make the check the Mishap names. When the Mishap reaches 0 HP, remove its token and Strain by the Mishap's tier (Minor 2, Standard 5, Major 10, Critical 15, Catastrophic 25)."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaShoreUp00000": {
+            "_id": "NOcaShoreUp00000",
+            "type": "utility",
+            "name": "Shore Up",
+            "sort": 300000,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Cost: 1.</strong> Remove 1 Strain. Deck crew only."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOcaFireSuppress": {
+            "_id": "NOcaFireSuppress",
+            "type": "utility",
+            "name": "Fire Suppression",
+            "sort": 400000,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Cost: 2.</strong> From your station, knock one Fire down a level (your targeted Fire, else the worst). Deck crew only."
+            },
+            "img": null,
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckRigging0": {
+            "_id": "NOpaDeckRigging0",
+            "type": "utility",
+            "name": "Rigging Run",
+            "sort": 201000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Acrobatics), bonus action, no Tempo.</strong> Acrobatics check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Dexterity modifier (minimum 1). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckRigging0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckEasyGirl": {
+            "_id": "NOpaDeckEasyGirl",
+            "type": "utility",
+            "name": "Easy, Girl",
+            "sort": 202000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Animal Handling), bonus action, no Tempo.</strong> Animal Handling check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckEasyGirl"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckStayPut0": {
+            "_id": "NOpaDeckStayPut0",
+            "type": "utility",
+            "name": "Stay Put!",
+            "sort": 203000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Athletics), bonus action, no Tempo.</strong> Athletics check against the ship's Tempo (minimum 8). On a success: Gain 2 Tempo and reduce Strain by 1. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckStayPut0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckBones000": {
+            "_id": "NOpaDeckBones000",
+            "type": "utility",
+            "name": "Old Ship's Bones",
+            "sort": 204000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (History), bonus action, no Tempo.</strong> History check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by 2. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckBones000"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckGutFeel0": {
+            "_id": "NOpaDeckGutFeel0",
+            "type": "utility",
+            "name": "Gut Feeling",
+            "sort": 205000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Insight), bonus action, no Tempo.</strong> Insight check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by 1. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckGutFeel0"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckLeak0000": {
+            "_id": "NOpaDeckLeak0000",
+            "type": "utility",
+            "name": "Find the Leak",
+            "sort": 206000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Investigation), bonus action, no Tempo.</strong> Investigation check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 2). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckLeak0000"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckLooseBlt": {
+            "_id": "NOpaDeckLooseBlt",
+            "type": "utility",
+            "name": "Loose Bolt",
+            "sort": 207000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Perception), bonus action, no Tempo.</strong> Perception check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo; the next time the ship takes damage this round, reduce that damage by twice your PB. On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckLooseBlt"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckWorkSong": {
+            "_id": "NOpaDeckWorkSong",
+            "type": "utility",
+            "name": "Work Song",
+            "sort": 208000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Performance), bonus action, no Tempo.</strong> Performance check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckWorkSong"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          },
+          "NOpaDeckMakeDo00": {
+            "_id": "NOpaDeckMakeDo00",
+            "type": "utility",
+            "name": "Make Do",
+            "sort": 209000,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": false
+            },
+            "description": {
+              "chatFlavor": "<strong>Proficiency Action (Survival), bonus action, no Tempo.</strong> Survival check against the ship's Tempo (minimum 8). On a success: Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1). On a failure, only the Bonus Action is spent."
+            },
+            "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {
+              "fvtt-neon-odyssey": {
+                "profAction": "NOpaDeckMakeDo00"
+              }
+            },
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          }
+        },
+        "source": {
+          "book": "Paradox 5E",
+          "custom": "Starship Operations",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "advancement": {},
+        "identifier": "crew-role-any-station",
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "items": [],
+          "repeatable": false
+        },
+        "properties": [],
+        "requirements": ""
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "crewRole": "any",
+          "costs": {
+            "NOcaGainTempo000": {
+              "gainTempo": true
+            },
+            "NOcaCorrect00000": {
+              "tempo": 0
+            },
+            "NOcaShoreUp00000": {
+              "tempo": 1,
+              "strainDelta": -1
+            },
+            "NOcaFireSuppress": {
+              "tempo": 2
+            },
+            "NOpaDeckRigging0": {
+              "tempo": 0,
+              "prof": "NOpaDeckRigging0"
+            },
+            "NOpaDeckEasyGirl": {
+              "tempo": 0,
+              "prof": "NOpaDeckEasyGirl"
+            },
+            "NOpaDeckStayPut0": {
+              "tempo": 0,
+              "prof": "NOpaDeckStayPut0"
+            },
+            "NOpaDeckBones000": {
+              "tempo": 0,
+              "prof": "NOpaDeckBones000"
+            },
+            "NOpaDeckGutFeel0": {
+              "tempo": 0,
+              "prof": "NOpaDeckGutFeel0"
+            },
+            "NOpaDeckLeak0000": {
+              "tempo": 0,
+              "prof": "NOpaDeckLeak0000"
+            },
+            "NOpaDeckLooseBlt": {
+              "tempo": 0,
+              "prof": "NOpaDeckLooseBlt"
+            },
+            "NOpaDeckWorkSong": {
+              "tempo": 0,
+              "prof": "NOpaDeckWorkSong"
+            },
+            "NOpaDeckMakeDo00": {
+              "tempo": 0,
+              "prof": "NOpaDeckMakeDo00"
+            }
+          },
+          "roleVersion": 2
+        },
+        "core": {
+          "sourceId": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcrewRoleAny000"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "compendiumSource": "Compendium.fvtt-neon-odyssey.class-features.Item.NOcrewRoleAny000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1797183285573,
+        "modifiedTime": 1797183285573,
+        "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+      },
+      "ownership": {
+        "default": 0,
+        "30L3FC4aX0Mz5BDU": 3
+      },
+      "_id": "4RTTufcF6QNAzApv",
+      "sort": 0
+    }
+  ],
+  "effects": [],
+  "sort": 0,
+  "flags": {
+    "foundryvtt-dnd-charecter-creator": {
+      "xpNotifiedThreshold": 300
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1793030677427,
+    "modifiedTime": 1793042355509,
+    "lastModifiedBy": "30L3FC4aX0Mz5BDU"
+  },
+  "ownership": {
+    "default": 0
+  }
+}
