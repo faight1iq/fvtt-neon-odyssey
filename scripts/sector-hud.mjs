@@ -133,6 +133,27 @@ function actionsFor(tokenDoc, info) {
       }
     }
   }
+  // Still too many (9 crew on the Eleventh Hour, 2026-12-13: the Medic, Cook and Deck Hand lost every button):
+  // fold Actions too, one at a time from whoever has the most buttons, so each crew member keeps at least a
+  // "More" button and the deck crew can still reach Correct, Shore Up and Fire Suppression.
+  if ( info.mode === "crew" ) {
+    for ( let guard = 0; (out.length > MAX_ACTIONS) && (guard < 200); guard++ ) {
+      const counts = new Map();
+      for ( const o of out ) if ( !o.profGroup ) counts.set(o.actor, (counts.get(o.actor) ?? 0) + 1);
+      const [actor] = [...counts.entries()].sort((a, b) => b[1] - a[1])[0] ?? [];
+      if ( !actor ) break;
+      let i = -1;
+      out.forEach((o, k) => { if ( (o.actor === actor) && !o.profGroup ) i = k; });
+      const o = out[i];
+      let group = out.find(g => g.actor === actor && g.profGroup);
+      if ( !group ) {
+        group = { actor, item: o.item, activity: o.activity, role: o.role, tag: "", offline: false, profGroup: [] };
+        out.splice(i + 1, 0, group);
+      }
+      group.profGroup.unshift({ item: o.item, activity: o.activity, role: o.role, offline: o.offline });
+      out.splice(i, 1);
+    }
+  }
   // Each crew member's "More" button sits after their own buttons.
   for ( const group of out.filter(o => o.profGroup) ) {
     out.splice(out.indexOf(group), 1);
