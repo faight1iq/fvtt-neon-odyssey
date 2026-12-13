@@ -157,6 +157,14 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
   const roll = Array.isArray(rolls) ? rolls[0] : rolls;
   if ( !roll ) return null;   // e.g. out of ammo
   let ac = (Number(target.actor?.system.attributes?.ac?.value) || 10) + (shieldsUp(target.actor) ? SHIELD_AC : 0) - disruptionAC(target.actor);
+  // The target's Deflector (John, 2026-12-13): +5 AC from a facing that still has charges; a total that meets the
+  // AC without it spends a charge, deflected or not. The GM keeps the charges.
+  let deflectNote = "";
+  const def = await request({ action: "deflect", uuid: target.uuid, attackerUuid: shooter.uuid, total: roll.total, ac }, { timeout: 30000 });
+  if ( def?.bonus ) {
+    ac += def.bonus;
+    deflectNote = ` (Deflector +${def.bonus} on its ${def.facing}${def.spent ? `, ${def.left} charge${def.left === 1 ? "" : "s"} left` : ""})`;
+  } else if ( def?.facing && (def.left === 0) ) deflectNote = ` (its ${def.facing} Deflector is down)`;
   const nat = roll.dice?.[0]?.total;
   const crit = roll.isCritical ?? (nat === 20);
   let hit = crit || (!(roll.isFumble ?? (nat === 1)) && (roll.total >= ac));
@@ -168,7 +176,10 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
   }
   let damage = 0;
   if ( hit ) {
-    const dmg = await activity.rollDamage({ isCritical: crit }, { configure: false }, {});
+    // This damage is applied to the target automatically below; mark its chat card so the card's Apply Damage
+    // doesn't apply it a second time (ship-state.mjs, dnd5e.preApplyDamage).
+    const dmg = await activity.rollDamage({ isCritical: crit }, { configure: false },
+      { data: { flags: { [MODULE_ID]: { shipAutoApplied: target.uuid } } } });
     damage = (Array.isArray(dmg) ? dmg : [dmg]).reduce((n, r) => n + (r?.total ?? 0), 0);
     if ( empowered ) {
       const die = String(item.system.damage?.base?.denomination ? `1d${item.system.damage.base.denomination}` : "1d4");
@@ -180,7 +191,7 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
   if ( game.combats.some(c => c.started && (c.scene?.id === shooter.parent?.id)) ) await markFired(shooter.actor, item);
   await ChatMessage.implementation.create({
     content: `<div class="no-crew-card"><p><strong>${esc(shooter.name)}</strong> fires <strong>${esc(item.name)}</strong> at <strong>${esc(target.name)}</strong>:
-      ${roll.total} vs AC ${ac}, <strong>${crit ? "critical hit" : hit ? "hit" : "miss"}</strong>${hit ? `, ${damage} damage` : ""}.</p></div>`,
+      ${roll.total} vs AC ${ac}${deflectNote}, <strong>${crit ? "critical hit" : hit ? "hit" : "miss"}</strong>${hit ? `, ${damage} damage` : ""}.</p></div>`,
     speaker: ChatMessage.implementation.getSpeaker({ actor: shooter.actor }), flags: { [MODULE_ID]: { crewResult: true } }
   });
   if ( hit ) {

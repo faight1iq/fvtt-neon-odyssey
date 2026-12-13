@@ -20,7 +20,7 @@
 
 import { MODULE_ID, systemOffline, countsTowardOffline, getState, shipSpeed, nextFacingCost, nextForwardCost, shipSystems, activeMishaps, roleOffline,
   roleAvailable, crewOf, userCrew, crewBonus, stationCheck, sectorToken, sectorScene, pickSectorScene, bridgeScene, isBridgeScene, isSectorScene, viewScene, request,
-  useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey } from "./ship-state.mjs";
+  useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey, shieldState } from "./ship-state.mjs";
 import { ROLE_ITEMS, ROLE_VERSION } from "./crew-stations.mjs";
 import { profActionOf, showProfAction } from "./proficiency-run.mjs";
 import { PROF_SKILL_LABELS } from "./proficiency-actions.mjs";
@@ -234,7 +234,11 @@ class ShipHud {
     const noHelm = !propOff && mustManeuver(ship);   // in combat: the ship moves after its start-of-turn Maneuver (John, 2026-12-08)
     const actions = actionsFor(t, info);
     const systems = shipSystems(ship);
-    const shields = ship.flags?.[MODULE_ID]?.shield?.charges;
+    // Live shields (John, 2026-12-13): the Ablative field and each Deflector facing's charges.
+    const sh = shieldState(ship);
+    const shieldTip = [sh.ablativeMax ? `Ablative ${sh.ablative}/${sh.ablativeMax} (regen ${sh.regen})` : "",
+      sh.charges ? `Deflector +${sh.deflectorAc} AC: bow ${sh.deflector.bow}, port ${sh.deflector.port}, starboard ${sh.deflector.starboard}, aft ${sh.deflector.aft} of ${sh.charges}` : ""]
+      .filter(Boolean).join("<br>");
 
     const stat = (key, label, value, extra = "", after = "") => `
       <div class="nsh-stat nsh-${key}">
@@ -287,7 +291,7 @@ class ShipHud {
     const html = `
       <div class="nsh-title">${esc(t.name)} <small>${title}</small></div>
       <div class="nsh-left">
-        ${systems.has("shields") ? `<div class="nsh-shield" data-tooltip="Shields${shields ? `: ${shields} charges per facing` : ""}"><i class="fa-solid fa-shield-halved"></i></div>` : ""}
+        ${systems.has("shields") ? `<div class="nsh-shield" data-tooltip="Shields${shieldTip ? `<br>${shieldTip}` : ""}"><i class="fa-solid fa-shield-halved"></i>${sh.ablativeMax ? `<span class="nsh-shield-hp">${sh.ablative}</span>` : ""}</div>` : ""}
         ${stat("tempo", "Tempo", st.tempo)}
         ${stat("strain", "Strain", st.strain)}
         ${stat("speed", "Speed", st.speed, `<span class="nsh-max">/${max}</span>`,

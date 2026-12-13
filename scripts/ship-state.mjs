@@ -152,7 +152,9 @@ function startTurnManeuver(combat) {
   if ( startTurnManeuver.done === key ) return;     // a second update for the same turn
   startTurnManeuver.done = key;
   enqueue(async () => {
-    const line = await startHelmTurn(actor, c.token ?? null, c.token?.name ?? actor.name);
+    const regen = await regenShields(actor, c.token?.name ?? actor.name);
+    const helm = await startHelmTurn(actor, c.token ?? null, c.token?.name ?? actor.name);
+    const line = [helm, regen].filter(Boolean).join("<br>");
     if ( line ) await ChatMessage.implementation.create({
       content: `<div class="no-crew-card"><p>${line}</p></div>`,
       speaker: { alias: "Helm" }, flags: { [MODULE_ID]: { crewResult: true } }
@@ -429,12 +431,15 @@ export async function applyHit(actor, { damage = 0, size = "Tiny", crit = false,
   const st = getState(actor);
   const hp = actor.system.attributes?.hp ?? {};
   const mt = Number(hp.mt) || 0;
+  const rolled = Math.max(0, damage);
+  const soak = await soakAblative(actor, rolled);   // the Ablative field takes damage first (John, 2026-12-13)
+  damage = soak.damage;
   const after = st.strain + Math.max(0, damage);
   await setState(actor, { strain: after });
   const name = tokenDoc?.name ?? actor.name;
-  const lines = [`<strong>${foundry.utils.escapeHTML(weapon)}</strong>${attacker ? ` from ${foundry.utils.escapeHTML(attacker)}` : ""}: ${damage} damage${crit ? " (critical)" : ""} → Strain ${st.strain} → ${after}.`];
+  const lines = [`<strong>${foundry.utils.escapeHTML(weapon)}</strong>${attacker ? ` from ${foundry.utils.escapeHTML(attacker)}` : ""}: ${rolled} damage${crit ? " (critical)" : ""}${soak.line ? `. ${soak.line} ${damage} gets through` : ""} → Strain ${st.strain} → ${after}.`];
 
-  if ( (mt && (after > mt)) || crit ) {
+  if ( (mt && (after > mt) && (damage > 0)) || crit ) {
     const tier = SIZE_TIER[String(size).toLowerCase()] ?? 0;
     const m = await rollMishapOnto(actor, tier);
     lines.push(`${crit ? "Natural 20" : `Over its Mishap Threshold (${mt})`}: ${m}`);
@@ -803,6 +808,79 @@ function centerOf(tokenDoc) {
   return { x: s.x + (s.width * g.sizeX) / 2, y: s.y + (s.height * g.sizeY) / 2 };
 }
 
+/* -------------------------------------------- */
+/*  Shields in combat (John, 2026-12-13)         */
+/* -------------------------------------------- */
+// The designer's numbers (flags.shield: ac, charges, ablativeHp, ablativeRegen) become a live pool in
+// flags.shieldState = { ablative, deflector: { bow, port, starboard, aft } }:
+// - Encounter start: the Ablative field is full and every Deflector facing has all its charges.
+// - Start of the ship's turn: the Ablative field regains its regen, up to its maximum.
+// - A hit (weapon, torpedo, or the chat card's Apply Damage): damage comes off the Ablative field first; the
+//   rest is Strain.
+// - Deflector: an attack from a facing that still has charges is against AC + 5; an attack whose total meets
+//   or beats the ship's AC without the Deflector spends one charge of that facing, deflected or not.
+// Offline Shields give neither. Divert Power to Shields (Engineer) is separate and still adds its own +5.
+export const DEFLECTOR_AC = 5;
+const FACING_KEYS = ["bow", "port", "starboard", "aft"];
+export const shieldSpec = ship => ship?.flags?.[MODULE_ID]?.shield ?? {};
+export function shieldState(ship) {
+  const spec = shieldSpec(ship), st = ship?.flags?.[MODULE_ID]?.shieldState ?? {};
+  const max = Number(spec.ablativeHp) || 0, charges = Number(spec.charges) || 0;
+  const defl = {};
+  for ( const f of FACING_KEYS ) defl[f] = Math.max(0, Math.min(charges, Number(st.deflector?.[f] ?? charges)));
+  return { ablative: Math.max(0, Math.min(max, Number(st.ablative ?? max))), ablativeMax: max, regen: Number(spec.ablativeRegen) || 0,
+    deflector: defl, charges, deflectorAc: (Number(spec.ac) || 0) ? DEFLECTOR_AC : 0 };
+}
+const shieldsWork = ship => shipSystems(ship).has("shields") && !systemOffline(ship, "shields");
+async function setShieldState(ship, patch) {
+  const cur = shieldState(ship);
+  await ship.update({ [`flags.${MODULE_ID}.shieldState`]: { ablative: patch.ablative ?? cur.ablative, deflector: { ...cur.deflector, ...(patch.deflector ?? {}) } } });
+}
+/** GM: fill the Ablative field and every Deflector facing (encounter start). Returns a chat line or "". */
+export async function refillShields(ship) {
+  const st = shieldState(ship);
+  if ( !st.ablativeMax && !st.charges ) return "";
+  const defl = Object.fromEntries(FACING_KEYS.map(f => [f, st.charges]));
+  await setShieldState(ship, { ablative: st.ablativeMax, deflector: defl });
+  return [st.ablativeMax ? `Ablative field ${st.ablativeMax}` : "", st.charges ? `Deflector ${st.charges} charges per facing` : ""].filter(Boolean).join(", ");
+}
+/** GM: the Ablative field regenerates (start of the ship's turn). Returns a chat line or "". */
+export async function regenShields(ship, name = ship?.name) {
+  const st = shieldState(ship);
+  if ( !st.ablativeMax || !st.regen || (st.ablative >= st.ablativeMax) ) return "";
+  if ( !shieldsWork(ship) ) return `<strong>${foundry.utils.escapeHTML(name)}</strong>: Shields are Offline, so the Ablative field doesn't regenerate.`;
+  const next = Math.min(st.ablativeMax, st.ablative + st.regen);
+  await setShieldState(ship, { ablative: next });
+  return `<strong>${foundry.utils.escapeHTML(name)}</strong>: Ablative field regenerates ${st.ablative} → ${next} (of ${st.ablativeMax}).`;
+}
+/** The facing of a ship that an attack from `fromDoc` (a token) comes in on. */
+export function facingFrom(targetDoc, fromDoc) {
+  if ( !targetDoc?.parent || !fromDoc?.parent ) return "bow";
+  const a = centerOf(targetDoc), b = centerOf(fromDoc);
+  const brg = (Math.atan2(b.x - a.x, -(b.y - a.y)) * 180 / Math.PI + 360) % 360;
+  const rel = (brg - (Number(targetDoc.rotation) || 0) + 360) % 360;
+  return (rel <= 45 || rel >= 315) ? "bow" : rel < 135 ? "starboard" : rel <= 225 ? "aft" : "port";
+}
+/** GM: the Deflector against one attack. Returns { bonus, facing, spent, left }. */
+async function deflect(ship, targetDoc, attackerDoc, total, baseAc) {
+  const st = shieldState(ship);
+  if ( !st.charges || !st.deflectorAc || !shieldsWork(ship) ) return { bonus: 0 };
+  const facing = facingFrom(targetDoc, attackerDoc);
+  const left = st.deflector[facing] ?? 0;
+  if ( left <= 0 ) return { bonus: 0, facing, left: 0 };
+  const spent = Number(total) >= Number(baseAc);
+  if ( spent ) await setShieldState(ship, { deflector: { [facing]: left - 1 } });
+  return { bonus: st.deflectorAc, facing, spent, left: spent ? left - 1 : left };
+}
+/** Take damage off the Ablative field. Returns { damage (what is left for Strain), line }. */
+async function soakAblative(ship, damage) {
+  const st = shieldState(ship);
+  if ( !(damage > 0) || !st.ablative || !shieldsWork(ship) ) return { damage, line: "" };
+  const soak = Math.min(st.ablative, damage);
+  await setShieldState(ship, { ablative: st.ablative - soak });
+  return { damage: damage - soak, line: `Ablative field absorbs ${soak} (${st.ablative} → ${st.ablative - soak} of ${st.ablativeMax}).` };
+}
+
 /**
  * Move a ship: forward one hex along its facing, or turn one facing (60°), spending its Speed.
  * Refused when Propulsion is Offline or the Speed isn't there. With no sector-map token (a ship only
@@ -1092,7 +1170,7 @@ async function handle(data, user) {
   const actor = doc?.documentName === "Token" ? doc.actor : doc;
   if ( !actor ) return { ok: false, error: "That ship no longer exists." };
   // A hit lands on someone else's ship: the requester must crew the ship that fired.
-  const ctl = ["hit", "preDamage", "ewEffect", "countermeasures"].includes(data.action) ? (data.attackerUuid ? await fromUuid(data.attackerUuid) : null) : actor;
+  const ctl = ["hit", "preDamage", "ewEffect", "countermeasures", "deflect"].includes(data.action) ? (data.attackerUuid ? await fromUuid(data.attackerUuid) : null) : actor;
   const ctlActor = ctl?.documentName === "Token" ? ctl.actor : ctl;
   if ( !ctlActor || !mayControl(ctlActor, user) ) return { ok: false, error: "You don't crew that ship." };
   return enqueue(async () => {
@@ -1133,6 +1211,10 @@ async function handle(data, user) {
       case "suppressFire": return suppressFire(actor, { id: data.id ?? null, by: data.by ?? "Deck crew" });
       case "ewEffect": return ewEffect(actor, { ...data, targetName: doc.documentName === "Token" ? doc.name : actor.name });
       case "preDamage": return preDamage(actor, { ...data, targetName: doc.documentName === "Token" ? doc.name : actor.name });
+      case "deflect": {
+        const attackerDoc = data.attackerUuid ? await fromUuid(data.attackerUuid) : null;
+        return { ok: true, ...(await deflect(actor, doc.documentName === "Token" ? doc : sectorToken(actor), attackerDoc, data.total, data.ac)) };
+      }
       case "countermeasures": return countermeasures(actor, { ...data, targetName: doc.documentName === "Token" ? doc.name : actor.name });
       case "crewCheck": {
         // The crew's Crew Role items went missing (e.g. a character was rebuilt): re-check the bridge stations.
@@ -1261,7 +1343,8 @@ async function encounterStart(combat) {
     if ( meal ) { b.tempo += meal; await actor.unsetFlag(MODULE_ID, "hotMeal"); }
     // Speed is 0 until the ship's first turn, when it Maneuvers (John, 2026-12-08).
     await setState(actor, { tempo: b.tempo, speed: 0, bands: 0, facings: 0, helm: 0 });
-    lines.push(`<p><strong>${foundry.utils.escapeHTML(c.token?.name ?? actor.name)}</strong>: Tempo <strong>${b.tempo}</strong> (${b.crew} ${b.from} + ${b.pb} ship${meal ? ` + ${meal} Hot Meal` : ""}).</p>`);
+    const shields = await refillShields(actor);
+    lines.push(`<p><strong>${foundry.utils.escapeHTML(c.token?.name ?? actor.name)}</strong>: Tempo <strong>${b.tempo}</strong> (${b.crew} ${b.from} + ${b.pb} ship${meal ? ` + ${meal} Hot Meal` : ""}).${shields ? ` Shields up: ${shields}.` : ""}</p>`);
   }
   if ( lines.length ) {
     await ChatMessage.implementation.create({
@@ -1503,3 +1586,40 @@ Hooks.on("updateActor", actor => {
 Hooks.on("updateCombatant", c => redrawX([c.token]));
 Hooks.on("deleteCombat", () => redrawX(canvas.scene?.tokens ?? []));
 Hooks.on("canvasReady", () => redrawX(canvas.scene?.tokens ?? []));
+
+
+/* -------------------------------------------- */
+/*  Apply Damage from a chat card (John, 2026-12-13) */
+/* -------------------------------------------- */
+// A ship has no hit points to lose: its HP is the ceiling for Strain. The dnd5e chat card's Apply Damage (and
+// anything else that calls actor.applyDamage) on a designed ship goes through the ship rules instead: the
+// Ablative field first, then Strain, with Mishaps over the Mishap Threshold. Healing reduces Strain.
+const isDesignedShip = a => (a?.type === "vehicle") && !!a.flags?.[MODULE_ID]?.analysis && !a.flags?.[MODULE_ID]?.hudTemplate;
+Hooks.on("dnd5e.preApplyDamage", (actor, amount, updates, options) => {
+  if ( !isDesignedShip(actor) ) return;
+  if ( !actor.isOwner ) return false;
+  const tokenDoc = actor.isToken ? actor.token : null;
+  const msg = options?.originatingMessage;
+  // A ship weapon's hit is applied automatically when it is fired; its damage card says so.
+  const auto = msg?.getFlag?.(MODULE_ID, "shipAutoApplied");
+  const autoTarget = auto ? fromUuidSync(auto) : null;
+  if ( autoTarget && ((autoTarget.actor === actor) || (autoTarget.actor?.id === actor.id)) ) {
+    ui.notifications.info(`${tokenDoc?.name ?? actor.name}: this hit was already applied when it was fired.`);
+    return false;
+  }
+  const item = msg?.getAssociatedItem?.() ?? null;
+  const size = item?.flags?.[MODULE_ID]?.component?.info?.Size ?? item?.flags?.[MODULE_ID]?.component?.size ?? "Small";
+  const weapon = item?.name ?? "Damage";
+  const attacker = msg?.speaker?.alias ?? "";
+  enqueue(async () => {
+    if ( amount < 0 ) {
+      const st = getState(actor), after = Math.max(0, st.strain + amount);
+      await setState(actor, { strain: after });
+      await syncDisabled(actor, tokenDoc);
+      await card(actor, `<p><strong>${foundry.utils.escapeHTML(tokenDoc?.name ?? actor.name)}</strong>: ${-amount} healing → Strain ${st.strain} → ${after}.</p>`);
+      return;
+    }
+    if ( amount > 0 ) await applyHit(actor, { damage: amount, size, crit: false, weapon, attacker, tokenDoc });
+  });
+  return false;
+});

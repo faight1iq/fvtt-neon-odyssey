@@ -138,3 +138,7 @@
 #no-ship-hud .nsh-kind-reaction .nsh-kind { background: #6fd0ff; }
 #no-ship-hud .nsh-kind-bonus { border-color: #f6c343; }
 #no-ship-hud .nsh-kind-reaction { border-color: #6fd0ff; }
+/* Ablative field left, on the shield icon (John, 2026-12-13). */
+#no-ship-hud .nsh-shield { position: relative; }
+#no-ship-hud .nsh-shield .nsh-shield-hp { position: absolute; right: -4px; bottom: -4px; min-width: 14px; padding: 0 3px; border-radius: 7px;
+  background: #0b3b5c; color: #9fe3ff; font-size: 10px; line-height: 14px; text-align: center; border: 1px solid #4fc3f7; }
