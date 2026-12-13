@@ -333,7 +333,7 @@
         "creature": ""
       },
       "price": {
-        "value": 4167625,
+        "value": 4165125,
         "denomination": "gp"
       },
       "quality": {
@@ -475,7 +475,7 @@
         "v": 2,
         "hitDie": 8,
         "hitDice": 4,
-        "berths": 7,
+        "berths": 6,
         "acrobatics": "",
         "compartments": {
           "budget": 49,
@@ -565,16 +565,15 @@
           },
           {
             "key": "ammo",
-            "ok": false,
+            "ok": true,
             "label": "Ammo",
-            "detail": "No Small Ammunition Magazine for: Point Defense Cannon (Small)"
+            "detail": "Small 12 units (2 missiles or 12 rounds)"
           }
         ],
         "tons": 4320,
         "prisoners": 0,
         "brigCrew": 0,
         "ammo": {
-          "capacity": {},
           "weapons": {
             "32BwWQybhQ8cqDG6": {
               "size": "Small",
@@ -583,7 +582,10 @@
             }
           },
           "racks": {},
-          "torpedoes": {}
+          "torpedoes": {},
+          "capacity": {
+            "Small": 12
+          }
         }
       },
       "prof": 2,
@@ -1716,108 +1718,6 @@
         "lastModifiedBy": null
       },
       "_id": "kbncPD6GSkvPb9cp"
-    },
-    {
-      "name": "Captain's Quarters",
-      "type": "equipment",
-      "img": "icons/svg/house.svg",
-      "system": {
-        "description": {
-          "value": "<p>A suite with an office and meeting space for the captain.</p><table class=\"no-comp\"><tbody><tr><th>Berths</th><td>1</td></tr><tr><th>Cost</th><td>4000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-2</td></tr><tr><th>cost</th><td>4000</td></tr><tr><th>berths</th><td>+1</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
-          "chat": ""
-        },
-        "source": {
-          "custom": "Neon Odyssey Starship Design Studio",
-          "revision": 1,
-          "rules": "2024"
-        },
-        "identifier": "341-captain-s-quarters",
-        "quantity": 1,
-        "price": {
-          "value": 4000,
-          "denomination": "gp"
-        },
-        "weight": {
-          "value": 0,
-          "units": "lb"
-        },
-        "type": {
-          "value": "vehicle",
-          "baseItem": ""
-        },
-        "equipped": true,
-        "activities": {},
-        "uses": {
-          "spent": 0,
-          "recovery": []
-        },
-        "identified": true,
-        "unidentified": {
-          "description": ""
-        },
-        "container": null,
-        "rarity": "",
-        "attunement": "",
-        "attuned": false,
-        "crew": {
-          "value": []
-        },
-        "armor": {
-          "value": null,
-          "dex": null
-        },
-        "proficient": null,
-        "properties": [],
-        "strength": null
-      },
-      "flags": {
-        "fvtt-neon-odyssey": {
-          "component": {
-            "v": 2,
-            "tab": "Habitats",
-            "id": "341-Captain's Quarters",
-            "slot": "habitat",
-            "stats": {
-              "compartments": -2,
-              "cost": 4000,
-              "berths": 1
-            },
-            "info": {
-              "ID": "341-Captain's Quarters",
-              "Name": "Captain's Quarters",
-              "Description": "A suite with an office and meeting space for the captain.",
-              "Berths": 1,
-              "Cost": 4000,
-              "Mishap List": "Crew-Injury,Fire",
-              "Compartments": 2
-            },
-            "mishaps": [
-              "Crew-Injury",
-              "Fire"
-            ],
-            "hudSystem": "habitat"
-          },
-          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.TQtVRoYKBhcTTvrI",
-          "buildKey": 10
-        }
-      },
-      "sort": 0,
-      "folder": "ofuuWtC18wy9rpec",
-      "effects": [],
-      "ownership": {
-        "default": 0,
-        "30L3FC4aX0Mz5BDU": 3
-      },
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.351",
-        "systemId": "dnd5e",
-        "systemVersion": "5.3.3",
-        "lastModifiedBy": null
-      },
-      "_id": "lDez8vDoAfAbckv9"
     },
     {
       "name": "Galley / Mess Hall",
@@ -3406,6 +3306,207 @@
         "30L3FC4aX0Mz5BDU": 3
       },
       "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "name": "Ammunition Magazine (Small)",
+      "type": "equipment",
+      "img": "icons/svg/house.svg",
+      "system": {
+        "description": {
+          "value": "<p>Armored ammunition and warhead storage: 2 Small missiles or 12 Small ballistic rounds (1 missile = 6 rounds).</p><table class=\"no-comp\"><tbody><tr><th>Cost</th><td>1000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>1000</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Explosion, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "992-ammunition-magazine-small",
+        "quantity": 1,
+        "price": {
+          "value": 1000,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Habitats",
+            "id": "992-Ammunition Magazine (Small)",
+            "slot": "habitat",
+            "stats": {
+              "compartments": -1,
+              "cost": 1000
+            },
+            "info": {
+              "ID": "992-Ammunition Magazine (Small)",
+              "Name": "Ammunition Magazine (Small)",
+              "Description": "Armored ammunition and warhead storage: 2 Small missiles or 12 Small ballistic rounds (1 missile = 6 rounds).",
+              "Cost": 1000,
+              "Mishap List": "Explosion,Fire",
+              "Compartments": 1
+            },
+            "mishaps": [
+              "Explosion",
+              "Fire"
+            ],
+            "hudSystem": "habitat",
+            "magazine": {
+              "size": "Small"
+            }
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.kYZBXQZNqI8v4OWA"
+        }
+      },
+      "folder": "M76Fw3ocGyr2CUyE",
+      "effects": [],
+      "_id": "P12fHSTtAhio1Ukn",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "name": "Officer's Quarters",
+      "type": "equipment",
+      "img": "icons/svg/house.svg",
+      "system": {
+        "description": {
+          "value": "<p>A private cabin with a desk for 1 officer.</p><table class=\"no-comp\"><tbody><tr><th>Berths</th><td>1</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>500</td></tr><tr><th>berths</th><td>+1</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "331-officer-s-quarters",
+        "quantity": 1,
+        "price": {
+          "value": 500,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Habitats",
+            "id": "331-Officer's Quarters",
+            "slot": "habitat",
+            "stats": {
+              "compartments": -1,
+              "cost": 500,
+              "berths": 1
+            },
+            "info": {
+              "ID": "331-Officer's Quarters",
+              "Name": "Officer's Quarters",
+              "Description": "A private cabin with a desk for 1 officer.",
+              "Berths": 1,
+              "Cost": 500,
+              "Mishap List": "Crew-Injury,Fire",
+              "Compartments": 1
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Fire"
+            ],
+            "hudSystem": "habitat"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.PbtGkB1pEPZf7WND"
+        }
+      },
+      "folder": "ofuuWtC18wy9rpec",
+      "effects": [],
+      "_id": "7hycpUarphFeCVEq",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,

@@ -237,7 +237,7 @@
         "creature": ""
       },
       "price": {
-        "value": 4392250,
+        "value": 4396750,
         "denomination": "gp"
       },
       "quality": {
@@ -395,12 +395,12 @@
         "v": 2,
         "hitDie": 8,
         "hitDice": 4,
-        "berths": 16,
+        "berths": 76,
         "acrobatics": "Disadvantage",
         "compartments": {
           "budget": 83,
-          "used": 74,
-          "left": 9
+          "used": 83,
+          "left": 0
         },
         "power": {
           "produced": 45,
@@ -427,7 +427,7 @@
             "key": "compartments",
             "ok": true,
             "label": "Compartments",
-            "detail": "9 left (budget 83, used 74)"
+            "detail": "0 left (budget 83, used 83)"
           },
           {
             "key": "power",
@@ -437,9 +437,9 @@
           },
           {
             "key": "berths",
-            "ok": false,
+            "ok": true,
             "label": "Berths",
-            "detail": "SHORT by 55 (berths 16, crew 11 + troops 60)"
+            "detail": "OK (berths 76, crew 11 + troops 60)"
           },
           {
             "key": "armorStr",
@@ -4877,6 +4877,208 @@
       },
       "_id": "N5Ur0WUaFmHrFGcF",
       "_key": "!actors.items!tg5s6YOg00yMkLHk.N5Ur0WUaFmHrFGcF"
+    },
+    {
+      "name": "Barracks",
+      "type": "equipment",
+      "img": "icons/svg/house.svg",
+      "system": {
+        "description": {
+          "value": "<p>An open berth for 24 troops or marines.</p><table class=\"no-comp\"><tbody><tr><th>Berths</th><td>24</td></tr><tr><th>Cost</th><td>2000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-4</td></tr><tr><th>cost</th><td>2000</td></tr><tr><th>berths</th><td>+24</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "351-barracks",
+        "quantity": 2,
+        "price": {
+          "value": 2000,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Habitats",
+            "id": "351-Barracks",
+            "slot": "habitat",
+            "stats": {
+              "compartments": -4,
+              "cost": 2000,
+              "berths": 24
+            },
+            "info": {
+              "ID": "351-Barracks",
+              "Name": "Barracks",
+              "Description": "An open berth for 24 troops or marines.",
+              "Berths": 24,
+              "Cost": 2000,
+              "Mishap List": "Crew-Injury,Fire",
+              "Compartments": 4
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Fire"
+            ],
+            "hudSystem": "habitat"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.rekTbMmFLR8ISX00"
+        }
+      },
+      "folder": "ofuuWtC18wy9rpec",
+      "effects": [],
+      "_id": "ZF4jkeVrbPLc6uYF",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!tg5s6YOg00yMkLHk.ZF4jkeVrbPLc6uYF"
+    },
+    {
+      "name": "Hot-Bunking Berths",
+      "type": "equipment",
+      "img": "icons/svg/house.svg",
+      "system": {
+        "description": {
+          "value": "<p>Six bunks shared by two shifts, for 12 crew.</p><table class=\"no-comp\"><tbody><tr><th>Berths</th><td>12</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>500</td></tr><tr><th>berths</th><td>+12</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "301-hot-bunking-berths",
+        "quantity": 1,
+        "price": {
+          "value": 500,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Habitats",
+            "id": "301-Hot-Bunking Berths",
+            "slot": "habitat",
+            "stats": {
+              "compartments": -1,
+              "cost": 500,
+              "berths": 12
+            },
+            "info": {
+              "ID": "301-Hot-Bunking Berths",
+              "Name": "Hot-Bunking Berths",
+              "Description": "Six bunks shared by two shifts, for 12 crew.",
+              "Berths": 12,
+              "Cost": 500,
+              "Mishap List": "Crew-Injury,Fire",
+              "Compartments": 1
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Fire"
+            ],
+            "hudSystem": "habitat"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.mMSjEusjs8W009cw"
+        }
+      },
+      "folder": "ofuuWtC18wy9rpec",
+      "effects": [],
+      "_id": "jnKQWJbC6HJKFpyW",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!tg5s6YOg00yMkLHk.jnKQWJbC6HJKFpyW"
     }
   ],
   "effects": [],

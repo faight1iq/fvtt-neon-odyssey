@@ -237,7 +237,7 @@
         "creature": ""
       },
       "price": {
-        "value": 88950,
+        "value": 89450,
         "denomination": "gp"
       },
       "quality": {
@@ -377,12 +377,12 @@
         "v": 2,
         "hitDie": 6,
         "hitDice": 2,
-        "berths": 6,
+        "berths": 12,
         "acrobatics": "",
         "compartments": {
           "budget": 26,
-          "used": 21,
-          "left": 5
+          "used": 22,
+          "left": 4
         },
         "power": {
           "produced": 20,
@@ -409,7 +409,7 @@
             "key": "compartments",
             "ok": true,
             "label": "Compartments",
-            "detail": "5 left (budget 26, used 21)"
+            "detail": "4 left (budget 26, used 22)"
           },
           {
             "key": "power",
@@ -419,9 +419,9 @@
           },
           {
             "key": "berths",
-            "ok": false,
+            "ok": true,
             "label": "Berths",
-            "detail": "SHORT by 3 (berths 6, crew 5 + troops 4)"
+            "detail": "OK (berths 12, crew 5 + troops 4)"
           },
           {
             "key": "armorStr",
@@ -5574,6 +5574,107 @@
       "_id": "sptLcrQ5CxC6ReLV",
       "sort": 0,
       "_key": "!actors.items!rXYek6Pu44h4CkRS.sptLcrQ5CxC6ReLV"
+    },
+    {
+      "name": "Bunk Room",
+      "type": "equipment",
+      "img": "icons/svg/house.svg",
+      "system": {
+        "description": {
+          "value": "<p>Stacked bunks for 6 crew, with lockers.</p><table class=\"no-comp\"><tbody><tr><th>Berths</th><td>6</td></tr><tr><th>Cost</th><td>500</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-1</td></tr><tr><th>cost</th><td>500</td></tr><tr><th>berths</th><td>+6</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "311-bunk-room",
+        "quantity": 1,
+        "price": {
+          "value": 500,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Habitats",
+            "id": "311-Bunk Room",
+            "slot": "habitat",
+            "stats": {
+              "compartments": -1,
+              "cost": 500,
+              "berths": 6
+            },
+            "info": {
+              "ID": "311-Bunk Room",
+              "Name": "Bunk Room",
+              "Description": "Stacked bunks for 6 crew, with lockers.",
+              "Berths": 6,
+              "Cost": 500,
+              "Mishap List": "Crew-Injury,Fire",
+              "Compartments": 1
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Fire"
+            ],
+            "hudSystem": "habitat"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.6UdwuRkgytO4nJjg"
+        }
+      },
+      "folder": "ofuuWtC18wy9rpec",
+      "effects": [],
+      "_id": "pKSXm2cTBQH75MVt",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!rXYek6Pu44h4CkRS.pKSXm2cTBQH75MVt"
     }
   ],
   "effects": [],

@@ -237,7 +237,7 @@
         "creature": ""
       },
       "price": {
-        "value": 4252000,
+        "value": 4254500,
         "denomination": "gp"
       },
       "quality": {
@@ -411,12 +411,12 @@
         "v": 2,
         "hitDie": 8,
         "hitDice": 4,
-        "berths": 15,
+        "berths": 45,
         "acrobatics": "Disadvantage",
         "compartments": {
           "budget": 78,
-          "used": 73,
-          "left": 5
+          "used": 78,
+          "left": 0
         },
         "power": {
           "produced": 40,
@@ -443,7 +443,7 @@
             "key": "compartments",
             "ok": true,
             "label": "Compartments",
-            "detail": "5 left (budget 78, used 73)"
+            "detail": "0 left (budget 78, used 78)"
           },
           {
             "key": "power",
@@ -453,9 +453,9 @@
           },
           {
             "key": "berths",
-            "ok": false,
+            "ok": true,
             "label": "Berths",
-            "detail": "SHORT by 28 (berths 15, crew 13 + troops 30)"
+            "detail": "OK (berths 45, crew 13 + troops 30)"
           },
           {
             "key": "armorStr",
@@ -1441,7 +1441,7 @@
           "rules": "2024"
         },
         "identifier": "311-bunk-room",
-        "quantity": 1,
+        "quantity": 2,
         "price": {
           "value": 500,
           "denomination": "gp"
@@ -5444,6 +5444,107 @@
       },
       "_id": "5j69SueSLyKREK5p",
       "_key": "!actors.items!rhrewxtb63l3Hi6P.5j69SueSLyKREK5p"
+    },
+    {
+      "name": "Barracks",
+      "type": "equipment",
+      "img": "icons/svg/house.svg",
+      "system": {
+        "description": {
+          "value": "<p>An open berth for 24 troops or marines.</p><table class=\"no-comp\"><tbody><tr><th>Berths</th><td>24</td></tr><tr><th>Cost</th><td>2000</td></tr></tbody></table><p><strong>Ship stat effects</strong></p><table class=\"no-comp\"><tbody><tr><th>compartments</th><td>-4</td></tr><tr><th>cost</th><td>2000</td></tr><tr><th>berths</th><td>+24</td></tr></tbody></table><p><strong>Possible Mishaps:</strong> Crew-Injury, Fire</p><p><em>Neon Odyssey Starship Design Studio component (draft).</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey Starship Design Studio",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "351-barracks",
+        "quantity": 1,
+        "price": {
+          "value": 2000,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "type": {
+          "value": "vehicle",
+          "baseItem": ""
+        },
+        "equipped": true,
+        "activities": {},
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "crew": {
+          "value": []
+        },
+        "armor": {
+          "value": null,
+          "dex": null
+        },
+        "proficient": null,
+        "properties": [],
+        "strength": null
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "component": {
+            "v": 2,
+            "tab": "Habitats",
+            "id": "351-Barracks",
+            "slot": "habitat",
+            "stats": {
+              "compartments": -4,
+              "cost": 2000,
+              "berths": 24
+            },
+            "info": {
+              "ID": "351-Barracks",
+              "Name": "Barracks",
+              "Description": "An open berth for 24 troops or marines.",
+              "Berths": 24,
+              "Cost": 2000,
+              "Mishap List": "Crew-Injury,Fire",
+              "Compartments": 4
+            },
+            "mishaps": [
+              "Crew-Injury",
+              "Fire"
+            ],
+            "hudSystem": "habitat"
+          },
+          "sourceId": "Compendium.fvtt-neon-odyssey.starship-components.Item.rekTbMmFLR8ISX00"
+        }
+      },
+      "folder": "ofuuWtC18wy9rpec",
+      "effects": [],
+      "_id": "FV4LGfWOew7mbIGu",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!rhrewxtb63l3Hi6P.FV4LGfWOew7mbIGu"
     }
   ],
   "effects": [],
