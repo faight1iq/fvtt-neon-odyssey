@@ -13,7 +13,7 @@
 //   crewed at a station (not missiles, racks or tubes), that gunner may attack it as a Reaction, no Tempo: AC
 //   16, a hit for 5 or more destroys it. The target ship reacts first, then other ships hostile to the torpedo.
 
-import { MODULE_ID, nextForwardCost, nextFacingCost, getState, applyHit, rollWithThePunch, askReaction, markSlot, canUse, crewKey, crewOf,
+import { MODULE_ID, nextForwardCost, nextFacingCost, getState, applyHit, rollWithThePunch, askReaction, beginShipTurn, markSlot, canUse, crewKey, crewOf,
   baseActor, shipProf, shipSpeed, systemOfItem, systemOffline, stationCheck, usesOwnStats, isTorpedo, impairedReason, d20, countermeasures, disabledReason } from "./ship-state.mjs";
 
 import { ensureTemplates } from "./hud-templates.mjs";
@@ -303,6 +303,9 @@ async function torpedoTurns(combat) {
       await sleep(300);
       // A torpedo removed on its own turn already moved the encounter on (its combatant was deleted).
       if ( game.combats.has(combat.id) && tok.parent.tokens.get(tok.id) && (combat.combatant?.id === cid) && (combat.round === round) ) await combat.nextTurn();
+      // Removed (hit, ran out of fuel, lost its target): the encounter is now on the next combatant with no turn
+      // change, so a ship there starts its turn here (2026-12-13 playtest: the Eleventh Hour got no Maneuver).
+      else if ( game.combats.has(combat.id) && !tok.parent.tokens.get(tok.id) ) beginShipTurn(combat);
       await sleep(200);
     }
   } finally { busy = false; }

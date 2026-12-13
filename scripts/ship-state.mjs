@@ -1509,6 +1509,22 @@ async function clearEcon(ship) {
   if ( Object.keys(upd).length ) await ship.update(upd);
 }
 
+/**
+ * Start the current combatant's ship turn by hand (2026-12-13 playtest): a torpedo removed on its own turn
+ * deletes its combatant, and the encounter lands on the next ship without a turn change, so that ship got no
+ * Maneuver, no shield regen and no fresh Action, Bonus Action and Reaction. The torpedo turn loop calls this.
+ */
+export function beginShipTurn(combat) {
+  if ( !isActiveGM() || !combat?.started ) return;
+  const c = combat.combatant;
+  const actor = c?.token?.actor ?? c?.actor;
+  if ( (actor?.type !== "vehicle") || isTorpedo(c.token) ) return;
+  const key = `${combat.id}.${combat.round}.${combat.turn}`;
+  if ( startTurnManeuver.done === key ) return;     // the normal hooks already started this turn
+  enqueue(() => clearEcon(actor));
+  startTurnManeuver(combat);
+}
+
 // A ship's turn starts: its stations get their Action, Bonus Action and Reaction back.
 Hooks.on("updateCombat", (combat, changes) => {
   if ( !isActiveGM() || !combat.started ) return;
