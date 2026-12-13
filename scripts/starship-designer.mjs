@@ -164,6 +164,12 @@ export async function recalculate(actor) {
   // the prototype token (it skips resizing when these are present).
   const changed = Object.fromEntries(Object.entries(update).filter(([k, v]) =>
     JSON.stringify(foundry.utils.getProperty(actor._source, k)) !== JSON.stringify(v)));
+  // Replace the analysis whole (Foundry v13 "==" key): a merge would keep entries for parts that were removed,
+  // for example the ammunition capacity of a magazine that is no longer installed.
+  if ( `${F}.analysis` in changed ) {
+    changed[`${F}.==analysis`] = changed[`${F}.analysis`];
+    delete changed[`${F}.analysis`];
+  }
   if ( Object.keys(changed).length ) {
     changed["prototypeToken.width"] = actor.prototypeToken.width;
     changed["prototypeToken.height"] = actor.prototypeToken.height;
