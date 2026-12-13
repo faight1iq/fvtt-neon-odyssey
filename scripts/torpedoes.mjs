@@ -19,6 +19,9 @@ import { MODULE_ID, nextForwardCost, nextFacingCost, getState, applyHit, rollWit
 import { ensureTemplates } from "./hud-templates.mjs";
 const TORPEDO_ACTOR = { Small: "M-00 Small Torpedo", Medium: "M-03 Medium Torpedo", Large: "M-07 Large Torpedo" };
 const SAVE_DC = { Small: 15, Medium: 14, Large: 13 };
+// Warhead technologies that add a Mishap on a hit (Design Studio log: every missile warhead adds a mishap on a hit).
+const ON_HIT_MISHAP = { "Face Melter": "Corrosion", Snowball: "Freeze", Choker: "Contamination", Flamer: "Fire",
+  Blaster: "Pitch and Roll", Ion: "Electrical", Disruptor: "Corrosion", Plasma: "Radiation", Photon: "Radiation", Boomer: "Rupture" };
 const MAX_TURNS = 3, MAX_MISSES = 3, SHORT = 2;
 const esc = s => foundry.utils.escapeHTML(String(s ?? ""));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -85,9 +88,12 @@ export async function launchGM(shooterTok, data) {
   const size = tubeSize(item);
   if ( !item || !size || !target ) return { ok: false, error: "No such tube or target." };
   if ( !torpedoStock(ship, size) ) return { ok: false, error: `${ship.name} has no ${size} torpedoes left.` };
-  await ensureTemplates([TORPEDO_ACTOR[size]]);   // a world without the torpedo actors gets them from the module (issue #1)
-  const proto = game.actors.getName(TORPEDO_ACTOR[size]);
-  if ( !proto ) return { ok: false, error: `No "${TORPEDO_ACTOR[size]}" actor in the world.` };
+  // A tube can be loaded with a particular torpedo (flags.torpedoActor, e.g. an ion torpedo; John, 2026-12-12);
+  // otherwise the standard torpedo of its size.
+  const protoName = item.getFlag(MODULE_ID, "torpedoActor") || TORPEDO_ACTOR[size];
+  await ensureTemplates([protoName]);   // a world without the torpedo actors gets them from the module (issue #1)
+  const proto = game.actors.getName(protoName);
+  if ( !proto ) return { ok: false, error: `No "${protoName}" actor in the world.` };
   // Spend the torpedo.
   const used = { ...(ship.flags?.[MODULE_ID]?.torpedoesUsed ?? {}) };
   used[size] = (Number(used[size]) || 0) + 1;
@@ -98,17 +104,22 @@ export async function launchGM(shooterTok, data) {
   const g = scene.grid;
   const warhead = proto.items.find(i => i.type === "weapon");
   const b = warhead?.system.damage?.base;
+  // The warhead's own Mishap on a hit (Ion: Electrical, Disruptor: Corrosion; Design Studio damage technologies).
+  const energy = warhead?.flags?.[MODULE_ID]?.component?.info?.Energy;
+  const onHitName = ON_HIT_MISHAP[energy] ?? null;
+  const kind = energy && (energy !== "Boomer") ? `${energy} ` : "";
   const td = (await proto.getTokenDocument({
     x: spot.pt.x - (proto.prototypeToken.width * g.sizeX) / 2, y: spot.pt.y - (proto.prototypeToken.height * g.sizeY) / 2, rotation: Math.round(bearing(spot.pt, tc) / 60) * 60 % 360,
-    actorLink: false, disposition: shooterTok.disposition, name: `${size} Torpedo`
+    actorLink: false, disposition: shooterTok.disposition, name: `${size} ${kind}Torpedo`
   })).toObject();
   foundry.utils.setProperty(td, `flags.${MODULE_ID}.torpedo`, {
     size, targetUuid: target.uuid, launcherUuid: shooterTok.uuid, launcherName: shooterTok.name,
     damage: `${Number(b?.number) || 2}d${Number(b?.denomination) || 6} + ${shipProf(ship)}`, dc: SAVE_DC[size],
+    onHit: onHitName ? { mishap: onHitName, size, label: `${energy} warhead` } : null, kind,
     misses: 0, turns: 0, launchRound: cmbt(scene)?.round ?? 0
   });
   const [tok] = await scene.createEmbeddedDocuments("Token", [td]);
-  await say(`<strong>${esc(shooterTok.name)}</strong> launches a <strong>${size} Torpedo</strong> from its ${esc(item.name)} at <strong>${esc(target.name)}</strong> (${hexd(scene, centerOf(tok), tc)} hexes). ${torpedoStock(ship, size)} ${size} left.`, shooterTok.name);
+  await say(`<strong>${esc(shooterTok.name)}</strong> launches a <strong>${size} ${kind}Torpedo</strong> from its ${esc(item.name)} at <strong>${esc(target.name)}</strong> (${hexd(scene, centerOf(tok), tc)} hexes). ${torpedoStock(ship, size)} ${size} left.`, shooterTok.name);
   // It joins the encounter right after its launcher.
   const combat = cmbt(scene);
   const lc = combat?.combatants.find(c => c.tokenId === shooterTok.id);
@@ -199,7 +210,8 @@ async function strike(tok, target) {
   await dmg.toMessage({ speaker: { alias: `${data.size} Torpedo` }, flavor: `${data.size} Torpedo warhead hits ${target.name}` });
   const actor = target.actor;
   const taken = await rollWithThePunch(actor, { damage: dmg.total, weapon: `${data.size} Torpedo`, attacker: data.launcherName, targetName: target.name });
-  await applyHit(actor, { damage: taken, size: data.size, crit: false, weapon: `${data.size} Torpedo`, attacker: data.launcherName, tokenDoc: target });
+  await applyHit(actor, { damage: taken, size: data.size, crit: false, weapon: `${data.size} ${data.kind ?? ""}Torpedo`, attacker: data.launcherName, tokenDoc: target,
+    onHit: data.onHit ?? null });
   await remove(tok);
 }
 

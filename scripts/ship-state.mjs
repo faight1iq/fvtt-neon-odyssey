@@ -407,7 +407,25 @@ export async function strainMishap(actor, before, after) {
   return `<p class="no-crew-alert"><strong>MISHAP!</strong> Strain ${before} → ${after}, over the Mishap Threshold (${mt}): ${line}${why ? `<br><strong>Disabled:</strong> ${why}.` : ""}</p>`;
 }
 
-export async function applyHit(actor, { damage = 0, size = "Tiny", crit = false, weapon = "Weapon", attacker = "", tokenDoc = null } = {}) {
+/**
+ * A weapon's own Mishap on a hit (Design Studio damage technologies: Ion = Electrical, Disruptor = Corrosion, …),
+ * at the weapon's size tier (Small Minor, Medium Standard, …), on a system rolled as for any hit. Returns chat HTML.
+ */
+export async function addOnHitMishap(actor, base, size = "Small") {
+  const tier = SIZE_TIER[String(size).toLowerCase()] ?? 0;
+  const name = tier === 1 ? base : `${MISHAP_TIERS[tier]} ${base}`;
+  const systems = shipSystems(actor);
+  const pool = HIT_SYSTEMS.filter(x => systems.has(x));
+  const roll = await new Roll(`1d${pool.length || 1}`).evaluate();
+  const system = pool[roll.total - 1] ?? "hull";
+  const pack = game.packs.get(`${MODULE_ID}.actors`);
+  const e = pack?.index.find(x => x.name === name);
+  const uuid = e ? (e.uuid ?? `Compendium.${pack.collection}.Actor.${e._id}`) : null;
+  await addMishap(actor, { uuid, name, tier: MISHAP_TIERS[tier], system });
+  return `<strong>${uuid ? `@UUID[${uuid}]{${name}}` : name}</strong> on ${SYSTEM_LABELS[system] ?? system} (system d${pool.length}: ${roll.total}).`;
+}
+
+export async function applyHit(actor, { damage = 0, size = "Tiny", crit = false, weapon = "Weapon", attacker = "", tokenDoc = null, onHit = null } = {}) {
   const st = getState(actor);
   const hp = actor.system.attributes?.hp ?? {};
   const mt = Number(hp.mt) || 0;
@@ -421,6 +439,7 @@ export async function applyHit(actor, { damage = 0, size = "Tiny", crit = false,
     const m = await rollMishapOnto(actor, tier);
     lines.push(`${crit ? "Natural 20" : `Over its Mishap Threshold (${mt})`}: ${m}`);
   } else if ( mt ) lines.push(`Mishap Threshold ${mt} not passed: no Mishap.`);
+  if ( onHit ) lines.push(`${foundry.utils.escapeHTML(onHit.label ?? "Warhead")}: ${await addOnHitMishap(actor, onHit.mishap, onHit.size ?? size)}`);
 
   const why = disabledReason(actor);
   if ( why ) lines.push(`<strong>${foundry.utils.escapeHTML(name)} is disabled:</strong> ${why}.`);
