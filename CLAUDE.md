@@ -60,6 +60,7 @@ ordinary story.
 | `build-mishaps.py` | mishap data JSON | retired (input path was on another machine) | edit `packs/_source/actors` |
 | `build-second-resource-rush.js`, `apply-loadouts.js`, `apply-trim.js` | ship actors, loadouts (Foundry console scripts) | retired | edit `packs/_source/actors` (story #2) |
 | `fleet-sim.js`, `fighter-duel.js`, `radar-duel.js`, `hud-dump.json`, `*.json` data | combat simulators (console) and data dumps | not generators; unchanged | Foundry console |
+| `av-sim.mjs`, `av-sim-brine.mjs`, `av-sim-death.mjs` | Node models of the Ardent Velocity rules (thousands of duels in seconds); `av-sim-death` runs the Eleventh Hour against the M-30 Scout Destroyer until one ship's Strain is over its HP | not generators; ship stats are written into each script | `node tools/av-sim-death.mjs 2000` |
 
 ## Unattended runner
 `tools/runner/no-runner.ps1` runs from Windows Task Scheduler every 5 minutes (register once with
