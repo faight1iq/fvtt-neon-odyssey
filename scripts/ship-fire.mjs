@@ -286,9 +286,22 @@ Hooks.on("dnd5e.postUseActivity", activity => {
 // Mishap. The GM picks the Mishap when there are several.
 const SYS_LABEL = { bow: "Bow", port: "Port", starboard: "Starboard", aft: "Aft", command: "Command & Control",
   navigation: "Navigation", habitat: "Habitat", power: "Power", propulsion: "Propulsion", armor: "Armor", hull: "Hull" };
+// Each Mishap resists repair with its own skill (book gap G1, John 2026-12-13): the "contest-xxx" feature in its
+// mishap flags, else its "Resists Repair (Skill)" feature, else Athletics.
+const SKILL_KEYS = { acrobatics: "acr", "animal handling": "ani", arcana: "arc", athletics: "ath", deception: "dec", history: "his",
+  insight: "ins", intimidation: "itm", investigation: "inv", medicine: "med", nature: "nat", perception: "prc", performance: "prf",
+  persuasion: "per", religion: "rel", "sleight of hand": "slt", stealth: "ste", survival: "sur" };
 async function mishapMaxHp(entry) {
   const a = entry?.uuid ? await fromUuid(entry.uuid) : null;
-  return { max: Number(a?.system?.attributes?.hp?.max) || 20, ath: Number(a?.system?.skills?.ath?.total ?? a?.system?.skills?.ath?.mod) || 0 };
+  const feats = a?.flags?.[MODULE_ID]?.mishap?.features ?? [];
+  let key = String(feats.find(f => String(f).startsWith("contest-")) ?? "").replace("contest-", "");
+  if ( !key ) {
+    const rr = a?.items?.find(i => /^Resists Repair \(/.test(i.name))?.name.match(/\(([^)]+)\)/)?.[1]?.toLowerCase();
+    key = SKILL_KEYS[rr] ?? "ath";
+  }
+  const sk = a?.system?.skills?.[key];
+  const label = CONFIG.DND5E?.skills?.[key]?.label ?? key;
+  return { max: Number(a?.system?.attributes?.hp?.max) || 4, mod: Number(sk?.total ?? sk?.mod) || 0, label: game.i18n.localize(label) };
 }
 // Medic's Triage and Cook's Fire Team (John, 2026-10-26) are Corrects without leaving the station, with
 // Advantage, limited to Crew Injury (Triage) or Fire / Explosion / Habitat Mishaps (Fire Team).
@@ -299,7 +312,7 @@ const CORRECTS = {
 };
 // At the table, on a ship with a bridge (John, 2026-10-26): Correct, Triage and Fire Team work on the Mishap token the
 // crew member has targeted (else the worst one they may work on). Correct walks them there; the contest (crew
-// check against the Mishap's Athletics, d8 + ship PB repair) is rolled by the GM.
+// check against the Mishap's own resist skill, d8 + ship PB repair) is rolled by the GM.
 const CORRECT_ROLE = { "Correct": "any", "Triage": "medic", "Fire Team": "cook" };
 Hooks.on("dnd5e.postUseActivity", activity => {
   const name = activity?.name;
@@ -361,17 +374,17 @@ export async function runCorrect(ship, name = "Correct", { pickId = null, bonus:
     if ( walker && (name === "Correct") && (walker.type !== "vehicle") ) {
       try { await (await import("./ship-hud.mjs")).crewToMishap(ship, walker, entry); } catch(err) { console.warn(`${MODULE_ID} | crew to Mishap`, err); }
     }
-    const { max, ath } = await mishapMaxHp(entry);
+    const { max, mod: rmod, label: rlabel } = await mishapMaxHp(entry);
     const hp = entry.hp ?? max;
     const bonus = bonusOverride ?? crewBonus(ship, "any");
     // Hamper Correction (until the next round) or a crew member Charmed by a Mishap: Disadvantage.
     const hampered = untilActive(entry.hamperUntil) || !!walker?.statuses?.has?.("charmed");
     const dice = (kind.advantage && !hampered) ? "2d20kh" : (hampered && !kind.advantage) ? "2d20kl" : "1d20";
     const crew = await new Roll(`${dice} + ${bonus}`).evaluate();
-    const res = await new Roll(`1d20 + ${ath}`).evaluate();
+    const res = await new Roll(`1d20 + ${rmod}`).evaluate();
     const speaker = ChatMessage.implementation.getSpeaker({ actor: ship });
     await crew.toMessage({ speaker, flavor: `${name} on ${entry.name}: crew check (crew +${bonus}${kind.advantage ? ", Advantage" : ""}${hampered ? ", Disadvantage (hampered)" : ""})` });
-    await res.toMessage({ speaker: { alias: entry.name }, flavor: `${entry.name} resists repair (Athletics ${ath >= 0 ? "+" : ""}${ath})` });
+    await res.toMessage({ speaker: { alias: entry.name }, flavor: `${entry.name} resists repair (${rlabel} ${rmod >= 0 ? "+" : ""}${rmod})` });
     let line;
     if ( crew.total > res.total ) {
       const pb = shipProf(ship);
