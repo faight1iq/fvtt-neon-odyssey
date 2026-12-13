@@ -351,7 +351,7 @@ Hooks.on("dnd5e.postUseActivity", activity => {
 });
 
 /** The Correct contest on a ship (no bridge, or autopilot). Picks the worst eligible Mishap when not asked. */
-export async function runCorrect(ship, name = "Correct", { pickId = null, bonus: bonusOverride = null, crew: walker = null } = {}) {
+export async function runCorrect(ship, name = "Correct", { pickId = null, bonus: bonusOverride = null, crew: walker = null, downgrade = false } = {}) {
   const kind = CORRECTS[name];
   if ( !kind ) return null;
   {
@@ -386,7 +386,12 @@ export async function runCorrect(ship, name = "Correct", { pickId = null, bonus:
     await crew.toMessage({ speaker, flavor: `${name} on ${entry.name}: crew check (crew +${bonus}${kind.advantage ? ", Advantage" : ""}${hampered ? ", Disadvantage (hampered)" : ""})` });
     await res.toMessage({ speaker: { alias: entry.name }, flavor: `${entry.name} resists repair (${rlabel} ${rmod >= 0 ? "+" : ""}${rmod})` });
     let line;
-    if ( crew.total > res.total ) {
+    if ( downgrade && (crew.total > res.total) ) {
+      // Enemy crews (John, 2026-12-13): no repair HP to track; a win knocks the Mishap down a tier, a Minor is removed.
+      const r = await (await import("./ship-state.mjs")).downgradeMishap(ship, entry.id, { card: false });
+      line = r.removed ? `Crew wins (${crew.total} vs ${res.total}): ${entry.name} is removed.`
+        : `Crew wins (${crew.total} vs ${res.total}): ${entry.name} is downgraded to ${r.name}.`;
+    } else if ( crew.total > res.total ) {
       const pb = shipProf(ship);
       const dmg = await new Roll(`1d8 + ${pb}`).evaluate();
       await dmg.toMessage({ speaker, flavor: `Correct: repair damage to ${entry.name} (d8 + ship PB ${pb})` });

@@ -477,6 +477,30 @@ export async function removeMishap(actor, id) {
 }
 
 
+/**
+ * Knock a Mishap down one tier (Catastrophic → Critical → Major → Standard → Minor); a Minor is removed (GM).
+ * The lower tier is the compendium Mishap with the same base name ("Major Fire" → "Fire" → "Minor Fire").
+ * Strain comes off only when the Mishap is removed. Returns { removed, name }.
+ */
+export async function downgradeMishap(ship, id, { card: say = true } = {}) {
+  const entry = activeMishaps(ship).find(m => m.id === id);
+  if ( !entry ) return { removed: false, name: null };
+  const t = tierIndex(entry.tier);
+  if ( t <= 0 ) { await removeMishap(ship, entry.id); return { removed: true, name: entry.name }; }
+  const tier = MISHAP_TIERS[t - 1];
+  const words = String(entry.name ?? "Mishap").split(" ");
+  const base = (MISHAP_TIERS.includes(words[0]) && (words.length > 1)) ? words.slice(1).join(" ") : words.join(" ");
+  const name = tier === "Standard" ? base : `${tier} ${base}`;
+  const e = game.packs.get(`${MODULE_ID}.actors`)?.index.find(x => x.name === name);
+  const uuid = e ? (e.uuid ?? `Compendium.${MODULE_ID}.actors.Actor.${e._id}`) : entry.uuid;
+  const img = e ? ((await fromUuid(uuid))?.img ?? entry.img) : entry.img;
+  await ship.update({ [`flags.${MODULE_ID}.activeMishaps`]: activeMishaps(ship).map(m => m.id === entry.id
+    ? { ...m, name, tier, uuid, img, hp: null, counters: null, lastActions: [] } : m) });
+  if ( say ) await card(ship, `<p>${foundry.utils.escapeHTML(entry.name)} on ${SYSTEM_LABELS[entry.system] ?? entry.system} is down to <strong>${foundry.utils.escapeHTML(name)}</strong>.</p>`);
+  await syncDisabled(ship);
+  return { removed: false, name };
+}
+
 /*
  * Fire Suppression (Deck crew, Action, 2 Tempo; John, 2026-10-26): from the station, knock one Fire on the ship
  * down a level (Catastrophic → Critical → Major → Fire → Minor → out). A Fire the crew member has targeted, else
@@ -487,21 +511,10 @@ export async function suppressFire(ship, { id = null, by = "Deck crew" } = {}) {
   const fires = activeMishaps(ship).filter(isFire);
   if ( !fires.length ) return { ok: false, error: "No Fire to suppress." };
   const entry = fires.find(m => m.id === id) ?? [...fires].sort((a, b) => tierIndex(b.tier) - tierIndex(a.tier))[0];
-  const t = tierIndex(entry.tier);
-  let line;
-  if ( t <= 0 ) {
-    await removeMishap(ship, entry.id);
-    line = `${foundry.utils.escapeHTML(by)} puts out the ${foundry.utils.escapeHTML(entry.name)} on ${SYSTEM_LABELS[entry.system] ?? entry.system}.`;
-  } else {
-    const tier = MISHAP_TIERS[t - 1];
-    const name = tier === "Standard" ? "Fire" : `${tier} Fire`;
-    const e = game.packs.get(`${MODULE_ID}.actors`)?.index.find(x => x.name === name);
-    const uuid = e ? (e.uuid ?? `Compendium.${MODULE_ID}.actors.Actor.${e._id}`) : entry.uuid;
-    const img = e ? ((await fromUuid(uuid))?.img ?? entry.img) : entry.img;
-    await ship.update({ [`flags.${MODULE_ID}.activeMishaps`]: activeMishaps(ship).map(m => m.id === entry.id
-      ? { ...m, name, tier, uuid, img, hp: null, counters: null, lastActions: [] } : m) });
-    line = `${foundry.utils.escapeHTML(by)} knocks the ${foundry.utils.escapeHTML(entry.name)} on ${SYSTEM_LABELS[entry.system] ?? entry.system} down to <strong>${name}</strong>.`;
-  }
+  const r = await downgradeMishap(ship, entry.id, { card: false });
+  const line = r.removed
+    ? `${foundry.utils.escapeHTML(by)} puts out the ${foundry.utils.escapeHTML(entry.name)} on ${SYSTEM_LABELS[entry.system] ?? entry.system}.`
+    : `${foundry.utils.escapeHTML(by)} knocks the ${foundry.utils.escapeHTML(entry.name)} on ${SYSTEM_LABELS[entry.system] ?? entry.system} down to <strong>${foundry.utils.escapeHTML(r.name)}</strong>.`;
   await card(ship, `<p><strong>Fire Suppression:</strong> ${line}</p>`);
   await syncDisabled(ship);
   return { ok: true, line };

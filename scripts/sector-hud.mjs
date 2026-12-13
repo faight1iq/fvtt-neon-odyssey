@@ -44,7 +44,7 @@ const ACTION_COLUMNS = 9;
 const MAX_ACTIONS = ACTION_COLUMNS * 3;
 
 /* Enemy ships (John, 2026-12-13): a Bonus Action Correct, once per ship turn, rolled d20 + the ship's PB against
- * the Mishap. The turn it was used is kept in flags.npcCorrect ("combat.round.turn"). */
+ * the Mishap. A win downgrades the Mishap one tier (a Minor is removed); no repair HP to track. The turn it was used is kept in flags.npcCorrect ("combat.round.turn"). */
 function npcCorrectKey(ship) {
   const c = game.combats.find(x => x.started && x.combatants.some(k => (k.token?.actor ?? k.actor) === ship || k.actorId === ship.id));
   return c ? `${c.id}.${c.round}.${c.turn}` : "";
@@ -335,7 +335,7 @@ class ShipHud {
         ${info.mode === "npc" ? `<button type="button" class="nsh-side-btn" data-nsh="bonus" data-tooltip="Crew bonuses"><i class="fa-solid fa-users-gear"></i></button>` : ""}
         ${info.mode === "npc" ? (() => { const n = activeMishaps(ship).length, used = npcCorrectUsed(ship);
           return `<button type="button" class="nsh-side-btn nsh-npc-correct${used ? " nsh-used" : ""}" data-nsh="npcCorrect" ${(!n || used) ? "disabled" : ""}
-            data-tooltip="Correct (Bonus Action, once a turn): d20 + the ship's PB (+${shipProf(ship)}) against one Mishap's resist check.${n ? ` ${n} Mishap${n === 1 ? "" : "s"} aboard.` : " No Mishaps."}${used ? " Used this turn." : ""}"><i class="fa-solid fa-screwdriver-wrench"></i></button>`; })() : ""}
+            data-tooltip="Correct (Bonus Action, once a turn): d20 + the ship's PB (+${shipProf(ship)}) against one Mishap's resist check. A win knocks it down one tier; a Minor is removed.${n ? ` ${n} Mishap${n === 1 ? "" : "s"} aboard.` : " No Mishaps."}${used ? " Used this turn." : ""}"><i class="fa-solid fa-screwdriver-wrench"></i></button>`; })() : ""}
         ${dieBtn}
         ${game.user.isGM ? `<button type="button" class="nsh-side-btn" data-nsh="hide" data-tooltip="${hidden ? "Show Mishap icons to players" : "Hide Mishap icons from players"}"><i class="fa-solid ${hidden ? "fa-eye-slash" : "fa-eye"}"></i></button>` : ""}
       </div>
@@ -437,7 +437,7 @@ class ShipHud {
         const cbt = game.combats.find(x => x.started && x.combatants.some(k => k.tokenId === t.id));
         if ( cbt && (cbt.combatant?.tokenId !== t.id) ) return ui.notifications.warn(`${ship.name} can Correct only on its own turn (Bonus Action).`);
         const fire = game.modules.get(MODULE_ID).fire;
-        const res = await fire?.runCorrect(ship, "Correct", { bonus: shipProf(ship) });
+        const res = await fire?.runCorrect(ship, "Correct", { bonus: shipProf(ship), downgrade: true });
         if ( res !== null && res !== undefined ) await ship.setFlag(MODULE_ID, "npcCorrect", npcCorrectKey(ship));
         return this.render?.();
       }
