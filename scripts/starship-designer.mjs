@@ -298,7 +298,11 @@ export async function addComponent(actor, source) {
   const same = inSlot.find(p => p.c.id === c.id && (!faced || p.facing === facing) && (!seat || (p.station ?? "habitat") === seat)
     && (!location || stationLocation(p.location, p.facing, c.stationRoles?.[0]) === location));
   if ( same ) {
-    if ( !def.qty ) { ui.notifications.info(`${source.name} is already installed.`); return false; }
+    if ( !def.qty ) {
+      if ( c.slot === "descriptor" ) duplicateDescriptorPopup(actor, source.name);
+      else ui.notifications.info(`${source.name} is already installed.`);
+      return false;
+    }
     await same.item.update({ "system.quantity": same.qty + 1 });
     if ( role ) await setStation(actor, same.item, stationAt);
     return true;
@@ -317,6 +321,70 @@ export async function addComponent(actor, source) {
   if ( role && made ) await setStation(actor, made, stationAt);
   return true;
 }
+
+/* -------------------------------------------- */
+/*  Duplicate descriptors (John, 2026-12-13)                                      */
+/* -------------------------------------------- */
+// A ship carries each descriptor once. Adding it again is refused with a popup. A token that already has a
+// second copy (for example, the same descriptor added to the token and then to its base actor) gets a popup
+// that offers to remove the extra copy.
+
+/** Popup: this descriptor is already on the ship. */
+export function duplicateDescriptorPopup(actor, name) {
+  const { DialogV2 } = foundry.applications.api;
+  return DialogV2.prompt({
+    window: { title: "Descriptor already installed" },
+    content: `<p><strong>${actor.name}</strong> already has the <strong>${name}</strong> descriptor.</p>
+      <p>A ship can carry each descriptor only once, so it was not added again.</p>`,
+    ok: { label: "OK" },
+    rejectClose: false
+  });
+}
+
+/** Extra copies of descriptors on a ship: every copy after the first of each descriptor. */
+export function duplicateDescriptors(actor) {
+  const seen = new Set(), extra = [];
+  for ( const i of actor?.items ?? [] ) {
+    const c = componentOf(i);
+    if ( c?.slot !== "descriptor" ) continue;
+    if ( seen.has(c.id) ) extra.push(i); else seen.add(c.id);
+  }
+  return extra;
+}
+
+const dupAsked = new Set();
+/** If the ship has extra descriptor copies, ask (once per ship and set of copies) whether to remove them. */
+export async function checkDuplicateDescriptors(actor) {
+  if ( !actor?.isOwner ) return false;
+  const extra = duplicateDescriptors(actor);
+  if ( !extra.length ) return false;
+  const key = `${actor.uuid}|${extra.map(i => i.id).join(",")}`;
+  if ( dupAsked.has(key) ) return false;
+  dupAsked.add(key);
+  const names = [...new Set(extra.map(i => i.name))].join(", ");
+  const { DialogV2 } = foundry.applications.api;
+  const remove = await DialogV2.confirm({
+    window: { title: "Duplicate descriptors" },
+    content: `<p><strong>${actor.name}</strong> has more than one copy of: <strong>${names}</strong>.</p>
+      <p>A ship can carry each descriptor only once. Remove the extra copies?</p>`,
+    yes: { label: "Remove extras", default: true }, no: { label: "Leave them" },
+    rejectClose: false
+  });
+  if ( !remove ) return false;
+  await actor.deleteEmbeddedDocuments("Item", extra.map(i => i.id));
+  return true;
+}
+
+// Any other way of adding a descriptor a ship already has (a script, a paste, a drop that skips the sheet).
+Hooks.on("preCreateItem", (item, data, options, userId) => {
+  if ( userId !== game.user.id ) return;
+  const actor = item.parent, c = componentOf(item);
+  if ( actor?.type !== "vehicle" || c?.slot !== "descriptor" ) return;
+  // The new item is not in actor.items yet (and a copied item can carry the same _id as the one already there).
+  if ( !actor.items.some(i => (componentOf(i)?.slot === "descriptor") && (componentOf(i).id === c.id)) ) return;
+  duplicateDescriptorPopup(actor, item.name);
+  return false;
+});
 
 /* -------------------------------------------- */
 /*  Hooks: recalculate whenever components change                                 */

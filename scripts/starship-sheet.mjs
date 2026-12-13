@@ -8,7 +8,7 @@
 // Designed ships (v2 components) also carry the flags written by starship-designer.mjs.
 
 import { stationLocation, partPower } from "./starship-calc.mjs";
-import { SLOT_DEFS, FACINGS, GUNNER_FACINGS, LOCATIONS, needsStation, needsSeat, setStation, componentLibrary, facingLabel, isDesigned, getParts, legacyParts, addComponent, recalculate, askFacing, ammoPools, weaponAmmo, rearm } from "./starship-designer.mjs";
+import { SLOT_DEFS, FACINGS, GUNNER_FACINGS, LOCATIONS, needsStation, needsSeat, setStation, componentLibrary, facingLabel, isDesigned, getParts, legacyParts, addComponent, recalculate, askFacing, checkDuplicateDescriptors, ammoPools, weaponAmmo, rearm } from "./starship-designer.mjs";
 import { MISHAP_TIERS, possibleMishaps, shipStrain, shipPasses, tierForPasses } from "./mishap-links.mjs";
 
 const MODULE_ID = "fvtt-neon-odyssey";
@@ -280,6 +280,8 @@ export class StarshipSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   _onRender(context, options) {
     super._onRender(context, options);
+    // A ship with two copies of a descriptor gets a popup offering to remove the extras (John, 2026-12-13).
+    if ( isDesigned(this.actor) ) checkDuplicateDescriptors(this.actor);
     const el = this.element;
     el.classList.toggle("editing", this.isEditing);
     const toggle = el.querySelector(".no-ss-mode");

@@ -820,7 +820,8 @@ function centerOf(tokenDoc) {
 // - Deflector (John, 2026-12-13): one pool of charges for the whole ship. While it has charges the ship's AC is
 //   5 higher; a charge is spent only when that turns a hit into a miss (the attack total meets the AC without
 //   the Deflector but not the AC with it).
-// Offline Shields give neither. Divert Power to Shields (Engineer) is separate and still adds its own +5.
+// Offline Shields give neither. Divert Power to Shields (Engineer) returns 1 Deflector charge on a ship with a
+// Deflector (John, 2026-12-13); a ship without one still gets +5 AC until its next turn.
 export const DEFLECTOR_AC = 5;
 export const shieldSpec = ship => ship?.flags?.[MODULE_ID]?.shield ?? {};
 export function shieldState(ship) {
@@ -830,6 +831,7 @@ export function shieldState(ship) {
   return { ablative: Math.max(0, Math.min(max, Number(st.ablative ?? max))), ablativeMax: max, regen: Number(spec.ablativeRegen) || 0,
     deflector: Math.max(0, Math.min(charges, d)), charges, deflectorAc: (Number(spec.ac) || 0) ? DEFLECTOR_AC : 0 };
 }
+export const hasDeflector = ship => { const st = shieldState(ship); return !!(st.charges && st.deflectorAc); };
 const shieldsWork = ship => shipSystems(ship).has("shields") && !systemOffline(ship, "shields");
 async function setShieldState(ship, patch) {
   const cur = shieldState(ship);
@@ -964,7 +966,10 @@ function reactionReady(ship, kind) {
   const r = DAMAGE_REACTIONS[kind];
   if ( !r || !inCombat(ship) ) return null;
   if ( kind === "shields" ) {
-    if ( !shipSystems(ship).has("shields") || systemOffline(ship, "shields") || shieldsUp(ship) ) return null;
+    if ( !shipSystems(ship).has("shields") || systemOffline(ship, "shields") ) return null;
+    // With a Deflector it returns a charge (John, 2026-12-13): only worth asking when a charge is missing.
+    if ( hasDeflector(ship) ) { const st = shieldState(ship); if ( st.deflector >= st.charges ) return null; }
+    else if ( shieldsUp(ship) ) return null;
   }
   if ( getState(ship).tempo < r.tempo ) return null;
   for ( const actor of crewForRole(ship, r.role) ) {
@@ -1002,7 +1007,10 @@ async function reactionPrompt(p) {
     return { use: !!use };
   }
   const r = DAMAGE_REACTIONS[p.kind];
-  const body = p.kind === "shields"
+  const body = (p.kind === "shields") && p.deflector
+    ? `<p><strong>${esc(p.attacker)}</strong> hits <strong>${esc(p.ship)}</strong> with ${esc(p.weapon)} (${p.total} vs AC ${p.ac}).</p>
+       <p>Divert Power to Shields? ${r.tempo} Tempo + ${r.strain} Strain: the Deflector gets 1 charge back (${p.left} of ${p.charges} now).${p.left ? "" : ` The Deflector is down, so the charge counts against this attack (AC ${p.ac + SHIELD_AC}).`}</p>`
+    : p.kind === "shields"
     ? `<p><strong>${esc(p.attacker)}</strong> hits <strong>${esc(p.ship)}</strong> with ${esc(p.weapon)} (${p.total} vs AC ${p.ac}).</p>
        <p>Divert Power to Shields? ${r.tempo} Tempo + ${r.strain} Strain: +${SHIELD_AC} AC until the start of your next turn, including against this attack (AC ${p.ac + SHIELD_AC}).</p>`
     : `<p><strong>${esc(p.attacker)}</strong>'s ${esc(p.weapon)} hits <strong>${esc(p.ship)}</strong> for <strong>${p.damage}</strong> damage.</p>
@@ -1063,10 +1071,27 @@ async function payReaction(ship, kind, ready) {
 async function preDamage(ship, data) {
   const ready = reactionReady(ship, "shields");
   if ( !ready ) return { ok: true, acBonus: 0 };
+  const defl = hasDeflector(ship) ? shieldState(ship) : null;
   const ans = await askReaction(ship, { kind: "shields", ship: data.targetName ?? ship.name, attacker: data.attacker, weapon: data.weapon,
-    total: data.total, ac: data.ac, crewName: ready.actor?.name ?? "Engineer" });
+    total: data.total, ac: data.ac, crewName: ready.actor?.name ?? "Engineer",
+    deflector: !!defl, left: defl?.deflector ?? 0, charges: defl?.charges ?? 0 });
   if ( !ans?.use ) return { ok: true, acBonus: 0 };
   const line = await payReaction(ship, "shields", ready);
+  const nm = foundry.utils.escapeHTML(data.targetName ?? ship.name);
+  // Ship with a Deflector (John, 2026-12-13): Divert Power returns 1 charge. If the Deflector was down, that
+  // charge counts against this attack: +5 AC, and the charge is spent if that turns the hit into a miss.
+  if ( defl ) {
+    const was = defl.deflector, ac = Number(data.ac), total = Number(data.total);
+    let now = Math.min(defl.charges, was + 1), bonus = 0, note = "";
+    if ( was === 0 ) {
+      bonus = defl.deflectorAc;
+      if ( total < ac + bonus ) { now -= 1; note = ` It stops this attack (${total} vs AC ${ac + bonus}), which spends that charge.`; }
+      else note = ` This attack still gets through (${total} vs AC ${ac + bonus}).`;
+    }
+    await setShieldState(ship, { deflector: now });
+    await card(ship, `<p><strong>${nm}:</strong> ${line} Deflector ${was} → ${was + 1} of ${defl.charges} charges.${note}</p>`);
+    return { ok: true, acBonus: bonus };
+  }
   await ship.setFlag(MODULE_ID, "shieldsUp", true);
   await card(ship, `<p><strong>${foundry.utils.escapeHTML(data.targetName ?? ship.name)}:</strong> ${line} AC +${SHIELD_AC} until the start of its next turn.</p>`);
   return { ok: true, acBonus: SHIELD_AC };
