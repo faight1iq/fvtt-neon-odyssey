@@ -11,7 +11,7 @@ import { SLOT_DEFS, FACINGS, GUNNER_FACINGS, LOCATIONS, LOCATION_KEYS, SYSTEM_RO
 import "./crew-stations.mjs";
 import "./ship-hud.mjs";
 import "./sector-map.mjs";
-import { crewBonus, crewQualitySet, usesOwnStats, fireContext, STATION_SKILLS, impairedReason, systemOfItem, stationSkill, stationBonusOf } from "./ship-state.mjs";
+import { crewBonus, crewQualitySet, usesOwnStats, isHired, hiredRating, fireContext, STATION_SKILLS, impairedReason, systemOfItem, stationSkill, stationBonusOf } from "./ship-state.mjs";
 import "./sector-hud.mjs";
 import "./radar-link.mjs";
 import "./ship-fire.mjs";
@@ -450,7 +450,8 @@ Hooks.on("dnd5e.postBuildAttackRollConfig", (process, config) => {
   const g0 = getGunner(); const gunner = usesOwnStats(g0, activity.actor) ? g0 : null;
   if ( !gunner ) {
     config.parts = [...(config.parts ?? []), "@crewGunner", "@stationBonus", "@shipBonus"];
-    config.data = { ...(config.data ?? {}), crewGunner: crewBonus(activity.actor, "gunner"), ...station };
+    // A hired gunner rolls with their hired-crew rating (John, 2026-12-13).
+    config.data = { ...(config.data ?? {}), crewGunner: isHired(g0) ? hiredRating(g0) : crewBonus(activity.actor, "gunner"), ...station };
     return;
   }
   config.parts = [...(config.parts ?? []), "@gunner.skill", "@stationBonus", "@shipBonus"];
@@ -477,7 +478,8 @@ Hooks.on("dnd5e.preRollAttackV2", (config, dialog, message) => {
   const g0 = getGunner(); const gunner = usesOwnStats(g0, activity.actor) ? g0 : null;
   const sb = stationBonusOf(activity.actor, "gunner"), sbText = sb ? `, station ${sb >= 0 ? "+" : ""}${sb}` : "";
   if ( !gunner ) {
-    if ( message?.data ) message.data.flavor = `${message.data.flavor ?? activity.item.name} (Crew Gunner +${crewBonus(activity.actor, "gunner")}${sbText}, ship +${shipProf(activity.actor)})`;
+    const crewTxt = isHired(g0) ? `Gunner: ${g0.name}, hired crew +${hiredRating(g0)}` : `Crew Gunner +${crewBonus(activity.actor, "gunner")}`;
+    if ( message?.data ) message.data.flavor = `${message.data.flavor ?? activity.item.name} (${crewTxt}${sbText}, ship +${shipProf(activity.actor)})`;
     return;
   }
   const sk = stationSkill(gunner, "gunner");

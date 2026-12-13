@@ -14,7 +14,7 @@
 //   16, a hit for 5 or more destroys it. The target ship reacts first, then other ships hostile to the torpedo.
 
 import { MODULE_ID, nextForwardCost, nextFacingCost, getState, applyHit, rollWithThePunch, askReaction, beginShipTurn, markSlot, canUse, crewKey, crewOf,
-  baseActor, shipProf, shipSpeed, systemOfItem, systemOffline, stationCheck, usesOwnStats, isTorpedo, impairedReason, d20, countermeasures, disabledReason } from "./ship-state.mjs";
+  baseActor, shipProf, shipSpeed, systemOfItem, systemOffline, stationCheck, usesOwnStats, checkActor, isTorpedo, impairedReason, d20, countermeasures, disabledReason } from "./ship-state.mjs";
 
 import { ensureTemplates } from "./hud-templates.mjs";
 const TORPEDO_ACTOR = { Small: "M-00 Small Torpedo", Medium: "M-03 Medium Torpedo", Large: "M-07 Large Torpedo" };
@@ -262,7 +262,7 @@ function gunFor(ship, tok) {
     if ( !parts.length || d < Math.min(...parts) || d > Math.max(...parts) ) continue;
     for ( const crew of crews ) {
       if ( !canUse(actor, crew, "gunner", { name: "Shoot it Down", activation: { type: "reaction" } }).ok ) continue;
-      const own = usesOwnStats(crew, actor) ? crew : null;
+      const own = checkActor(crew, actor);
       const chk = stationCheck(actor, own, "gunner");
       const bd = item.system.damage?.base;
       return { item, crew, key: crewKey(actor, crew, "gunner"), bonus: chk.bonus, advantage: chk.advantage,

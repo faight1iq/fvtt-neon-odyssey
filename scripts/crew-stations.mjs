@@ -1006,7 +1006,7 @@ Hooks.on("dnd5e.postUseActivity", async activity => {
   const { crewBonus, crewQualitySet } = SS;
   const shipCrew = (actor.type !== "vehicle") && ship && !SS.usesOwnStats(actor, ship);
   if ( (actor.type === "vehicle") || shipCrew ) {
-    const bonus = crewBonus(shipCrew ? ship : actor, "any");
+    const bonus = (shipCrew && SS.isHired(actor)) ? SS.hiredRating(actor) : crewBonus(shipCrew ? ship : actor, "any");
     const roll = await new Roll(`1d20 + ${bonus}${extra ? ` + ${extra}` : ""}`).evaluate();
     await roll.toMessage({ speaker: ChatMessage.implementation.getSpeaker({ actor }), flavor: `Gain Tempo (crew +${bonus}${extra ? `, Command die ${extra}` : ""}) vs DC ${dc}`,
       flags: { [MODULE_ID]: { gainTempo: { dc, prof: Math.max(GAIN_TEMPO_MIN_GAIN, Number(actor.flags?.[MODULE_ID]?.prof) || 2), sceneId: scene?.id, shipUuid: ship?.uuid ?? null } } } });

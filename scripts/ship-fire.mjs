@@ -12,7 +12,7 @@
 
 import { MODULE_ID, systemOfItem, systemOffline, request, baseActor, isSectorScene,
   activeMishaps, removeMishap, crewBonus, shipProf, bridgeScene, shieldsUp, SHIELD_AC, crewOf, getState,
-  stationCheck, crewQualitySet, usesOwnStats, fireContext, crewKey, heldDie, dieForPB, commandDice, roleAvailable, disruptionAC, untilActive, disabledReason } from "./ship-state.mjs";
+  stationCheck, crewQualitySet, usesOwnStats, checkActor, fireContext, crewKey, heldDie, dieForPB, commandDice, roleAvailable, disruptionAC, untilActive, disabledReason } from "./ship-state.mjs";
 import { actionShip } from "./crew-stations.mjs";
 import { launchOptions } from "./torpedoes.mjs";
 
@@ -257,7 +257,7 @@ Hooks.on("dnd5e.postUseActivity", activity => {
     for ( const s of sols ) s.fired = firedSet.has(s.item.id);
     // The character at the Gunnery Station (null = the ship's own crew).
     const crewActor = activity.item.actor;
-    const gunner = usesOwnStats(crewActor, ship) ? crewActor : null;
+    const gunner = checkActor(crewActor, ship);
     const chk = stationCheck(ship, gunner, "gunner");
     let mode = FIRE_ACTIONS[action];
     if ( chk.advantage && (mode === "normal") ) mode = "advantage";
@@ -559,7 +559,7 @@ Hooks.on("dnd5e.postUseActivity", activity => {
       || (c.token?.actorLink && c.actorId === (baseActor(ship) ?? ship).id)) ) {
       return ui.notifications.warn("Hot Meal is served before an encounter, not during one.");
     }
-    const who = usesOwnStats(cook, ship) ? cook : null;
+    const who = checkActor(cook, ship);
     const chk = stationCheck(ship, who, "cook");
     const key = crewKey(ship, who, "cook"), die = heldDie(ship, key);
     let extra = null;

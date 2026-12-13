@@ -579,8 +579,23 @@ export const STATION_ABILITY = { commander: "cha", helmsman: "dex", pilot: "dex"
 export const STATION_SKILLS = { commander: ["per", "itm", "ins"], helmsman: ["slt", "acr"], pilot: ["slt", "acr"],
   copilot: ["slt", "acr"], navigator: ["ste", "dec"], engineer: ["ins", "inv"], gunner: ["prc", "sur"],
   medic: ["med", "ins"], cook: ["sur", "per"] };
+/* Hired crew (John, 2026-12-13): a companion (flags role "companion") rolls with a hired-crew rating, never with
+ * their own stats, even when a player owns them. The rating is flags.crewRating on the character (Green 2,
+ * Regular 4, Veteran 6, Elite 8), default Regular. They get no Proficiency Actions. */
+export const HIRED_DEFAULT = 4;
+export function isHired(actor) {
+  if ( !actor || (actor.type === "vehicle") ) return false;
+  const f = (baseActor(actor) ?? actor).flags?.[MODULE_ID] ?? {};
+  return (f.role === "companion") || !blank(f.crewRating);
+}
+export function hiredRating(actor) {
+  const r = (baseActor(actor) ?? actor)?.flags?.[MODULE_ID]?.crewRating;
+  return blank(r) ? HIRED_DEFAULT : Number(r);
+}
 /** A character rolls with their own stats when a player owns them, or when the ship has no crew quality set. */
-export const usesOwnStats = (actor, ship) => !!actor && (actor.type !== "vehicle") && (actor.hasPlayerOwner || !crewQualitySet(ship));
+export const usesOwnStats = (actor, ship) => !!actor && (actor.type !== "vehicle") && !isHired(actor) && (actor.hasPlayerOwner || !crewQualitySet(ship));
+/** The crew member a station check is rolled for: a character with own stats or a hired hand; null = the ship's crew. */
+export const checkActor = (actor, ship) => (usesOwnStats(actor, ship) || isHired(actor)) ? actor : null;
 // The systems a station check uses (a gunner's weapon arc is added by the attack itself).
 const CHECK_SYSTEMS = { commander: ["command"], helmsman: ["propulsion"], pilot: ["propulsion"], copilot: ["propulsion"],
   navigator: ["navigation"], engineer: ["power"], medic: ["habitat"], cook: ["habitat"], gunner: [] };
@@ -613,6 +628,10 @@ function stationCheckBase(ship, crewActor, role) {
     const sk = stationSkill(crewActor, role);
     return { bonus: sk.total + sb + spb, advantage: false,
       label: `${sk.label} ${sk.total >= 0 ? "+" : ""}${sk.total}${sbText}, ship +${spb}` };
+  }
+  if ( isHired(crewActor) ) {
+    const h = hiredRating(crewActor);
+    return { bonus: h + sb + spb, advantage: false, label: `hired crew +${h}${sbText}, ship +${spb}` };
   }
   const q = crewBonus(ship, role);
   return { bonus: q + sb + spb, advantage: false, label: `crew +${q}${sbText}, ship +${spb}` };
