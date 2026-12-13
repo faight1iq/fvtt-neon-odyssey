@@ -1,6 +1,6 @@
 // Template actors the ship code finds by name in the world (GitHub issue #1, playtest 2026-12-06):
 //   - the bridge HUD templates (HUD-*, Station-*), stamped by ship-hud.mjs;
-//   - the torpedo actors (M-00 / M-03 / M-07), placed by torpedoes.mjs.
+//   - the torpedo actors (M1-00 / M1-03 / M1-07), placed by torpedoes.mjs.
 // They ship in the module's Actors compendium, folder "Ship HUD Templates". A world that lacks one
 // (a fresh world, or Sqyre) gets it imported by the active GM: at startup, and again right before a
 // bridge is built or a torpedo is launched. Imports keep the compendium ids, so every world agrees.
@@ -14,7 +14,7 @@ export const HUD_TEMPLATES = [
   "Station-Commander", "Station-Cook", "Station-Copilot", "Station-Deck-Crew", "Station-Engineer",
   "Station-Gunner", "Station-Helmsman", "Station-Medic", "Station-Navigator", "Station-Pilot"
 ];
-export const TORPEDO_TEMPLATES = ["M-00 Small Torpedo", "M-03 Medium Torpedo", "M-07 Large Torpedo"];
+export const TORPEDO_TEMPLATES = ["M1-00 Small Torpedo", "M1-03 Medium Torpedo", "M1-07 Large Torpedo"];
 export const ALL_TEMPLATES = [...HUD_TEMPLATES, ...TORPEDO_TEMPLATES];
 
 let running = null;

@@ -468,9 +468,9 @@ async function fighterTurn(tok) {
 /** Put the scene back to the starting positions with full ammo, torpedoes and clean state. */
 export const START = {
   // John's starting positions (2026-10-26): the fighters come in from long range.
-  "M-34 Assault Destroyer": [{ i: 16, j: 23, rot: 0 }],
+  "M1-34 Assault Destroyer": [{ i: 16, j: 23, rot: 0 }],
   "S.S. Swiffer": [{ i: 16, j: 24, rot: 0 }],
-  "M-18 Fighter": [{ i: 11, j: 42 }, { i: 10, j: 43 }, { i: 9, j: 44 }, { i: 11, j: 44 }, { i: 11, j: 45 }].map(p => ({ ...p, rot: 240 }))
+  "M1-18 Fighter": [{ i: 11, j: 42 }, { i: 10, j: 43 }, { i: 9, j: 44 }, { i: 11, j: 44 }, { i: 11, j: 45 }].map(p => ({ ...p, rot: 240 }))
 };
 export async function reset({ keepPositions = false } = {}) {
   const sc = SCENE = canvas.scene, g = sc.grid;
@@ -512,7 +512,7 @@ export async function reset({ keepPositions = false } = {}) {
   say("Scene reset: starting positions, full ammo and torpedoes, clean state, crew at stations and full HP");
 }
 
-export async function setup({ bigName = "M-34 Assault Destroyer", hotMeal = true } = {}) {
+export async function setup({ bigName = "M1-34 Assault Destroyer", hotMeal = true } = {}) {
   const sc = SCENE = canvas.scene;
   if ( !sc?.getFlag(MODULE_ID, "sectorMap") ) throw new Error(`Autopilot: ${sc?.name} is not a sector map; view Sector 001 first.`);
   const big = sc.tokens.find(t => t.name === bigName);
@@ -545,7 +545,7 @@ export async function setup({ bigName = "M-34 Assault Destroyer", hotMeal = true
   return combat;
 }
 
-export function over(bigName = "M-34 Assault Destroyer") {
+export function over(bigName = "M1-34 Assault Destroyer") {
   const big = scn().tokens.find(t => t.name === bigName);
   if ( !big ) return "big ship missing";
   // The big ship's side (allies included) loses when every ship on it is disabled.
@@ -557,7 +557,7 @@ export function over(bigName = "M-34 Assault Destroyer") {
 }
 
 /** Play the current combatant's turn and move to the next. */
-export async function turn(bigName = "M-34 Assault Destroyer") {
+export async function turn(bigName = "M1-34 Assault Destroyer") {
   const c = cbt()?.combatant;
   if ( !c ) return;
   const tok = c.token;
@@ -591,7 +591,7 @@ export async function turn(bigName = "M-34 Assault Destroyer") {
   await sleep(800);
 }
 
-export async function run({ maxRounds = 10, bigName = "M-34 Assault Destroyer" } = {}) {
+export async function run({ maxRounds = 10, bigName = "M1-34 Assault Destroyer" } = {}) {
   while ( cbt() && cbt().round <= maxRounds ) {
     const why = over(bigName);
     if ( why ) { say(`Battle over: ${why} (round ${cbt().round})`); return why; }

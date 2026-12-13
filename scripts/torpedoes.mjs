@@ -17,7 +17,10 @@ import { MODULE_ID, nextForwardCost, nextFacingCost, getState, applyHit, rollWit
   baseActor, shipProf, shipSpeed, systemOfItem, systemOffline, stationCheck, usesOwnStats, checkActor, isTorpedo, impairedReason, d20, countermeasures, disabledReason } from "./ship-state.mjs";
 
 import { ensureTemplates } from "./hud-templates.mjs";
-const TORPEDO_ACTOR = { Small: "M-00 Small Torpedo", Medium: "M-03 Medium Torpedo", Large: "M-07 Large Torpedo" };
+const TORPEDO_ACTOR = { Small: "M1-00 Small Torpedo", Medium: "M1-03 Medium Torpedo", Large: "M1-07 Large Torpedo" };
+// Ship names before the era prefix (John, 2026-12-13): a tube flagged with an old name still finds its torpedo.
+const RENAMED = { "M-00 Small Torpedo": "M1-00 Small Torpedo", "M-03 Medium Torpedo": "M1-03 Medium Torpedo",
+  "M-03i Medium Ion Torpedo": "M1-03i Medium Ion Torpedo", "M-07 Large Torpedo": "M1-07 Large Torpedo" };
 const SAVE_DC = { Small: 15, Medium: 14, Large: 13 };
 // Warhead technologies that add a Mishap on a hit (Design Studio log: every missile warhead adds a mishap on a hit).
 const ON_HIT_MISHAP = { "Face Melter": "Corrosion", Snowball: "Freeze", Choker: "Contamination", Flamer: "Fire",
@@ -90,7 +93,8 @@ export async function launchGM(shooterTok, data) {
   if ( !torpedoStock(ship, size) ) return { ok: false, error: `${ship.name} has no ${size} torpedoes left.` };
   // A tube can be loaded with a particular torpedo (flags.torpedoActor, e.g. an ion torpedo; John, 2026-12-12);
   // otherwise the standard torpedo of its size.
-  const protoName = item.getFlag(MODULE_ID, "torpedoActor") || TORPEDO_ACTOR[size];
+  const flagged = item.getFlag(MODULE_ID, "torpedoActor");
+  const protoName = (flagged && !game.actors.getName(flagged) && RENAMED[flagged]) || flagged || TORPEDO_ACTOR[size];
   await ensureTemplates([protoName]);   // a world without the torpedo actors gets them from the module (issue #1)
   const proto = game.actors.getName(protoName);
   if ( !proto ) return { ok: false, error: `No "${protoName}" actor in the world.` };

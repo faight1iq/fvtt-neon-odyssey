@@ -27,7 +27,7 @@ const NAME = "Neon Odyssey: Base";
 const ADVENTURE_ID = "NOBaseAdventure1";
 const THUMBS = `modules/${MOD}/assets/scenes/thumbs`;
 
-const ACTOR_FOLDERS = ["HUD", "Second Resource Rush", "Player Ships", "M-34 Destiny Crew", "S.S. Swiffer Crew"];
+const ACTOR_FOLDERS = ["HUD", "1: Second Resource Rush", "4: Colonial Republic", "Player Ships", "M-34 Destiny Crew", "S.S. Swiffer Crew"];
 const SCENE_FOLDER = "Starship HUDs";
 const MACRO_PREFIX = "Crew Role:";
 
@@ -35,7 +35,8 @@ const MACRO_PREFIX = "Crew Role:";
  *  created under "Player Ships" with the world folder's id. */
 const PACK_FOLDER = {
   "HUD": "Ship HUD Templates",
-  "Second Resource Rush": "Second Resource Rush",
+  "1: Second Resource Rush": "1: Second Resource Rush",
+  "4: Colonial Republic": "4: Colonial Republic",
   "Player Ships": "Player Ships",
   "M-34 Destiny Crew": "M-34 Destiny Crew",
   "S.S. Swiffer Crew": "S.S. Swiffer Crew"
