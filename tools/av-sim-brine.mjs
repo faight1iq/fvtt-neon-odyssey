@@ -285,7 +285,43 @@ function fleet(hpMode, mtScale) {
   return [eh, sc, ch];
 }
 
-function battle(hpMode, mtScale) {
+// Ion torpedo (John, 2026-12-12): each pirate launches one at the start of the fight (its first turn, as its
+// Gunner's Fire). Module rules (torpedoes.mjs): homing, Speed 13, stops at Point Blank; the target makes a DEX save
+// (Small DC 15, Medium DC 14). Fail: warhead dice + launcher PB, Mishap Minor (Small) / Standard (Medium), and the
+// Ion warhead adds an Electrical Mishap on a hit. Success: it misses and keeps chasing; spent after 3 misses or 3
+// turns. Shoot it Down: inside Short range, a gunner whose gun faces it may attack it as a Reaction (AC 16; a hit
+// for 5 or more destroys it).
+const TORP = { Small: { dice: "2d6", dc: 15, tier: "Minor" }, Medium: { dice: "4d6", dc: 14, tier: "Standard" } };
+function torpedoTurn(t, stats) {
+  const target = t.target;
+  if ( t.gone || target.disabled ) return;
+  t.turns++;
+  // Shoot it Down: each of the target's gunners with a gun facing the torpedo's approach, once each per torpedo turn.
+  const face = facingHit(target, t.launcher);
+  for ( const c of target.crew.filter(c => c.role === "gunner" && !c.torpReact) ) {
+    const gun = target.weapons.find(w => w.facing === face && !offline(target, w.facing)) ?? (rnd() < 0.5 ? target.weapons[0] : null);
+    if ( !gun ) continue;
+    c.torpReact = true; stats.shootAttempts++;
+    const nat = d20();
+    if ( nat !== 1 && (nat === 20 || nat + checkBonus(target, c, "new") >= 16) ) {
+      const dd = diceOf(gun.dmg);
+      if ( roll(`${dd.n}d${dd.f}`) + target.pb >= 5 ) { t.gone = true; stats.shotDown++; return; }
+    }
+  }
+  const T = TORP[t.size];
+  const save = d20() + target.dexmod + target.pb;
+  if ( save >= T.dc ) { t.misses++; stats.dodged++; if ( t.misses >= 3 || t.turns >= 3 ) t.gone = true; return; }
+  let dmg = roll(T.dice) + t.launcher.pb;
+  const helm = target.crew.find(x => ["helmsman", "pilot", "copilot"].includes(x.role) && !x.reaction);
+  if ( helm && dmg >= 6 && target.tempo >= 3 ) { helm.reaction = true; pay(target, 2); if ( d20() + checkBonus(target, helm, "new") >= 8 + dmg ) dmg = Math.ceil(dmg / 2); }
+  if ( target.ablative > 0 ) { const soak = Math.min(target.ablative, dmg); target.ablative -= soak; dmg -= soak; }
+  stats.torpHits++; stats.torpDmg += dmg;
+  target.mishaps.push({ sys: SYSTEMS[Math.floor(rnd() * SYSTEMS.length)], tier: "Minor", hp: 20, count: 3, electrical: true }); target.stats.mishaps++;
+  addStrain(target, dmg, T.tier, true);
+  t.gone = true;
+}
+
+function battle(hpMode, mtScale, torpSize = null, stats = null) {
   const [eh, sc, ch] = fleet(hpMode, mtScale);
   const A = makeCustom(eh, "A", { q: 0, r: 3, f: 0 });
   const B1 = makeCustom(sc, "B", { q: -3, r: 0, f: 2 }), B2 = makeCustom(ch, "B", { q: 3, r: -3, f: 4 });
@@ -293,19 +329,29 @@ function battle(hpMode, mtScale) {
   const order = all.map(s => ({ s, i: d20() + s.dexmod + rnd() })).sort((a, b) => b.i - a.i).map(x => x.s);
   let round = 0;
   const over = () => A.disabled || B1.disabled || B2.disabled;   // the pirates break off when one is Disabled
+  const torps = [];
   while ( round < 20 && !over() ) {
     round++;
-    for ( const s of order ) { shipTurn(s, s.side === "A" ? [B1, B2] : [A], "new"); if ( over() ) break; }
+    for ( const c of A.crew ) c.torpReact = false;
+    for ( const s of order ) {
+      if ( torpSize && (round === 1) && (s.side === "B") && !s.disabled ) { pay(s, 1); torps.push({ launcher: s, target: A, size: torpSize, turns: 0, misses: 0, gone: false }); }
+      shipTurn(s, s.side === "A" ? [B1, B2] : [A], "new");
+      if ( over() ) break;
+      // Each torpedo moves right after its launcher.
+      for ( const t of torps.filter(t => t.launcher === s) ) { torpedoTurn(t, stats); if ( over() ) break; }
+      if ( over() ) break;
+    }
   }
   return { win: A.disabled ? "pirates" : (B1.disabled || B2.disabled) ? "party" : "draw", round, A, B1, B2 };
 }
 
-function run(hpMode, mtScale, n) {
+function run(hpMode, mtScale, n, torpSize = null) {
   SEED = 4242;
+  const ts = { shootAttempts: 0, shotDown: 0, dodged: 0, torpHits: 0, torpDmg: 0 };
   const r = { party: 0, pirates: 0, draw: 0, rounds: [], ehStrain: 0, ehMishaps: 0, pirMishaps: 0, ehShots: 0, ehHits: 0, pShots: 0, pHits: 0 };
   let hp;
   for ( let i = 0; i < n; i++ ) {
-    const b = battle(hpMode, mtScale);
+    const b = battle(hpMode, mtScale, torpSize, ts);
     hp = [b.A.hp, b.B1.hp, b.B2.hp, b.A.mt, b.B1.mt, b.B2.mt];
     r[b.win]++; if ( b.win !== "draw" ) r.rounds.push(b.round);
     r.ehStrain += b.A.strain; r.ehMishaps += b.A.stats.mishaps; r.pirMishaps += b.B1.stats.mishaps + b.B2.stats.mishaps;
@@ -313,7 +359,7 @@ function run(hpMode, mtScale, n) {
   }
   const avg = a => a.length ? +(a.reduce((x, y) => x + y, 0) / a.length).toFixed(1) : 0;
   const sorted = [...r.rounds].sort((a, b) => a - b);
-  return { hpMode, mtScale, "HP EH/Sc/Ch": hp.slice(0, 3).join("/"), "MT EH/Sc/Ch": hp.slice(3).join("/"),
+  return { torpedo: torpSize ?? "none", torpedoesShotDown: +(ts.shotDown / n).toFixed(2), torpedoHitsPerFight: +(ts.torpHits / n).toFixed(2), torpedoDmgPerHit: +(ts.torpDmg / Math.max(1, ts.torpHits)).toFixed(1), hpMode, mtScale, "HP EH/Sc/Ch": hp.slice(0, 3).join("/"), "MT EH/Sc/Ch": hp.slice(3).join("/"),
     partyWin: Math.round(100 * r.party / n), pirateWin: Math.round(100 * r.pirates / n), draw: Math.round(100 * r.draw / n),
     rounds: avg(r.rounds), roundsMedian: sorted[Math.floor(sorted.length / 2)] ?? 0,
     ehStrainEnd: +(r.ehStrain / n).toFixed(1), ehMishaps: +(r.ehMishaps / n).toFixed(1), pirateMishaps: +(r.pirMishaps / n).toFixed(1),
@@ -322,5 +368,6 @@ function run(hpMode, mtScale, n) {
 
 const n = Number(process.argv[2]) || 2000;
 const rows = [];
-for ( const mt of (process.argv[3] === "old" ? [1, 0.5] : ["half-items"]) ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, mt, n));
+if ( process.argv[3] === "old" ) { for ( const mt of [1, 0.5] ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, mt, n)); }
+else for ( const torp of [null, "Small", "Medium"] ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, "half-items", n, torp));
 console.log(JSON.stringify(rows, null, 1));
