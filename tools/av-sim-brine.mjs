@@ -268,17 +268,20 @@ const VET = role => ({ role, kind: "crew", rating: 6 });
 const LANCE = f => ({ name: "Laser Lance (Small)", facing: f, range: "PB–Short", dmg: "2d6", delivery: "Lance", size: "Small" });
 const ION = { name: "Ion Bolter (Small)", facing: "bow", range: "Short–Long", dmg: "2d4", delivery: "Bolter", size: "Small" };
 
+// MT (John, 2026-12-12): each item's Mishap value halved (decimals allowed), summed, x -1, rounded up;
+// then +1 per extra drive. Eleventh Hour 8.5 -> 9, +1 = 10; Scylla 8; Charybdis 7.5 -> 8.
+const MT_HALF = { "Eleventh Hour": 10, "Scylla": 8, "Charybdis": 8 };
 function fleet(hpMode, mtScale) {
-  const mtOf = m => Math.round(m * mtScale);
+  const mtOf = m => mtScale === "half-items" ? null : Math.round(m * mtScale);
   const hpOf = (base, mt) => base + (hpMode === "base" ? 0 : hpMode === "half" ? Math.floor(mt / 2) : mt);
   const eh = { name: "Eleventh Hour", ac: 19, mt: mtOf(18), base: 26, speed: 6, deflector: true, ablative: 5, ablativeRegen: 2, stationBonus: { gunner: 1 },
     weapons: [ION, { ...ION }, LANCE("port"), LANCE("starboard")],
-    crew: [PCc("commander"), PCc("helmsman"), PCc("navigator"), PCc("engineer"), PCc("gunner"), HIRED("medic"), HIRED("deck")] };
+    crew: [PCc("commander"), PCc("helmsman"), PCc("navigator"), PCc("engineer"), PCc("gunner"), HIRED("gunner"), HIRED("medic"), HIRED("deck")] };
   const pir = (name, mt, extra) => ({ name, ac: 18, mt: mtOf(mt), base: 24, speed: 6, weapons: [LANCE("bow")],
     crew: [VET("commander"), VET("pilot"), VET("navigator"), VET("engineer"), VET("gunner")], ...extra });
   const sc = pir("Scylla", 16, { ablative: 5, ablativeRegen: 2 });
   const ch = pir("Charybdis", 15, { stationBonus: { gunner: 1 } });
-  for ( const s of [eh, sc, ch] ) s.hp = hpOf(s.base, s.mt);
+  for ( const s of [eh, sc, ch] ) { if ( mtScale === "half-items" ) s.mt = MT_HALF[s.name]; s.hp = hpOf(s.base, s.mt); }
   return [eh, sc, ch];
 }
 
@@ -319,5 +322,5 @@ function run(hpMode, mtScale, n) {
 
 const n = Number(process.argv[2]) || 2000;
 const rows = [];
-for ( const mt of [1, 0.5] ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, mt, n));
+for ( const mt of (process.argv[3] === "old" ? [1, 0.5] : ["half-items"]) ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, mt, n));
 console.log(JSON.stringify(rows, null, 1));
