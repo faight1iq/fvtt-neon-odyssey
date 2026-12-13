@@ -294,7 +294,7 @@ function fleet(hpMode, mtScale) {
 // Ion warhead adds an Electrical Mishap on a hit. Success: it misses and keeps chasing; spent after 3 misses or 3
 // turns. Shoot it Down: inside Short range, a gunner whose gun faces it may attack it as a Reaction (AC 16; a hit
 // for 5 or more destroys it).
-let TRAVEL = false;
+let TRAVEL = false, FAR = false;
 const TORP = { Small: { dice: "2d6", dc: 15, tier: "Minor" }, Medium: { dice: "4d6", dc: 14, tier: "Standard" } };
 function torpedoTurn(t, stats) {
   const target = t.target;
@@ -332,7 +332,8 @@ function torpedoTurn(t, stats) {
 function battle(hpMode, mtScale, torpSize = null, stats = null) {
   const [eh, sc, ch] = fleet(hpMode, mtScale);
   const A = makeCustom(eh, "A", { q: 0, r: 3, f: 0 });
-  const B1 = makeCustom(sc, "B", { q: -3, r: 0, f: 2 }), B2 = makeCustom(ch, "B", { q: 3, r: -3, f: 4 });
+  const far = FAR;   // start the pirates 9 hexes out (the live test's distance) instead of 6
+  const B1 = makeCustom(sc, "B", far ? { q: -5, r: -1, f: 2 } : { q: -3, r: 0, f: 2 }), B2 = makeCustom(ch, "B", far ? { q: 5, r: -6, f: 4 } : { q: 3, r: -3, f: 4 });
   const all = [A, B1, B2];
   const order = all.map(s => ({ s, i: d20() + s.dexmod + rnd() })).sort((a, b) => b.i - a.i).map(x => x.s);
   let round = 0;
@@ -376,7 +377,7 @@ function run(hpMode, mtScale, n, torpSize = null) {
 
 const n = Number(process.argv[2]) || 2000;
 const rows = [];
-if ( process.argv[3] === "final" ) { TRAVEL = true; for ( const torp of [null, "Medium"] ) rows.push(run("final", "half-items", n, torp)); }
+if ( process.argv[3] === "final" ) { TRAVEL = true; for ( const far of [false, true] ) { FAR = far; for ( const torp of [null, "Medium"] ) rows.push({ start: far ? "9 hexes" : "6 hexes", ...run("final", "half-items", n, torp) }); } }
 else if ( process.argv[3] === "old" ) { for ( const mt of [1, 0.5] ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, mt, n)); }
 else for ( const torp of [null, "Small", "Medium"] ) for ( const hp of ["base", "half", "full"] ) rows.push(run(hp, "half-items", n, torp));
 console.log(JSON.stringify(rows, null, 1));
