@@ -1005,18 +1005,35 @@ function reactionReady(ship, kind) {
     if ( hasDeflector(ship) ) { const st = shieldState(ship); if ( st.deflector >= st.charges ) return null; }
     else if ( shieldsUp(ship) ) return null;
   }
-  if ( getState(ship).tempo < r.tempo ) return null;
+  // Out of Tempo the Reaction is still offered and costs 2 Strain per Tempo, as every station action does
+  // (2026-12-13 playtest: a ship short of Tempo was never asked).
+  const short = getState(ship).tempo < r.tempo;
   for ( const actor of crewForRole(ship, r.role) ) {
     const gate = canUse(ship, actor, r.role, { name: r.name, activation: { type: "reaction" } });
-    if ( gate.ok ) return { actor, key: crewKey(ship, actor, r.role) };
+    if ( gate.ok ) return { actor, key: crewKey(ship, actor, r.role), short, cost: reactionCost(r, short) };
   }
   return null;
 }
 
-/** Who answers for a ship: an active player who owns it, else the active GM. */
-export function responderFor(ship) {
+/** The cost line for a damage Reaction: its Tempo, or 2 Strain per Tempo when the ship is short. */
+function reactionCost(r, short) {
+  if ( !short ) return `${r.tempo} Tempo${r.strain ? ` + ${r.strain} Strain` : ""}`;
+  return `out of Tempo: ${2 * r.tempo + r.strain} Strain (${2 * r.tempo} for the ${r.tempo} Tempo${r.strain ? `, + ${r.strain}` : ""})`;
+}
+
+/**
+ * Who answers for a ship: the active player who owns the crew character taking the Reaction (2026-12-13
+ * playtest: the first owner of the ship was asked, not the player at the station), else an active player
+ * who owns the ship, else the active GM.
+ */
+export function responderFor(ship, actor = null) {
   const base = baseActor(ship) ?? ship;
-  return game.users.find(u => u.active && !u.isGM && base.testUserPermission(u, "OWNER")) ?? game.users.activeGM;
+  const players = game.users.filter(u => u.active && !u.isGM);
+  if ( actor && (actor.type !== "vehicle") ) {
+    const own = players.find(u => u.character?.id === actor.id) ?? players.find(u => actor.testUserPermission(u, "OWNER"));
+    if ( own ) return own;
+  }
+  return players.find(u => base.testUserPermission(u, "OWNER")) ?? game.users.activeGM;
 }
 
 /** Runs on the responder's client: ask, and for Roll with the Punch roll the check there. */
@@ -1035,7 +1052,7 @@ async function reactionPrompt(p) {
     const use = await foundry.applications.api.DialogV2.confirm({
       window: { title: `Countermeasures? (${esc(p.crewName)})` },
       content: `<p><strong>${esc(p.attacker)}</strong> ${p.torpedo ? "has a torpedo closing on" : `fires ${esc(p.weapon)} at`} <strong>${esc(p.ship)}</strong>.</p>
-        <p>Countermeasures (Reaction, 1 Tempo): ${p.torpedo ? "Advantage on the ship's DEX save against the torpedo." : "the missile attack has Disadvantage."}</p>`,
+        <p>Countermeasures (Reaction, ${esc(p.cost ?? "1 Tempo")}): ${p.torpedo ? "Advantage on the ship's DEX save against the torpedo." : "the missile attack has Disadvantage."}</p>`,
       yes: { label: "Countermeasures" }, no: { label: "Hold" }, rejectClose: false
     });
     return { use: !!use };
@@ -1043,12 +1060,12 @@ async function reactionPrompt(p) {
   const r = DAMAGE_REACTIONS[p.kind];
   const body = (p.kind === "shields") && p.deflector
     ? `<p><strong>${esc(p.attacker)}</strong> hits <strong>${esc(p.ship)}</strong> with ${esc(p.weapon)} (${p.total} vs AC ${p.ac}).</p>
-       <p>Divert Power to Shields? ${r.tempo} Tempo + ${r.strain} Strain: the Deflector gets 1 charge back (${p.left} of ${p.charges} now).${p.left ? "" : ` The Deflector is down, so the charge counts against this attack (AC ${p.ac + SHIELD_AC}).`}</p>`
+       <p>Divert Power to Shields? ${esc(p.cost)}: the Deflector gets 1 charge back (${p.left} of ${p.charges} now).${p.left ? "" : ` The Deflector is down, so the charge counts against this attack (AC ${p.ac + SHIELD_AC}).`}</p>`
     : p.kind === "shields"
     ? `<p><strong>${esc(p.attacker)}</strong> hits <strong>${esc(p.ship)}</strong> with ${esc(p.weapon)} (${p.total} vs AC ${p.ac}).</p>
-       <p>Divert Power to Shields? ${r.tempo} Tempo + ${r.strain} Strain: +${SHIELD_AC} AC until the start of your next turn, including against this attack (AC ${p.ac + SHIELD_AC}).</p>`
+       <p>Divert Power to Shields? ${esc(p.cost)}: +${SHIELD_AC} AC until the start of your next turn, including against this attack (AC ${p.ac + SHIELD_AC}).</p>`
     : `<p><strong>${esc(p.attacker)}</strong>'s ${esc(p.weapon)} hits <strong>${esc(p.ship)}</strong> for <strong>${p.damage}</strong> damage.</p>
-       <p>Roll with the Punch? ${r.tempo} Tempo: Piloting check (${esc(p.skillLabel)}) vs DC ${p.dc}; on a success the ship takes ${Math.ceil(p.damage / 2)} instead.</p>
+       <p>Roll with the Punch? ${esc(p.cost)}: Piloting check (${esc(p.skillLabel)}) vs DC ${p.dc}; on a success the ship takes ${Math.ceil(p.damage / 2)} instead.</p>
        ${p.die ? `<div class="form-group"><label>Add Command die (${p.die})</label><input type="checkbox" name="die"></div>` : ""}`;
   let usedDie = false;
   const use = await foundry.applications.api.DialogV2.confirm({
@@ -1078,9 +1095,9 @@ async function autoReaction(ship, p) {
   return { use: true, total: roll.total, usedDie: false };
 }
 
-export async function askReaction(ship, payload) {
+export async function askReaction(ship, payload, actor = null) {
   if ( ship.getFlag?.(MODULE_ID, "autoRun") ) return autoReaction(ship, payload);
-  const user = responderFor(ship);
+  const user = responderFor(ship, actor ?? (payload.actorId ? game.actors.get(payload.actorId) : null));
   if ( !user ) return { use: false };
   try {
     return user.isSelf ? await reactionPrompt(payload) : await user.query(REACT_QUERY, payload, { timeout: 180000 });
@@ -1094,11 +1111,14 @@ export async function askReaction(ship, payload) {
 async function payReaction(ship, kind, ready) {
   const r = DAMAGE_REACTIONS[kind];
   const st = getState(ship);
-  const after = st.strain + r.strain;
-  await setState(ship, { tempo: st.tempo - r.tempo, strain: after });
+  // Short of Tempo: 2 Strain per Tempo instead (checked again here; Tempo may have changed while asking).
+  const short = st.tempo < r.tempo;
+  const tempo = short ? st.tempo : st.tempo - r.tempo;
+  const after = st.strain + r.strain + (short ? 2 * r.tempo : 0);
+  await setState(ship, { tempo, strain: after });
   await markSlot(ship, ready.key, "reaction", true, r.name);
-  const mish = r.strain ? await strainMishap(ship, st.strain, after) : "";
-  return `${r.name} (${r.tempo} Tempo${r.strain ? ` + ${r.strain} Strain` : ""}): Tempo ${st.tempo} → ${st.tempo - r.tempo}${r.strain ? `, Strain ${st.strain} → ${after}` : ""}.${mish}`;
+  const mish = (after > st.strain) ? await strainMishap(ship, st.strain, after) : "";
+  return `${r.name} (${reactionCost(r, short)}): ${short ? "" : `Tempo ${st.tempo} → ${tempo}${after !== st.strain ? ", " : ""}`}${after !== st.strain ? `Strain ${st.strain} → ${after}` : ""}.${mish}`;
 }
 
 /** GM: before damage is rolled. Returns { acBonus }. */
@@ -1107,8 +1127,8 @@ async function preDamage(ship, data) {
   if ( !ready ) return { ok: true, acBonus: 0 };
   const defl = hasDeflector(ship) ? shieldState(ship) : null;
   const ans = await askReaction(ship, { kind: "shields", ship: data.targetName ?? ship.name, attacker: data.attacker, weapon: data.weapon,
-    total: data.total, ac: data.ac, crewName: ready.actor?.name ?? "Engineer",
-    deflector: !!defl, left: defl?.deflector ?? 0, charges: defl?.charges ?? 0 });
+    total: data.total, ac: data.ac, crewName: ready.actor?.name ?? "Engineer", cost: ready.cost,
+    deflector: !!defl, left: defl?.deflector ?? 0, charges: defl?.charges ?? 0 }, ready.actor);
   if ( !ans?.use ) return { ok: true, acBonus: 0 };
   const line = await payReaction(ship, "shields", ready);
   const nm = foundry.utils.escapeHTML(data.targetName ?? ship.name);
@@ -1141,7 +1161,7 @@ export async function countermeasures(ship, data) {
   if ( !ready ) return { ok: true, use: false };
   const name = data.targetName ?? ship.name;
   const ans = await askReaction(ship, { kind: "counter", ship: name, attacker: data.attacker, weapon: data.weapon,
-    torpedo: !!data.torpedo, crewName: ready.actor?.name ?? "Navigator" });
+    torpedo: !!data.torpedo, crewName: ready.actor?.name ?? "Navigator", cost: ready.cost }, ready.actor);
   if ( !ans?.use ) return { ok: true, use: false };
   const line = await payReaction(ship, "counter", ready);
   await card(ship, `<p><strong>${foundry.utils.escapeHTML(name)}:</strong> ${line} ${data.torpedo ? "Advantage on the dodge." : "The missile attack has Disadvantage."}</p>`);
@@ -1159,7 +1179,7 @@ export async function rollWithThePunch(ship, data) {
   const die = heldDie(ship, ready.key);
   const ans = await askReaction(ship, { kind: "punch", ship: data.targetName ?? ship.name, attacker: data.attacker, weapon: data.weapon,
     damage, dc, formula, die, skillLabel: `Helm station: ${chk.label}`, actorId: ready.actor?.id ?? null,
-    crewName: ready.actor?.name ?? "Helm" });
+    crewName: ready.actor?.name ?? "Helm", cost: ready.cost }, ready.actor);
   if ( !ans?.use ) return damage;
   const line = await payReaction(ship, "punch", ready);
   if ( ans.usedDie ) await spendDieLocal(ship, ready.key);

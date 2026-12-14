@@ -232,7 +232,7 @@ async function shootItDown(tok, target, reacted) {
     if ( !shot ) continue;
     reacted.add(ship.id);
     const ans = await askReaction(ship.actor, { kind: "shoot", ship: ship.name, torpedo: `${data.size} Torpedo`, targetName: target.name,
-      hexes: hexd(scene, centerOf(ship), centerOf(tok)), weapon: shot.item.name, bonus: shot.bonus, crewName: shot.crew?.name ?? "Gunner" });
+      hexes: hexd(scene, centerOf(ship), centerOf(tok)), weapon: shot.item.name, bonus: shot.bonus, crewName: shot.crew?.name ?? "Gunner" }, shot.crew ?? null);
     if ( !ans?.use ) continue;
     await markSlot(ship.actor, shot.key, "reaction", true, "Shoot it Down");
     const imp = impairedReason(ship.actor, [systemOfItem(shot.item)], shot.crew);

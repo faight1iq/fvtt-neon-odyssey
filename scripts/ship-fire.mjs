@@ -12,7 +12,7 @@
 
 import { MODULE_ID, systemOfItem, systemOffline, request, baseActor, isSectorScene,
   activeMishaps, removeMishap, crewBonus, shipProf, bridgeScene, shieldsUp, SHIELD_AC, crewOf, getState,
-  stationCheck, crewQualitySet, usesOwnStats, checkActor, fireContext, crewKey, heldDie, dieForPB, commandDice, roleAvailable, disruptionAC, untilActive, disabledReason } from "./ship-state.mjs";
+  stationCheck, crewQualitySet, usesOwnStats, checkActor, fireContext, crewKey, heldDie, dieForPB, commandDice, roleAvailable, disruptionAC, untilActive, disabledReason, inCombat, isShipsTurn, canUse } from "./ship-state.mjs";
 import { actionShip } from "./crew-stations.mjs";
 import { launchOptions } from "./torpedoes.mjs";
 
@@ -201,7 +201,34 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
       size: item.flags?.[MODULE_ID]?.component?.size ?? item.flags?.[MODULE_ID]?.component?.info?.Size ?? "Tiny",
       weapon: item.name, attacker: shooter.name }, { timeout: 200000 });
   }
+  await offerReturnFire(target, shooter);
   return { hit, crit, damage, total: roll.total, ac };
+}
+
+/**
+ * Return fire is the Gunner's Reaction (2026-12-13 playtest: nobody was told it was there). After an attack,
+ * if the target is in an encounter and it isn't its turn, tell its crew which weapons can fire back at the
+ * shooter, and which gunners still have their Reaction. The crew uses Fire on the HUD as usual.
+ */
+async function offerReturnFire(target, shooter) {
+  const ship = target?.actor;
+  if ( !ship || !shooter || !inCombat(ship) || isShipsTurn(ship) || disabledReason(ship) ) return;
+  const back = firingSolutions(target).filter(s => s.target.id === shooter.id);
+  if ( !back.length ) return;
+  const base = baseActor(ship) ?? ship;
+  const fire = { name: "Fire", activation: { type: "action" } };
+  const gunners = Object.entries(crewOf(base)).filter(([, r]) => r?.some(x => ["gunner", "pilot"].includes(x)))
+    .map(([id]) => game.actors.get(id)).filter(a => a && canUse(ship, a, "gunner", fire).ok);
+  const ownCrew = !Object.keys(crewOf(base)).length && roleAvailable(ship, "gunner") && canUse(ship, null, "gunner", fire).ok;
+  if ( !gunners.length && !ownCrew ) return;
+  const who = gunners.length ? gunners.map(a => esc(a.name)).join(", ") : "its gunners";
+  const weapons = [...new Set(back.map(s => s.item.name))].map(esc).join(", ");
+  const owners = game.users.filter(u => u.isGM || base.testUserPermission(u, "OWNER")).map(u => u.id);
+  await ChatMessage.implementation.create({
+    content: `<div class="no-crew-card"><p><strong>Return fire:</strong> ${esc(target.name)} can fire back at <strong>${esc(shooter.name)}</strong>
+      with ${weapons}. ${who} can use <strong>Fire</strong> on the HUD as their Reaction.</p></div>`,
+    speaker: { alias: target.name }, whisper: owners, flags: { [MODULE_ID]: { crewResult: true } }
+  });
 }
 
 // Attack Position (John, 2026-10-25): the Helmsman picks one of the ship's facings; gunners firing weapons on
