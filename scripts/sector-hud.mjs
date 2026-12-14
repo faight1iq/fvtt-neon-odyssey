@@ -320,6 +320,18 @@ class ShipHud {
     const armed = dieKey && fire?.armedDie?.key === dieKey;
     const dieBtn = dieKey ? `<button type="button" class="nsh-side-btn${armed ? " nsh-armed" : ""}" data-nsh="die" data-key="${dieKey}"
       data-tooltip="Command die ${held[dieKey].die} (${esc(held[dieKey].name)}): ${armed ? "armed for the next roll; click to disarm" : "click to arm for the next attack, check or save"}"><i class="fa-solid fa-dice-d20"></i></button>` : "";
+    // Ability buttons (John, 2026-12-13): one row of six per character the user plays, so a check or save is one click.
+    const abilityActors = info.mode === "crew"
+      ? [...new Map(info.crew.map(c => c.actor).filter(a => a?.type === "character" && a.isOwner
+        && (!game.user.isGM || a === game.user.character)).map(a => [a.id, a])).values()] : [];
+    const abilityRows = abilityActors.map(a => `<div class="nsh-abilities">${abilityActors.length > 1 ? `<span class="nsh-ab-who">${esc(a.name.split(" ")[0])}</span>` : ""}${
+      Object.entries(CONFIG.DND5E.abilities).map(([k, v]) => {
+        const ab = a.system.abilities?.[k]; if ( !ab ) return "";
+        const mod = Number(ab.mod) || 0, save = Number(ab.save?.value ?? ab.save) || mod;
+        return `<button type="button" class="nsh-ab" data-nsh="ability" data-actor="${a.id}" data-ability="${k}"
+          data-tooltip="${esc(a.name)}: ${esc(v.label)}<br>Click: check (${mod >= 0 ? "+" : ""}${mod})<br>Shift+click: save (${save >= 0 ? "+" : ""}${save})">
+          <span class="nsh-ab-k">${esc(v.abbreviation?.toUpperCase() ?? k.toUpperCase())}</span><span class="nsh-ab-m">${mod >= 0 ? "+" : ""}${mod}</span></button>`;
+      }).join("")}</div>`).join("");
     const html = `
       <div class="nsh-title">${esc(t.name)} <small>${title}</small></div>
       <div class="nsh-left">
@@ -346,6 +358,7 @@ class ShipHud {
           ${moveBtn("right", "fa-rotate-right", "Turn right one facing", nextFacingCost(st.facings))}
         </div>` : ""}
         ${actions.length ? `<div class="nsh-actions" style="grid-template-columns: repeat(${Math.min(ACTION_COLUMNS, actions.length)}, 48px)">${actions.map(actionBtn).join("")}</div>` : ""}
+        ${abilityRows}
       </div>`;
 
     if ( !this.el ) {
@@ -419,6 +432,13 @@ class ShipHud {
         if ( gate.slot ) await request({ action: "useSlot", uuid: ship.uuid, key, slot: gate.slot, name: entry.activity.name });
         if ( entry.activity.name === "Orders" ) await ordersDialog(ship, this._actions);
         return used;
+      }
+      case "ability": {
+        const who = game.actors.get(a.dataset.actor);
+        if ( !who?.isOwner ) return;
+        const ability = a.dataset.ability;
+        // Click: ability check. Shift+click: saving throw. No dialog, so it is one click.
+        return ev.shiftKey ? who.rollSavingThrow({ ability }, { configure: false }) : who.rollAbilityCheck({ ability }, { configure: false });
       }
       case "bridge": return viewScene(bridgeScene(ship));
       case "sheet": {

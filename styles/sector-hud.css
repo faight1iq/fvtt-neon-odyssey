@@ -79,6 +79,17 @@
     linear-gradient(45deg, transparent 44%, #ff1a1a 44%, #ff1a1a 56%, transparent 56%),
     linear-gradient(-45deg, transparent 44%, #ff1a1a 44%, #ff1a1a 56%, transparent 56%);
 }
+/* Ability buttons: one row of six per character, under the action buttons */
+#no-ship-hud .nsh-abilities { display: flex; gap: 3px; align-items: center; }
+#no-ship-hud .nsh-ab-who { font-size: 10px; color: #ffcc55; text-shadow: 0 0 3px #000; margin-right: 2px; }
+#no-ship-hud .nsh-ab {
+  display: flex; flex-direction: column; align-items: center; width: 42px; padding: 1px 0; border: 1px solid #c9a23a; border-radius: 5px;
+  background: #10141c; color: #fff; cursor: pointer; box-shadow: 0 0 4px #000; line-height: 1.1;
+}
+#no-ship-hud .nsh-ab:hover { border-color: #ffe08a; background: #1c2230; }
+#no-ship-hud .nsh-ab-k { font-size: 9px; letter-spacing: 1px; color: #ffcc55; }
+#no-ship-hud .nsh-ab-m { font-size: 14px; font-weight: bold; }
+
 /* Right of the ship, opposite Tempo / Strain / Speed */
 #no-ship-hud .nsh-side {
   position: absolute; top: 0; left: calc(var(--nsh-r) + 64px); transform: translateY(-50%);
