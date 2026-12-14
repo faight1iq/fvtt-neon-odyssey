@@ -38,6 +38,9 @@
 #no-ship-hud .nsh-val { font-size: 30px; line-height: 30px; font-weight: bold; color: var(--c); margin-top: -6px; }
 #no-ship-hud .nsh-max { position: absolute; right: 22px; top: 18px; font-size: 12px; color: var(--c); opacity: 0.8; }
 #no-ship-hud .nsh-hex label { position: absolute; bottom: 3px; font-size: 9px; letter-spacing: 3px; color: var(--c); }
+/* Active timed effects on the ship (story #39): a count on the Tempo gauge; the list is its tooltip. */
+#no-ship-hud .nsh-fx-n { position: absolute; right: 20px; top: 8px; min-width: 16px; padding: 0 3px; border-radius: 8px;
+  background: #ffcc33; color: #111; font-size: 10px; line-height: 14px; font-weight: bold; text-align: center; }
 #no-ship-hud .nsh-strain .nsh-hex { --c: #ff4d4d; }
 #no-ship-hud .nsh-speed .nsh-hex { --c: #33dd66; }
 #no-ship-hud .nsh-stat { position: relative; }

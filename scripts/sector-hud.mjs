@@ -23,6 +23,7 @@ import { MODULE_ID, systemOffline, countsTowardOffline, getState, shipSpeed, nex
   useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey, crewDown, helmUndoStack, shieldState, shipProf } from "./ship-state.mjs";
 import { ROLE_ITEMS, ROLE_VERSION, GAIN_TEMPO_MIN_DC, GAIN_TEMPO_AMOUNT } from "./crew-stations.mjs";
 import { profActionOf, showProfAction } from "./proficiency-run.mjs";
+import { effectsOf, describeEffect } from "./ship-effects.mjs";
 import { PROF_SKILL_LABELS } from "./proficiency-actions.mjs";
 import { blockRect } from "./ship-hud.mjs";
 import "./asteroids.mjs";
@@ -307,13 +308,17 @@ class ShipHud {
       sh.charges ? `Deflector +${sh.deflectorAc} AC: ${sh.deflector} of ${sh.charges} charges${sh.deflector ? "" : " (down)"}` : ""]
       .filter(Boolean).join("<br>");
 
-    const stat = (key, label, value, extra = "", after = "") => `
+    // Timed effects on the ship (story #39): listed on the Tempo badge's tooltip, with a count.
+    const fx = effectsOf(ship);
+    const fxTip = fx.length ? `<strong>Active effects</strong><br>${fx.map(describeEffect).join("<br>")}` : "";
+    const freeTurn = fx.some(e => e.kind === "turn");
+    const stat = (key, label, value, extra = "", after = "", tip = "") => `
       <div class="nsh-stat nsh-${key}">
         ${canAdjust ? `<div class="nsh-arrows">
           <a data-nsh="adjust" data-stat="${key}" data-delta="1" data-tooltip="${label} +1"><i class="fa-solid fa-angles-up"></i></a>
           <a data-nsh="adjust" data-stat="${key}" data-delta="-1" data-tooltip="${label} −1"><i class="fa-solid fa-angles-down"></i></a>
         </div>` : ""}
-        <div class="nsh-hex"><span class="nsh-val">${value}</span>${extra}<label>${label.toUpperCase()}</label></div>${after}
+        <div class="nsh-hex"${tip ? ` data-tooltip="${esc(tip)}"` : ""}><span class="nsh-val">${value}</span>${extra}<label>${label.toUpperCase()}</label></div>${after}
       </div>`;
 
     const moveBtn = (move, icon, label, cost) => `
@@ -377,7 +382,7 @@ class ShipHud {
       <div class="nsh-title">${esc(t.name)} <small>${title}</small></div>
       <div class="nsh-left">
         ${systems.has("shields") ? `<div class="nsh-shield" data-tooltip="Shields${shieldTip ? `<br>${shieldTip}` : ""}"><i class="fa-solid fa-shield-halved"></i>${sh.ablativeMax ? `<span class="nsh-shield-hp">${sh.ablative}</span>` : ""}</div>` : ""}
-        ${stat("tempo", "Tempo", st.tempo)}
+        ${stat("tempo", "Tempo", st.tempo, fx.length ? `<span class="nsh-fx-n">${fx.length}</span>` : "", "", fxTip)}
         ${stat("strain", "Strain", st.strain)}
         ${stat("speed", "Speed", st.speed, `<span class="nsh-max">/${max}</span>`,
           game.user.isGM ? `<a class="nsh-refill" data-nsh="refill" data-tooltip="GM: refill Speed to ${max} (as at the start-of-turn Maneuver)"><i class="fa-solid fa-rotate"></i></a>` : "")}
@@ -398,9 +403,9 @@ class ShipHud {
       </div>
       <div class="nsh-bottom">
         ${info.pilot && (info.mode !== "observer") ? `<div class="nsh-moves">
-          ${moveBtn("left", "fa-rotate-left", "Turn left one facing", nextFacingCost(st.facings))}
+          ${moveBtn("left", "fa-rotate-left", `Turn left one facing${freeTurn ? " (free: Ride It or Feather Touch)" : ""}`, freeTurn ? 0 : nextFacingCost(st.facings))}
           ${moveBtn("forward", "fa-angles-up", "Forward one hex", nextForwardCost(st.bands))}
-          ${moveBtn("right", "fa-rotate-right", "Turn right one facing", nextFacingCost(st.facings))}
+          ${moveBtn("right", "fa-rotate-right", `Turn right one facing${freeTurn ? " (free: Ride It or Feather Touch)" : ""}`, freeTurn ? 0 : nextFacingCost(st.facings))}
           ${(() => { const n = helmUndoStack(t).length; return `<button type="button" class="nsh-move nsh-mv-undo" data-nsh="undoSteer" ${n ? "" : "disabled"}
             data-tooltip="Undo the last move${n ? ` (${n} to undo)` : " (nothing to undo: no move yet, or someone has acted since)"}"><i class="fa-solid fa-arrow-rotate-left"></i></button>`; })()}
         </div>` : ""}

@@ -15,6 +15,7 @@
 
 import { mishapAlert, MISHAP_TIERS } from "./mishap-links.mjs";
 import { FACINGS, LOCATION_KEYS, stationLocation, MISHAP_ALIASES } from "./starship-calc.mjs";
+import { checkEffects, clearTurnEffects, halveHit, runFxButton, removeEffectsLocal, payTaxLocal, effectsOf } from "./ship-effects.mjs";
 
 export const MODULE_ID = "fvtt-neon-odyssey";
 const QUERY = `${MODULE_ID}.ship`;
@@ -619,6 +620,15 @@ export function stationCheck(ship, crewActor, role) {
   out.impaired = why;
   if ( why ) out.label += `; Disadvantage (${why})`;
   out.dice = d20(out.advantage, out.disadvantage);
+  // Timed effects (story #39): Iron Voice, Know Your Crew, Inspire... A die makes the bonus a formula
+  // ("7 + 1d4"); every caller puts it into a roll formula. effectIds are the once-only effects the roll uses
+  // up: the caller spends them after rolling (ship-effects.mjs spendEffects).
+  const fx = checkEffects(ship, crewActor);
+  out.effectIds = fx.ids;
+  if ( fx.flat || fx.dice.length ) {
+    out.bonus = fx.dice.length ? `${out.bonus + fx.flat} + ${fx.dice.join(" + ")}` : out.bonus + fx.flat;
+    out.label += `; ${fx.note}`;
+  }
   return out;
 }
 /** The station bonus for a role (a +1 targeting computer, a +2 racing helm), from the ship's stationBonus flag. */
@@ -785,7 +795,7 @@ export async function viewScene(scene) {
 /* -------------------------------------------- */
 
 let queue = Promise.resolve();
-const enqueue = fn => (queue = queue.then(fn).catch(err => {
+export const enqueue = fn => (queue = queue.then(fn).catch(err => {
   console.error(`${MODULE_ID} | ship state`, err);
   return { ok: false, error: err.message };
 }));
@@ -913,22 +923,25 @@ async function soakAblative(ship, damage) {
  * Refused when Propulsion is Offline or the Speed isn't there. With no sector-map token (a ship only
  * on a bridge) the Speed is still spent and the bridge radar follows (see crew-stations.mjs).
  */
-async function steer(actor, tokenDoc, move, { free = false } = {}) {
+export async function steer(actor, tokenDoc, move, { free = false, anytime = false } = {}) {
   if ( !actor ) return { ok: false, error: "No ship." };
   const name = tokenDoc?.name ?? actor.name;
   if ( roleOffline(actor, "helmsman") ) return { ok: false, error: `${name}: Propulsion is Offline.` };
-  if ( mustManeuver(actor) ) return { ok: false, error: `${name} moves only after its Maneuver at the start of its turn.` };
+  // anytime: a move granted outside the ship's own turn (Predict the Pilot, story #39).
+  if ( !anytime && mustManeuver(actor) ) return { ok: false, error: `${name} moves only after its Maneuver at the start of its turn.` };
   const st = getState(actor);
   const forward = move === "forward";
+  // Ride It and Feather Touch (story #39): one facing change this turn without spending Speed.
+  const freeTurn = (!forward && !free) ? (effectsOf(actor, "turn")[0] ?? null) : null;
   // The start-of-turn Maneuver is momentum (John, 2026-12-13): free, and it doesn't count toward the escalating
   // cost of the hexes moved later in the turn.
-  const cost = free ? 0 : (forward ? nextForwardCost(st.bands) : nextFacingCost(st.facings));
+  const cost = (free || freeTurn) ? 0 : (forward ? nextForwardCost(st.bands) : nextFacingCost(st.facings));
   if ( st.speed < cost ) {
     return { ok: false, error: `${name}: ${forward ? `hex ${st.bands + 1}` : `facing change ${st.facings + 1}`} this round costs ${cost} Speed; ${st.speed} left.` };
   }
   // Undo (John, 2026-12-13): each paid move this turn is kept on the token so the helm can take it back.
   const undo = (tokenDoc && !free) ? [...helmUndoStack(tokenDoc), { x: tokenDoc._source.x, y: tokenDoc._source.y,
-    rotation: tokenDoc._source.rotation ?? 0, speed: st.speed, bands: st.bands, facings: st.facings, move, after: lastActId() }] : null;
+    rotation: tokenDoc._source.rotation ?? 0, speed: st.speed, bands: st.bands, facings: st.facings, move, after: lastActId(), ...(freeTurn ? { fx: freeTurn } : {}) }] : null;
   const undoFlag = undo ? { [`flags.${MODULE_ID}.helmUndo`]: { turn: helmTurnKey(), moves: undo.slice(-12) } } : {};
   if ( tokenDoc ) {
     const scene = tokenDoc.parent;
@@ -955,7 +968,8 @@ async function steer(actor, tokenDoc, move, { free = false } = {}) {
       await tokenDoc.update({ rotation: ((snapped + deg) % 360 + 360) % 360, ...undoFlag }, { neonOdysseyHelm: true });
     }
   }
-  await setState(actor, free ? { speed: st.speed } : { speed: st.speed - cost, bands: st.bands + (forward ? 1 : 0), facings: st.facings + (forward ? 0 : 1) });
+  await setState(actor, (free || freeTurn) ? { speed: st.speed } : { speed: st.speed - cost, bands: st.bands + (forward ? 1 : 0), facings: st.facings + (forward ? 0 : 1) });
+  if ( freeTurn ) await removeEffectsLocal(actor, [freeTurn.id]);
   Hooks.callAll(`${MODULE_ID}.shipSteered`, actor, move);
   return { ok: true, cost };
 }
@@ -994,6 +1008,10 @@ async function undoSteer(actor, tokenDoc) {
   await tokenDoc.update({ x: last.x, y: last.y, rotation: last.rotation,
     [`flags.${MODULE_ID}.helmUndo`]: { turn: helmTurnKey(), moves: moves.slice(0, -1) } }, { neonOdysseyHelm: true, animate: false });
   await setState(actor, { speed: last.speed, bands: last.bands, facings: last.facings });
+  // A free facing change (Ride It, Feather Touch) that is taken back gives the effect back.
+  if ( last.fx && !effectsOf(actor).some(e => e.id === last.fx.id) ) {
+    await actor.update({ [`flags.${MODULE_ID}.effects`]: [...effectsOf(actor), last.fx] });
+  }
   // The radar (off a sector map) follows the reverse move.
   const back = { forward: "back", left: "right", right: "left" }[last.move];
   if ( back ) Hooks.callAll(`${MODULE_ID}.shipSteered`, actor, back);
@@ -1234,6 +1252,7 @@ export async function rollWithThePunch(ship, data) {
   if ( !ans?.use ) return damage;
   const line = await payReaction(ship, "punch", ready);
   if ( ans.usedDie ) await spendDieLocal(ship, ready.key);
+  await removeEffectsLocal(ship, chk.effectIds);
   const ok = Number(ans.total) >= dc;
   const taken = ok ? Math.ceil(damage / 2) : damage;
   await card(ship, `<p><strong>${foundry.utils.escapeHTML(data.targetName ?? ship.name)}:</strong> ${line} Piloting ${ans.total} vs DC ${dc}: ${ok ? `success, takes ${taken} of ${damage} damage` : "failure, takes the full damage"}.</p>`);
@@ -1320,7 +1339,11 @@ async function handle(data, user) {
       case "hit": {
         // A weapon hit on this ship (rule 16). doc is the target token (unlinked ships keep state on it).
         const tokenDoc = doc.documentName === "Token" ? doc : null;
-        const damage = await rollWithThePunch(actor, { ...data, targetName: tokenDoc?.name });
+        let damage = await rollWithThePunch(actor, { ...data, targetName: tokenDoc?.name });
+        // Flight Plan (story #39): the first hit before the Helmsman's next turn deals half damage.
+        const half = await halveHit(actor, damage);
+        damage = half.damage;
+        if ( half.line ) await card(actor, `<p><strong>${foundry.utils.escapeHTML(tokenDoc?.name ?? actor.name)}:</strong> ${half.line}</p>`);
         const lines = await applyHit(actor, { damage, size: data.size, crit: !!data.crit,
           weapon: data.weapon, attacker: data.attacker, tokenDoc });
         return { ok: true, lines };
@@ -1365,6 +1388,10 @@ async function handle(data, user) {
         await card(actor, `<p><strong>Stim Shot:</strong> ${foundry.utils.escapeHTML(data.from ?? "The Medic")} gives ${foundry.utils.escapeHTML(who.name)} a Stim Shot: no Impaired Disadvantage for 1 minute (10 rounds).</p>`);
         return { ok: true };
       }
+      // Timed effects and chat card buttons (story #39, ship-effects.mjs).
+      case "useEffects": await removeEffectsLocal(actor, (data.ids ?? []).map(String)); return { ok: true };
+      case "payTax": return { ok: true, line: await payTaxLocal(actor, String(data.id)) };
+      case "fxButton": return runFxButton(actor, data, user);
       case "launchTorpedo": return (await import("./torpedoes.mjs")).launchGM(doc, data);
       case "correctMishap": return (await import("./ship-fire.mjs")).correctMishapGM(actor, data);
       case "suppressFire": return suppressFire(actor, { id: data.id ?? null, by: data.by ?? "Deck crew" });
@@ -1665,6 +1692,8 @@ async function clearEcon(ship) {
   // Weapons fired this round (Let 'em Have It! fires only an unfired one).
   if ( ship.getFlag(MODULE_ID, "fired") ) upd[`flags.${MODULE_ID}.-=fired`] = null;
   if ( Object.keys(upd).length ) await ship.update(upd);
+  // Timed effects that last until the start of this ship's next turn end now, on any ship (story #39).
+  await clearTurnEffects(ship);
 }
 
 /**

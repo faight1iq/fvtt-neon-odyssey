@@ -15,6 +15,7 @@
 
 import { MODULE_ID, nextForwardCost, nextFacingCost, getState, applyHit, rollWithThePunch, askReaction, beginShipTurn, markSlot, canUse, crewKey, crewOf,
   baseActor, shipProf, shipSpeed, systemOfItem, systemOffline, stationCheck, usesOwnStats, checkActor, isTorpedo, impairedReason, d20, countermeasures, disabledReason } from "./ship-state.mjs";
+import { spendEffects } from "./ship-effects.mjs";
 
 import { ensureTemplates } from "./hud-templates.mjs";
 const TORPEDO_ACTOR = { Small: "M1-00 Small Torpedo", Medium: "M1-03 Medium Torpedo", Large: "M1-07 Large Torpedo" };
@@ -237,6 +238,7 @@ async function shootItDown(tok, target, reacted) {
     await markSlot(ship.actor, shot.key, "reaction", true, "Shoot it Down");
     const imp = impairedReason(ship.actor, [systemOfItem(shot.item)], shot.crew);
     const atk = await new Roll(`${d20(shot.advantage, !!imp)} + ${shot.bonus}`).evaluate();
+    await spendEffects(ship.actor, shot.effectIds);   // once-only Station Check bonuses (story #39)
     await atk.toMessage({ speaker: { alias: ship.name }, flavor: `Shoot it Down: ${shot.item.name} at the ${data.size} Torpedo (AC 16)${imp ? ` (Disadvantage: ${imp})` : ""}` });
     if ( atk.total < 16 && atk.dice[0]?.total !== 20 ) { await say(`<strong>${esc(ship.name)}</strong> fires at the ${data.size} Torpedo and misses.`); continue; }
     const dmg = await new Roll(shot.damage).evaluate();
@@ -269,7 +271,7 @@ function gunFor(ship, tok) {
       const own = checkActor(crew, actor);
       const chk = stationCheck(actor, own, "gunner");
       const bd = item.system.damage?.base;
-      return { item, crew, key: crewKey(actor, crew, "gunner"), bonus: chk.bonus, advantage: chk.advantage,
+      return { item, crew, key: crewKey(actor, crew, "gunner"), bonus: chk.bonus, advantage: chk.advantage, effectIds: chk.effectIds,
         damage: `${Number(bd?.number) || 1}d${Number(bd?.denomination) || 4} + ${shipProf(actor)}` };
     }
   }

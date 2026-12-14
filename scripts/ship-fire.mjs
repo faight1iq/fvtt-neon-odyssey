@@ -14,6 +14,7 @@ import { MODULE_ID, systemOfItem, systemOffline, request, baseActor, isSectorSce
   activeMishaps, removeMishap, crewBonus, shipProf, bridgeScene, shieldsUp, SHIELD_AC, crewOf, getState,
   stationCheck, crewQualitySet, usesOwnStats, checkActor, fireContext, crewKey, heldDie, dieForPB, commandDice, omenOf, roleAvailable, disruptionAC, untilActive, disabledReason, inCombat, isShipsTurn, canUse, sectorToken, isBridgeScene } from "./ship-state.mjs";
 import { actionShip } from "./crew-stations.mjs";
+import { acEffects, spendEffects, payTaxFor } from "./ship-effects.mjs";
 import { launchOptions } from "./torpedoes.mjs";
 
 const FIRE_ACTIONS = { "Fire": "normal", "Aimed Shot": "advantage", "Empowered Shot": "advantage", "Let 'em Have It!": "normal" };
@@ -146,6 +147,8 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
   }
   // Target the ship so the dnd5e cards show it.
   target.object?.setTarget(true, { releaseOthers: true, groupSelection: false });
+  // Feint (story #39): the shooter's next action against the Helmsman's ship costs it 1 more Tempo.
+  await payTaxFor(shooter.actor, target.actor);
   // A missile gives the target's Navigator a Countermeasures reaction: Disadvantage on this attack.
   let counterDis = false;
   if ( item.flags?.[MODULE_ID]?.component?.info?.Delivery === "Missile" ) {
@@ -157,16 +160,20 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
   const roll = Array.isArray(rolls) ? rolls[0] : rolls;
   if ( !roll ) return null;   // e.g. out of ammo
   let ac = (Number(target.actor?.system.attributes?.ac?.value) || 10) + (shieldsUp(target.actor) ? SHIELD_AC : 0) - disruptionAC(target.actor);
+  // Timed effects on the target (story #39): Barrel Roll, Ride It, Running Dark, We've Seen This Before (an
+  // attack penalty against the ship counts as AC here).
+  const fxAc = acEffects(target.actor, shooter.actor);
+  ac += fxAc.value;
   const nat0 = roll.dice?.[0]?.total;
   // The target's Deflector (John, 2026-12-13): +5 AC while it has charges; a charge is spent only when that turns
   // a hit into a miss. The GM keeps the charges.
-  let deflectNote = "";
+  let deflectNote = fxAc.note ? ` (${esc(fxAc.note)})` : "";
   const def = await request({ action: "deflect", uuid: target.uuid, attackerUuid: shooter.uuid, total: roll.total, ac,
     crit: roll.isCritical ?? (nat0 === 20) }, { timeout: 30000 });
   if ( def?.bonus ) {
     ac += def.bonus;
-    deflectNote = def.spent ? ` (the Deflector stops it: ${def.left} charge${def.left === 1 ? "" : "s"} left)` : " (Deflector +5)";
-  } else if ( def?.down ) deflectNote = " (its Deflector is down)";
+    deflectNote += def.spent ? ` (the Deflector stops it: ${def.left} charge${def.left === 1 ? "" : "s"} left)` : " (Deflector +5)";
+  } else if ( def?.down ) deflectNote += " (its Deflector is down)";
   const nat = roll.dice?.[0]?.total;
   const crit = roll.isCritical ?? (nat === 20);
   let hit = crit || (!(roll.isFumble ?? (nat === 1)) && (roll.total >= ac));
@@ -366,7 +373,9 @@ export async function correctMishapGM(ship, { name, crewId, id }) {
   const fire = m => /(^|\s)Fire$/i.test(m.name ?? "");
   const pick = list.find(m => m.id === id)
     ?? [...list].sort((a, b) => (fire(b) - fire(a)) || (TIER.indexOf(b.tier) - TIER.indexOf(a.tier)))[0];
-  const line = await runCorrect(ship, name, { pickId: pick.id, bonus: stationCheck(ship, crew, CORRECT_ROLE[name]).bonus, crew: name === "Correct" ? crew : null });
+  const chk = stationCheck(ship, crew, CORRECT_ROLE[name]);
+  const line = await runCorrect(ship, name, { pickId: pick.id, bonus: chk.bonus, crew: name === "Correct" ? crew : null });
+  if ( line ) await spendEffects(ship, chk.effectIds);   // once-only Station Check bonuses (story #39)
   return { ok: true, line };
 }
 Hooks.on("dnd5e.postUseActivity", activity => {
@@ -508,6 +517,8 @@ Hooks.on("dnd5e.postUseActivity", activity => {
     const dice = pick.mode === "advantage" ? "2d20kh" : pick.mode === "disadvantage" ? "2d20kl" : "1d20";
     const extra = pick.die ? await spendDie(ship, dieKey) : null;
     const roll = await new Roll(omenFormula(`${dice} + ${bonus}${extra ? ` + ${extra}` : ""}`, navigator.name, "Electronic Warfare")).evaluate();
+    await spendEffects(ship, chk.effectIds);   // once-only Station Check bonuses (story #39)
+    await payTaxFor(ship, e.target.actor);     // Feint: an action against the Helmsman's ship costs 1 more Tempo
     await roll.toMessage({ speaker: ChatMessage.implementation.getSpeaker({ actor: navigator }),
       flavor: `Electronic Warfare on ${e.target.name} (${e.target.id.slice(0, 2)}), ${e.hexes} hexes: ${label} check${pick.mode !== "normal" ? ` with ${pick.mode}` : ""} vs DC ${dc} (10 + its Tempo)` });
     if ( roll.total < dc ) {
@@ -658,6 +669,7 @@ Hooks.on("dnd5e.postUseActivity", activity => {
     let extra = null;
     if ( die && await foundry.applications.api.DialogV2.confirm({ window: { title: "Hot Meal" }, content: `<p>Add your Command die (${die})?</p>`, rejectClose: false }) ) extra = await spendDie(ship, key);
     const roll = await new Roll(`${chk.dice} + ${chk.bonus}${extra ? ` + ${extra}` : ""}`).evaluate();
+    await spendEffects(ship, chk.effectIds);   // once-only Station Check bonuses (story #39)
     await roll.toMessage({ speaker: ChatMessage.implementation.getSpeaker({ actor: cook }), flavor: `Hot Meal: Galley station check (${chk.label}) vs DC 12` });
     const bonus = roll.total >= 20 ? 4 : roll.total >= 12 ? 2 : 0;
     if ( bonus ) await ship.setFlag(MODULE_ID, "hotMeal", bonus);

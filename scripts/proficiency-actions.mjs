@@ -9,9 +9,10 @@
  * ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo (at least 1) and the effect
  * happens; on a failure only the Bonus Action is spent (no Strain).
  *
- * What the module applies by itself (John's option A): Tempo, Strain, healing and temporary Hit Points. Every
- * other effect (AC, Speed, damage, crit range, hiding, enemy Tempo, provisions other than Comfort Food) is
- * posted on the result card for the table to apply.
+ * What the module applies by itself: Tempo, Strain, healing, temporary Hit Points, Comfort Food, Speed, and (story
+ * #39) timed ship effects (scripts/ship-effects.mjs) and enemy-ship effects chosen with buttons on the result card.
+ * Any effect an entry doesn't cover yet (entries marked more, or with none of the fields below) is posted on the
+ * result card for the table to apply.
  *
  * Entry fields:
  *   id       activity id on the station's Crew Role item (16 characters, stable)
@@ -24,6 +25,14 @@
  *   heal     Hit Points regained: { who: "one", flat, pb, ab, dice }
  *   more     the effect has a part the module does not apply (posted on the result card)
  *   comfort  the crew member(s) get Comfort Food (temporary HP = your PB + your Constitution modifier)
+ *   speed    Speed added now
+ *   omen     Read the Omens (the Omen die, story #37)
+ *   crew     pick this many crew members before the roll (1, or up to 3)
+ *   fx       timed effects put on the ship (ship-effects.mjs): [{ kind, value, dice, who, until, once, save, action,
+ *            button }]. value: a number, "pb", or { ab } (an ability modifier of the user). who: "target" (the crew
+ *            member picked), "targets" (one effect each). button: post a chat card button that uses it (kind move).
+ *   enemy    the success card has one button per enemy ship; the handler in proficiency-run.mjs applies the effect
+ *            to the one picked: bluff, seen, status, feint, chicken, hunter
  */
 
 export const PROF_SKILL_LABELS = {
@@ -41,28 +50,28 @@ const A = (role, skill, id, name, flavor, text, extra = {}) => ({ role, skill, i
 export const PROF_ACTIONS = [
   // Commander
   A("commander", "arc", "NOpaCmdOmens0000", "Read the Omens", "The stars have opinions.", "Gain 1 Tempo, then roll a d20 and record the number. Until the end of the encounter, you can replace one crew member's d20 roll with it. The ship holds one Omen die at a time.", { omen: true }),
-  A("commander", "dec", "NOpaCmdBluff0000", "Bluff the Channel", "\"Reinforcements are thirty seconds out.\"", "Gain 1 Tempo, and the enemy ship loses 1 Tempo."),
-  A("commander", "his", "NOpaCmdSeenThis0", "We've Seen This Before", "That hull shape fought at Kessar Gate.", "Gain 1 Tempo; choose an enemy ship. You learn its AC and one of its weapons, and until your next turn its attacks against your ship take a penalty equal to your PB."),
-  A("commander", "ins", "NOpaCmdKnowCrew0", "Know Your Crew", "You know who needs a push.", "Gain 1 Tempo; choose a crew member. They add your Wisdom modifier to their next Station Check this round."),
-  A("commander", "itm", "NOpaCmdIronVoice", "Iron Voice", "Nobody panics on your bridge.", "Gain 1 Tempo; crew members add 1 to Station Checks until your next turn."),
-  A("commander", "inv", "NOpaCmdStatusRep", "Status Report", "You ask the right questions in the right order.", "Gain 1 Tempo; choose an enemy ship. You learn its current HP, Strain and Mishaps."),
-  A("commander", "prc", "NOpaCmdEyesField", "Eyes on the Field", "You see the opening for someone else.", "Gain 1 Tempo; one crew member's next station action this round costs 1 less Tempo (minimum 0)."),
+  A("commander", "dec", "NOpaCmdBluff0000", "Bluff the Channel", "\"Reinforcements are thirty seconds out.\"", "Gain 1 Tempo, and the enemy ship loses 1 Tempo.", { enemy: "bluff" }),
+  A("commander", "his", "NOpaCmdSeenThis0", "We've Seen This Before", "That hull shape fought at Kessar Gate.", "Gain 1 Tempo; choose an enemy ship. You learn its AC and one of its weapons, and until your next turn its attacks against your ship take a penalty equal to your PB.", { enemy: "seen" }),
+  A("commander", "ins", "NOpaCmdKnowCrew0", "Know Your Crew", "You know who needs a push.", "Gain 1 Tempo; choose a crew member. They add your Wisdom modifier to their next Station Check this round.", { crew: 1, fx: [{ kind: "check", value: { ab: "wis" }, who: "target", until: "round", once: true }] }),
+  A("commander", "itm", "NOpaCmdIronVoice", "Iron Voice", "Nobody panics on your bridge.", "Gain 1 Tempo; crew members add 1 to Station Checks until your next turn.", { fx: [{ kind: "check", value: 1, until: "shipTurn" }] }),
+  A("commander", "inv", "NOpaCmdStatusRep", "Status Report", "You ask the right questions in the right order.", "Gain 1 Tempo; choose an enemy ship. You learn its current HP, Strain and Mishaps.", { enemy: "status" }),
+  A("commander", "prc", "NOpaCmdEyesField", "Eyes on the Field", "You see the opening for someone else.", "Gain 1 Tempo; one crew member's next station action this round costs 1 less Tempo (minimum 0).", { crew: 1, fx: [{ kind: "tempo", value: 1, who: "target", until: "round", once: true }] }),
   A("commander", "prf", "NOpaCmdRousing00", "Rousing Speech", "", "Gain 1 Tempo; each crew member gains temporary Hit Points equal to your Charisma modifier (minimum 1).", { thp: { who: "all", ab: "cha", min: 1 } }),
-  A("commander", "per", "NOpaCmdInspire00", "Inspire", "", "Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB and adds 1d4 to their next Station Check.", { thp: { who: "one", pb: true } , more: true}),
-  A("commander", "rel", "NOpaCmdBlessing0", "Blessing of the Voyage", "A few words before the storm.", "Gain 1 Tempo; until your next turn, up to three crew members can each add 1d4 to one Station Check or saving throw."),
+  A("commander", "per", "NOpaCmdInspire00", "Inspire", "", "Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB and adds 1d4 to their next Station Check.", { thp: { who: "one", pb: true }, fx: [{ kind: "check", dice: "1d4", who: "target", until: "encounter", once: true }] }),
+  A("commander", "rel", "NOpaCmdBlessing0", "Blessing of the Voyage", "A few words before the storm.", "Gain 1 Tempo; until your next turn, up to three crew members can each add 1d4 to one Station Check or saving throw.", { crew: 3, fx: [{ kind: "check", dice: "1d4", who: "targets", save: true, until: "shipTurn", once: true }] }),
   // Helmsman
-  A("helmsman", "acr", "NOpaHlmBarrelRol", "Barrel Roll", "You fly the way you tumble.", "Gain 1 Tempo, and the ship gains +2 AC until the start of its next turn."),
-  A("helmsman", "ani", "NOpaHlmRideIt000", "Ride It", "The ship bucks like something alive, and you ride it like one.", "Gain 1 Tempo; the ship gains +1 AC until its next turn, and it can change facing once this turn without spending movement."),
+  A("helmsman", "acr", "NOpaHlmBarrelRol", "Barrel Roll", "You fly the way you tumble.", "Gain 1 Tempo, and the ship gains +2 AC until the start of its next turn.", { fx: [{ kind: "ac", value: 2, until: "shipTurn" }] }),
+  A("helmsman", "ani", "NOpaHlmRideIt000", "Ride It", "The ship bucks like something alive, and you ride it like one.", "Gain 1 Tempo; the ship gains +1 AC until its next turn, and it can change facing once this turn without spending movement.", { fx: [{ kind: "ac", value: 1, until: "shipTurn" }, { kind: "turn", until: "shipTurn", once: true }] }),
   A("helmsman", "ath", "NOpaHlmBully0000", "Bully on the Pitch", "You have an innate understanding of how to use size and speed to gain advantage in a scrap.", "Gain 1 Tempo, and the ship's Speed increases by 1 this turn.", { speed: 1 }),
-  A("helmsman", "computerinterface", "NOpaHlmFlightPln", "Flight Plan", "You program the evasion in advance.", "Gain 1 Tempo; the first attack that hits the ship before your next turn deals half damage."),
-  A("helmsman", "dec", "NOpaHlmFeint0000", "Feint", "Go left, mean right.", "Gain 1 Tempo; the enemy ship's next action against your ship costs it 1 additional Tempo."),
-  A("helmsman", "his", "NOpaHlmTextbook0", "Textbook Maneuver", "Page 40, the Varn Pivot.", "Gain 1 Tempo, and the ship can take Attack Position without spending Tempo this turn."),
-  A("helmsman", "ins", "NOpaHlmPredict00", "Predict the Pilot", "You see their move before they make it.", "Gain 1 Tempo; before your next turn, your ship can move 1 space at any time, even during another ship's turn."),
-  A("helmsman", "itm", "NOpaHlmChicken00", "Game of Chicken", "Straight at them.", "Gain 1 Tempo; on its next turn, the enemy ship must end its movement farther from your ship than it started, or lose 2 Tempo."),
+  A("helmsman", "computerinterface", "NOpaHlmFlightPln", "Flight Plan", "You program the evasion in advance.", "Gain 1 Tempo; the first attack that hits the ship before your next turn deals half damage.", { fx: [{ kind: "halve", until: "shipTurn", once: true }] }),
+  A("helmsman", "dec", "NOpaHlmFeint0000", "Feint", "Go left, mean right.", "Gain 1 Tempo; the enemy ship's next action against your ship costs it 1 additional Tempo.", { enemy: "feint" }),
+  A("helmsman", "his", "NOpaHlmTextbook0", "Textbook Maneuver", "Page 40, the Varn Pivot.", "Gain 1 Tempo, and the ship can take Attack Position without spending Tempo this turn.", { fx: [{ kind: "tempo", value: 99, action: "Attack Position", until: "shipTurn", once: true }] }),
+  A("helmsman", "ins", "NOpaHlmPredict00", "Predict the Pilot", "You see their move before they make it.", "Gain 1 Tempo; before your next turn, your ship can move 1 space at any time, even during another ship's turn.", { fx: [{ kind: "move", until: "shipTurn", once: true, button: true }] }),
+  A("helmsman", "itm", "NOpaHlmChicken00", "Game of Chicken", "Straight at them.", "Gain 1 Tempo; on its next turn, the enemy ship must end its movement farther from your ship than it started, or lose 2 Tempo.", { enemy: "chicken" }),
   A("helmsman", "prc", "NOpaHlmSpotGap00", "Spot the Gap", "There's room. Barely.", "Gain 2 Tempo.", { tempo: 2 }),
-  A("helmsman", "slt", "NOpaHlmFeather00", "Feather Touch", "The smallest input, exactly when it matters.", "Gain 1 Tempo, and the ship can change its facing once this turn without spending movement."),
-  A("helmsman", "ste", "NOpaHlmRunDark00", "Running Dark", "Lights off, engines quiet, coast.", "Gain 1 Tempo; until the ship's next turn, attacks against it take a penalty equal to your PB."),
-  A("helmsman", "sur", "NOpaHlmHunter000", "Hunter's Instinct", "You've chased things before.", "Gain 1 Tempo; choose an enemy ship. Each time it moves before your next turn, your ship can move 1 space toward it or away from it, without spending Tempo."),
+  A("helmsman", "slt", "NOpaHlmFeather00", "Feather Touch", "The smallest input, exactly when it matters.", "Gain 1 Tempo, and the ship can change its facing once this turn without spending movement.", { fx: [{ kind: "turn", until: "shipTurn", once: true }] }),
+  A("helmsman", "ste", "NOpaHlmRunDark00", "Running Dark", "Lights off, engines quiet, coast.", "Gain 1 Tempo; until the ship's next turn, attacks against it take a penalty equal to your PB.", { fx: [{ kind: "ac", value: "pb", until: "shipTurn" }] }),
+  A("helmsman", "sur", "NOpaHlmHunter000", "Hunter's Instinct", "You've chased things before.", "Gain 1 Tempo; choose an enemy ship. Each time it moves before your next turn, your ship can move 1 space toward it or away from it, without spending Tempo.", { enemy: "hunter" }),
   // Navigator
   A("navigator", "acr", "NOpaNavNeedle000", "Threading the Needle", "You find the line nobody else sees.", "Gain 1 Tempo; the ship gains +1 AC and its Speed increases by 1 until its next turn.", { speed: 1 , more: true}),
   A("navigator", "arc", "NOpaNavLeyLine00", "Ley-Line Sailing", "You plot along currents most charts don't show.", "Gain 1 Tempo; the next damage the ship takes this round is reduced by your Intelligence modifier + PB."),
@@ -135,7 +144,8 @@ export const PROF_ACTIONS = [
 
 export const PROF_BY_ID = Object.fromEntries(PROF_ACTIONS.map(a => [a.id, a]));
 
-/** The things a success applies that the module does not (shown on the result card). */
+/** True when the module applies the whole effect of a success (nothing is left for the table to apply). */
 export function automated(a) {
-  return !!(a.strain || a.thp || a.heal || a.comfort);
+  if ( /^Gain \d Tempo\.$/.test(a.text) ) return true;
+  return !a.more && !!(a.strain || a.thp || a.heal || a.comfort || a.speed || a.fx || a.enemy || a.omen);
 }

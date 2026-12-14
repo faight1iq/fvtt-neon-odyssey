@@ -12,6 +12,7 @@ import "./crew-stations.mjs";
 import "./ship-hud.mjs";
 import "./sector-map.mjs";
 import { crewBonus, crewQualitySet, usesOwnStats, isHired, hiredRating, fireContext, STATION_SKILLS, impairedReason, systemOfItem, stationSkill, stationBonusOf } from "./ship-state.mjs";
+import { checkEffects, spendEffects } from "./ship-effects.mjs";
 import "./sector-hud.mjs";
 import "./radar-link.mjs";
 import "./ship-fire.mjs";
@@ -455,6 +456,11 @@ Hooks.on("dnd5e.postBuildAttackRollConfig", (process, config) => {
   if ( config.parts?.includes("@shipBonus") ) return;
   const station = { stationBonus: stationBonusOf(activity.actor, "gunner"), shipBonus: shipProf(activity.actor) };
   const g0 = getGunner(); const gunner = usesOwnStats(g0, activity.actor) ? g0 : null;
+  // A gunnery attack is the Gunnery Station's check: timed Station Check effects count (story #39).
+  const fx = checkEffects(activity.actor, g0);
+  if ( fx.flat ) config.parts = [...(config.parts ?? []), String(fx.flat)];
+  if ( fx.dice.length ) config.parts = [...(config.parts ?? []), ...fx.dice];
+  if ( fx.ids.length ) spendEffects(activity.actor, fx.ids);
   if ( !gunner ) {
     config.parts = [...(config.parts ?? []), "@crewGunner", "@stationBonus", "@shipBonus"];
     // A hired gunner rolls with their hired-crew rating (John, 2026-12-13).

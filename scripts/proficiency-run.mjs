@@ -6,12 +6,16 @@
  * - Using one (a Bonus Action, no Tempo) asks for the crew member it helps when it names one, then rolls the
  *   skill or tool against the ship's current Tempo (minimum 8).
  * - The active GM reads the roll: on a success it adds the Tempo, removes the Strain, applies healing,
- *   temporary Hit Points, Comfort Food and extra Speed, and posts the rest of the effect for the table. On a
- *   failure only the Bonus Action is spent (no Strain). A natural 20 adds 1 Tempo, as on any ability check.
+ *   temporary Hit Points, Comfort Food and extra Speed, puts timed effects on the ship (story #39,
+ *   ship-effects.mjs), and posts a card with buttons when an enemy ship must be chosen or a move waits for later.
+ *   Anything an entry doesn't cover is posted for the table. On a failure only the Bonus Action is spent (no
+ *   Strain). A natural 20 adds 1 Tempo, as on any ability check.
  */
-import { PROF_BY_ID, PROF_SKILL_LABELS, PROF_TOOLS } from "./proficiency-actions.mjs";
+import { PROF_BY_ID, PROF_SKILL_LABELS, PROF_TOOLS, automated } from "./proficiency-actions.mjs";
 import { actionShip, applyCost, shipActor } from "./crew-stations.mjs";
-import { getState, setState, crewOf, baseActor, usesOwnStats, request } from "./ship-state.mjs";
+import { getState, setState, crewOf, baseActor, usesOwnStats, request, enqueue, activeMishaps, SYSTEM_LABELS } from "./ship-state.mjs";
+import { addEffectLocal, describeEffect, postFxCard, fxButtonsHtml, registerFxButton, enemyTokens, tokenOf, crewUsers,
+  card as fxCard, UNTIL_LABEL } from "./ship-effects.mjs";
 
 const MODULE_ID = "fvtt-neon-odyssey";
 const MIN_DC = 8;
@@ -48,10 +52,8 @@ function crewActors(ship) {
   return Object.keys(crewOf(base)).map(id => game.actors.get(id)).filter(a => a && (a.type !== "vehicle"));
 }
 
-/** True when the module applies the whole effect (nothing left for the table). */
-const fullyAutomated = a => /^Gain \d Tempo\.$/.test(a.text) || (!a.more && !!(a.strain || a.thp || a.heal || a.comfort || a.speed));
-
-const needsTarget = a => (a.thp?.who === "one") || (a.heal?.who === "one") || (a.comfort === "one");
+/** How many crew members to pick before the roll (0 = none). */
+const crewToPick = a => Number(a.crew) || (((a.thp?.who === "one") || (a.heal?.who === "one") || (a.comfort === "one")) ? 1 : 0);
 
 // Use: pick the crew member it helps (if any), then roll against the ship's Tempo.
 Hooks.on("dnd5e.postUseActivity", async activity => {
@@ -67,23 +69,37 @@ Hooks.on("dnd5e.postUseActivity", async activity => {
     ui.notifications.warn(`${a.name}: needs a player character proficient in ${PROF_SKILL_LABELS[a.skill] ?? a.skill}${a.role === "deck" ? ", crewing as a Deck Hand" : ""}.`);
     return;
   }
-  let targetId = null;
-  if ( needsTarget(a) ) {
+  let targetIds = [];
+  const n = crewToPick(a);
+  if ( n ) {
     const crew = ship ? crewActors(ship) : [];
     if ( !crew.some(c => c.id === actor.id) ) crew.unshift(actor);
-    const opts = crew.map(c => {
-      const hp = c.system?.attributes?.hp ?? {};
-      return `<option value="${c.id}">${esc(c.name)} (HP ${hp.value ?? "?"}/${hp.max ?? "?"}${hp.temp ? `, temp ${hp.temp}` : ""})</option>`;
-    }).join("");
-    targetId = await foundry.applications.api.DialogV2.prompt({
-      window: { title: `${a.name}: crew member` },
-      content: `<div class="form-group"><label>Crew member</label><select name="t">${opts}</select></div>`,
-      ok: { label: "Roll", callback: (event, button) => button.form.elements.t.value },
-      rejectClose: false
-    });
-    if ( !targetId ) return;
+    const hpText = c => { const hp = c.system?.attributes?.hp ?? {}; return `HP ${hp.value ?? "?"}/${hp.max ?? "?"}${hp.temp ? `, temp ${hp.temp}` : ""}`; };
+    if ( n === 1 ) {
+      const opts = crew.map(c => `<option value="${c.id}">${esc(c.name)} (${hpText(c)})</option>`).join("");
+      const id = await foundry.applications.api.DialogV2.prompt({
+        window: { title: `${a.name}: crew member` },
+        content: `<div class="form-group"><label>Crew member</label><select name="t">${opts}</select></div>`,
+        ok: { label: "Roll", callback: (event, button) => button.form.elements.t.value },
+        rejectClose: false
+      });
+      if ( !id ) return;
+      targetIds = [id];
+    } else {
+      // Up to n crew members (Blessing of the Voyage: three).
+      const rows = crew.map((c, i) => `<label class="nsf-row"><input type="checkbox" name="t" value="${c.id}" ${i < n ? "checked" : ""}> ${esc(c.name)} (${hpText(c)})</label>`).join("");
+      const ids = await foundry.applications.api.DialogV2.prompt({
+        window: { title: `${a.name}: up to ${n} crew members` },
+        content: `<div class="nsf-list">${rows}</div><p class="hint">Up to ${n}; the first ${n} ticked count.</p>`,
+        ok: { label: "Roll", callback: (event, button) => [...button.form.querySelectorAll('input[name="t"]:checked')].map(x => x.value).slice(0, n) },
+        rejectClose: false
+      });
+      if ( !ids?.length ) return;
+      targetIds = ids;
+    }
   }
-  const flags = { [MODULE_ID]: { profAction: { id: a.id, dc, targetId, sceneId: scene?.id, shipUuid: ship?.uuid ?? null } } };
+  const targetId = targetIds[0] ?? null;
+  const flags = { [MODULE_ID]: { profAction: { id: a.id, dc, targetId, targetIds, sceneId: scene?.id, shipUuid: ship?.uuid ?? null } } };
   const label = PROF_SKILL_LABELS[a.skill] ?? a.skill;
   const flavor = `${a.name} (${label}) vs Tempo DC ${dc}`;
   if ( PROF_TOOLS.has(a.skill) ) await actor.rollToolCheck({ tool: a.skill, target: dc }, {}, { data: { flavor, flags } });
@@ -122,7 +138,7 @@ async function heal(target, amount, why) {
 }
 
 /** Apply a successful Proficiency Action's automated parts. Returns { cost, lines }. */
-async function applySuccess(a, actor, ship, targetId) {
+async function applySuccess(a, actor, ship, targetId, targetIds = []) {
   const lines = [];
   // Strain: a number, or "your <ability> modifier (minimum X) + plus". A negative number adds Strain (Overclock).
   let strain = 0;
@@ -158,8 +174,103 @@ async function applySuccess(a, actor, ship, targetId) {
   }
   // Read the Omens (story #37): the roller's client rolls the Omen die and banks it (see the hook above).
   if ( a.omen ) lines.push(`${esc(actor?.name ?? "The Commander")} rolls the Omen die for ${esc(ship?.name ?? "the ship")} (its own roll card). It is banked until the end of the encounter: once, one crew member can replace one of their own d20 rolls with it, armed from the ship HUD.`);
-  return { cost, lines: lines.filter(Boolean) };
+  // Timed ship effects (story #39).
+  let moveEffect = null;
+  if ( a.fx && ship ) {
+    const ids = targetIds?.length ? targetIds : (targetId ? [targetId] : []);
+    for ( const spec of a.fx ) {
+      const base = { kind: spec.kind, label: a.name, until: spec.until ?? "shipTurn", once: !!spec.once, byName: actor?.name ?? "" };
+      if ( spec.value != null ) base.value = fxValue(spec.value, actor);
+      if ( spec.dice ) base.dice = spec.dice;
+      if ( spec.save ) base.save = true;
+      if ( spec.action ) base.action = spec.action;
+      const whoList = spec.who === "target" ? ids.slice(0, 1) : (spec.who === "targets" ? ids : [null]);
+      for ( const id of whoList ) {
+        const who = id ? game.actors.get(id) : null;
+        const entry = await enqueue(() => addEffectLocal(ship, { ...base, ...(who ? { crewId: who.id, crewName: who.name } : {}) }));
+        if ( !entry?.id ) continue;
+        lines.push(`${esc(shipLabel(ship))}: ${describeEffect(entry)}.`);
+        if ( spec.button && (spec.kind === "move") ) moveEffect = entry;
+      }
+    }
+  }
+  return { cost, lines: lines.filter(Boolean), moveEffect };
 }
+
+/** An effect value: a number, "pb" (the user's Proficiency Bonus) or { ab } (one of the user's ability modifiers). */
+const fxValue = (v, actor) => (typeof v === "number") ? v : (v === "pb") ? pbOf(actor) : v?.ab ? abMod(actor, v.ab) : 0;
+const shipLabel = ship => ship?.token?.name ?? ship?.name ?? "The ship";
+
+/* -------------------------------------------- */
+/*  Enemy-ship effects, picked with a button     */
+/* -------------------------------------------- */
+// (story #39) The success card of an action that names an enemy ship has one button per enemy ship on the sector
+// map. The user who rolled (or the GM) clicks one; the active GM applies the effect to it.
+
+const ENEMY = {
+  // Bluff the Channel: the enemy ship loses 1 Tempo.
+  async bluff(ship, enemy, tok, a) {
+    const st = getState(enemy), after = Math.max(0, st.tempo - 1);
+    await setState(enemy, { tempo: after });
+    return { line: `${esc(tok.name)} loses ${st.tempo - after} Tempo (${st.tempo} → ${after}).` };
+  },
+  // We've Seen This Before: its AC and one weapon (whispered), and PB off its attacks on the ship until the user's next turn.
+  async seen(ship, enemy, tok, a, actor, users) {
+    const pb = pbOf(actor);
+    await addEffectLocal(ship, { kind: "ac", value: pb, fromUuid: enemy.uuid, fromName: tok.name, label: a.name, until: "shipTurn", turnOf: ship.uuid, byName: actor?.name ?? "" });
+    const weapons = enemy.items.filter(i => i.type === "weapon");
+    const w = weapons.length ? weapons[Math.floor(Math.random() * weapons.length)] : null;
+    const bd = w?.system?.damage?.base;
+    const dmg = bd?.denomination ? `${Number(bd.number) || 1}d${bd.denomination}${bd.bonus ? ` + ${bd.bonus}` : ""}` : "";
+    const range = w?.flags?.[MODULE_ID]?.rangeBand ?? w?.flags?.[MODULE_ID]?.component?.info?.Range ?? "";
+    const wText = w ? `<strong>${esc(w.name)}</strong>${range ? `, range ${esc(range)}` : ""}${dmg ? `, damage ${esc(dmg)} + the ship's PB` : ""}${w.labels?.toHit ? `, attack ${esc(w.labels.toHit)}` : ""}` : "no weapons";
+    await fxCard(ship, `<h3>${esc(a.name)}: ${esc(tok.name)}</h3><p>AC <strong>${Number(enemy.system?.attributes?.ac?.value) || "?"}</strong>. One of its weapons: ${wText}.</p>`,
+      { whisper: whisperTo(users) });
+    return { line: `${esc(tok.name)}: its attacks against ${esc(shipLabel(ship))} take −${pb} (${esc(a.name)}) ${UNTIL_LABEL.shipTurn.replace("its", "your")}. Its AC and one weapon are whispered to ${esc(names(users))}.` };
+  },
+  // Status Report: its HP, Strain and Mishaps (whispered).
+  async status(ship, enemy, tok, a, actor, users) {
+    const hp = Number(enemy.system?.attributes?.hp?.max) || 0, st = getState(enemy);
+    const mishaps = activeMishaps(enemy);
+    const list = mishaps.length ? `<ul>${mishaps.map(m => `<li>${esc(m.name)} (${esc(m.tier ?? "")}) on ${esc(SYSTEM_LABELS[m.system] ?? m.system)}</li>`).join("")}</ul>` : "<p>No Mishaps.</p>";
+    await fxCard(ship, `<h3>${esc(a.name)}: ${esc(tok.name)}</h3><p>HP <strong>${hp}</strong>, Strain <strong>${st.strain}</strong> (${Math.max(0, hp - st.strain)} before it is Disabled), Tempo ${st.tempo}.</p><p>Mishaps: ${mishaps.length}</p>${list}`,
+      { whisper: whisperTo(users) });
+    return { line: `${esc(tok.name)}: its HP, Strain and Mishaps are whispered to ${esc(names(users))}.` };
+  },
+  // Feint: the enemy's next action against the ship costs it 1 more Tempo.
+  async feint(ship, enemy, tok, a, actor) {
+    await addEffectLocal(enemy, { kind: "tax", value: 1, against: ship.uuid, againstName: shipLabel(ship), label: a.name, until: "encounter", once: true, byName: actor?.name ?? "" });
+    return { line: `${esc(tok.name)}'s next attack or Electronic Warfare against ${esc(shipLabel(ship))} costs it 1 more Tempo.` };
+  },
+  // Game of Chicken: on its next turn it must end farther away than it started, or lose 2 Tempo.
+  async chicken(ship, enemy, tok, a, actor) {
+    const mine = tokenOf(ship);
+    if ( !mine || (mine.parent !== tok.parent) ) return { error: "Both ships must be on the same sector map." };
+    await addEffectLocal(enemy, { kind: "chicken", fromToken: mine.uuid, fromName: mine.name, label: a.name, until: "encounter", byName: actor?.name ?? "" });
+    return { line: `On its next turn ${esc(tok.name)} must end farther from ${esc(mine.name)} than it started, or lose 2 Tempo (checked at the end of its turn).` };
+  },
+  // Hunter's Instinct: each time it moves before the user's next turn, the ship can move 1 hex toward or away.
+  async hunter(ship, enemy, tok, a, actor, users) {
+    await addEffectLocal(ship, { kind: "hunter", targetUuid: tok.uuid, targetName: tok.name, shipName: shipLabel(ship), charges: 0, label: a.name,
+      until: "shipTurn", turnOf: ship.uuid, byUser: users[0] ?? null, byName: actor?.name ?? "" });
+    return { line: `Each time ${esc(tok.name)} moves before your next turn, ${esc(shipLabel(ship))} gets a button to move 1 hex toward it or away from it, without Tempo.` };
+  }
+};
+const whisperTo = users => [...new Set([...users, ...game.users.filter(u => u.isGM).map(u => u.id)])];
+const names = users => users.map(id => game.users.get(id)?.name).filter(Boolean).join(", ") || "the GM";
+
+registerFxButton("prof-enemy", async (ship, { card, arg }) => {
+  const a = PROF_BY_ID[card.data?.id];
+  const fn = a && ENEMY[a.enemy];
+  if ( !fn ) return { ok: false, error: "Unknown action." };
+  const tok = fromUuidSync(arg);
+  const enemy = tok?.actor;
+  if ( !enemy ) return { ok: false, error: "That ship is no longer on the map." };
+  const actor = game.actors.get(card.data?.actorId) ?? null;
+  const res = await fn(ship, enemy, tok, a, actor, card.users ?? []);
+  if ( res?.error ) return { ok: false, error: res.error };
+  return { ok: true, line: res.line };
+});
 
 /**
  * Read the Omens (story #37), on the client of the player who rolled it: on a success, roll the Omen die in
@@ -222,16 +333,37 @@ Hooks.on("createChatMessage", message => {
       });
       return;
     }
-    const { cost, lines } = await applySuccess(a, actor, ship, f.targetId);
+    const { cost, lines, moveEffect } = await applySuccess(a, actor, ship, f.targetId, f.targetIds ?? []);
     const bits = [`success, +${cost.tempoGain} Tempo`];
     if ( nat === 20 ) { cost.tempoGain += 1; bits.push("natural 20, +1 Tempo"); }
     await applyCost(scene, cost, { actor, ship, label: `${a.name}: ${roll.total} vs DC ${dc} (${bits.join("; ")})` });
-    const rest = (fullyAutomated(a) || a.omen) ? "" : `<p><strong>Apply:</strong> ${esc(a.text)}</p>`;
+    const speaker = actor ? ChatMessage.implementation.getSpeaker({ actor }) : { alias: ship?.name ?? "Bridge" };
+    const userId = message.author?.id ?? null;
+    // An action that names an enemy ship (story #39): one button per enemy ship on the sector map.
+    if ( a.enemy && ship ) {
+      const enemies = enemyTokens(ship);
+      if ( enemies.length ) {
+        await postFxCard({ ship, kind: "prof-enemy", speaker, users: userId ? [userId] : [],
+          data: { id: a.id, actorId: actor?.id ?? null },
+          html: `<div class="no-crew-card"><h3>${esc(a.name)}: choose an enemy ship</h3>${lines.map(l => `<p>${l}</p>`).join("")}<p>${esc(a.text)}</p>
+            ${fxButtonsHtml(enemies.map(t => ({ op: "enemy", arg: t.uuid, label: t.name })))}</div>` });
+        return;
+      }
+      lines.push(`No enemy ship on ${esc(shipLabel(ship))}'s sector map to choose. Apply by hand: ${esc(a.text)}`);
+    }
+    // Predict the Pilot (story #39): the move waits on a button until the start of the ship's next turn.
+    if ( moveEffect ) {
+      await postFxCard({ ship, kind: "move", speaker, users: crewUsers(ship, userId), data: { effectId: moveEffect.id },
+        html: `<div class="no-crew-card"><h3>${esc(a.name)}</h3>${lines.map(l => `<p>${l}</p>`).join("")}
+          ${fxButtonsHtml([{ op: "forward", label: "Move 1 hex forward" }])}</div>` });
+      return;
+    }
+    // Timed effects need a ship actor; without one (a bridge run from drawings) they are left to the table.
+    const rest = (automated(a) && (ship || !(a.fx || a.enemy))) ? "" : `<p><strong>Apply:</strong> ${esc(a.text)}</p>`;
     if ( !lines.length && !rest ) return;  // the cost card already says everything
     await ChatMessage.implementation.create({
       content: `<div class="no-crew-card"><h3>${esc(a.name)}</h3>${lines.map(l => `<p>${l}</p>`).join("")}${rest}</div>`,
-      speaker: actor ? ChatMessage.implementation.getSpeaker({ actor }) : { alias: ship?.name ?? "Bridge" },
-      flags: { [MODULE_ID]: { crewResult: true } }
+      speaker, flags: { [MODULE_ID]: { crewResult: true } }
     });
   })().catch(err => console.error(`${MODULE_ID} | Proficiency Action`, err));
 });

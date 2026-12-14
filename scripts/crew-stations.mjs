@@ -1275,8 +1275,20 @@ Hooks.on("createChatMessage", message => {
     const actor = message.getAssociatedActor?.();
     const c = flags.crew;
     const ship = (c.shipUuid ? fromUuidSync(c.shipUuid) : null) ?? shipActor(scene);
-    const bits = [c.tempo ? `${c.tempo} Tempo` : null, c.strain ? `+${c.strain} Strain` : null].filter(Boolean);
-    enqueue(() => applyCost(scene, c, { actor, ship, label: `${c.action}${bits.length ? ` (${bits.join(", ")})` : ""}` }));
+    enqueue(async () => {
+      // A Tempo discount on this station action (story #39): Eyes on the Field, Textbook Maneuver.
+      let cost = c, note = "";
+      const fx = (ship && (c.tempo > 0)) ? (await import("./ship-effects.mjs")) : null;
+      const d = fx?.tempoEffect(ship, actor, c.action);
+      if ( d ) {
+        const off = Math.min(c.tempo, Number(d.value) || 0);
+        cost = { ...c, tempo: c.tempo - off };
+        note = `${d.label}: ${off >= c.tempo ? "no Tempo" : `${off} Tempo less`}`;
+        await fx.removeEffectsLocal(ship, [d.id]);
+      }
+      const bits = [cost.tempo ? `${cost.tempo} Tempo` : null, cost.strain ? `+${cost.strain} Strain` : null, note || null].filter(Boolean);
+      return applyCost(scene, cost, { actor, ship, label: `${c.action}${bits.length ? ` (${bits.join(", ")})` : ""}` });
+    });
     // The Helmsman's Maneuver starts the pilot's turn: Speed refills to the ship's Speed.
     // Every Maneuver moves the ship one hex forward at once (John, 2026-11-02); the crew chooses when in
     // its turn the Helmsman uses it. The hex may be occupied: a ship only can't END its turn there.
