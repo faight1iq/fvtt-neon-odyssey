@@ -106,8 +106,12 @@ function actionsFor(tokenDoc, info) {
         // Gain Tempo and Correct go into the same list on a crewed ship: with them as buttons, a six-person crew
         // ran past the 9 x 3 limit and the Gunner and Deck Hand lost their buttons (2026-12-12).
         const prof = profActionOf(activity);
-        const folded = (info.mode === "crew") && (role === "any") && ["Gain Tempo", "Correct"].includes(activity.name);
-        if ( prof || folded ) {
+        // On the bridge panel a player's Bonus Actions, Gain Tempo and Correct are buttons of their own
+        // (John, 2026-12-13: players had to find them on their sheets). The 9 x 3 folding below still applies.
+        const unfold = info.docked && !game.user.isGM;
+        if ( unfold && prof && !showProfAction(prof, actor, ship, roles) ) continue;
+        const folded = !unfold && (info.mode === "crew") && (role === "any") && ["Gain Tempo", "Correct"].includes(activity.name);
+        if ( !unfold && (prof || folded) ) {
           if ( prof && !showProfAction(prof, actor, ship, roles) ) continue;
           if ( out.some(o => o.actor === actor && o.profGroup?.some(g => g.activity.id === activity.id && g.role === role)) ) continue;
           let group = out.find(o => o.actor === actor && o.profGroup);
@@ -121,7 +125,7 @@ function actionsFor(tokenDoc, info) {
         if ( out.some(o => o.actor === actor && o.item.getFlag(MODULE_ID, "crewRole") === role && o.activity.id === activity.id) ) continue;
         // Any Station buttons say whose they are (several crew each have Gain Tempo and Correct).
         const mainRole = roles.find(r => r !== "any");
-        const tag = (info.mode === "crew") && (role === "any") ? (mainRole ? (ROLE_LABEL[mainRole] ?? mainRole).slice(0, 4) : "Deck") : "";
+        const tag = prof ? "" : (info.mode === "crew") && (role === "any") ? (mainRole ? (ROLE_LABEL[mainRole] ?? mainRole).slice(0, 4) : "Deck") : "";
         out.push({ actor, item, activity, role, tag, offline: roleOffline(ship, role) });
       }
     }
@@ -235,8 +239,12 @@ class ShipHud {
   /** @type {HTMLElement|null} */
   static el = null;
 
-  static async open(tokenDoc) {
+  /** True while the HUD is the fixed panel on a bridge scene (its ship token is on the sector map). */
+  static docked = false;
+
+  static async open(tokenDoc, { docked = false } = {}) {
     this.tokenDoc = tokenDoc;
+    this.docked = docked;
     if ( game.user.isGM && (hudMode(tokenDoc).mode === "npc") ) {
       try { await ensureShipRoles(tokenDoc); } catch(err) { console.error(`${MODULE_ID} | enemy roles`, err); }
     }
@@ -248,6 +256,7 @@ class ShipHud {
   static close(tokenDoc = null) {
     if ( tokenDoc && (this.tokenDoc?.id !== tokenDoc.id) ) return;
     this.tokenDoc = null;
+    this.docked = false;
     this.el?.remove();
     this.el = null;
   }
@@ -256,9 +265,11 @@ class ShipHud {
 
   static render() {
     const t = this.tokenDoc;
-    if ( !t || !t.parent?.isView || !t.actor ) return this.close();
+    if ( !t || !t.actor ) return this.close();
+    if ( this.docked ? !isBridgeScene(canvas.scene) : !t.parent?.isView ) return this.close();
     const ship = t.actor;
     const info = hudMode(t);
+    info.docked = this.docked;
     const st = getState(ship);
     const max = shipSpeed(ship);
     const canAdjust = game.user.isGM || info.mode === "crew";
@@ -342,7 +353,7 @@ class ShipHud {
           game.user.isGM ? `<a class="nsh-refill" data-nsh="refill" data-tooltip="GM: refill Speed to ${max} (as at the start-of-turn Maneuver)"><i class="fa-solid fa-rotate"></i></a>` : "")}
       </div>
       <div class="nsh-side">
-        ${bridgeScene(ship) ? `<button type="button" class="nsh-side-btn" data-nsh="bridge" data-tooltip="Go to Bridge"><i class="fa-solid fa-display"></i></button>` : ""}
+        ${(bridgeScene(ship) && !this.docked) ? `<button type="button" class="nsh-side-btn" data-nsh="bridge" data-tooltip="Go to Bridge"><i class="fa-solid fa-display"></i></button>` : ""}
         <button type="button" class="nsh-side-btn nsh-sheet" data-nsh="sheet" data-tooltip="${info.mode === "crew" ? "Character sheet" : "Ship sheet"}"><i class="fa-solid fa-id-card"></i></button>
         ${info.mode === "npc" ? `<button type="button" class="nsh-side-btn" data-nsh="bonus" data-tooltip="Crew bonuses"><i class="fa-solid fa-users-gear"></i></button>` : ""}
         ${info.mode === "npc" ? (() => { const n = activeMishaps(ship).length, used = npcCorrectUsed(ship);
@@ -372,6 +383,7 @@ class ShipHud {
     }
     this.el.innerHTML = html;
     this.el.classList.toggle("nsh-pilot", info.pilot);
+    this.el.classList.toggle("nsh-docked", this.docked);
     this._actions = actions;
     this._info = info;
     this.position();
@@ -379,6 +391,13 @@ class ShipHud {
 
   /** Keep the HUD around the ship: stats on the left, buttons under it. Fixed size on screen. */
   static position() {
+    if ( this.el && this.docked ) {
+      // Bridge panel: bottom right, left of the sidebar and above the hotbar.
+      const side = document.getElementById("sidebar")?.getBoundingClientRect();
+      this.el.style.left = this.el.style.top = "";
+      this.el.style.right = `${Math.max(16, (side?.left ? window.innerWidth - side.left : 0) + 16)}px`;
+      return;
+    }
     const token = this.token;
     if ( !this.el || !token ) return;
     const rect = canvas.app.view.getBoundingClientRect();
@@ -599,6 +618,16 @@ Hooks.on("controlToken", (token, controlled) => {
   else ShipHud.close(doc);
 });
 Hooks.on("canvasTearDown", () => ShipHud.close());
+// The bridge panel (John, 2026-12-13): on a bridge scene, crew get the ship HUD as a fixed panel, for the ship
+// on the display, driven through its token on the sector map.
+Hooks.on("canvasReady", () => {
+  const scene = canvas.scene;
+  if ( !scene || !isBridgeScene(scene) ) return;
+  const ship = game.modules.get(MODULE_ID).crew?.shipActor?.(scene);
+  const tok = ship ? sectorToken(ship) : null;
+  if ( !tok?.actor || (hudMode(tok).mode !== "crew") ) return;
+  ShipHud.open(tok, { docked: true });
+});
 Hooks.on("canvasPan", () => ShipHud.position());
 Hooks.on("refreshToken", token => { if ( token.document === ShipHud.tokenDoc ) ShipHud.position(); });
 window.addEventListener("resize", () => ShipHud.position());

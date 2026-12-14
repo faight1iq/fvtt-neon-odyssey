@@ -12,7 +12,7 @@
 
 import { MODULE_ID, systemOfItem, systemOffline, request, baseActor, isSectorScene,
   activeMishaps, removeMishap, crewBonus, shipProf, bridgeScene, shieldsUp, SHIELD_AC, crewOf, getState,
-  stationCheck, crewQualitySet, usesOwnStats, checkActor, fireContext, crewKey, heldDie, dieForPB, commandDice, roleAvailable, disruptionAC, untilActive, disabledReason, inCombat, isShipsTurn, canUse } from "./ship-state.mjs";
+  stationCheck, crewQualitySet, usesOwnStats, checkActor, fireContext, crewKey, heldDie, dieForPB, commandDice, roleAvailable, disruptionAC, untilActive, disabledReason, inCombat, isShipsTurn, canUse, sectorToken, isBridgeScene } from "./ship-state.mjs";
 import { actionShip } from "./crew-stations.mjs";
 import { launchOptions } from "./torpedoes.mjs";
 
@@ -262,8 +262,9 @@ Hooks.on("dnd5e.postUseActivity", activity => {
   const role = activity?.item?.getFlag(MODULE_ID, "crewRole");
   if ( role !== "gunner" || !(activity.name in FIRE_ACTIONS) ) return;
   const ship = actionShip(activity.item.actor);   // before any await: the HUD's ship context is cleared after use()
-  if ( !ship || !isSectorScene(canvas.scene) ) return;
-  const shooter = shipToken(ship);
+  if ( !ship ) return;
+  // From the sector map, the ship's token there; from the bridge panel, its token on its sector map.
+  const shooter = isSectorScene(canvas.scene) ? shipToken(ship) : (isBridgeScene(canvas.scene) ? sectorToken(ship) : null);
   if ( !shooter ) return;
   const action = activity.name;
   setTimeout(async () => {
@@ -470,8 +471,9 @@ Hooks.on("dnd5e.postUseActivity", activity => {
   if ( activity?.name !== "Electronic Warfare" || activity.item?.getFlag(MODULE_ID, "crewRole") !== "navigator" ) return;
   const navigator = activity.item.actor;
   const ship = actionShip(navigator);
-  if ( !ship || !isSectorScene(canvas.scene) ) return;
-  const shooter = shipToken(ship);
+  if ( !ship ) return;
+  // From the sector map, the ship's token there; from the bridge panel, its token on its sector map.
+  const shooter = isSectorScene(canvas.scene) ? shipToken(ship) : (isBridgeScene(canvas.scene) ? sectorToken(ship) : null);
   if ( !shooter ) return;
   setTimeout(async () => {
     const list = ewTargets(shooter);

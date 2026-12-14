@@ -154,3 +154,17 @@
 #no-ship-hud .nsh-shield { position: relative; }
 #no-ship-hud .nsh-shield .nsh-shield-hp { position: absolute; right: -4px; bottom: -4px; min-width: 14px; padding: 0 3px; border-radius: 7px;
   background: #0b3b5c; color: #9fe3ff; font-size: 10px; line-height: 14px; text-align: center; border: 1px solid #4fc3f7; }
+
+/* Bridge panel (sector-hud.mjs, docked): the same HUD as a fixed panel at the bottom right of a bridge scene. */
+#no-ship-hud.nsh-docked {
+  width: auto; height: auto; left: auto; top: auto; bottom: 110px; max-width: 520px;
+  display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px 10px;
+  background: rgba(5, 10, 20, 0.88); border: 1px solid #c9a23a; border-radius: 8px; box-shadow: 0 0 8px #000; pointer-events: auto;
+}
+#no-ship-hud.nsh-docked > * { position: static; transform: none; }
+#no-ship-hud.nsh-docked .nsh-title { font-size: 14px; }
+#no-ship-hud.nsh-docked .nsh-left { flex-direction: row; align-items: center; }
+#no-ship-hud.nsh-docked .nsh-hex { width: 96px; height: 48px; }
+#no-ship-hud.nsh-docked .nsh-val { font-size: 24px; line-height: 24px; }
+#no-ship-hud.nsh-docked .nsh-side { flex-direction: row; }
+#no-ship-hud.nsh-docked .nsh-side-btn { width: 34px; height: 34px; font-size: 15px; }
