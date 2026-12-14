@@ -90,6 +90,9 @@ Hooks.on("dnd5e.postUseActivity", async activity => {
   else await actor.rollSkill({ skill: a.skill, target: dc }, {}, { data: { flavor, flags } });
 });
 
+/** The skill or tool a Proficiency Action rolls, for its card title (John, 2026-12-13). */
+const skillLabel = a => PROF_SKILL_LABELS[a.skill] ?? a.skill;
+
 /** An ability modifier, at least min. */
 const abMod = (actor, ab, min = -99) => Math.max(min, Number(actor?.system?.abilities?.[ab]?.mod) || 0);
 const pbOf = actor => Number(actor?.system?.attributes?.prof) || 0;
@@ -176,7 +179,7 @@ Hooks.on("createChatMessage", message => {
     const success = roll.total >= dc;
     if ( !success ) {
       await ChatMessage.implementation.create({
-        content: `<div class="no-crew-card"><h3>${esc(a.name)}: ${roll.total} vs DC ${dc}</h3><p>Failure: the Bonus Action is spent. No Strain.</p></div>`,
+        content: `<div class="no-crew-card"><h3>${esc(a.name)} (${esc(skillLabel(a))}): ${roll.total} vs DC ${dc}</h3><p>Failure: the Bonus Action is spent. No Strain.</p></div>`,
         speaker: actor ? ChatMessage.implementation.getSpeaker({ actor }) : { alias: ship?.name ?? "Bridge" },
         flags: { [MODULE_ID]: { crewResult: true } }
       });
@@ -189,7 +192,7 @@ Hooks.on("createChatMessage", message => {
     const rest = fullyAutomated(a) ? "" : `<p><strong>Apply:</strong> ${esc(a.text)}</p>`;
     if ( !lines.length && !rest ) return;  // the cost card already says everything
     await ChatMessage.implementation.create({
-      content: `<div class="no-crew-card"><h3>${esc(a.name)}</h3>${lines.map(l => `<p>${l}</p>`).join("")}${rest}</div>`,
+      content: `<div class="no-crew-card"><h3>${esc(a.name)} (${esc(skillLabel(a))})</h3>${lines.map(l => `<p>${l}</p>`).join("")}${rest}</div>`,
       speaker: actor ? ChatMessage.implementation.getSpeaker({ actor }) : { alias: ship?.name ?? "Bridge" },
       flags: { [MODULE_ID]: { crewResult: true } }
     });
