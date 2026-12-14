@@ -4,7 +4,7 @@
 // Corrects Mishaps, and it comes back online when the count drops. Mishap HP by tier 4/8/12/20/32, clearing one
 // removes 2/5/10/15/25 Strain (module values). Ballistic weapons and missiles draw on magazines of their size; a
 // missile attack can be met with Countermeasures (Navigator, 1 Tempo: Disadvantage).
-// Usage: node tools/av-sim-death.mjs [fights per row, default 2000] [two|as2]   (two: against 2 Scout Destroyers;
+// Usage: node tools/av-sim-death.mjs [fights per row, default 2000] [two|as2|cv1]   (cv1: one Corvette (CR))   (two: against 2 Scout Destroyers;
 //        as2: against 2 Assault Scouts (CR))
 // Older header from the Brine sim follows.
 // reports hit rates, rounds to Disable, Tempo and Strain. Two rule sets:
@@ -315,8 +315,21 @@ function ships(rating) {
     crew: ["deck", "commander", "helmsman", "navigator", "engineer", "gunner"].map(NPC(rating)) };
   return [eh, sd];
 }
+// Corvette (CR), M4-24 (John, 2026-12-13): Bolter (Small) bow, Lance (Tiny) port and starboard,
+// Boomer Missile (Tiny) bow with a Tiny magazine (2 missiles), Tiny Deflector and Tiny Light Ablative.
+function corvetteCR(rating) {
+  return { name: "Corvette (CR)", ac: 18, hp: 34, mt: 10, speed: 9, dexmod: 5, deflector: 3, ablative: 2, ablativeRegen: 1,
+    ammo: { Tiny: 12 },
+    weapons: [{ name: "Blaster Bolter (Small)", facing: "bow", range: "Short–Long", dmg: "2d4", delivery: "Bolter", size: "Small" },
+      { name: "Blaster Lance (Tiny)", facing: "port", range: "PB–Short", dmg: "1d6", delivery: "Lance", size: "Tiny" },
+      { name: "Blaster Lance (Tiny)", facing: "starboard", range: "PB–Short", dmg: "1d6", delivery: "Lance", size: "Tiny" },
+      { name: "Boomer Missile (Tiny)", facing: "bow", range: "Short–Long", dmg: "1d6", delivery: "Missile", size: "Tiny" }],
+    crew: ["deck", "commander", "helmsman", "navigator", "engineer", "gunner"].map(NPC(rating)) };
+}
+let ENEMY1 = "";
 function duel(rating, far) {
-  const [ehDef, sdDef] = ships(rating);
+  const [ehDef, sdDef0] = ships(rating);
+  const sdDef = ENEMY1 === "cv" ? corvetteCR(rating) : sdDef0;
   const A = makeCustom(ehDef, "A", { q: 0, r: 2, f: 0 });
   const B = makeCustom(sdDef, "B", { q: 0, r: far ? -7 : -2, f: 3 });
   const order = [A, B].map(s => ({ s, i: d20() + s.dexmod + rnd() })).sort((a, b) => b.i - a.i).map(x => x.s);
@@ -405,6 +418,7 @@ function row2(rating, far, n) {
 
 const N = Number(process.argv[2]) || 2000;
 const out = [];
+if ( process.argv[3] === "cv1" ) { ENEMY1 = "cv"; for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row(rating, far, N)); console.log(JSON.stringify(out, null, 1)); process.exit(0); }
 if ( process.argv[3] === "as2" ) { ENEMY = "as"; for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row2(rating, far, N)); }
 else if ( process.argv[3] === "two" ) { for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row2(rating, far, N)); }
 else for ( const rating of [4, 6] ) for ( const far of [false, true] ) out.push(row(rating, far, N));
