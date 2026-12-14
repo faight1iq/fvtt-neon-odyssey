@@ -1273,7 +1273,7 @@ async function handle(data, user) {
         return { ok: true };
       }
       case "useSlot": await markSlot(actor, String(data.key), data.slot, true, data.name ? String(data.name) : null); return { ok: true };
-      case "freeAction": await markSlot(actor, String(data.key), "action", false); return { ok: true };
+      case "freeAction": return { ok: true, mode: await giveAction(actor, String(data.key)) };
       case "mishapRemove":
         if ( !user.isGM ) return { ok: false, error: "Only the GM removes Mishaps." };
         await removeMishap(actor, data.id); return { ok: true };
@@ -1443,11 +1443,11 @@ Hooks.on("updateCombat", (combat, changes, options) => {
 // has used its Action, its other Actions are greyed out on the HUD; its Bonus Action and Reaction stay open.
 // All three come back at the start of the ship's own turn. Outside its turn a ship can only react: its
 // reactions, and Fire as return fire (the Gunner's Reaction). Maneuver is the Helmsman's Bonus Action.
-// Orders (Commander) gives a station that has acted one more Action. Only tracked during an encounter.
+// Orders (Commander) gives another station one more Action this turn (giveAction). Only tracked during an encounter.
 // Correct (John, 2026-10-25): the crew member leaves the station and doesn't act there that turn. So Correct
 // can't be used after any other action this turn, and once used, that crew member's other actions (Maneuver,
 // reactions, everything) are blocked until the ship's next turn.
-// Stored on the ship: flags.fvtt-neon-odyssey.econ = { <crew key>: { action, bonus, reaction, acted, left } }.
+// Stored on the ship: flags.fvtt-neon-odyssey.econ = { <crew key>: { action, bonus, reaction, acted, left, extra } }.
 
 /** Which slot an activity uses: "action", "bonus" or "reaction" (special counts as an Action). */
 export function slotOf(activity) {
@@ -1524,9 +1524,26 @@ export function canUse(ship, actor, role, activity) {
 
 export async function markSlot(ship, key, slot, value = true, name = null) {
   const econ = foundry.utils.deepClone(econOf(ship));
-  econ[key] = { ...(econ[key] ?? {}), [slot]: value };
+  const cur = econ[key] ?? {};
+  // An extra Action from Orders, given before the station acted, is spent first: its Action stays open.
+  if ( value && (slot === "action") && (Number(cur.extra) > 0) ) econ[key] = { ...cur, extra: Number(cur.extra) - 1 };
+  else econ[key] = { ...cur, [slot]: value };
   if ( value && name ) econ[key][name === "Correct" ? "left" : "acted"] = true;
   await ship.update({ [`flags.${MODULE_ID}.econ`]: econ });
+}
+
+/**
+ * Orders gives a station one more Action this turn (John, 2026-12-13: any other station). A station that has
+ * used its Action gets it back ("again"); one that hasn't gets an extra one, spent before its own ("extra").
+ * Extras end with the rest of the economy at the start of the ship's next turn.
+ */
+export async function giveAction(ship, key) {
+  const econ = foundry.utils.deepClone(econOf(ship));
+  const cur = econ[key] ?? {};
+  const mode = cur.action ? "again" : "extra";
+  econ[key] = mode === "again" ? { ...cur, action: false } : { ...cur, extra: (Number(cur.extra) || 0) + 1 };
+  await ship.update({ [`flags.${MODULE_ID}.econ`]: econ });
+  return mode;
 }
 
 async function clearEcon(ship) {

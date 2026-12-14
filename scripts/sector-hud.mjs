@@ -20,7 +20,7 @@
 
 import { MODULE_ID, systemOffline, countsTowardOffline, getState, shipSpeed, nextFacingCost, nextForwardCost, shipSystems, activeMishaps, roleOffline,
   roleAvailable, crewOf, userCrew, crewBonus, stationCheck, sectorToken, sectorScene, pickSectorScene, bridgeScene, isBridgeScene, isSectorScene, viewScene, request,
-  useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey, shieldState, shipProf } from "./ship-state.mjs";
+  useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey, crewDown, shieldState, shipProf } from "./ship-state.mjs";
 import { ROLE_ITEMS, ROLE_VERSION } from "./crew-stations.mjs";
 import { profActionOf, showProfAction } from "./proficiency-run.mjs";
 import { PROF_SKILL_LABELS } from "./proficiency-actions.mjs";
@@ -427,10 +427,13 @@ class ShipHud {
           }
         }
         const key = crewKey(ship, entry.actor, entry.role);
+        // Orders: choose the station before any Tempo is spent, so cancelling costs nothing.
+        const ordered = entry.activity.name === "Orders" ? await ordersDialog(ship, key) : null;
+        if ( (entry.activity.name === "Orders") && !ordered ) return;
         const used = await useForShip(ship, entry.activity);
         if ( !used ) return;   // cancelled
         if ( gate.slot ) await request({ action: "useSlot", uuid: ship.uuid, key, slot: gate.slot, name: entry.activity.name });
-        if ( entry.activity.name === "Orders" ) await ordersDialog(ship, this._actions);
+        if ( ordered ) await giveOrders(ship, entry.actor, ordered);
         return used;
       }
       case "ability": {
@@ -498,25 +501,58 @@ function checkCrewItems(ship) {
   if ( missing ) request({ action: "crewCheck", uuid: (baseActor(ship) ?? ship).uuid });
 }
 
-/** Orders: one station that has already used its Action takes one more. */
-async function ordersDialog(ship, actions) {
-  const { econOf } = await import("./ship-state.mjs");
-  const econ = econOf(ship);
-  const seen = new Map();
-  for ( const a of actions ?? [] ) {
-    const key = crewKey(ship, a.actor, a.role);
-    if ( !econ[key]?.action || seen.has(key) ) continue;
-    seen.set(key, a.actor?.type === "character" ? a.actor.name : (ROLE_LABEL[a.role] ?? key));
+/**
+ * The stations Orders can go to: every crew member and ship's-crew station on this ship except the one giving
+ * the order (John, 2026-12-13). Built from the crew record, not from the HUD buttons, because a player's HUD
+ * shows only their own character's buttons. [{ key, name, acted, user }]
+ */
+function orderTargets(ship, giverKey) {
+  const base = baseActor(ship) ?? ship;
+  const out = new Map();
+  for ( const [id, roles] of Object.entries(crewOf(base)) ) {
+    const a = game.actors.get(id);
+    if ( !a || !roles?.length || (id === giverKey) || crewDown(a) ) continue;
+    out.set(id, { key: id, name: a.name });
   }
-  if ( !seen.size ) return ui.notifications.info("Orders: no station has used its Action yet.");
-  const opts = [...seen].map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join("");
+  const stations = ship.flags?.[MODULE_ID]?.stations ?? base.flags?.[MODULE_ID]?.stations ?? [];
+  if ( !out.size && stations.length ) {
+    stations.forEach((st, i) => {
+      const role = (st.roles ?? [])[0];
+      const key = crewKey(ship, null, role);
+      if ( (key === giverKey) || out.has(key) ) return;
+      out.set(key, { key, name: st.name || (st.roles ?? []).map(r => ROLE_LABEL[r] ?? r).join(" / ") || `Station ${i + 1}` });
+    });
+  }
+  const econ = ship.flags?.[MODULE_ID]?.econ ?? {};
+  for ( const t of out.values() ) t.acted = !!econ[t.key]?.action;
+  return [...out.values()];
+}
+
+/** Orders: choose another station. Returns { key, name, acted } or null when cancelled or there is no one. */
+async function ordersDialog(ship, giverKey) {
+  const targets = orderTargets(ship, giverKey);
+  if ( !targets.length ) { ui.notifications.warn("Orders: there is no other station to give the order to. No Tempo spent."); return null; }
+  const opts = targets.map(t => `<option value="${esc(t.key)}">${esc(t.name)}${t.acted ? " (has acted: acts again)" : " (gains an extra Action)"}</option>`).join("");
   const key = await foundry.applications.api.DialogV2.prompt({
-    window: { title: "Orders: who takes another Action?" },
-    content: `<div class="form-group"><label>Station</label><select name="key">${opts}</select></div>`,
-    ok: { label: "Order", callback: (event, button) => button.form.elements.key.value },
+    window: { title: "Orders: who takes one more Action?" },
+    content: `<p>The station takes one more Action this turn and still pays its Tempo. A station that has already acted acts again;
+      one that hasn't can act twice. The extra Action ends at the start of the ship's next turn.</p>
+      <div class="form-group"><label>Station</label><select name="key">${opts}</select></div>`,
+    ok: { label: "Give Orders", callback: (event, button) => button.form.elements.key.value },
     rejectClose: false
   });
-  if ( key ) await request({ action: "freeAction", uuid: ship.uuid, key });
+  return key ? targets.find(t => t.key === key) : null;
+}
+
+/** After Orders is paid for: give the Action and tell the table. */
+async function giveOrders(ship, giver, target) {
+  const res = await request({ action: "freeAction", uuid: ship.uuid, key: target.key });
+  if ( !res?.ok ) return ui.notifications.error(`Orders: could not give ${target.name} the Action.`);
+  const how = res.mode === "again" ? "gets their Action back and can act again this turn" : "has an extra Action this turn (two in all)";
+  await ChatMessage.implementation.create({
+    content: `<div class="no-crew-card"><p><strong>Orders:</strong> ${esc(giver?.name ?? "The Commander")} orders <strong>${esc(target.name)}</strong>, who ${how}. It still costs its Tempo.</p></div>`,
+    speaker: { alias: ship.name }, flags: { [MODULE_ID]: { crewResult: true } }
+  });
 }
 
 /** GM: set an enemy ship's crew quality and per-station bonuses. */
