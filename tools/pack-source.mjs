@@ -147,7 +147,11 @@ async function unpack(pack) {
 async function build(pack) {
   const src = path.join(sourceRoot, pack.name);
   const dest = path.join(root, pack.path);
-  if ( !fs.existsSync(src) ) throw new Error(`No source for pack ${pack.name} at ${path.relative(root, src)}`);
+  if ( !fs.existsSync(src) ) {
+    // A pack with no source folder (for example the empty tables pack) is left as it is.
+    console.warn(`Skipped ${pack.name}: no source at ${path.relative(root, src)}`);
+    return;
+  }
   await compilePack(src, dest, { recursive: true });
   console.log(`Built ${pack.name} -> ${pack.path}`);
 }
