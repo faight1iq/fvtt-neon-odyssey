@@ -24,7 +24,7 @@ const GAIN_TEMPO_MIN_GAIN = 1;
 export const GAIN_TEMPO_AMOUNT = 2;
 const PACK_ID = `${MODULE_ID}.class-features`;
 /** Version of the Crew Role items in the pack (flags.roleVersion); older copies on actors are replaced. */
-export const ROLE_VERSION = 2;
+export const ROLE_VERSION = 3;
 const FEATURE_TYPE = "crewRole";
 
 /** Station key -> compendium item id of its Crew Role feature. */

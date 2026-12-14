@@ -12,7 +12,7 @@ const MODULE_ID = "fvtt-neon-odyssey";
 const START = "<!-- proficiency-actions -->";
 const END = "<!-- /proficiency-actions -->";
 /** Bump when the Crew Role items change, so copies already on actors are refreshed. Same value as ROLE_VERSION in scripts/crew-stations.mjs. */
-const ROLE_VERSION = 2;
+const ROLE_VERSION = 3;
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 function activity(a, img, sort) {
