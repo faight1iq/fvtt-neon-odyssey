@@ -12,7 +12,7 @@ import "./crew-stations.mjs";
 import "./ship-hud.mjs";
 import "./sector-map.mjs";
 import { crewBonus, crewQualitySet, usesOwnStats, isHired, hiredRating, fireContext, STATION_SKILLS, impairedReason, systemOfItem, stationSkill, stationBonusOf } from "./ship-state.mjs";
-import { checkEffects, spendEffects } from "./ship-effects.mjs";
+import { checkEffects, spendEffects, attackEffects } from "./ship-effects.mjs";
 import "./sector-hud.mjs";
 import "./radar-link.mjs";
 import "./ship-fire.mjs";
@@ -461,6 +461,10 @@ Hooks.on("dnd5e.postBuildAttackRollConfig", (process, config) => {
   if ( fx.flat ) config.parts = [...(config.parts ?? []), String(fx.flat)];
   if ( fx.dice.length ) config.parts = [...(config.parts ?? []), ...fx.dice];
   if ( fx.ids.length ) spendEffects(activity.actor, fx.ids);
+  // Attack roll effects (story #40): Sensor Sweep, Lead the Target, It Is the Way. The attack uses them up.
+  const atk = attackEffects(activity.actor, g0);
+  if ( atk.flat ) config.parts = [...(config.parts ?? []), String(atk.flat)];
+  if ( atk.ids.length ) spendEffects(activity.actor, atk.ids);
   if ( !gunner ) {
     config.parts = [...(config.parts ?? []), "@crewGunner", "@stationBonus", "@shipBonus"];
     // A hired gunner rolls with their hired-crew rating (John, 2026-12-13).

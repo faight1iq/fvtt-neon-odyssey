@@ -20,7 +20,23 @@
  *            "chicken" the holder must end its next turn farther from the ship `fromUuid` than it started, or lose
  *                      2 Tempo
  *            "hunter"  each time the ship `targetUuid` moves, the holder can move one hex toward or away from it
+ *   (story #40, Navigator and Gunner)
+ *            "atk"     added to the holder's next weapon attack roll (crewId: only that gunner's)
+ *            "dmg"     added to the damage of the holder's next hit (crewId: only that gunner's; vsUuid: only a hit
+ *                      on that ship; attack: used up by the next attack even if it misses)
+ *            "dmgDie"  the holder's next hit deals one more die of the weapon's damage (crewId as above)
+ *            "crit"    the holder's next hit is a critical hit on a d20 roll of `value` or more (crewId as above)
+ *            "dr"      the next damage the holder takes is reduced by `value`
+ *            "decoy"   the next attack against the holder has a 50% chance to go after a decoy and miss
+ *            "hidden"  the holder is hidden from the ship `fromUuid` (it can't target the holder) until the holder
+ *                      attacks or that ship beats `dc` on a Perception check (GM button on a whispered card)
+ *            "hardLock" the holder's first hit on the ship `vsUuid` knocks out one of its systems (a button card)
+ *            "offline" the holder's `systems` are offline
+ *            "noGain"  the holder gains no Tempo (only once its turn has started: `started`)
+ *            "noReact" the holder can't take Reactions
  *   until    "shipTurn"   ends at the start of the turn of the ship whose actor uuid is turnOf
+ *            "endTurn"    ends at the end of the next turn of the ship whose actor uuid is turnOf (marked
+ *                         `started` when that turn starts)
  *            "round"      ends when the encounter's round changes (it was made in round `round`)
  *            "encounter"  ends when the encounter is deleted
  *   once     removed when it is used
@@ -33,14 +49,15 @@
  * request ("fxButton"), which runs the handler registered for the card's kind and replaces the buttons with the
  * result.
  */
-import { getState, setState, baseActor, request, sectorToken, enqueue, steer, userCrew, shipForCrew } from "./ship-state.mjs";
+import { getState, setState, baseActor, request, sectorToken, enqueue, steer, userCrew, shipForCrew, stationCheck } from "./ship-state.mjs";
 
 const MODULE_ID = "fvtt-neon-odyssey";
 const esc = s => foundry.utils.escapeHTML(String(s ?? ""));
 const isActiveGM = () => game.users.activeGM?.isSelf ?? false;
 const signed = n => `${n >= 0 ? "+" : ""}${n}`;
 
-export const UNTIL_LABEL = { shipTurn: "until the start of its next turn", round: "this round", encounter: "until the end of the encounter" };
+export const UNTIL_LABEL = { shipTurn: "until the start of its next turn", endTurn: "until the end of its next turn",
+  round: "this round", encounter: "until the end of the encounter" };
 
 /* -------------------------------------------- */
 /*  Reading                                     */
@@ -95,9 +112,49 @@ export function checkEffects(ship, crewActor = null, { save = false } = {}) {
 /** The best Tempo discount for a crew member's station action, or null. */
 export function tempoEffect(ship, crewActor, action) {
   const id = (crewActor && (crewActor.type !== "vehicle")) ? crewActor.id : null;
-  const list = effectsOf(ship, "tempo").filter(e => (!e.crewId || (e.crewId === id)) && (!e.action || (e.action === action)));
+  const list = effectsOf(ship, "tempo").filter(e => (!e.crewId || (e.crewId === id)) && (!e.action || (e.action === action))
+    && (!Array.isArray(e.actions) || e.actions.includes(action)));
   return list.sort((a, b) => (Number(b.value) || 0) - (Number(a.value) || 0))[0] ?? null;
 }
+
+/* Navigator and Gunner effects (story #40). */
+
+/** Whether an effect limited to one crew member (crewId) counts for this crew member (null = the ship's own crew). */
+const forCrew = (e, crewActor) => !e.crewId || (e.crewId === ((crewActor && (crewActor.type !== "vehicle")) ? crewActor.id : null));
+
+/** Attack roll effects for the gunner's next weapon attack: { flat, ids, note }. All are used up by the attack. */
+export function attackEffects(ship, gunner = null) {
+  const list = effectsOf(ship, "atk").filter(e => forCrew(e, gunner));
+  const flat = list.reduce((n, e) => n + (Number(e.value) || 0), 0);
+  return { flat, ids: list.map(e => e.id), note: list.map(e => `${signed(Number(e.value) || 0)} ${e.label}`).join(", ") };
+}
+
+/** The critical hit effect for the gunner's next hit (the lowest threshold), or null. */
+export function critEffect(ship, gunner = null) {
+  const list = effectsOf(ship, "crit").filter(e => forCrew(e, gunner));
+  return list.sort((a, b) => (Number(a.value) || 20) - (Number(b.value) || 20))[0] ?? null;
+}
+
+/** Damage effects for the gunner's next hit on `target` (an actor): the "dmg" and "dmgDie" effects. */
+export function damageEffects(ship, target = null, gunner = null) {
+  return effectsOf(ship).filter(e => ["dmg", "dmgDie"].includes(e.kind) && forCrew(e, gunner)
+    && (!e.vsUuid || (e.vsUuid === target?.uuid)));
+}
+
+/** Whether `target` (an actor) is hidden from the ship `shooter` (an actor): Ghost Signature. */
+export const hiddenFrom = (target, shooter) => !!shooter && effectsOf(target, "hidden").some(e => e.fromUuid === shooter.uuid);
+
+/** The Show of Force effect stopping a ship's Tempo gains now (its turn has started), or null. */
+export const noTempoGain = ship => effectsOf(ship, "noGain").find(e => e.started) ?? null;
+
+/** The Fake Lock effect stopping a ship's Reactions, or null. */
+export const noReactions = ship => effectsOf(ship, "noReact")[0] ?? null;
+
+/** Whether an effect (Hard Lock) has knocked out one of a ship's systems. */
+export const effectOffline = (ship, system) => effectsOf(ship, "offline").some(e => (e.systems ?? []).includes(system));
+
+/** The Hard Lock on `target` (an actor) that the ship's next hit on it uses, or null. */
+export const hardLockOn = (ship, target) => effectsOf(ship, "hardLock").find(e => e.vsUuid === target?.uuid) ?? null;
 
 /** One line describing an effect, for the HUD tooltip. */
 export function describeEffect(e) {
@@ -107,7 +164,18 @@ export function describeEffect(e) {
   switch ( e.kind ) {
     case "ac": what = `${signed(v)} AC${e.fromName ? ` against ${esc(e.fromName)}` : ""}`; break;
     case "check": what = `${[v ? signed(v) : "", e.dice ? `+${esc(e.dice)}` : ""].filter(Boolean).join(" ")} on ${e.once ? "the next Station Check" : "Station Checks"}${e.save ? " or saving throw" : ""}${who}`; break;
-    case "tempo": what = `${e.action ? esc(e.action) : "the next station action"}${who} costs ${v >= 99 ? "no" : `${v} less`} Tempo`; break;
+    case "tempo": what = `${e.action ? esc(e.action) : Array.isArray(e.actions) ? "the next weapon attack" : "the next station action"}${who} costs ${v >= 99 ? "no" : `${v} less`} Tempo`; break;
+    case "atk": what = `${signed(v)} on the next weapon attack roll${who}`; break;
+    case "dmg": what = `${signed(v)} damage on the next hit${e.vsName ? ` on ${esc(e.vsName)}` : ""}${who}${e.attack ? " (the next attack, hit or miss)" : ""}`; break;
+    case "dmgDie": what = `one extra weapon damage die on the next hit${who}`; break;
+    case "crit": what = `the next hit${who} is a critical hit on a roll of ${v || 19} or more`; break;
+    case "dr": what = `the next damage it takes is reduced by ${v}`; break;
+    case "decoy": what = "the next attack against it has a 50% chance to go after a decoy and miss"; break;
+    case "hidden": what = `hidden from ${esc(e.fromName ?? "one enemy ship")} until it attacks or that ship beats ${Number(e.dc) || "?"} on a Perception check`; break;
+    case "hardLock": what = `its first hit on ${esc(e.vsName ?? "the target")} knocks out one of its systems`; break;
+    case "offline": what = `${esc(e.sysLabel ?? (e.systems ?? []).join(", "))} offline`; break;
+    case "noGain": what = `gains no Tempo during its next turn${e.started ? " (now)" : ""}`; break;
+    case "noReact": what = "can't take Reactions"; break;
     case "turn": what = "one facing change without spending Speed"; break;
     case "move": what = "one hex forward at any time (button on its chat card)"; break;
     case "halve": what = "the next hit on it deals half damage"; break;
@@ -116,7 +184,7 @@ export function describeEffect(e) {
     case "hunter": what = `can move 1 hex toward or away from ${esc(e.targetName ?? "that ship")} each time it moves${e.charges ? ` (${e.charges} ready)` : ""}`; break;
     default: what = esc(e.kind);
   }
-  return `<strong>${esc(e.label ?? e.kind)}</strong>: ${what}, ${UNTIL_LABEL[e.until] ?? "until used"}${e.once && !["check", "tempo"].includes(e.kind) ? " (once)" : ""}`;
+  return `<strong>${esc(e.label ?? e.kind)}</strong>: ${what}, ${UNTIL_LABEL[e.until] ?? "until used"}${e.once && !["check", "tempo", "atk", "dmg", "dmgDie", "crit", "dr", "decoy", "hardLock"].includes(e.kind) ? " (once)" : ""}`;
 }
 
 /* -------------------------------------------- */
@@ -182,6 +250,25 @@ export async function clearTurnEffects(ship) {
   }
 }
 
+/** GM: a ship's turn starts. "endTurn" effects that last through this turn are marked as started. */
+export async function startTurnEffects(ship) {
+  for ( const a of shipsInPlay([ship]) ) {
+    const all = effectsOf(a);
+    if ( !all.some(e => (e.until === "endTurn") && (e.turnOf === ship.uuid) && !e.started) ) continue;
+    await writeEffects(a, all.map(e => ((e.until === "endTurn") && (e.turnOf === ship.uuid)) ? { ...e, started: true } : e));
+  }
+}
+
+/** GM: a ship's turn ends (called by ship-state after its end-of-turn Tempo). Its started "endTurn" effects end. */
+export async function endTurnEffects(ship) {
+  for ( const a of shipsInPlay([ship]) ) {
+    const all = a.flags?.[MODULE_ID]?.effects;
+    if ( !Array.isArray(all) || !all.length ) continue;
+    const next = all.filter(e => !expired(e) && !((e.until === "endTurn") && (e.turnOf === ship.uuid) && e.started));
+    if ( next.length !== all.length ) await writeEffects(a, next);
+  }
+}
+
 /** GM: drop effects that have run out on these ships. */
 async function prune(ships) {
   for ( const a of ships ) {
@@ -214,7 +301,10 @@ Hooks.on("updateCombat", (combat, changes, options) => {
   const cur = combat.combatant ? (combat.combatant.token?.actor ?? combat.combatant.actor) : null;
   enqueue(async () => {
     if ( prevShip?.type === "vehicle" ) await chickenEnd(prevShip, prev.token);
-    if ( cur?.type === "vehicle" ) await chickenStart(cur, combat.combatant.token);
+    if ( cur?.type === "vehicle" ) {
+      await startTurnEffects(cur);
+      await chickenStart(cur, combat.combatant.token);
+    }
   });
 });
 // A new encounter: effects made outside one end, except "encounter" effects (they carry into it).
@@ -262,6 +352,30 @@ export async function halveHit(ship, damage) {
   await removeEffectsLocal(ship, [e.id]);
   const half = Math.floor(damage / 2);
   return { damage: half, line: `${esc(e.label)}: the hit deals half damage (${damage} → ${half}).` };
+}
+
+/** GM, on damage: Ley-Line Sailing reduces the next damage the ship takes. Returns { damage, line }. */
+export async function reduceDamageLocal(ship, damage) {
+  const e = effectsOf(ship, "dr")[0];
+  if ( !e || !(damage > 0) ) return { damage, line: "" };
+  await removeEffectsLocal(ship, [e.id]);
+  const after = Math.max(0, damage - (Number(e.value) || 0));
+  return { damage: after, line: `${esc(e.label)}: −${Number(e.value) || 0} damage (${damage} → ${after}).` };
+}
+
+/**
+ * GM, when an attack is rolled against a ship (ship-state request "decoy"): False Echo. The effect is used up;
+ * a d2 decides (1: the attack goes after the decoy and misses). Returns { decoy, line }.
+ */
+export async function decoyLocal(ship, attackerName = "") {
+  const e = effectsOf(ship, "decoy")[0];
+  if ( !e ) return { decoy: false, line: "" };
+  await removeEffectsLocal(ship, [e.id]);
+  const r = await new Roll("1d2").evaluate();
+  const name = ship.token?.name ?? ship.name;
+  const decoy = r.total === 1;
+  await r.toMessage({ speaker: { alias: name }, flavor: `${e.label} (${e.byName ?? "the Navigator"}): 1 = ${attackerName ? `${attackerName}'s` : "the"} attack goes after the decoy and misses` });
+  return { decoy, line: decoy ? `${esc(e.label)}: the attack goes after the decoy and misses.` : `${esc(e.label)}: the attack is not fooled by the decoy.` };
 }
 
 /** GM: pay `n` Tempo from a ship, or 2 Strain per Tempo it is short. Returns a chat line. */
@@ -515,6 +629,62 @@ registerFxButton("move", async (ship, { msg }) => {
   await removeEffectsLocal(ship, [id]);
   return { ok: true, line: `${esc(tok?.name ?? ship.name)} moves 1 hex forward (${esc(e.label)}, no Speed or Tempo spent).` };
 });
+
+// Ghost Signature (story #40, kind "hidden"): the GM's button rolls the enemy ship's Perception check (its
+// Navigation station check) against the Navigator's check total. A success ends the effect.
+registerFxButton("ghost", async (ship, { msg }) => {
+  const id = msg.flags[MODULE_ID].fxCard.data?.effectId;
+  const e = effectsOf(ship, "hidden").find(x => x.id === id);
+  if ( !e ) return { ok: true, line: "Ghost Signature has ended (the ship attacked, or the encounter ended)." };
+  const enemy = e.fromUuid ? fromUuidSync(e.fromUuid) : null;
+  if ( !enemy ) return { ok: false, error: "That ship is no longer on the map." };
+  const chk = stationCheck(enemy, null, "navigator");
+  const roll = await new Roll(`${chk.dice} + ${chk.bonus}`).evaluate();
+  if ( chk.effectIds?.length ) await removeEffectsLocal(enemy, chk.effectIds);
+  const dc = Number(e.dc) || 0;
+  await roll.toMessage({ speaker: { alias: e.fromName ?? enemy.name },
+    flavor: `${e.fromName ?? enemy.name} searches for ${ship.token?.name ?? ship.name}: Perception (${chk.label}) vs ${dc} (${e.label})` });
+  if ( roll.total >= dc ) {
+    await removeEffectsLocal(ship, [id]);
+    return { ok: true, line: `${esc(e.fromName ?? enemy.name)} finds ${esc(ship.token?.name ?? ship.name)} (${roll.total} vs ${dc}). ${esc(e.label)} ends.` };
+  }
+  await card(ship, `<p><strong>${esc(e.label)}:</strong> ${esc(e.fromName ?? enemy.name)} doesn't find ${esc(ship.token?.name ?? ship.name)} (${roll.total} vs ${dc}).</p>`, { whisper: game.users.filter(u => u.isGM).map(u => u.id) });
+  return { ok: true, keep: true };
+});
+
+/** Post the Ghost Signature card: GM only, one button for the enemy ship's Perception check. */
+export async function postGhostCard(ship, e) {
+  return postFxCard({ ship, kind: "ghost", users: [], whisper: true, data: { effectId: e.id },
+    html: `<div class="no-crew-card"><h3>${esc(e.label)}</h3><p>${esc(ship.token?.name ?? ship.name)} is hidden from <strong>${esc(e.fromName ?? "an enemy ship")}</strong>: it can't target ${esc(ship.token?.name ?? ship.name)} until ${esc(ship.token?.name ?? ship.name)} attacks, or until it succeeds on a Perception check against <strong>${Number(e.dc) || "?"}</strong>. Use the button when it searches.</p>
+      ${fxButtonsHtml([{ op: "search", label: `Perception check vs ${Number(e.dc) || "?"}` }])}</div>` });
+}
+
+// Hard Lock (story #40): on the first hit, the gunner picks the system knocked out until the end of the target's
+// next turn.
+const LOCK_SYSTEMS = {
+  weapons: { systems: ["bow", "port", "starboard", "aft"], label: "Weapons" },
+  engines: { systems: ["propulsion"], label: "Engines (Propulsion)" },
+  sensors: { systems: ["navigation"], label: "Sensors (Navigation)" }
+};
+registerFxButton("hardLock", async (ship, { msg, op }) => {
+  const d = msg.flags[MODULE_ID].fxCard.data ?? {};
+  const pick = LOCK_SYSTEMS[op];
+  const tok = d.targetToken ? fromUuidSync(d.targetToken) : null;
+  const enemy = tok?.actor;
+  if ( !pick ) return { ok: false, error: "Unknown system." };
+  if ( !enemy ) return { ok: false, error: "That ship is no longer on the map." };
+  await addEffectLocal(enemy, { kind: "offline", systems: pick.systems, sysLabel: pick.label, label: d.label ?? "Hard Lock",
+    until: "endTurn", turnOf: enemy.uuid, byName: d.byName ?? "" });
+  return { ok: true, line: `${esc(tok.name)}: <strong>${esc(pick.label)}</strong> knocked out until the end of its next turn (${esc(d.label ?? "Hard Lock")}).` };
+});
+
+/** Post the Hard Lock card after the hit (any client). */
+export async function postHardLockCard(ship, targetToken, e) {
+  return postFxCard({ ship, kind: "hardLock", users: crewUsers(ship, e.byUser ?? null),
+    data: { targetToken: targetToken.uuid, label: e.label, byName: e.byName ?? "" },
+    html: `<div class="no-crew-card"><h3>${esc(e.label)}: ${esc(targetToken.name)}</h3><p>The hit knocks out one of its systems until the end of its next turn. Choose one:</p>
+      ${fxButtonsHtml(Object.entries(LOCK_SYSTEMS).map(([op, s]) => ({ op, label: s.label })))}</div>` });
+}
 
 /** The enemy ships a ship can see on its sector map: [{ token, actor }]. */
 export function enemyTokens(ship) {

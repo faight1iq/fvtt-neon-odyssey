@@ -15,7 +15,8 @@
 
 import { mishapAlert, MISHAP_TIERS } from "./mishap-links.mjs";
 import { FACINGS, LOCATION_KEYS, stationLocation, MISHAP_ALIASES } from "./starship-calc.mjs";
-import { checkEffects, clearTurnEffects, halveHit, runFxButton, removeEffectsLocal, payTaxLocal, effectsOf } from "./ship-effects.mjs";
+import { checkEffects, clearTurnEffects, halveHit, runFxButton, removeEffectsLocal, payTaxLocal, effectsOf,
+  effectOffline, noReactions, noTempoGain, reduceDamageLocal, decoyLocal, endTurnEffects } from "./ship-effects.mjs";
 
 export const MODULE_ID = "fvtt-neon-odyssey";
 const QUERY = `${MODULE_ID}.ship`;
@@ -98,10 +99,13 @@ export async function endHelmTurn(actor, name = actor?.name) {
   if ( !actor ) return null;
   const st = getState(actor);
   if ( !st.helm && !st.speed ) return null;
-  const back = Math.ceil(st.speed / 2);
+  // Show of Force (story #40): no Tempo gained during this turn.
+  const noGain = noTempoGain(actor);
+  const back = noGain ? 0 : Math.ceil(st.speed / 2);
   await setState(actor, { tempo: st.tempo + back, speed: 0, bands: 0, facings: 0, helm: 0 });
-  if ( !back ) return null;
   const esc = foundry.utils.escapeHTML;
+  if ( noGain && st.speed ) return `<strong>${esc(name)}</strong>: ${st.speed} Speed unused, no Tempo gained (${esc(noGain.label)}).`;
+  if ( !back ) return null;
   return `<strong>${esc(name)}</strong>: ${st.speed} Speed unused → +${back} Tempo (${st.tempo} → ${st.tempo + back}).`;
 }
 
@@ -241,7 +245,9 @@ export const mishapsOn = (actor, system) => activeMishaps(actor).filter(m => (m.
 export const untilActive = u => { const c = u && game.combats.get(u.combatId); return !!c && (c.round < u.round); };
 /** System Lockout: a Mishap locks its system until the start of the next round. */
 export const systemLocked = (actor, system) => activeMishaps(actor).some(m => (m.system === system) && untilActive(m.lockUntil));
-export const systemOffline = (actor, system) => (mishapsOn(actor, system) >= offlineAt(actor)) || systemLocked(actor, system);
+// Hard Lock (story #40) knocks a system out with a timed effect.
+export const systemOffline = (actor, system) => (mishapsOn(actor, system) >= offlineAt(actor)) || systemLocked(actor, system)
+  || effectOffline(actor, system);
 /** Ship Disruption: AC down 1 per running effect, until the start of the next round. */
 export const disruptionAC = actor => activeMishaps(actor).filter(m => untilActive(m.acDownUntil)).length;
 export const systemImpaired = (actor, system) => { const n = mishapsOn(actor, system); return (n >= 1) && (n < offlineAt(actor)); };
@@ -433,12 +439,14 @@ export async function applyHit(actor, { damage = 0, size = "Tiny", crit = false,
   const hp = actor.system.attributes?.hp ?? {};
   const mt = Number(hp.mt) || 0;
   const rolled = Math.max(0, damage);
-  const soak = await soakAblative(actor, rolled);   // the Ablative field takes damage first (John, 2026-12-13)
+  // Ley-Line Sailing (story #40): the next damage the ship takes is reduced.
+  const dr = await reduceDamageLocal(actor, rolled);
+  const soak = await soakAblative(actor, dr.damage);   // the Ablative field takes damage first (John, 2026-12-13)
   damage = soak.damage;
   const after = st.strain + Math.max(0, damage);
   await setState(actor, { strain: after });
   const name = tokenDoc?.name ?? actor.name;
-  const lines = [`<strong>${foundry.utils.escapeHTML(weapon)}</strong>${attacker ? ` from ${foundry.utils.escapeHTML(attacker)}` : ""}: ${rolled} damage${crit ? " (critical)" : ""}${soak.line ? `. ${soak.line} ${damage} gets through` : ""} → Strain ${st.strain} → ${after}.`];
+  const lines = [`<strong>${foundry.utils.escapeHTML(weapon)}</strong>${attacker ? ` from ${foundry.utils.escapeHTML(attacker)}` : ""}: ${rolled} damage${crit ? " (critical)" : ""}${dr.line ? `. ${dr.line}` : ""}${soak.line ? `. ${soak.line} ${damage} gets through` : ""} → Strain ${st.strain} → ${after}.`];
 
   if ( (mt && (after > mt) && (damage > 0)) || crit ) {
     const tier = SIZE_TIER[String(size).toLowerCase()] ?? 0;
@@ -1324,7 +1332,7 @@ async function handle(data, user) {
   const actor = doc?.documentName === "Token" ? doc.actor : doc;
   if ( !actor ) return { ok: false, error: "That ship no longer exists." };
   // A hit lands on someone else's ship: the requester must crew the ship that fired.
-  const ctl = ["hit", "preDamage", "ewEffect", "countermeasures", "deflect"].includes(data.action) ? (data.attackerUuid ? await fromUuid(data.attackerUuid) : null) : actor;
+  const ctl = ["hit", "preDamage", "ewEffect", "countermeasures", "deflect", "decoy"].includes(data.action) ? (data.attackerUuid ? await fromUuid(data.attackerUuid) : null) : actor;
   const ctlActor = ctl?.documentName === "Token" ? ctl.actor : ctl;
   if ( !ctlActor || !mayControl(ctlActor, user) ) return { ok: false, error: "You don't crew that ship." };
   return enqueue(async () => {
@@ -1397,6 +1405,7 @@ async function handle(data, user) {
       case "suppressFire": return suppressFire(actor, { id: data.id ?? null, by: data.by ?? "Deck crew" });
       case "ewEffect": return ewEffect(actor, { ...data, targetName: doc.documentName === "Token" ? doc.name : actor.name });
       case "preDamage": return preDamage(actor, { ...data, targetName: doc.documentName === "Token" ? doc.name : actor.name });
+      case "decoy": return { ok: true, ...(await decoyLocal(actor, String(data.attacker ?? ""))) };   // False Echo (story #40)
       case "deflect": return { ok: true, ...(await deflect(actor, data.total, data.ac, !!data.crit)) };
       case "countermeasures": return countermeasures(actor, { ...data, targetName: doc.documentName === "Token" ? doc.name : actor.name });
       case "crewCheck": {
@@ -1562,6 +1571,8 @@ Hooks.on("updateCombat", (combat, changes, options) => {
       content: `<div class="no-crew-card"><p>${line}</p></div>`,
       speaker: { alias: "Helm" }, flags: { [MODULE_ID]: { crewResult: true } }
     });
+    // Effects that last until the end of this ship's turn (story #40: Show of Force, Hard Lock) end now.
+    await endTurnEffects(actor);
   });
   // Its Mishaps act at the end of the ship's turn, after the crew (John, 2026-10-26). Outside the serial
   // queue: they deal damage and add Mishaps through the same functions the queue runs.
@@ -1646,10 +1657,14 @@ export function canUse(ship, actor, role, activity) {
   const slot = slotOf(activity);
   if ( used.left ) return { ok: false, why: "Left the station to Correct this turn" };
   if ( (activity?.name === "Correct") && used.acted ) return { ok: false, why: "Already acted at the station this turn (Correct means leaving it)" };
+  // Fake Lock (story #40): no Reactions until the ship's next turn.
+  const fake = noReactions(ship);
+  if ( fake && (slot === "reaction") ) return { ok: false, why: `No Reactions (${fake.label})` };
   if ( !isShipsTurn(ship) ) {
     // Off-turn: reactions only, and Fire as return fire.
     const asReaction = (slot === "reaction") || (activity?.name === "Fire");
     if ( !asReaction ) return { ok: false, why: "Not this ship's turn (reactions only)" };
+    if ( fake ) return { ok: false, why: `No Reactions (${fake.label})` };
     return used.reaction ? { ok: false, why: "Reaction used" } : { ok: true, slot: "reaction" };
   }
   if ( used[slot] ) return { ok: false, why: `${slot === "bonus" ? "Bonus Action" : slot === "reaction" ? "Reaction" : "Action"} used` };

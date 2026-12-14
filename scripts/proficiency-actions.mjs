@@ -10,7 +10,7 @@
  * happens; on a failure only the Bonus Action is spent (no Strain).
  *
  * What the module applies by itself: Tempo, Strain, healing, temporary Hit Points, Comfort Food, Speed, and (story
- * #39) timed ship effects (scripts/ship-effects.mjs) and enemy-ship effects chosen with buttons on the result card.
+ * #39, #40) timed ship effects (scripts/ship-effects.mjs) and enemy-ship effects chosen with buttons on the result card.
  * Any effect an entry doesn't cover yet (entries marked more, or with none of the fields below) is posted on the
  * result card for the table to apply.
  *
@@ -29,10 +29,14 @@
  *   omen     Read the Omens (the Omen die, story #37)
  *   crew     pick this many crew members before the roll (1, or up to 3)
  *   fx       timed effects put on the ship (ship-effects.mjs): [{ kind, value, dice, who, until, once, save, action,
- *            button }]. value: a number, "pb", or { ab } (an ability modifier of the user). who: "target" (the crew
- *            member picked), "targets" (one effect each). button: post a chat card button that uses it (kind move).
+ *            actions, attack, button }]. value: a number, "pb", or { ab, pb } (an ability modifier of the user, plus
+ *            the user's PB when pb is set). who: "target" (the crew member picked), "targets" (one effect each),
+ *            "self" (only the user's own rolls: the Gunner's "your next attack"). actions: Tempo discounts for any
+ *            of these station actions. attack: a damage bonus that is used up by the next attack, hit or miss.
+ *            button: post a chat card button that uses it (kind move).
  *   enemy    the success card has one button per enemy ship; the handler in proficiency-run.mjs applies the effect
- *            to the one picked: bluff, seen, status, feint, chicken, hunter
+ *            to the one picked: bluff, seen, status, feint, chicken, hunter, noGain, triangulate, ghost, hardLock,
+ *            fakeLock, warn
  */
 
 export const PROF_SKILL_LABELS = {
@@ -44,6 +48,9 @@ export const PROF_SKILL_LABELS = {
 export const PROF_TOOLS = new Set(["computerinterface", "technologytoolkit"]);
 /** Proficiency Actions for a station key: the Deck Hand's live on the Any Station item. */
 export const PROF_ITEM_ROLE = { deck: "any" };
+
+/** The Gunner's weapon attacks (station actions that fire a weapon), for Tempo discounts. */
+const WEAPON_ATTACKS = ["Fire", "Aimed Shot", "Empowered Shot", "Let 'em Have It!"];
 
 const A = (role, skill, id, name, flavor, text, extra = {}) => ({ role, skill, id, name, flavor, text, tempo: 1, ...extra });
 
@@ -73,30 +80,30 @@ export const PROF_ACTIONS = [
   A("helmsman", "ste", "NOpaHlmRunDark00", "Running Dark", "Lights off, engines quiet, coast.", "Gain 1 Tempo; until the ship's next turn, attacks against it take a penalty equal to your PB.", { fx: [{ kind: "ac", value: "pb", until: "shipTurn" }] }),
   A("helmsman", "sur", "NOpaHlmHunter000", "Hunter's Instinct", "You've chased things before.", "Gain 1 Tempo; choose an enemy ship. Each time it moves before your next turn, your ship can move 1 space toward it or away from it, without spending Tempo.", { enemy: "hunter" }),
   // Navigator
-  A("navigator", "acr", "NOpaNavNeedle000", "Threading the Needle", "You find the line nobody else sees.", "Gain 1 Tempo; the ship gains +1 AC and its Speed increases by 1 until its next turn.", { speed: 1 , more: true}),
-  A("navigator", "arc", "NOpaNavLeyLine00", "Ley-Line Sailing", "You plot along currents most charts don't show.", "Gain 1 Tempo; the next damage the ship takes this round is reduced by your Intelligence modifier + PB."),
-  A("navigator", "dec", "NOpaNavFalseEcho", "False Echo", "A second ship on their screens, just like yours.", "Gain 1 Tempo; the next attack against the ship this round has a 50% chance to target the decoy instead and miss."),
-  A("navigator", "his", "NOpaNavStarChart", "Old Star Charts", "You remember a route nobody uses anymore.", "Gain 1 Tempo, and the ship has half cover (+2 AC) until its next turn."),
+  A("navigator", "acr", "NOpaNavNeedle000", "Threading the Needle", "You find the line nobody else sees.", "Gain 1 Tempo; the ship gains +1 AC and its Speed increases by 1 until its next turn.", { speed: 1, fx: [{ kind: "ac", value: 1, until: "shipTurn" }] }),
+  A("navigator", "arc", "NOpaNavLeyLine00", "Ley-Line Sailing", "You plot along currents most charts don't show.", "Gain 1 Tempo; the next damage the ship takes this round is reduced by your Intelligence modifier + PB.", { fx: [{ kind: "dr", value: { ab: "int", pb: true }, until: "round", once: true }] }),
+  A("navigator", "dec", "NOpaNavFalseEcho", "False Echo", "A second ship on their screens, just like yours.", "Gain 1 Tempo; the next attack against the ship this round has a 50% chance to target the decoy instead and miss.", { fx: [{ kind: "decoy", until: "round", once: true }] }),
+  A("navigator", "his", "NOpaNavStarChart", "Old Star Charts", "You remember a route nobody uses anymore.", "Gain 1 Tempo, and the ship has half cover (+2 AC) until its next turn.", { fx: [{ kind: "ac", value: 2, until: "shipTurn" }] }),
   A("navigator", "ins", "NOpaNavBluffDet0", "Bluff Detector", "You filter their noise out of your sensors.", "Gain 1 Tempo and reduce Strain by 1.", { strain: 1 }),
-  A("navigator", "itm", "NOpaNavShowForce", "Show of Force", "You paint them with every sensor you have.", "Gain 1 Tempo; the enemy ship can't gain Tempo on its next turn."),
-  A("navigator", "inv", "NOpaNavTriangul0", "Triangulate", "Three readings and a hunch.", "Gain 1 Tempo; choose an enemy ship. Your ship's next hit against it this round deals extra damage equal to your Intelligence modifier."),
+  A("navigator", "itm", "NOpaNavShowForce", "Show of Force", "You paint them with every sensor you have.", "Gain 1 Tempo; the enemy ship can't gain Tempo on its next turn.", { enemy: "noGain" }),
+  A("navigator", "inv", "NOpaNavTriangul0", "Triangulate", "Three readings and a hunch.", "Gain 1 Tempo; choose an enemy ship. Your ship's next hit against it this round deals extra damage equal to your Intelligence modifier.", { enemy: "triangulate" }),
   A("navigator", "nat", "NOpaNavReadVoid0", "Read the Void", "Solar wind, gravity wells and nebulae are weather, and you ride the weather instead of fighting it.", "Gain 1 Tempo and reduce Strain by 1.", { strain: 1 }),
-  A("navigator", "prc", "NOpaNavSweep0000", "Sensor Sweep", "Nothing hides from a patient scan.", "Gain 1 Tempo; your ship's next attack this round adds your Wisdom modifier to the attack roll."),
+  A("navigator", "prc", "NOpaNavSweep0000", "Sensor Sweep", "Nothing hides from a patient scan.", "Gain 1 Tempo; your ship's next attack this round adds your Wisdom modifier to the attack roll.", { fx: [{ kind: "atk", value: { ab: "wis" }, until: "round", once: true }] }),
   A("navigator", "per", "NOpaNavTraffic00", "Traffic Control", "You talk the local traffic into clearing you a lane.", "Gain 2 Tempo.", { tempo: 2 }),
-  A("navigator", "ste", "NOpaNavGhostSig0", "Ghost Signature", "On their screens you are a rock, then nothing.", "Gain 1 Tempo; choose one enemy ship. Your ship is hidden from it until your ship attacks, or until that ship succeeds on a Perception check against your check total."),
-  A("navigator", "technologytoolkit", "NOpaNavSignalBst", "Signal Boost", "", "Gain 1 Tempo; your ship's next hit this round deals extra damage equal to your Intelligence modifier."),
+  A("navigator", "ste", "NOpaNavGhostSig0", "Ghost Signature", "On their screens you are a rock, then nothing.", "Gain 1 Tempo; choose one enemy ship. Your ship is hidden from it until your ship attacks, or until that ship succeeds on a Perception check against your check total.", { enemy: "ghost" }),
+  A("navigator", "technologytoolkit", "NOpaNavSignalBst", "Signal Boost", "", "Gain 1 Tempo; your ship's next hit this round deals extra damage equal to your Intelligence modifier.", { fx: [{ kind: "dmg", value: { ab: "int" }, until: "round", once: true }] }),
   // Gunner
-  A("gunner", "acr", "NOpaGunSeaLegs00", "Sea Legs", "The deck pitches, your aim doesn't.", "Gain 1 Tempo, and your next hit this turn adds your Dexterity modifier to its damage."),
-  A("gunner", "ath", "NOpaGunGoldenArm", "Golden Arm", "You have spent much of your life playing sports. You understand trajectories and ranges better than most.", "Gain 1 Tempo, and you can make one weapon attack without spending Tempo."),
-  A("gunner", "computerinterface", "NOpaGunHardLock0", "Hard Lock", "", "Gain 1 Tempo; choose a target. The first hit on it from your ship before your next turn also knocks out one of its systems (weapons, engines or sensors, your choice) until the end of its next turn."),
-  A("gunner", "dec", "NOpaGunFakeLock0", "Fake Lock", "Paint them, then don't fire.", "Gain 1 Tempo; the target ship can't take Reactions (such as Countermeasures or Shoot it Down) until its next turn."),
-  A("gunner", "his", "NOpaGunWeakPoint", "Known Weak Point", "Every ship of that class has the same seam.", "Gain 1 Tempo; your next hit this turn is a critical hit on a roll of 19 or 20."),
-  A("gunner", "ins", "NOpaGunLeadTarg0", "Lead the Target", "You shoot where they're going to be.", "Gain 1 Tempo, and add your PB to your next attack roll this turn."),
-  A("gunner", "itm", "NOpaGunWarnShot0", "Warning Shot", "Across the bow.", "Gain 1 Tempo, and the enemy ship loses 1 Tempo. A ship that is outmatched may flee or surrender (GM's call)."),
-  A("gunner", "prc", "NOpaGunEagleEye0", "Eagle Eye", "", "Gain 1 Tempo; your next hit this turn deals extra damage equal to your Wisdom modifier."),
-  A("gunner", "rel", "NOpaGunTheWay000", "It Is the Way", "You don't need to see it. You fire on faith.", "Gain 1 Tempo; your next attack this turn adds your Wisdom modifier to the attack roll and to the damage."),
-  A("gunner", "slt", "NOpaGunQuickHand", "Quick Hands", "Reloads are for people who stop shooting.", "Gain 1 Tempo; your next weapon attack this turn costs 1 less Tempo (minimum 0)."),
-  A("gunner", "sur", "NOpaGunPatient00", "Patient Shot", "Breathe out, then squeeze.", "Gain 1 Tempo; your next hit this turn deals one extra die of the weapon's damage."),
+  A("gunner", "acr", "NOpaGunSeaLegs00", "Sea Legs", "The deck pitches, your aim doesn't.", "Gain 1 Tempo, and your next hit this turn adds your Dexterity modifier to its damage.", { fx: [{ kind: "dmg", value: { ab: "dex" }, who: "self", until: "shipTurn", once: true }] }),
+  A("gunner", "ath", "NOpaGunGoldenArm", "Golden Arm", "You have spent much of your life playing sports. You understand trajectories and ranges better than most.", "Gain 1 Tempo, and you can make one weapon attack without spending Tempo.", { fx: [{ kind: "tempo", value: 99, actions: WEAPON_ATTACKS, who: "self", until: "encounter", once: true }] }),
+  A("gunner", "computerinterface", "NOpaGunHardLock0", "Hard Lock", "", "Gain 1 Tempo; choose a target. The first hit on it from your ship before your next turn also knocks out one of its systems (weapons, engines or sensors, your choice) until the end of its next turn.", { enemy: "hardLock" }),
+  A("gunner", "dec", "NOpaGunFakeLock0", "Fake Lock", "Paint them, then don't fire.", "Gain 1 Tempo; the target ship can't take Reactions (such as Countermeasures or Shoot it Down) until its next turn.", { enemy: "fakeLock" }),
+  A("gunner", "his", "NOpaGunWeakPoint", "Known Weak Point", "Every ship of that class has the same seam.", "Gain 1 Tempo; your next hit this turn is a critical hit on a roll of 19 or 20.", { fx: [{ kind: "crit", value: 19, who: "self", until: "shipTurn", once: true }] }),
+  A("gunner", "ins", "NOpaGunLeadTarg0", "Lead the Target", "You shoot where they're going to be.", "Gain 1 Tempo, and add your PB to your next attack roll this turn.", { fx: [{ kind: "atk", value: "pb", who: "self", until: "shipTurn", once: true }] }),
+  A("gunner", "itm", "NOpaGunWarnShot0", "Warning Shot", "Across the bow.", "Gain 1 Tempo, and the enemy ship loses 1 Tempo. A ship that is outmatched may flee or surrender (GM's call).", { enemy: "warn" }),
+  A("gunner", "prc", "NOpaGunEagleEye0", "Eagle Eye", "", "Gain 1 Tempo; your next hit this turn deals extra damage equal to your Wisdom modifier.", { fx: [{ kind: "dmg", value: { ab: "wis" }, who: "self", until: "shipTurn", once: true }] }),
+  A("gunner", "rel", "NOpaGunTheWay000", "It Is the Way", "You don't need to see it. You fire on faith.", "Gain 1 Tempo; your next attack this turn adds your Wisdom modifier to the attack roll and to the damage.", { fx: [{ kind: "atk", value: { ab: "wis" }, who: "self", until: "shipTurn", once: true }, { kind: "dmg", value: { ab: "wis" }, who: "self", until: "shipTurn", once: true, attack: true }] }),
+  A("gunner", "slt", "NOpaGunQuickHand", "Quick Hands", "Reloads are for people who stop shooting.", "Gain 1 Tempo; your next weapon attack this turn costs 1 less Tempo (minimum 0).", { fx: [{ kind: "tempo", value: 1, actions: WEAPON_ATTACKS, who: "self", until: "shipTurn", once: true }] }),
+  A("gunner", "sur", "NOpaGunPatient00", "Patient Shot", "Breathe out, then squeeze.", "Gain 1 Tempo; your next hit this turn deals one extra die of the weapon's damage.", { fx: [{ kind: "dmgDie", value: 1, who: "self", until: "shipTurn", once: true }] }),
   // Engineer
   A("engineer", "arc", "NOpaEngArcaneByp", "Arcane Bypass", "You talk to the parts of the drive that aren't strictly physics.", "Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 1).", { strain: { ab: "int", min: 1 } }),
   A("engineer", "ath", "NOpaEngPercussiv", "Percussive Maintenance", "Sometimes you just need to show it who's boss.", "Gain 1 Tempo and reduce Strain by your Strength modifier (minimum 1).", { strain: { ab: "str", min: 1 } }),

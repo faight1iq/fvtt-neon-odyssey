@@ -15,7 +15,7 @@ import { PROF_BY_ID, PROF_SKILL_LABELS, PROF_TOOLS, automated } from "./proficie
 import { actionShip, applyCost, shipActor } from "./crew-stations.mjs";
 import { getState, setState, crewOf, baseActor, usesOwnStats, request, enqueue, activeMishaps, SYSTEM_LABELS } from "./ship-state.mjs";
 import { addEffectLocal, describeEffect, postFxCard, fxButtonsHtml, registerFxButton, enemyTokens, tokenOf, crewUsers,
-  card as fxCard, UNTIL_LABEL } from "./ship-effects.mjs";
+  card as fxCard, UNTIL_LABEL, postGhostCard } from "./ship-effects.mjs";
 
 const MODULE_ID = "fvtt-neon-odyssey";
 const MIN_DC = 8;
@@ -184,7 +184,10 @@ async function applySuccess(a, actor, ship, targetId, targetIds = []) {
       if ( spec.dice ) base.dice = spec.dice;
       if ( spec.save ) base.save = true;
       if ( spec.action ) base.action = spec.action;
-      const whoList = spec.who === "target" ? ids.slice(0, 1) : (spec.who === "targets" ? ids : [null]);
+      if ( spec.actions ) base.actions = [...spec.actions];
+      if ( spec.attack ) base.attack = true;
+      const whoList = spec.who === "target" ? ids.slice(0, 1) : (spec.who === "targets" ? ids
+        : ((spec.who === "self") && actor && (actor.type !== "vehicle")) ? [actor.id] : [null]);
       for ( const id of whoList ) {
         const who = id ? game.actors.get(id) : null;
         const entry = await enqueue(() => addEffectLocal(ship, { ...base, ...(who ? { crewId: who.id, crewName: who.name } : {}) }));
@@ -197,8 +200,12 @@ async function applySuccess(a, actor, ship, targetId, targetIds = []) {
   return { cost, lines: lines.filter(Boolean), moveEffect };
 }
 
-/** An effect value: a number, "pb" (the user's Proficiency Bonus) or { ab } (one of the user's ability modifiers). */
-const fxValue = (v, actor) => (typeof v === "number") ? v : (v === "pb") ? pbOf(actor) : v?.ab ? abMod(actor, v.ab) : 0;
+/**
+ * An effect value: a number, "pb" (the user's Proficiency Bonus) or { ab, pb } (one of the user's ability
+ * modifiers, plus the Proficiency Bonus when pb is set).
+ */
+const fxValue = (v, actor) => (typeof v === "number") ? v : (v === "pb") ? pbOf(actor)
+  : v?.ab ? abMod(actor, v.ab) + (v.pb ? pbOf(actor) : 0) : 0;
 const shipLabel = ship => ship?.token?.name ?? ship?.name ?? "The ship";
 
 /* -------------------------------------------- */
@@ -254,6 +261,40 @@ const ENEMY = {
     await addEffectLocal(ship, { kind: "hunter", targetUuid: tok.uuid, targetName: tok.name, shipName: shipLabel(ship), charges: 0, label: a.name,
       until: "shipTurn", turnOf: ship.uuid, byUser: users[0] ?? null, byName: actor?.name ?? "" });
     return { line: `Each time ${esc(tok.name)} moves before your next turn, ${esc(shipLabel(ship))} gets a button to move 1 hex toward it or away from it, without Tempo.` };
+  },
+  // (story #40) Show of Force: the enemy ship gains no Tempo during its next turn.
+  async noGain(ship, enemy, tok, a, actor) {
+    await addEffectLocal(enemy, { kind: "noGain", label: a.name, until: "endTurn", turnOf: enemy.uuid, byName: actor?.name ?? "" });
+    return { line: `${esc(tok.name)} can't gain Tempo during its next turn (Tempo it would gain from actions, checks and unused Speed is lost).` };
+  },
+  // Triangulate: the ship's next hit on that enemy this round deals extra damage equal to the user's Intelligence modifier.
+  async triangulate(ship, enemy, tok, a, actor) {
+    const v = abMod(actor, "int");
+    await addEffectLocal(ship, { kind: "dmg", value: v, vsUuid: enemy.uuid, vsName: tok.name, label: a.name, until: "round", once: true, byName: actor?.name ?? "" });
+    return { line: `${esc(shipLabel(ship))}'s next hit on ${esc(tok.name)} this round deals ${v >= 0 ? "+" : ""}${v} damage.` };
+  },
+  // Ghost Signature: hidden from that enemy until the ship attacks or the enemy beats the check total on Perception.
+  async ghost(ship, enemy, tok, a, actor, users, data) {
+    const dc = Number(data?.total) || 0;
+    const e = await addEffectLocal(ship, { kind: "hidden", fromUuid: enemy.uuid, fromName: tok.name, dc, label: a.name, until: "encounter", byName: actor?.name ?? "" });
+    await postGhostCard(ship, e);
+    return { line: `${esc(shipLabel(ship))} is hidden from ${esc(tok.name)}: it can't target ${esc(shipLabel(ship))} until ${esc(shipLabel(ship))} attacks, or until it succeeds on a Perception check against ${dc} (the GM has a button for that).` };
+  },
+  // Hard Lock: the ship's first hit on it before the user's next turn knocks out one of its systems.
+  async hardLock(ship, enemy, tok, a, actor, users) {
+    await addEffectLocal(ship, { kind: "hardLock", vsUuid: enemy.uuid, vsName: tok.name, label: a.name, until: "shipTurn", turnOf: ship.uuid,
+      once: true, byUser: users[0] ?? null, byName: actor?.name ?? "" });
+    return { line: `${esc(shipLabel(ship))}'s first hit on ${esc(tok.name)} before your next turn knocks out one of its systems (weapons, engines or sensors: a button card after the hit) until the end of its next turn.` };
+  },
+  // Fake Lock: the enemy ship can't take Reactions until its next turn.
+  async fakeLock(ship, enemy, tok, a, actor) {
+    await addEffectLocal(enemy, { kind: "noReact", label: a.name, until: "shipTurn", turnOf: enemy.uuid, byName: actor?.name ?? "" });
+    return { line: `${esc(tok.name)} can't take Reactions (Countermeasures, Shoot it Down, return fire, Divert Power to Shields, Roll with the Punch) until its next turn.` };
+  },
+  // Warning Shot: the enemy ship loses 1 Tempo; fleeing or surrendering is the GM's call.
+  async warn(ship, enemy, tok, a, actor) {
+    const res = await ENEMY.bluff(ship, enemy, tok, a);
+    return { line: `${res.line} If it is outmatched it may flee or surrender (GM's call).` };
   }
 };
 const whisperTo = users => [...new Set([...users, ...game.users.filter(u => u.isGM).map(u => u.id)])];
@@ -267,7 +308,7 @@ registerFxButton("prof-enemy", async (ship, { card, arg }) => {
   const enemy = tok?.actor;
   if ( !enemy ) return { ok: false, error: "That ship is no longer on the map." };
   const actor = game.actors.get(card.data?.actorId) ?? null;
-  const res = await fn(ship, enemy, tok, a, actor, card.users ?? []);
+  const res = await fn(ship, enemy, tok, a, actor, card.users ?? [], card.data ?? {});
   if ( res?.error ) return { ok: false, error: res.error };
   return { ok: true, line: res.line };
 });
@@ -344,7 +385,7 @@ Hooks.on("createChatMessage", message => {
       const enemies = enemyTokens(ship);
       if ( enemies.length ) {
         await postFxCard({ ship, kind: "prof-enemy", speaker, users: userId ? [userId] : [],
-          data: { id: a.id, actorId: actor?.id ?? null },
+          data: { id: a.id, actorId: actor?.id ?? null, total: roll.total },
           html: `<div class="no-crew-card"><h3>${esc(a.name)}: choose an enemy ship</h3>${lines.map(l => `<p>${l}</p>`).join("")}<p>${esc(a.text)}</p>
             ${fxButtonsHtml(enemies.map(t => ({ op: "enemy", arg: t.uuid, label: t.name })))}</div>` });
         return;

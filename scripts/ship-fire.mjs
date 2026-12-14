@@ -14,7 +14,7 @@ import { MODULE_ID, systemOfItem, systemOffline, request, baseActor, isSectorSce
   activeMishaps, removeMishap, crewBonus, shipProf, bridgeScene, shieldsUp, SHIELD_AC, crewOf, getState,
   stationCheck, crewQualitySet, usesOwnStats, checkActor, fireContext, crewKey, heldDie, dieForPB, commandDice, omenOf, roleAvailable, disruptionAC, untilActive, disabledReason, inCombat, isShipsTurn, canUse, sectorToken, isBridgeScene } from "./ship-state.mjs";
 import { actionShip } from "./crew-stations.mjs";
-import { acEffects, spendEffects, payTaxFor } from "./ship-effects.mjs";
+import { acEffects, spendEffects, payTaxFor, critEffect, damageEffects, hiddenFrom, hardLockOn, postHardLockCard, effectsOf } from "./ship-effects.mjs";
 import { launchOptions } from "./torpedoes.mjs";
 
 const FIRE_ACTIONS = { "Fire": "normal", "Aimed Shot": "advantage", "Empowered Shot": "advantage", "Let 'em Have It!": "normal" };
@@ -88,6 +88,7 @@ export function firingSolutions(shooter) {
   for ( const target of shooter.parent.tokens ) {
     if ( (target.id === shooter.id) || (target.actor?.type !== "vehicle") || (target.disposition === shooter.disposition) ) continue;
     if ( target.hidden || defeated(target) || target.getFlag(MODULE_ID, "radarMirror") || target.getFlag(MODULE_ID, "torpedo") ) continue;
+    if ( hiddenFrom(target.actor, ship) ) continue;   // Ghost Signature (story #40)
     const d = hexes(shooter, target);
     const arcs = arcsOf(shooter, target);
     // Clock bearing off the shooter's nose (12 = dead ahead, 3 = starboard), to the half hour.
@@ -149,6 +150,9 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
   target.object?.setTarget(true, { releaseOthers: true, groupSelection: false });
   // Feint (story #39): the shooter's next action against the Helmsman's ship costs it 1 more Tempo.
   await payTaxFor(shooter.actor, target.actor);
+  // Ghost Signature (story #40): attacking ends the shooter's own concealment.
+  const ghost = effectsOf(shooter.actor, "hidden").map(e => e.id);
+  if ( ghost.length ) await spendEffects(shooter.actor, ghost);
   // A missile gives the target's Navigator a Countermeasures reaction: Disadvantage on this attack.
   let counterDis = false;
   if ( item.flags?.[MODULE_ID]?.component?.info?.Delivery === "Missile" ) {
@@ -165,18 +169,29 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
   const fxAc = acEffects(target.actor, shooter.actor);
   ac += fxAc.value;
   const nat0 = roll.dice?.[0]?.total;
+  // The character at the Gunnery Station (null = the ship's own crew), for the Gunner's own effects (story #40).
+  const gunner = fireContext.gunner ?? null;
+  // Known Weak Point (story #40): the gunner's next hit is a critical hit on 19 or 20.
+  const critFx = critEffect(shooter.actor, gunner);
+  const critFxUsed = !(roll.isCritical ?? (nat0 === 20)) && !!critFx && (Number(nat0) >= (Number(critFx.value) || 19));
+  let deflectNote = fxAc.note ? ` (${esc(fxAc.note)})` : "";
+  // False Echo (story #40): the next attack against the target may go after a decoy and miss (the GM rolls).
+  const echo = effectsOf(target.actor, "decoy").length
+    ? await request({ action: "decoy", uuid: target.uuid, attackerUuid: shooter.uuid, attacker: shooter.name }, { timeout: 30000 }) : null;
+  const decoyed = !!echo?.decoy;
+  if ( echo?.line ) deflectNote += ` (${echo.line})`;
   // The target's Deflector (John, 2026-12-13): +5 AC while it has charges; a charge is spent only when that turns
   // a hit into a miss. The GM keeps the charges.
-  let deflectNote = fxAc.note ? ` (${esc(fxAc.note)})` : "";
-  const def = await request({ action: "deflect", uuid: target.uuid, attackerUuid: shooter.uuid, total: roll.total, ac,
-    crit: roll.isCritical ?? (nat0 === 20) }, { timeout: 30000 });
+  const def = decoyed ? null : await request({ action: "deflect", uuid: target.uuid, attackerUuid: shooter.uuid, total: roll.total, ac,
+    crit: (roll.isCritical ?? (nat0 === 20)) || critFxUsed }, { timeout: 30000 });
   if ( def?.bonus ) {
     ac += def.bonus;
     deflectNote += def.spent ? ` (the Deflector stops it: ${def.left} charge${def.left === 1 ? "" : "s"} left)` : " (Deflector +5)";
   } else if ( def?.down ) deflectNote += " (its Deflector is down)";
   const nat = roll.dice?.[0]?.total;
-  const crit = roll.isCritical ?? (nat === 20);
-  let hit = crit || (!(roll.isFumble ?? (nat === 1)) && (roll.total >= ac));
+  const crit = !decoyed && ((roll.isCritical ?? (nat === 20)) || critFxUsed);
+  if ( critFxUsed && crit ) deflectNote += ` (${esc(critFx.label)}: a ${nat} is a critical hit)`;
+  let hit = !decoyed && (crit || (!(roll.isFumble ?? (nat === 1)) && (roll.total >= ac)));
   // The target may Divert Power to Shields before damage is rolled (+5 AC, including against this attack).
   if ( hit && !crit ) {
     const pre = await request({ action: "preDamage", uuid: target.uuid, attackerUuid: shooter.uuid, total: roll.total, ac,
@@ -197,16 +212,46 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
       damage += extra.total;
     }
   }
+  // Damage effects on the shooter (story #40): Triangulate, Signal Boost, Sea Legs, Eagle Eye, It Is the Way,
+  // Patient Shot. A hit uses them all; a miss uses only those tied to the next attack (It Is the Way).
+  const dmgFx = damageEffects(shooter.actor, target.actor, gunner);
+  const spent = [];
+  const fxNotes = [];
+  if ( hit ) {
+    for ( const e of dmgFx ) {
+      if ( e.kind === "dmgDie" ) {
+        const die = String(item.system.damage?.base?.denomination ? `1d${item.system.damage.base.denomination}` : "1d4");
+        const extra = await new Roll(die).evaluate();
+        await extra.toMessage({ flavor: `${item.name}: ${e.label} extra die`, speaker: ChatMessage.implementation.getSpeaker({ actor: shooter.actor }) });
+        damage += extra.total;
+        fxNotes.push(`+${extra.total} ${e.label}`);
+      } else {
+        const v = Number(e.value) || 0;
+        damage += v;
+        fxNotes.push(`${v >= 0 ? "+" : ""}${v} ${e.label}`);
+      }
+      spent.push(e.id);
+    }
+    damage = Math.max(0, damage);
+    if ( critFxUsed ) spent.push(critFx.id);
+  } else spent.push(...dmgFx.filter(e => e.attack).map(e => e.id));
+  if ( spent.length ) await spendEffects(shooter.actor, spent);
   if ( game.combats.some(c => c.started && (c.scene?.id === shooter.parent?.id)) ) await markFired(shooter.actor, item);
   await ChatMessage.implementation.create({
     content: `<div class="no-crew-card"><p><strong>${esc(shooter.name)}</strong> fires <strong>${esc(item.name)}</strong> at <strong>${esc(target.name)}</strong>:
-      ${roll.total} vs AC ${ac}${deflectNote}, <strong>${crit ? "critical hit" : hit ? "hit" : "miss"}</strong>${hit ? `, ${damage} damage` : ""}.</p></div>`,
+      ${roll.total} vs AC ${ac}${deflectNote}, <strong>${crit ? "critical hit" : hit ? "hit" : "miss"}</strong>${hit ? `, ${damage} damage${fxNotes.length ? ` (${esc(fxNotes.join(", "))})` : ""}` : ""}.</p></div>`,
     speaker: ChatMessage.implementation.getSpeaker({ actor: shooter.actor }), flags: { [MODULE_ID]: { crewResult: true } }
   });
   if ( hit ) {
     await request({ action: "hit", uuid: target.uuid, attackerUuid: shooter.uuid, damage, crit,
       size: item.flags?.[MODULE_ID]?.component?.size ?? item.flags?.[MODULE_ID]?.component?.info?.Size ?? "Tiny",
       weapon: item.name, attacker: shooter.name }, { timeout: 200000 });
+    // Hard Lock (story #40): the first hit on the locked ship knocks out a system the gunner picks.
+    const lock = hardLockOn(shooter.actor, target.actor);
+    if ( lock ) {
+      await spendEffects(shooter.actor, [lock.id]);
+      await postHardLockCard(shooter.actor, target, lock);
+    }
   }
   await offerReturnFire(target, shooter);
   return { hit, crit, damage, total: roll.total, ac };
@@ -301,6 +346,9 @@ Hooks.on("dnd5e.postUseActivity", activity => {
     if ( !pick ) return;
     if ( pick.solution.launch ) {
       await markFired(ship, pick.solution.item);
+      // Ghost Signature (story #40): a launch is an attack, so it ends the ship's concealment.
+      const ghost = effectsOf(shooter.actor, "hidden").map(e => e.id);
+      if ( ghost.length ) await spendEffects(shooter.actor, ghost);
       await request({ action: "launchTorpedo", uuid: shooter.uuid, itemId: pick.solution.item.id, targetUuid: pick.solution.target.uuid }, { timeout: 300000 });
       return;
     }
@@ -466,6 +514,7 @@ export function ewTargets(shooter) {
   for ( const target of shooter.parent.tokens ) {
     if ( (target.id === shooter.id) || (target.actor?.type !== "vehicle") || (target.disposition === shooter.disposition) ) continue;
     if ( target.hidden || defeated(target) || target.getFlag(MODULE_ID, "radarMirror") || target.getFlag(MODULE_ID, "torpedo") ) continue;
+    if ( hiddenFrom(target.actor, shooter.actor) ) continue;   // Ghost Signature (story #40)
     const d = hexes(shooter, target);
     if ( d > EW_MAX_HEXES ) continue;
     const { rel } = relOf(shooter, centerOf(target));

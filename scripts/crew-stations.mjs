@@ -1046,7 +1046,10 @@ export async function applyCost(scene, cost, { actor, label, ship } = {}) {
       notes.push(`Out of Tempo: paid <strong>${2 * need} Strain</strong> instead of ${need} Tempo.`);
     }
   }
-  tempo += cost.tempoGain ?? 0;
+  // Show of Force (story #40): a ship whose turn it is gains no Tempo.
+  const noGain = (ship && (cost.tempoGain > 0)) ? (await import("./ship-effects.mjs")).noTempoGain(ship) : null;
+  if ( noGain ) notes.push(`${foundry.utils.escapeHTML(noGain.label)}: no Tempo gained this turn (${cost.tempoGain} lost).`);
+  else tempo += cost.tempoGain ?? 0;
   strain += (cost.strain ?? 0) + (cost.strainDelta ?? 0);
   strain = Math.max(0, strain);
   tempo = Math.max(0, tempo);

@@ -15,7 +15,7 @@
 
 import { MODULE_ID, nextForwardCost, nextFacingCost, getState, applyHit, rollWithThePunch, askReaction, beginShipTurn, markSlot, canUse, crewKey, crewOf,
   baseActor, shipProf, shipSpeed, systemOfItem, systemOffline, stationCheck, usesOwnStats, checkActor, isTorpedo, impairedReason, d20, countermeasures, disabledReason } from "./ship-state.mjs";
-import { spendEffects } from "./ship-effects.mjs";
+import { spendEffects, hiddenFrom } from "./ship-effects.mjs";
 
 import { ensureTemplates } from "./hud-templates.mjs";
 const TORPEDO_ACTOR = { Small: "M1-00 Small Torpedo", Medium: "M1-03 Medium Torpedo", Large: "M1-07 Large Torpedo" };
@@ -77,6 +77,7 @@ export function launchOptions(shooter) {
     for ( const target of scene.tokens ) {
       if ( (target.actor?.type !== "vehicle") || (target.disposition === shooter.disposition) || target.hidden || isTorpedo(target)
         || target.getFlag(MODULE_ID, "radarMirror") ) continue;
+      if ( hiddenFrom(target.actor, ship) ) continue;   // Ghost Signature (story #40)
       if ( disabledReason(target.actor) || cmbt(scene)?.combatants.some(c => (c.tokenId === target.id) && c.defeated) ) continue;
       if ( !arcsAt(scene, centerOf(shooter), shooter.rotation ?? 0, centerOf(target)).has(sys) ) continue;
       out.push({ item, size, target, hexes: hexd(scene, centerOf(shooter), centerOf(target)), arc: sys, launch: true });
