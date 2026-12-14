@@ -17,11 +17,11 @@ export { shipSpeed };
 const MODULE_ID = "fvtt-neon-odyssey";
 
 /** Gain Tempo: DC = current Tempo, but never below this. */
-const GAIN_TEMPO_MIN_DC = 8;
+export const GAIN_TEMPO_MIN_DC = 8;
 /** Gain Tempo: a success adds the skill's proficiency, but never less than this. */
 const GAIN_TEMPO_MIN_GAIN = 1;
 /** Gain Tempo: Tempo added on a success (John, 2026-10-25: a fixed number, not PB). */
-const GAIN_TEMPO_AMOUNT = 2;
+export const GAIN_TEMPO_AMOUNT = 2;
 const PACK_ID = `${MODULE_ID}.class-features`;
 /** Version of the Crew Role items in the pack (flags.roleVersion); older copies on actors are replaced. */
 export const ROLE_VERSION = 2;

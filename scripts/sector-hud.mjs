@@ -21,7 +21,7 @@
 import { MODULE_ID, systemOffline, countsTowardOffline, getState, shipSpeed, nextFacingCost, nextForwardCost, shipSystems, activeMishaps, roleOffline,
   roleAvailable, crewOf, userCrew, crewBonus, stationCheck, sectorToken, sectorScene, pickSectorScene, bridgeScene, isBridgeScene, isSectorScene, viewScene, request,
   useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey, crewDown, helmUndoStack, shieldState, shipProf } from "./ship-state.mjs";
-import { ROLE_ITEMS, ROLE_VERSION } from "./crew-stations.mjs";
+import { ROLE_ITEMS, ROLE_VERSION, GAIN_TEMPO_MIN_DC, GAIN_TEMPO_AMOUNT } from "./crew-stations.mjs";
 import { profActionOf, showProfAction } from "./proficiency-run.mjs";
 import { PROF_SKILL_LABELS } from "./proficiency-actions.mjs";
 import { blockRect } from "./ship-hud.mjs";
@@ -52,6 +52,30 @@ function npcCorrectKey(ship) {
 function npcCorrectUsed(ship) {
   const key = npcCorrectKey(ship);
   return !!key && (ship.getFlag(MODULE_ID, "npcCorrect") === key);
+}
+/* Enemy ships (#36, 2026-12-14): a Gain Tempo button for a ship the GM runs. d20 + the Any Station crew bonus
+ * against DC = the ship's Tempo (minimum 8); a success adds 2 Tempo, a natural 20 one more, a failure changes
+ * nothing. In an encounter it is the Any Station Action on the ship's own turn. No Impaired Disadvantage: Gain
+ * Tempo is not a ship system roll (see impairedReason in ship-state.mjs). */
+const NPC_GAIN_TEMPO = { name: "Gain Tempo", activation: { type: "action" } };
+function npcGainTempoInfo(ship) {
+  const bonus = crewBonus(ship, "any");
+  const dc = Math.max(GAIN_TEMPO_MIN_DC, Number(getState(ship).tempo) || 0);
+  return { bonus, dc, gate: canUse(ship, null, "any", NPC_GAIN_TEMPO) };
+}
+async function npcGainTempo(ship) {
+  const { bonus, dc, gate } = npcGainTempoInfo(ship);
+  if ( !gate.ok ) return ui.notifications.warn(`Gain Tempo: ${gate.why}.`);
+  const roll = await new Roll(`1d20 + ${bonus}`).evaluate();
+  const nat = roll.dice?.[0]?.total;
+  const success = roll.total >= dc;
+  const gain = success ? GAIN_TEMPO_AMOUNT + (nat === 20 ? 1 : 0) : 0;
+  const result = success ? `Success: +${gain} Tempo${nat === 20 ? " (natural 20, +1)" : ""}.` : "Failure: no change.";
+  await roll.toMessage({ speaker: ChatMessage.implementation.getSpeaker({ actor: ship }),
+    flavor: `Gain Tempo (crew +${bonus}) vs DC ${dc}. ${result}` });
+  if ( gate.slot ) await request({ action: "useSlot", uuid: ship.uuid, key: crewKey(ship, null, "any"), slot: gate.slot, name: "Gain Tempo" });
+  if ( gain ) await request({ action: "adjust", uuid: ship.uuid, stat: "tempo", delta: gain });
+  return roll;
 }
 const esc = s => foundry.utils.escapeHTML?.(String(s ?? "")) ?? String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const strip = html => { const d = document.createElement("div"); d.innerHTML = html ?? ""; return d.textContent ?? ""; };
@@ -359,6 +383,9 @@ class ShipHud {
         ${info.mode === "npc" ? (() => { const n = activeMishaps(ship).length, used = npcCorrectUsed(ship);
           return `<button type="button" class="nsh-side-btn nsh-npc-correct${used ? " nsh-used" : ""}" data-nsh="npcCorrect" ${(!n || used) ? "disabled" : ""}
             data-tooltip="Correct (Bonus Action, once a turn): d20 + the ship's PB (+${shipProf(ship)}) against one Mishap's resist check. A win knocks it down one tier; a Minor is removed.${n ? ` ${n} Mishap${n === 1 ? "" : "s"} aboard.` : " No Mishaps."}${used ? " Used this turn." : ""}"><i class="fa-solid fa-screwdriver-wrench"></i></button>`; })() : ""}
+        ${info.mode === "npc" ? (() => { const { bonus, dc, gate } = npcGainTempoInfo(ship);
+          return `<button type="button" class="nsh-side-btn nsh-npc-correct nsh-npc-gain${gate.ok ? "" : " nsh-used"}" data-nsh="npcGainTempo" ${gate.ok ? "" : "disabled"}
+            data-tooltip="Gain Tempo (Action, Any Station): d20 + crew ${bonus >= 0 ? "+" : ""}${bonus} vs DC ${dc} (the ship's Tempo, minimum ${GAIN_TEMPO_MIN_DC}). Success: +${GAIN_TEMPO_AMOUNT} Tempo; a natural 20 adds 1 more. Failure: no change.${gate.ok ? "" : ` ${esc(gate.why)}.`}"><i class="fa-solid fa-gauge-high"></i></button>`; })() : ""}
         ${dieBtn}
         ${game.user.isGM ? `<button type="button" class="nsh-side-btn" data-nsh="hide" data-tooltip="${hidden ? "Show Mishap icons to players" : "Hide Mishap icons from players"}"><i class="fa-solid ${hidden ? "fa-eye-slash" : "fa-eye"}"></i></button>` : ""}
       </div>
@@ -485,6 +512,11 @@ class ShipHud {
         const res = await fire?.runCorrect(ship, "Correct", { bonus: shipProf(ship), downgrade: true });
         if ( res !== null && res !== undefined ) await ship.setFlag(MODULE_ID, "npcCorrect", npcCorrectKey(ship));
         return this.render?.();
+      }
+      case "npcGainTempo": {
+        const res = await npcGainTempo(ship);
+        this.render?.();
+        return res;
       }
     }
   }
