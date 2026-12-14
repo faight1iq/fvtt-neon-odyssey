@@ -20,7 +20,7 @@
 
 import { MODULE_ID, systemOffline, countsTowardOffline, getState, shipSpeed, nextFacingCost, nextForwardCost, shipSystems, activeMishaps, roleOffline,
   roleAvailable, crewOf, userCrew, crewBonus, stationCheck, sectorToken, sectorScene, pickSectorScene, bridgeScene, isBridgeScene, isSectorScene, viewScene, request,
-  useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey, crewDown, shieldState, shipProf } from "./ship-state.mjs";
+  useForShip, addMishap, SYSTEM_LABELS, baseActor, mustManeuver, canUse, crewKey, crewDown, helmUndoStack, shieldState, shipProf } from "./ship-state.mjs";
 import { ROLE_ITEMS, ROLE_VERSION } from "./crew-stations.mjs";
 import { profActionOf, showProfAction } from "./proficiency-run.mjs";
 import { PROF_SKILL_LABELS } from "./proficiency-actions.mjs";
@@ -356,6 +356,8 @@ class ShipHud {
           ${moveBtn("left", "fa-rotate-left", "Turn left one facing", nextFacingCost(st.facings))}
           ${moveBtn("forward", "fa-angles-up", "Forward one hex", nextForwardCost(st.bands))}
           ${moveBtn("right", "fa-rotate-right", "Turn right one facing", nextFacingCost(st.facings))}
+          ${(() => { const n = helmUndoStack(t).length; return `<button type="button" class="nsh-move nsh-mv-undo" data-nsh="undoSteer" ${n ? "" : "disabled"}
+            data-tooltip="Undo the last move this turn${n ? ` (${n} to undo)` : " (none yet)"}"><i class="fa-solid fa-arrow-rotate-left"></i></button>`; })()}
         </div>` : ""}
         ${actions.length ? `<div class="nsh-actions" style="grid-template-columns: repeat(${Math.min(ACTION_COLUMNS, actions.length)}, 48px)">${actions.map(actionBtn).join("")}</div>` : ""}
         ${abilityRows}
@@ -399,6 +401,7 @@ class ShipHud {
     switch ( a.dataset.nsh ) {
       case "adjust": return request({ action: "adjust", uuid: ship.uuid, stat: a.dataset.stat, delta: Number(a.dataset.delta) });
       case "refill": return request({ action: "refill", uuid: ship.uuid });
+      case "undoSteer": return request({ action: "undoSteer", uuid: t.uuid });
       case "steer": {
         const res = await request({ action: "steer", uuid: t.uuid, move: a.dataset.move });
         if ( res?.ok ) setTimeout(() => announceSolutions(t), 300);

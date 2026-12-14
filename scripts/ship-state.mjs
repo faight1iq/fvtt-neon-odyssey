@@ -926,6 +926,10 @@ async function steer(actor, tokenDoc, move, { free = false } = {}) {
   if ( st.speed < cost ) {
     return { ok: false, error: `${name}: ${forward ? `hex ${st.bands + 1}` : `facing change ${st.facings + 1}`} this round costs ${cost} Speed; ${st.speed} left.` };
   }
+  // Undo (John, 2026-12-13): each paid move this turn is kept on the token so the helm can take it back.
+  const undo = (tokenDoc && !free) ? [...helmUndoStack(tokenDoc), { x: tokenDoc._source.x, y: tokenDoc._source.y,
+    rotation: tokenDoc._source.rotation ?? 0, speed: st.speed, bands: st.bands, facings: st.facings, move }] : null;
+  const undoFlag = undo ? { [`flags.${MODULE_ID}.helmUndo`]: { turn: helmTurnKey(), moves: undo.slice(-12) } } : {};
   if ( tokenDoc ) {
     const scene = tokenDoc.parent;
     const rot = tokenDoc._source.rotation ?? 0;
@@ -944,16 +948,47 @@ async function steer(actor, tokenDoc, move, { free = false } = {}) {
       if ( (center.x < d.sceneX) || (center.y < d.sceneY) || (center.x > d.sceneX + d.sceneWidth) || (center.y > d.sceneY + d.sceneHeight) ) {
         return { ok: false, error: `${name} is at the edge of the map.` };
       }
-      await tokenDoc.update({ x, y }, { neonOdysseyHelm: true });
+      await tokenDoc.update({ x, y, ...undoFlag }, { neonOdysseyHelm: true });
     } else {
       const deg = move === "left" ? -FACING_DEGREES : FACING_DEGREES;
       const snapped = Math.round(rot / FACING_DEGREES) * FACING_DEGREES;
-      await tokenDoc.update({ rotation: ((snapped + deg) % 360 + 360) % 360 }, { neonOdysseyHelm: true });
+      await tokenDoc.update({ rotation: ((snapped + deg) % 360 + 360) % 360, ...undoFlag }, { neonOdysseyHelm: true });
     }
   }
   await setState(actor, free ? { speed: st.speed } : { speed: st.speed - cost, bands: st.bands + (forward ? 1 : 0), facings: st.facings + (forward ? 0 : 1) });
   Hooks.callAll(`${MODULE_ID}.shipSteered`, actor, move);
   return { ok: true, cost };
+}
+
+/** The encounter turn a helm move belongs to; moves can be undone only during the same turn. */
+function helmTurnKey() {
+  const c = game.combats.find(x => x.started);
+  return c ? `${c.id}.${c.round}.${c.turn}` : "free";
+}
+
+/** This turn's undoable moves for a ship token, oldest first. */
+export function helmUndoStack(tokenDoc) {
+  const u = tokenDoc?.getFlag?.(MODULE_ID, "helmUndo");
+  return (u && (u.turn === helmTurnKey()) && Array.isArray(u.moves)) ? u.moves : [];
+}
+
+/** Take back the last helm move this turn: position, facing and the Speed, hex and facing counts it used. */
+async function undoSteer(actor, tokenDoc) {
+  const moves = helmUndoStack(tokenDoc);
+  const last = moves.at(-1);
+  if ( !last ) return { ok: false, error: `${tokenDoc?.name ?? actor.name}: no move to undo this turn.` };
+  await tokenDoc.update({ x: last.x, y: last.y, rotation: last.rotation,
+    [`flags.${MODULE_ID}.helmUndo`]: { turn: helmTurnKey(), moves: moves.slice(0, -1) } }, { neonOdysseyHelm: true, animate: false });
+  await setState(actor, { speed: last.speed, bands: last.bands, facings: last.facings });
+  // The radar (off a sector map) follows the reverse move.
+  const back = { forward: "back", left: "right", right: "left" }[last.move];
+  if ( back ) Hooks.callAll(`${MODULE_ID}.shipSteered`, actor, back);
+  const what = { forward: "forward one hex", left: "the left turn", right: "the right turn" }[last.move] ?? "the move";
+  await ChatMessage.implementation.create({
+    content: `<div class="no-crew-card"><p><strong>${foundry.utils.escapeHTML(tokenDoc.name)}:</strong> Helm undid ${what}. Speed back to ${last.speed}.</p></div>`,
+    speaker: { alias: "Helm" }, flags: { [MODULE_ID]: { crewResult: true } }
+  });
+  return { ok: true };
 }
 
 /** Can this user change this ship? Its owners, the GM, and its crew. */
@@ -1250,6 +1285,10 @@ async function handle(data, user) {
       case "adjust": return adjust(actor, data.stat, Number(data.delta) || 0);
       case "refill": await refillSpeed(actor); return { ok: true };
       case "steer": return steer(actor, doc.documentName === "Token" ? doc : sectorToken(actor), data.move);
+      case "undoSteer": {
+        const tok = doc.documentName === "Token" ? doc : sectorToken(actor);
+        return tok ? undoSteer(actor, tok) : { ok: false, error: "No ship token to undo." };
+      }
       case "hit": {
         // A weapon hit on this ship (rule 16). doc is the target token (unlinked ships keep state on it).
         const tokenDoc = doc.documentName === "Token" ? doc : null;

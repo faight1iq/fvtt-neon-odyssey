@@ -704,8 +704,8 @@ async function radarFollow(actor, move) {
     if ( !area ) continue;
     const grid = scene.grid.size;
     let updates;
-    if ( move === "forward" ) {
-      const step = area.r / RADAR_BANDS;
+    if ( (move === "forward") || (move === "back") ) {
+      const step = (area.r / RADAR_BANDS) * (move === "back" ? -1 : 1);
       updates = radarShips(scene, center).map(t => {
         const src = t._source;
         return placeOnRadar(t, src.x + (src.width * grid) / 2, src.y + (src.height * grid) / 2 + step, area);
