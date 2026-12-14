@@ -184,7 +184,7 @@ async function pickProfAction(entry, ship) {
     const flavor = prof ? `Proficiency Action (${PROF_SKILL_LABELS[prof.skill] ?? prof.skill}), Bonus Action against Tempo: ${prof.text}`
       : strip(g.activity.description?.chatFlavor).replace(/\s+/g, " ").trim();
     const why = gate.ok ? "" : ` <em>(${esc(gate.why)})</em>`;
-    return `<button type="button" data-pick="${i}" ${gate.ok ? "" : "disabled"} style="display:block;width:100%;text-align:left;margin:2px 0;height:auto;line-height:1.3;padding:4px 6px"><strong>${esc(g.activity.name)}</strong>${why}<br><small>${esc(flavor)}</small></button>`;
+    return `<button type="button" data-pick="${i}" ${gate.ok ? "" : "disabled"} style="display:block;width:100%;text-align:left;margin:2px 0;height:auto;line-height:1.3;padding:4px 6px"><strong>${esc(g.activity.name)}${prof ? ` (${esc(PROF_SKILL_LABELS[prof.skill] ?? prof.skill)})` : ""}</strong>${why}<br><small>${esc(flavor)}</small></button>`;
   }).join("");
   return new Promise(resolve => {
     let done = false;
