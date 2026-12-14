@@ -12,7 +12,7 @@
 
 import { MODULE_ID, systemOfItem, systemOffline, request, baseActor, isSectorScene,
   activeMishaps, removeMishap, crewBonus, shipProf, bridgeScene, shieldsUp, SHIELD_AC, crewOf, getState,
-  stationCheck, crewQualitySet, usesOwnStats, checkActor, fireContext, crewKey, heldDie, dieForPB, commandDice, roleAvailable, disruptionAC, untilActive, disabledReason, inCombat, isShipsTurn, canUse, sectorToken, isBridgeScene } from "./ship-state.mjs";
+  stationCheck, crewQualitySet, usesOwnStats, checkActor, fireContext, crewKey, heldDie, dieForPB, commandDice, omenOf, roleAvailable, disruptionAC, untilActive, disabledReason, inCombat, isShipsTurn, canUse, sectorToken, isBridgeScene } from "./ship-state.mjs";
 import { actionShip } from "./crew-stations.mjs";
 import { launchOptions } from "./torpedoes.mjs";
 
@@ -408,7 +408,7 @@ export async function runCorrect(ship, name = "Correct", { pickId = null, bonus:
     // Hamper Correction (until the next round) or a crew member Charmed by a Mishap: Disadvantage.
     const hampered = untilActive(entry.hamperUntil) || !!walker?.statuses?.has?.("charmed");
     const dice = (kind.advantage && !hampered) ? "2d20kh" : (hampered && !kind.advantage) ? "2d20kl" : "1d20";
-    const crew = await new Roll(`${dice} + ${bonus}`).evaluate();
+    const crew = await new Roll(omenFormula(`${dice} + ${bonus}`, walker?.name ?? `${ship.name}'s crew`, name)).evaluate();
     const res = await new Roll(`1d20 + ${rmod}`).evaluate();
     const speaker = ChatMessage.implementation.getSpeaker({ actor: ship });
     await crew.toMessage({ speaker, flavor: `${name} on ${entry.name}: crew check (crew +${bonus}${kind.advantage ? ", Advantage" : ""}${hampered ? ", Disadvantage (hampered)" : ""})` });
@@ -507,7 +507,7 @@ Hooks.on("dnd5e.postUseActivity", activity => {
     const dc = 10 + e.tempo;
     const dice = pick.mode === "advantage" ? "2d20kh" : pick.mode === "disadvantage" ? "2d20kl" : "1d20";
     const extra = pick.die ? await spendDie(ship, dieKey) : null;
-    const roll = await new Roll(`${dice} + ${bonus}${extra ? ` + ${extra}` : ""}`).evaluate();
+    const roll = await new Roll(omenFormula(`${dice} + ${bonus}${extra ? ` + ${extra}` : ""}`, navigator.name, "Electronic Warfare")).evaluate();
     await roll.toMessage({ speaker: ChatMessage.implementation.getSpeaker({ actor: navigator }),
       flavor: `Electronic Warfare on ${e.target.name} (${e.target.id.slice(0, 2)}), ${e.hexes} hexes: ${label} check${pick.mode !== "normal" ? ` with ${pick.mode}` : ""} vs DC ${dc} (10 + its Tempo)` });
     if ( roll.total < dc ) {
@@ -590,6 +590,52 @@ Hooks.on("dnd5e.postBuildAttackRollConfig", (process, config) => {
   useArmed(config);
 });
 
+// Read the Omens (story #37): the ship's banked Omen die, armed from the HUD the way a Command die is, replaces
+// the d20 on this client's next attack roll, ability check, saving throw or station check. Then it is spent.
+export const armedOmen = { ship: null };
+export function armOmen(ship) {
+  if ( armedOmen.ship === ship ) { armedOmen.ship = null; return false; }
+  const o = omenOf(ship);
+  if ( !o ) return false;
+  armedOmen.ship = ship;
+  ui.notifications.info(`Omen die (${o.value}) armed: it replaces the d20 on your next attack roll, ability check, saving throw or station check.`);
+  return true;
+}
+/** Take the armed Omen die for a roll: returns its number and spends it on the ship, or null. */
+function takeOmen(who, what) {
+  const ship = armedOmen.ship;
+  armedOmen.ship = null;
+  const o = ship ? omenOf(ship) : null;
+  if ( !o ) return null;
+  request({ action: "spendOmen", uuid: ship.uuid, who, what }).then(res => {
+    if ( res && !res.ok ) ui.notifications.warn(res.error ?? "The Omen die could not be spent.");
+  });
+  return Number(o.value);
+}
+/** A station-check formula with its first d20 term (1d20, 2d20kh, 2d20kl) fixed to the armed Omen die, if any. */
+export function omenFormula(formula, who, what) {
+  const re = /\b\d*d20(?:k[hl]\d*)?/i;
+  if ( !armedOmen.ship || !re.test(formula) ) return formula;
+  const v = takeOmen(who, what);
+  return v ? formula.replace(re, `1d20min${v}max${v}`) : formula;
+}
+const OMEN_ROLL_NAMES = { attack: "attack roll", skill: "skill check", tool: "tool check", abilityCheck: "ability check",
+  savingThrow: "saving throw", concentration: "concentration save", deathSave: "death save", initiativeDialog: "initiative" };
+// dnd5e rolls (sheets, the HUD's ability buttons, weapon attacks): the d20's minimum and maximum both become the
+// Omen number, so the die shows that result and natural 1 and 20 still read from it.
+Hooks.on("dnd5e.postRollConfiguration", (rolls, config) => {
+  if ( !armedOmen.ship ) return;
+  const roll = rolls.find(r => (r instanceof CONFIG.Dice.D20Roll) && r.validD20Roll);
+  if ( !roll ) return;
+  const kind = config.hookNames?.find(h => OMEN_ROLL_NAMES[h]);
+  const v = takeOmen(config.subject?.name ?? game.user.character?.name ?? game.user.name, OMEN_ROLL_NAMES[kind] ?? "d20 roll");
+  if ( !v ) return;
+  roll.options.minimum = roll.options.maximum = v;
+  roll.options.reliableTalent = false;
+  roll.d20.applyRange({ minimum: v, maximum: v });
+  roll.resetFormula();
+});
+
 
 /* -------------------------------------------- */
 /*  Cook: Hot Meal (John, 2026-10-26)            */
@@ -662,5 +708,5 @@ Hooks.on("dnd5e.postUseActivity", activity => {
 });
 
 Hooks.once("ready", () => {
-  game.modules.get(MODULE_ID).fire = { firingSolutions, fireShot, weaponHexes, pickShot, attackArc, arcsOf, ewTargets, spendDie, armDie, armedDie, runCorrect, firedThisRound, launchOptions };
+  game.modules.get(MODULE_ID).fire = { firingSolutions, fireShot, weaponHexes, pickShot, attackArc, arcsOf, ewTargets, spendDie, armDie, armedDie, armOmen, armedOmen, omenFormula, runCorrect, firedThisRound, launchOptions };
 });

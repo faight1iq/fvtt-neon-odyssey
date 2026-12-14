@@ -140,6 +140,11 @@
 /* Rally Command die armed for the next roll. */
 .nsh-side-btn.nsh-armed { box-shadow: 0 0 8px 2px #ffcc33; border-color: #ffcc33; color: #ffcc33; }
 
+/* Read the Omens: the banked Omen die, with its number in the corner (story #37). */
+#no-ship-hud .nsh-side-btn.nsh-omen { position: relative; }
+#no-ship-hud .nsh-omen-n { position: absolute; right: -4px; bottom: -4px; min-width: 16px; padding: 0 2px; border-radius: 8px;
+  background: #3a1f5c; border: 1px solid #b48cff; color: #fff; font-size: 10px; line-height: 14px; text-align: center; }
+
 /* Station option slot badge (issue #5): B = Bonus Action, R = Reaction. */
 #no-ship-hud .nsh-act { position: relative; }
 #no-ship-hud .nsh-kind {

@@ -355,6 +355,12 @@ class ShipHud {
     const armed = dieKey && fire?.armedDie?.key === dieKey;
     const dieBtn = dieKey ? `<button type="button" class="nsh-side-btn${armed ? " nsh-armed" : ""}" data-nsh="die" data-key="${dieKey}"
       data-tooltip="Command die ${held[dieKey].die} (${esc(held[dieKey].name)}): ${armed ? "armed for the next roll; click to disarm" : "click to arm for the next attack, check or save"}"><i class="fa-solid fa-dice-d20"></i></button>` : "";
+    // Read the Omens (story #37): the ship's banked Omen die, for any of its crew (and the GM) to arm.
+    const omen = ship.flags?.[MODULE_ID]?.omen;
+    const omenArmed = !!omen && fire?.armedOmen?.ship === ship;
+    const omenBtn = (omen && (Number(omen.value) >= 1) && ((info.mode === "crew") || game.user.isGM))
+      ? `<button type="button" class="nsh-side-btn nsh-omen${omenArmed ? " nsh-armed" : ""}" data-nsh="omen"
+        data-tooltip="Omen die ${Number(omen.value)} (rolled by ${esc(omen.by ?? "the Commander")}, Read the Omens): ${omenArmed ? "armed: it replaces the d20 on your next roll; click to disarm" : "click to arm it; it replaces the d20 on your next attack, check, save or station check. Once, then it is gone. Lasts until the end of the encounter."}"><i class="fa-solid fa-eye"></i><span class="nsh-omen-n">${Number(omen.value)}</span></button>` : "";
     // Ability buttons (John, 2026-12-13): one row of six per character the user plays, so a check or save is one click.
     const abilityActors = info.mode === "crew"
       ? [...new Map(info.crew.map(c => c.actor).filter(a => a?.type === "character" && a.isOwner
@@ -387,6 +393,7 @@ class ShipHud {
           return `<button type="button" class="nsh-side-btn nsh-npc-correct nsh-npc-gain${gate.ok ? "" : " nsh-used"}" data-nsh="npcGainTempo" ${gate.ok ? "" : "disabled"}
             data-tooltip="Gain Tempo (Action, Any Station): d20 + crew ${bonus >= 0 ? "+" : ""}${bonus} vs DC ${dc} (the ship's Tempo, minimum ${GAIN_TEMPO_MIN_DC}). Success: +${GAIN_TEMPO_AMOUNT} Tempo; a natural 20 adds 1 more. Failure: no change.${gate.ok ? "" : ` ${esc(gate.why)}.`}"><i class="fa-solid fa-gauge-high"></i></button>`; })() : ""}
         ${dieBtn}
+        ${omenBtn}
         ${game.user.isGM ? `<button type="button" class="nsh-side-btn" data-nsh="hide" data-tooltip="${hidden ? "Show Mishap icons to players" : "Hide Mishap icons from players"}"><i class="fa-solid ${hidden ? "fa-eye-slash" : "fa-eye"}"></i></button>` : ""}
       </div>
       <div class="nsh-bottom">
@@ -501,6 +508,10 @@ class ShipHud {
       case "die": {
         const held = ship.flags?.[MODULE_ID]?.commandDice?.[a.dataset.key];
         if ( held ) game.modules.get(MODULE_ID).fire?.armDie(ship, a.dataset.key, held.die);
+        return this.render?.();
+      }
+      case "omen": {
+        game.modules.get(MODULE_ID).fire?.armOmen(ship);
         return this.render?.();
       }
       case "hide": return ship.setFlag(MODULE_ID, "hideMishaps", !ship.flags?.[MODULE_ID]?.hideMishaps);

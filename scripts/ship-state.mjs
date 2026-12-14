@@ -1124,7 +1124,9 @@ async function reactionPrompt(p) {
   });
   if ( !use ) return { use: false };
   if ( p.kind !== "punch" ) return { use: true };
-  const roll = await new Roll(`${p.formula}${usedDie && p.die ? ` + 1${p.die}` : ""}`).evaluate();
+  let formula = `${p.formula}${usedDie && p.die ? ` + 1${p.die}` : ""}`;
+  formula = game.modules.get(MODULE_ID).fire?.omenFormula?.(formula, p.crewName, "Roll with the Punch") ?? formula;
+  const roll = await new Roll(formula).evaluate();
   await roll.toMessage({ flavor: `Roll with the Punch: Piloting check (${p.skillLabel}) vs DC ${p.dc}`,
     speaker: p.actorId ? ChatMessage.implementation.getSpeaker({ actor: game.actors.get(p.actorId) }) : { alias: `${p.ship} (Helm)` } });
   return { use: true, total: roll.total, usedDie };
@@ -1286,6 +1288,18 @@ export async function spendDieLocal(ship, key) {
   return d.die;
 }
 
+/* -------------------------------------------- */
+/*  Read the Omens: the Omen die (story #37)     */
+/* -------------------------------------------- */
+// John, 2026-12-13: a successful Read the Omens rolls a d20 and banks the number on the ship until the end of
+// the encounter. The ship holds one Omen die at a time. Once, any crew member can replace one of their own d20
+// rolls with it; then it is gone. Cleared when the encounter is deleted.
+// Stored on the ship: flags.fvtt-neon-odyssey.omen = { value, by }.
+export const omenOf = ship => {
+  const o = ship?.getFlag?.(MODULE_ID, "omen");
+  return (o && (Number(o.value) >= 1)) ? o : null;
+};
+
 async function handle(data, user) {
   const doc = data.uuid ? await fromUuid(data.uuid) : null;
   const actor = doc?.documentName === "Token" ? doc.actor : doc;
@@ -1322,6 +1336,26 @@ async function handle(data, user) {
       case "spendDie": {
         const die = await spendDieLocal(actor, String(data.key));
         return die ? { ok: true, die } : { ok: false, error: "No Command die to use." };
+      }
+      case "bankOmen": {
+        const value = Math.min(20, Math.max(1, Math.round(Number(data.value)) || 1));
+        const by = foundry.utils.escapeHTML(String(data.by ?? "The Commander"));
+        const have = omenOf(actor);
+        if ( have && data.keep ) {
+          await card(actor, `<p><strong>Read the Omens:</strong> ${by} rolled ${value} and keeps the banked <strong>Omen die (${have.value})</strong>.</p>`);
+          return { ok: true, value: Number(have.value) };
+        }
+        await actor.update({ [`flags.${MODULE_ID}.omen`]: { value, by: String(data.by ?? "The Commander") } });
+        await card(actor, `<p><strong>Read the Omens:</strong> ${by} banks an <strong>Omen die of ${value}</strong>${have ? ` (it replaces ${have.value})` : ""}. Until the end of the encounter, one crew member can replace one of their own d20 rolls with it (arm it from the ship HUD).</p>`);
+        return { ok: true, value };
+      }
+      case "spendOmen": {
+        const have = omenOf(actor);
+        if ( !have ) return { ok: false, error: "The Omen die has already been used." };
+        await actor.update({ [`flags.${MODULE_ID}.-=omen`]: null });
+        const what = data.what ? ` (${foundry.utils.escapeHTML(String(data.what))})` : "";
+        await card(actor, `<p><strong>Omen die:</strong> ${foundry.utils.escapeHTML(String(data.who ?? "A crew member"))} replaces their d20 roll${what} with <strong>${have.value}</strong>. The Omen die is spent.</p>`);
+        return { ok: true, value: Number(have.value) };
       }
       case "stim": {
         // Stim Shot (John, 2026-10-26): the crew member ignores Impaired Disadvantage for 1 minute.
@@ -1740,6 +1774,18 @@ Hooks.on("updateActor", actor => {
 });
 Hooks.on("updateCombatant", c => redrawX([c.token]));
 Hooks.on("deleteCombat", () => redrawX(canvas.scene?.tokens ?? []));
+// The Omen die (story #37) lasts until the end of the encounter: clear it from every ship in it.
+Hooks.on("deleteCombat", combat => {
+  if ( !isActiveGM() ) return;
+  const seen = new Set();
+  for ( const c of combat.combatants ) {
+    for ( const actor of [c.token?.actor, c.actor, baseActor(c.token?.actor ?? c.actor)] ) {
+      if ( (actor?.type !== "vehicle") || seen.has(actor.uuid) ) continue;
+      seen.add(actor.uuid);
+      if ( actor.getFlag(MODULE_ID, "omen") ) enqueue(() => actor.update({ [`flags.${MODULE_ID}.-=omen`]: null }));
+    }
+  }
+});
 Hooks.on("canvasReady", () => redrawX(canvas.scene?.tokens ?? []));
 
 

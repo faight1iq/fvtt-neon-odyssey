@@ -11,7 +11,7 @@
  */
 import { PROF_BY_ID, PROF_SKILL_LABELS, PROF_TOOLS } from "./proficiency-actions.mjs";
 import { actionShip, applyCost, shipActor } from "./crew-stations.mjs";
-import { getState, setState, crewOf, baseActor, usesOwnStats } from "./ship-state.mjs";
+import { getState, setState, crewOf, baseActor, usesOwnStats, request } from "./ship-state.mjs";
 
 const MODULE_ID = "fvtt-neon-odyssey";
 const MIN_DC = 8;
@@ -156,8 +156,48 @@ async function applySuccess(a, actor, ship, targetId) {
     await setState(ship, { speed: st.speed + a.speed });
     lines.push(`${esc(ship.name)}: Speed ${st.speed} → <strong>${st.speed + a.speed}</strong>.`);
   }
+  // Read the Omens (story #37): the roller's client rolls the Omen die and banks it (see the hook above).
+  if ( a.omen ) lines.push(`${esc(actor?.name ?? "The Commander")} rolls the Omen die for ${esc(ship?.name ?? "the ship")} (its own roll card). It is banked until the end of the encounter: once, one crew member can replace one of their own d20 rolls with it, armed from the ship HUD.`);
   return { cost, lines: lines.filter(Boolean) };
 }
+
+/**
+ * Read the Omens (story #37), on the client of the player who rolled it: on a success, roll the Omen die in
+ * the open and bank it on the ship until the end of the encounter. The ship holds one; if it already has one,
+ * this player chooses which number to keep. The active GM stores it (ship-state "bankOmen").
+ */
+Hooks.on("createChatMessage", message => {
+  const f = message.flags?.[MODULE_ID]?.profAction;
+  const roll = message.rolls?.[0];
+  if ( !f || !roll || !PROF_BY_ID[f.id]?.omen || !message.isAuthor ) return;
+  if ( roll.total < Math.max(MIN_DC, Number(f.dc) || 0) ) return;
+  (async () => {
+    const actor = message.getAssociatedActor?.();
+    const scene = game.scenes.get(f.sceneId) ?? canvas.scene;
+    const ship = (f.shipUuid ? fromUuidSync(f.shipUuid) : null) ?? shipActor(scene);
+    if ( !ship ) return ui.notifications.warn("Read the Omens: no ship to bank the Omen die on.");
+    const omen = await new Roll("1d20").evaluate();
+    await omen.toMessage({ speaker: actor ? ChatMessage.implementation.getSpeaker({ actor }) : { alias: ship.name },
+      flavor: `Read the Omens: the Omen die for ${ship.name}` });
+    const value = omen.total;
+    const have = ship.getFlag(MODULE_ID, "omen");
+    let keep = false;
+    if ( have && (Number(have.value) >= 1) ) {
+      const pick = await foundry.applications.api.DialogV2.wait({
+        window: { title: "Read the Omens: one Omen die" },
+        content: `<p>${esc(ship.name)} already holds an Omen die of <strong>${Number(have.value)}</strong> (rolled by ${esc(have.by ?? "the Commander")}). The ship holds one at a time.</p><p>You rolled <strong>${value}</strong>.</p>`,
+        buttons: [
+          { action: "new", label: `Take the new number (${value})`, default: true },
+          { action: "old", label: `Keep the old number (${Number(have.value)})` }
+        ],
+        rejectClose: false
+      });
+      keep = pick === "old";
+    }
+    const res = await request({ action: "bankOmen", uuid: ship.uuid, value, by: actor?.name ?? game.user.name, keep });
+    if ( res && !res.ok ) ui.notifications.warn(res.error ?? "Read the Omens: the Omen die could not be banked.");
+  })().catch(err => console.error(`${MODULE_ID} | Read the Omens`, err));
+});
 
 // The active GM reads the roll and applies the result.
 Hooks.on("createChatMessage", message => {
@@ -186,7 +226,7 @@ Hooks.on("createChatMessage", message => {
     const bits = [`success, +${cost.tempoGain} Tempo`];
     if ( nat === 20 ) { cost.tempoGain += 1; bits.push("natural 20, +1 Tempo"); }
     await applyCost(scene, cost, { actor, ship, label: `${a.name}: ${roll.total} vs DC ${dc} (${bits.join("; ")})` });
-    const rest = fullyAutomated(a) ? "" : `<p><strong>Apply:</strong> ${esc(a.text)}</p>`;
+    const rest = (fullyAutomated(a) || a.omen) ? "" : `<p><strong>Apply:</strong> ${esc(a.text)}</p>`;
     if ( !lines.length && !rest ) return;  // the cost card already says everything
     await ChatMessage.implementation.create({
       content: `<div class="no-crew-card"><h3>${esc(a.name)}</h3>${lines.map(l => `<p>${l}</p>`).join("")}${rest}</div>`,

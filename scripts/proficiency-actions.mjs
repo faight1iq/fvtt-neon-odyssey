@@ -40,7 +40,7 @@ const A = (role, skill, id, name, flavor, text, extra = {}) => ({ role, skill, i
 
 export const PROF_ACTIONS = [
   // Commander
-  A("commander", "arc", "NOpaCmdOmens0000", "Read the Omens", "The stars have opinions.", "Gain 1 Tempo, then roll a d20 and record the number. Once before the ship's next turn, you can replace one crew member's d20 roll with it.", { omen: true }),
+  A("commander", "arc", "NOpaCmdOmens0000", "Read the Omens", "The stars have opinions.", "Gain 1 Tempo, then roll a d20 and record the number. Until the end of the encounter, you can replace one crew member's d20 roll with it. The ship holds one Omen die at a time.", { omen: true }),
   A("commander", "dec", "NOpaCmdBluff0000", "Bluff the Channel", "\"Reinforcements are thirty seconds out.\"", "Gain 1 Tempo, and the enemy ship loses 1 Tempo."),
   A("commander", "his", "NOpaCmdSeenThis0", "We've Seen This Before", "That hull shape fought at Kessar Gate.", "Gain 1 Tempo; choose an enemy ship. You learn its AC and one of its weapons, and until your next turn its attacks against your ship take a penalty equal to your PB."),
   A("commander", "ins", "NOpaCmdKnowCrew0", "Know Your Crew", "You know who needs a push.", "Gain 1 Tempo; choose a crew member. They add your Wisdom modifier to their next Station Check this round."),
