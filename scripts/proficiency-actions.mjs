@@ -10,7 +10,7 @@
  * happens; on a failure only the Bonus Action is spent (no Strain).
  *
  * What the module applies by itself: Tempo, Strain, healing, temporary Hit Points, Comfort Food, Speed, and (story
- * #39, #40, #41) timed ship effects (scripts/ship-effects.mjs) and enemy-ship effects chosen with buttons on the result card.
+ * #39 to #42) timed ship effects, Cook provisions (scripts/ship-effects.mjs) and enemy-ship effects chosen with buttons on the result card.
  * Any effect an entry doesn't cover yet (entries marked more, or with none of the fields below) is posted on the
  * result card for the table to apply.
  *
@@ -27,14 +27,20 @@
  *   comfort  the crew member(s) get Comfort Food (temporary HP = your PB + your Constitution modifier)
  *   speed    Speed added now
  *   omen     Read the Omens (the Omen die, story #37)
- *   crew     pick this many crew members before the roll (1, or up to 3)
+ *   crew     pick this many crew members before the roll (1, or up to 2 or 3; "pb": up to the user's PB)
  *   fx       timed effects put on the ship (ship-effects.mjs): [{ kind, value, dice, who, until, once, save, action,
  *            actions, attack, button }]. value: a number, "pb", or { ab, pb } (an ability modifier of the user, plus
- *            the user's PB when pb is set). who: "target" (the crew member picked), "targets" (one effect each),
+ *            the user's PB when pb is set), or { pb: n } (n times the user's PB). damage: the damage type (resist). who: "target" (the crew member picked), "targets" (one effect each),
  *            "self" (only the user's own rolls: the Gunner's "your next attack"). actions: Tempo discounts for any
  *            of these station actions. attack: a damage bonus that is used up by the next attack, hit or miss.
  *            button: post a chat card button that uses it (kind move). charges: how many times it works (regen:
  *            the ship's next ten turns, one minute).
+ *   provision (story #42, Cook) each crew member picked gets a provision: Coffee (adds 1d4 to their next Station
+ *            Check), Comfort Food (temporary Hit Points equal to the Cook's PB + Constitution modifier) or Sugar Rush
+ *            (the ship gains 1 Tempo). { kind }: that provision, given at once. { pick: true }: the Cook picks one per
+ *            crew member with buttons on the success card. double: doubled (Coffee 2d4, Comfort Food twice the
+ *            temporary Hit Points, Sugar Rush 1 more Tempo). seconds: a second card at the start of the next round
+ *            gives another, which replaces the first (an unused Coffee is removed).
  *   injured  the crew member picked must be below their maximum Hit Points
  *   goTo     the success card has a button that moves the user's bridge token next to the crew member picked
  *   enemy    the success card has one button per enemy ship; the handler in proficiency-run.mjs applies the effect
@@ -130,16 +136,16 @@ export const PROF_ACTIONS = [
   A("medic", "rel", "NOpaMedNotYet000", "Not Yet, You Don't!", "", "Gain 1 Tempo; choose a crew member. The next time they would drop to 0 Hit Points before your next turn, they drop to 1 instead.", { crew: 1, fx: [{ kind: "notYet", who: "target", until: "shipTurn", once: true }] }),
   A("medic", "technologytoolkit", "NOpaMedAutoDoc00", "Auto-Doc", "You hook a crew member to the auto-doc.", "Gain 1 Tempo; at the start of each of the ship's turns for the next minute, they regain Hit Points equal to your PB.", { crew: 1, fx: [{ kind: "regen", value: "pb", who: "target", until: "encounter", charges: 10 }] }),
   // Cook
-  A("cook", "ath", "NOpaCookHeat0000", "If You Can't Stand the Heat", "Kitchens are hot, sweaty places of suffering, and you thrive there.", "Gain 1 Tempo, and you are fire resistant until the end of your next turn."),
+  A("cook", "ath", "NOpaCookHeat0000", "If You Can't Stand the Heat", "Kitchens are hot, sweaty places of suffering, and you thrive there.", "Gain 1 Tempo, and you are fire resistant until the end of your next turn.", { fx: [{ kind: "resist", damage: "fire", who: "self", until: "endTurn" }] }),
   A("cook", "his", "NOpaCookGrandma0", "Grandmother's Recipe", "Some meals are older than the ship.", "Gain 2 Tempo.", { tempo: 2 }),
   A("cook", "ins", "NOpaCookMoms0000", "Mom's Cooking", "You know who's having a bad day.", "Gain 1 Tempo; the crew member with the lowest HP gets Comfort Food.", { comfort: "lowest" }),
   A("cook", "med", "NOpaCookSoup0000", "Chicken Soup", "It actually works.", "Gain 1 Tempo; one crew member gets Comfort Food and regains 1d6 Hit Points.", { comfort: "one", heal: { who: "one", dice: "1d6" } }),
-  A("cook", "nat", "NOpaCookFresh000", "Fresh Ingredients", "Real food, not paste.", "Gain 1 Tempo; one crew member gets a provision of your choice, doubled: Coffee adds 2d4, Comfort Food gives twice the temporary Hit Points, and Sugar Rush also gains 1 more Tempo."),
+  A("cook", "nat", "NOpaCookFresh000", "Fresh Ingredients", "Real food, not paste.", "Gain 1 Tempo; one crew member gets a provision of your choice, doubled: Coffee adds 2d4, Comfort Food gives twice the temporary Hit Points, and Sugar Rush also gains 1 more Tempo.", { crew: 1, provision: { pick: true, double: true } }),
   A("cook", "prc", "NOpaCookNose0000", "Nose for Trouble", "You smell it before the sensors do.", "Gain 1 Tempo and reduce Strain by 1.", { strain: 1 }),
-  A("cook", "prf", "NOpaCookTheater0", "Dinner Theater", "Morale is a menu item.", "Gain 1 Tempo; two crew members each add 1d4 to their next Station Check this round."),
-  A("cook", "per", "NOpaCookSeconds0", "Second Helpings", "", "Gain 1 Tempo; one crew member gets a provision of your choice now, and another of your choice at the start of the next round (it replaces the first)."),
-  A("cook", "slt", "NOpaCookPlates00", "Plate Spinning", "Somehow everyone gets fed mid-firefight.", "Gain 1 Tempo; two crew members each get a provision of your choice (they can differ)."),
-  A("cook", "sur", "NOpaCookGoGoJuic", "Go Go Juice", "You hand it out on the way past.", "Gain 1 Tempo; up to PB crew members each get Coffee. No move needed."),
+  A("cook", "prf", "NOpaCookTheater0", "Dinner Theater", "Morale is a menu item.", "Gain 1 Tempo; two crew members each add 1d4 to their next Station Check this round.", { crew: 2, fx: [{ kind: "check", dice: "1d4", who: "targets", until: "round", once: true }] }),
+  A("cook", "per", "NOpaCookSeconds0", "Second Helpings", "", "Gain 1 Tempo; one crew member gets a provision of your choice now, and another of your choice at the start of the next round (it replaces the first).", { crew: 1, provision: { pick: true, seconds: true } }),
+  A("cook", "slt", "NOpaCookPlates00", "Plate Spinning", "Somehow everyone gets fed mid-firefight.", "Gain 1 Tempo; two crew members each get a provision of your choice (they can differ).", { crew: 2, provision: { pick: true } }),
+  A("cook", "sur", "NOpaCookGoGoJuic", "Go Go Juice", "You hand it out on the way past.", "Gain 1 Tempo; up to PB crew members each get Coffee. No move needed.", { crew: "pb", provision: { kind: "coffee" } }),
   // Deck Hand
   A("deck", "acr", "NOpaDeckRigging0", "Rigging Run", "You swing, vault and slide from one emergency to the next.", "Gain 1 Tempo and reduce Strain by your Dexterity modifier (minimum 1).", { strain: { ab: "dex", min: 1 } }),
   A("deck", "ani", "NOpaDeckEasyGirl", "Easy, Girl", "You talk the ship down like a spooked horse.", "Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).", { strain: { ab: "wis", min: 1 } }),
@@ -147,7 +153,7 @@ export const PROF_ACTIONS = [
   A("deck", "his", "NOpaDeckBones000", "Old Ship's Bones", "You know where this class of ship always breaks, and you get there first.", "Gain 1 Tempo and reduce Strain by 2.", { strain: 2 }),
   A("deck", "ins", "NOpaDeckGutFeel0", "Gut Feeling", "You fix it before it breaks.", "Gain 1 Tempo and reduce Strain by 1.", { strain: 1 }),
   A("deck", "inv", "NOpaDeckLeak0000", "Find the Leak", "Follow the hiss to the source.", "Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 2).", { strain: { ab: "int", min: 2 } }),
-  A("deck", "prc", "NOpaDeckLooseBlt", "Loose Bolt", "You spot the weak plate before it goes.", "Gain 1 Tempo; the next time the ship takes damage this round, reduce that damage by twice your PB."),
+  A("deck", "prc", "NOpaDeckLooseBlt", "Loose Bolt", "You spot the weak plate before it goes.", "Gain 1 Tempo; the next time the ship takes damage this round, reduce that damage by twice your PB.", { fx: [{ kind: "dr", value: { pb: 2 }, until: "round", once: true }] }),
   A("deck", "prf", "NOpaDeckWorkSong", "Work Song", "Everybody pulls on three.", "Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1).", { strain: { ab: "cha", min: 1 } }),
   A("deck", "sur", "NOpaDeckMakeDo00", "Make Do", "Duct tape and a prayer.", "Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).", { strain: { ab: "wis", min: 1 } })
 ];
@@ -157,5 +163,5 @@ export const PROF_BY_ID = Object.fromEntries(PROF_ACTIONS.map(a => [a.id, a]));
 /** True when the module applies the whole effect of a success (nothing is left for the table to apply). */
 export function automated(a) {
   if ( /^Gain \d Tempo\.$/.test(a.text) ) return true;
-  return !a.more && !!(a.strain || a.thp || a.heal || a.comfort || a.speed || a.fx || a.enemy || a.omen);
+  return !a.more && !!(a.strain || a.thp || a.heal || a.comfort || a.speed || a.fx || a.enemy || a.omen || a.provision);
 }

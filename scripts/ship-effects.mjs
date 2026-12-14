@@ -39,6 +39,11 @@
  *            "notYet"  the crew member crewId drops to 1 Hit Point instead of 0, once
  *            "regen"   at the start of each of the holder's turns the crew member crewId regains `value` Hit Points;
  *                      `charges` turns are left (Auto-Doc, proficiency-run.mjs)
+ *   (story #42, Cook and Deck Hand; handled in proficiency-run.mjs)
+ *            "resist"  the crew member crewId has resistance to `damage` (an Active Effect on the character, removed
+ *                      when this effect ends)
+ *            "seconds" at the start of the next round the Cook gets a card to give crewId a second provision
+ *            A Coffee provision is a "check" effect with `provision: "coffee"`.
  *   until    "shipTurn"   ends at the start of the turn of the ship whose actor uuid is turnOf
  *            "endTurn"    ends at the end of the next turn of the ship whose actor uuid is turnOf (marked
  *                         `started` when that turn starts)
@@ -184,6 +189,8 @@ export function describeEffect(e) {
     case "strainCut": what = `the next Strain it gains is reduced by ${v || 1}`; break;
     case "notYet": what = `the next time ${esc(e.crewName ?? "the crew member")} would drop to 0 Hit Points, they drop to 1 instead`; break;
     case "regen": what = `${esc(e.crewName ?? "a crew member")} regains ${v} Hit Points at the start of each of its turns (${Number(e.charges) || 0} turn${Number(e.charges) === 1 ? "" : "s"} left)`; break;
+    case "resist": what = `${esc(e.crewName ?? "a crew member")} has resistance to ${esc(e.damage ?? "fire")} damage`; break;
+    case "seconds": what = `${esc(e.crewName ?? "a crew member")} gets a second provision at the start of the next round (it replaces the first)`; break;
     case "turn": what = "one facing change without spending Speed"; break;
     case "move": what = "one hex forward at any time (button on its chat card)"; break;
     case "halve": what = "the next hit on it deals half damage"; break;
@@ -384,13 +391,17 @@ export async function halveHit(ship, damage) {
   return { damage: half, line: `${esc(e.label)}: the hit deals half damage (${damage} → ${half}).` };
 }
 
-/** GM, on damage: Ley-Line Sailing reduces the next damage the ship takes. Returns { damage, line }. */
+/**
+ * GM, on damage: Ley-Line Sailing and Loose Bolt reduce the next damage the ship takes. Every "dr" effect on the
+ * ship counts against the same damage and is used up by it. Returns { damage, line }.
+ */
 export async function reduceDamageLocal(ship, damage) {
-  const e = effectsOf(ship, "dr")[0];
-  if ( !e || !(damage > 0) ) return { damage, line: "" };
-  await removeEffectsLocal(ship, [e.id]);
-  const after = Math.max(0, damage - (Number(e.value) || 0));
-  return { damage: after, line: `${esc(e.label)}: −${Number(e.value) || 0} damage (${damage} → ${after}).` };
+  const list = effectsOf(ship, "dr");
+  if ( !list.length || !(damage > 0) ) return { damage, line: "" };
+  await removeEffectsLocal(ship, list.map(e => e.id));
+  const cut = list.reduce((n, e) => n + (Number(e.value) || 0), 0);
+  const after = Math.max(0, damage - cut);
+  return { damage: after, line: `${list.map(e => `${esc(e.label)} −${Number(e.value) || 0}`).join(", ")} damage (${damage} → ${after}).` };
 }
 
 /**

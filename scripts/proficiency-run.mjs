@@ -10,6 +10,9 @@
  *   ship-effects.mjs), and posts a card with buttons when an enemy ship must be chosen or a move waits for later.
  *   (Story #41) Auto-Doc heals at the start of each of the ship's turns; Put Pressure on It has a button that
  *   moves the Medic's bridge token to the crew member healed.
+ *   (Story #42) Cook provisions (Coffee, Comfort Food, Sugar Rush) are given at once or picked with buttons, one
+ *   card per crew member; Second Helpings posts the second card when the round changes. If You Can't Stand the Heat
+ *   puts a fire resistance Active Effect on the Cook for as long as its ship effect lasts. Loose Bolt is a "dr" effect.
  *   Anything an entry doesn't cover is posted for the table. On a failure only the Bonus Action is spent (no
  *   Strain). A natural 20 adds 1 Tempo, as on any ability check.
  */
@@ -17,7 +20,7 @@ import { PROF_BY_ID, PROF_SKILL_LABELS, PROF_TOOLS, automated } from "./proficie
 import { actionShip, applyCost, shipActor } from "./crew-stations.mjs";
 import { getState, setState, crewOf, baseActor, usesOwnStats, request, enqueue, activeMishaps, SYSTEM_LABELS } from "./ship-state.mjs";
 import { addEffectLocal, describeEffect, postFxCard, fxButtonsHtml, registerFxButton, enemyTokens, tokenOf, crewUsers,
-  card as fxCard, UNTIL_LABEL, postGhostCard, combatFor, effectsOf, updateEffectLocal, removeEffectsLocal } from "./ship-effects.mjs";
+  card as fxCard, UNTIL_LABEL, postGhostCard, combatFor, effectsOf, updateEffectLocal, removeEffectsLocal, noTempoGain } from "./ship-effects.mjs";
 
 const MODULE_ID = "fvtt-neon-odyssey";
 const MIN_DC = 8;
@@ -54,8 +57,9 @@ function crewActors(ship) {
   return Object.keys(crewOf(base)).map(id => game.actors.get(id)).filter(a => a && (a.type !== "vehicle"));
 }
 
-/** How many crew members to pick before the roll (0 = none). */
-const crewToPick = a => Number(a.crew) || (((a.thp?.who === "one") || (a.heal?.who === "one") || (a.comfort === "one")) ? 1 : 0);
+/** How many crew members to pick before the roll (0 = none). crew "pb": up to the user's PB (Go Go Juice). */
+const crewToPick = (a, actor) => (a.crew === "pb") ? Math.max(1, pbOf(actor))
+  : Number(a.crew) || (((a.thp?.who === "one") || (a.heal?.who === "one") || (a.comfort === "one")) ? 1 : 0);
 
 // Use: pick the crew member it helps (if any), then roll against the ship's Tempo.
 Hooks.on("dnd5e.postUseActivity", async activity => {
@@ -72,7 +76,7 @@ Hooks.on("dnd5e.postUseActivity", async activity => {
     return;
   }
   let targetIds = [];
-  const n = crewToPick(a);
+  const n = crewToPick(a, actor);
   if ( n ) {
     let crew = ship ? crewActors(ship) : [];
     if ( !crew.some(c => c.id === actor.id) ) crew.unshift(actor);
@@ -194,6 +198,8 @@ async function applySuccess(a, actor, ship, targetId, targetIds = []) {
       if ( spec.actions ) base.actions = [...spec.actions];
       if ( spec.attack ) base.attack = true;
       if ( spec.charges ) base.charges = spec.charges;
+      if ( spec.damage ) base.damage = spec.damage;
+      if ( base.until === "endTurn" ) base.turnOf = ship.uuid;
       const whoList = spec.who === "target" ? ids.slice(0, 1) : (spec.who === "targets" ? ids
         : ((spec.who === "self") && actor && (actor.type !== "vehicle")) ? [actor.id] : [null]);
       for ( const id of whoList ) {
@@ -208,18 +214,166 @@ async function applySuccess(a, actor, ship, targetId, targetIds = []) {
         if ( !entry?.id ) continue;
         lines.push(`${esc(shipLabel(ship))}: ${describeEffect(entry)}.`);
         if ( spec.button && (spec.kind === "move") ) moveEffect = entry;
+        // If You Can't Stand the Heat (story #42): the resistance itself is an Active Effect on the character.
+        if ( (spec.kind === "resist") && who ) await addResistance(who, ship, entry);
       }
     }
   }
-  return { cost, lines: lines.filter(Boolean), moveEffect };
+  // Cook provisions (story #42): a set provision is given now (Go Go Juice); a chosen one waits on buttons.
+  let provisionFor = [];
+  if ( a.provision && ship ) {
+    const ids = targetIds?.length ? targetIds : (targetId ? [targetId] : [actor?.id].filter(Boolean));
+    if ( a.provision.kind ) {
+      for ( const id of ids ) {
+        const res = await enqueue(() => giveProvision(a.provision.kind, { ship, cook: actor, crew: game.actors.get(id), double: !!a.provision.double, label: a.name }));
+        if ( res?.line ) lines.push(res.line);
+      }
+    } else provisionFor = ids;
+  }
+  return { cost, lines: lines.filter(Boolean), moveEffect, provisionFor };
 }
+
+/* -------------------------------------------- */
+/*  If You Can't Stand the Heat (story #42)      */
+/* -------------------------------------------- */
+// The ship effect ("resist", until the end of the ship's next turn) carries the timing; an Active Effect on the
+// character gives the damage resistance, so damage applied with applyDamage (Fire Mishaps) is halved. When the
+// ship effect is gone, the active GM deletes the Active Effect.
+
+async function addResistance(crew, ship, entry) {
+  const type = entry.damage ?? "fire";
+  const label = CONFIG.DND5E?.damageTypes?.[type]?.label ?? type;
+  await crew.createEmbeddedDocuments("ActiveEffect", [{
+    name: `${entry.label}: ${label} resistance`, img: "icons/svg/fire.svg",
+    changes: [{ key: "system.traits.dr.value", mode: CONST.ACTIVE_EFFECT_MODES.ADD, value: type }],
+    flags: { [MODULE_ID]: { fxShip: ship.uuid, fxId: entry.id } }
+  }]);
+}
+
+Hooks.on("updateActor", (ship, changes) => {
+  if ( !isActiveGM() || (ship.type !== "vehicle") ) return;
+  if ( !foundry.utils.hasProperty(changes, `flags.${MODULE_ID}.effects`) ) return;
+  const live = new Set(effectsOf(ship, "resist").map(e => e.id));
+  for ( const crew of game.actors ) {
+    if ( crew.type === "vehicle" ) continue;
+    const gone = crew.effects.filter(ae => { const f = ae.flags?.[MODULE_ID]; return (f?.fxShip === ship.uuid) && !live.has(f.fxId); });
+    if ( gone.length ) crew.deleteEmbeddedDocuments("ActiveEffect", gone.map(ae => ae.id));
+  }
+});
+
+/* -------------------------------------------- */
+/*  Cook provisions (story #42)                  */
+/* -------------------------------------------- */
+// Coffee: the crew member adds 1d4 to their next Station Check (a "check" effect, until the end of the encounter).
+// Comfort Food: temporary Hit Points equal to the Cook's PB + Constitution modifier (minimum 1).
+// Sugar Rush: the ship gains 1 Tempo. Doubled (Fresh Ingredients): 2d4, twice the temporary Hit Points, 2 Tempo.
+
+const comfortHp = (cook, double) => Math.max(1, pbOf(cook) + abMod(cook, "con")) * (double ? 2 : 1);
+
+/** Button labels for a provision card. */
+function provisionButtons(cook, double) {
+  return [
+    { op: "coffee", label: `Coffee (+${double ? "2d4" : "1d4"} on the next Station Check)` },
+    { op: "comfort", label: `Comfort Food (${comfortHp(cook, double)} temporary HP)` },
+    { op: "sugar", label: `Sugar Rush (+${double ? 2 : 1} Tempo)` }
+  ];
+}
+
+/** GM: give one provision. Returns { line, entry } (entry: the Coffee effect). */
+async function giveProvision(kind, { ship, cook, crew, double = false, label = "" }) {
+  const by = label ? `, ${label}` : "";
+  if ( kind === "coffee" ) {
+    if ( !crew ) return { line: "" };
+    const entry = await addEffectLocal(ship, { kind: "check", provision: "coffee", dice: double ? "2d4" : "1d4", label: `Coffee${by}`,
+      until: "encounter", once: true, crewId: crew.id, crewName: crew.name, byName: cook?.name ?? "" });
+    return { line: `${esc(crew.name)} gets <strong>Coffee</strong>${double ? " (doubled)" : ""}: +${entry.dice} on their next Station Check.`, entry };
+  }
+  if ( kind === "comfort" ) {
+    const line = await giveTemp(crew, comfortHp(cook, double), `Comfort Food${double ? ", doubled" : ""}${by}`);
+    return { line: line ?? "" };
+  }
+  if ( kind === "sugar" ) {
+    const n = double ? 2 : 1;
+    const who = crew ? `${esc(crew.name)} gets <strong>Sugar Rush</strong>${double ? " (doubled)" : ""}: ` : "";
+    const stop = noTempoGain(ship);
+    if ( stop ) return { line: `${who}${esc(stop.label)} stops the Tempo (${n} lost).` };
+    const st = getState(ship);
+    await setState(ship, { tempo: st.tempo + n });
+    return { line: `${who}${esc(shipLabel(ship))} gains ${n} Tempo (${st.tempo} → <strong>${st.tempo + n}</strong>).` };
+  }
+  return { line: "" };
+}
+
+/** Post the card on which the Cook picks a provision for one crew member. */
+async function postProvisionCard(ship, { a, cook, crew, userId, double = false, seconds = false, replaceId = null, intro = [] }) {
+  const title = (seconds === "second") ? `${a.name}: the second provision` : `${a.name}: a provision`;
+  const note = seconds === "second" ? `<p>The new provision replaces the first${replaceId ? " (an unused Coffee from it is removed)" : ""}.</p>`
+    : seconds ? "<p>Another provision follows at the start of the next round; it replaces this one.</p>" : "";
+  return postFxCard({ ship, kind: "prof-provision", users: userId ? [userId] : [],
+    speaker: cook ? ChatMessage.implementation.getSpeaker({ actor: cook }) : null,
+    data: { id: a.id, cookId: cook?.id ?? null, crewId: crew?.id ?? null, userId, double, seconds, replaceId },
+    html: `<div class="no-crew-card"><h3>${esc(title)}</h3>${intro.map(l => `<p>${l}</p>`).join("")}<p>Choose a provision for <strong>${esc(crew?.name ?? "the crew member")}</strong>${double ? " (doubled)" : ""}:</p>${note}
+      ${fxButtonsHtml(provisionButtons(cook, double))}</div>` });
+}
+
+registerFxButton("prof-provision", async (ship, { card, op }) => {
+  const d = card.data ?? {};
+  const a = PROF_BY_ID[d.id];
+  if ( !a || !["coffee", "comfort", "sugar"].includes(op) ) return { ok: false, error: "Unknown provision." };
+  const cook = game.actors.get(d.cookId) ?? null, crew = game.actors.get(d.crewId) ?? null;
+  const lines = [];
+  // Second Helpings: the second provision replaces the first; an unused Coffee from the first is removed.
+  if ( d.replaceId && effectsOf(ship, "check").some(e => e.id === d.replaceId) ) {
+    await removeEffectsLocal(ship, [d.replaceId]);
+    lines.push(`The first Coffee (unused) is replaced.`);
+  }
+  const res = await giveProvision(op, { ship, cook, crew, double: !!d.double, label: a.name });
+  if ( res.line ) lines.unshift(res.line);
+  // Second Helpings, first provision: another card at the start of the next round (now, outside an encounter).
+  if ( d.seconds === true ) {
+    const replaceId = res.entry?.id ?? null;
+    if ( combatFor(ship) ) {
+      await addEffectLocal(ship, { kind: "seconds", profId: a.id, label: a.name, until: "encounter", crewId: crew?.id ?? null, crewName: crew?.name ?? "",
+        cookId: cook?.id ?? null, userId: d.userId ?? null, replaceId, byName: cook?.name ?? "" });
+      lines.push(`The second provision comes at the start of the next round.`);
+    } else {
+      await postProvisionCard(ship, { a, cook, crew, userId: d.userId, seconds: "second", replaceId,
+        intro: ["Outside an encounter there are no rounds: the second provision is ready now."] });
+    }
+  }
+  return { ok: true, line: lines.join(" ") };
+});
+
+// Second Helpings: when the round changes, post the card for the second provision.
+Hooks.on("updateCombat", (combat, changes, options) => {
+  if ( !isActiveGM() || !combat.started || !("round" in changes) || (options?.direction === -1) ) return;
+  const ships = new Map();
+  for ( const cb of combat.combatants ) {
+    const s = cb.token?.actor ?? cb.actor;
+    if ( s?.type === "vehicle" ) ships.set(s.uuid, s);
+  }
+  for ( const ship of ships.values() ) {
+    const list = effectsOf(ship, "seconds").filter(e => (e.round == null) || (Number(e.round) < Number(combat.round)));
+    if ( !list.length ) continue;
+    enqueue(async () => {
+      await removeEffectsLocal(ship, list.map(e => e.id));
+      for ( const e of list ) {
+        const a = PROF_BY_ID[e.profId];
+        if ( !a ) continue;
+        await postProvisionCard(ship, { a, cook: game.actors.get(e.cookId) ?? null, crew: game.actors.get(e.crewId) ?? null,
+          userId: e.userId ?? null, seconds: "second", replaceId: e.replaceId ?? null });
+      }
+    });
+  }
+});
 
 /**
  * An effect value: a number, "pb" (the user's Proficiency Bonus) or { ab, pb } (one of the user's ability
  * modifiers, plus the Proficiency Bonus when pb is set).
  */
 const fxValue = (v, actor) => (typeof v === "number") ? v : (v === "pb") ? pbOf(actor)
-  : v?.ab ? abMod(actor, v.ab) + (v.pb ? pbOf(actor) : 0) : 0;
+  : v?.ab ? abMod(actor, v.ab) + (v.pb ? pbOf(actor) : 0)
+  : (typeof v?.pb === "number") ? v.pb * pbOf(actor) : 0;   // { pb: 2 }: twice the PB (Loose Bolt)
 const shipLabel = ship => ship?.token?.name ?? ship?.name ?? "The ship";
 
 /* -------------------------------------------- */
@@ -438,7 +592,7 @@ Hooks.on("createChatMessage", message => {
       });
       return;
     }
-    const { cost, lines, moveEffect } = await applySuccess(a, actor, ship, f.targetId, f.targetIds ?? []);
+    const { cost, lines, moveEffect, provisionFor } = await applySuccess(a, actor, ship, f.targetId, f.targetIds ?? []);
     const bits = [`success, +${cost.tempoGain} Tempo`];
     if ( nat === 20 ) { cost.tempoGain += 1; bits.push("natural 20, +1 Tempo"); }
     await applyCost(scene, cost, { actor, ship, label: `${a.name}: ${roll.total} vs DC ${dc} (${bits.join("; ")})` });
@@ -472,8 +626,16 @@ Hooks.on("createChatMessage", message => {
           ${fxButtonsHtml([{ op: "go", label: `Move to ${goTo.name}` }])}</div>` });
       return;
     }
+    // Cook provisions picked with buttons (story #42): one card per crew member.
+    if ( provisionFor?.length && ship ) {
+      for ( const [i, id] of provisionFor.entries() ) {
+        await postProvisionCard(ship, { a, cook: actor, crew: game.actors.get(id), userId, double: !!a.provision.double,
+          seconds: !!a.provision.seconds, intro: i === 0 ? lines : [] });
+      }
+      return;
+    }
     // Timed effects need a ship actor; without one (a bridge run from drawings) they are left to the table.
-    const rest = (automated(a) && (ship || !(a.fx || a.enemy))) ? "" : `<p><strong>Apply:</strong> ${esc(a.text)}</p>`;
+    const rest = (automated(a) && (ship || !(a.fx || a.enemy || a.provision))) ? "" : `<p><strong>Apply:</strong> ${esc(a.text)}</p>`;
     if ( !lines.length && !rest ) return;  // the cost card already says everything
     await ChatMessage.implementation.create({
       content: `<div class="no-crew-card"><h3>${esc(a.name)}</h3>${lines.map(l => `<p>${l}</p>`).join("")}${rest}</div>`,
