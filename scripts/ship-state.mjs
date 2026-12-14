@@ -928,7 +928,7 @@ async function steer(actor, tokenDoc, move, { free = false } = {}) {
   }
   // Undo (John, 2026-12-13): each paid move this turn is kept on the token so the helm can take it back.
   const undo = (tokenDoc && !free) ? [...helmUndoStack(tokenDoc), { x: tokenDoc._source.x, y: tokenDoc._source.y,
-    rotation: tokenDoc._source.rotation ?? 0, speed: st.speed, bands: st.bands, facings: st.facings, move }] : null;
+    rotation: tokenDoc._source.rotation ?? 0, speed: st.speed, bands: st.bands, facings: st.facings, move, after: lastActId() }] : null;
   const undoFlag = undo ? { [`flags.${MODULE_ID}.helmUndo`]: { turn: helmTurnKey(), moves: undo.slice(-12) } } : {};
   if ( tokenDoc ) {
     const scene = tokenDoc.parent;
@@ -966,10 +966,24 @@ function helmTurnKey() {
   return c ? `${c.id}.${c.round}.${c.turn}` : "free";
 }
 
-/** This turn's undoable moves for a ship token, oldest first. */
+/**
+ * The newest chat message that records something done at the table, leaving out the helm's own Undo lines.
+ * Every action, roll and attack posts one, so a move is undoable only while this hasn't changed since it.
+ */
+function lastActId() {
+  const msgs = game.messages.contents;
+  for ( let i = msgs.length - 1; i >= 0; i-- ) if ( !msgs[i].getFlag(MODULE_ID, "helmUndo") ) return msgs[i].id;
+  return null;
+}
+
+/**
+ * This turn's undoable moves for a ship token, oldest first (John, 2026-12-13): only until someone else acts.
+ * Once any action, roll or attack is posted after the last move, nothing can be undone.
+ */
 export function helmUndoStack(tokenDoc) {
   const u = tokenDoc?.getFlag?.(MODULE_ID, "helmUndo");
-  return (u && (u.turn === helmTurnKey()) && Array.isArray(u.moves)) ? u.moves : [];
+  if ( !u || (u.turn !== helmTurnKey()) || !Array.isArray(u.moves) || !u.moves.length ) return [];
+  return (u.moves.at(-1).after === lastActId()) ? u.moves : [];
 }
 
 /** Take back the last helm move this turn: position, facing and the Speed, hex and facing counts it used. */
@@ -986,7 +1000,7 @@ async function undoSteer(actor, tokenDoc) {
   const what = { forward: "forward one hex", left: "the left turn", right: "the right turn" }[last.move] ?? "the move";
   await ChatMessage.implementation.create({
     content: `<div class="no-crew-card"><p><strong>${foundry.utils.escapeHTML(tokenDoc.name)}:</strong> Helm undid ${what}. Speed back to ${last.speed}.</p></div>`,
-    speaker: { alias: "Helm" }, flags: { [MODULE_ID]: { crewResult: true } }
+    speaker: { alias: "Helm" }, flags: { [MODULE_ID]: { crewResult: true, helmUndo: true } }
   });
   return { ok: true };
 }

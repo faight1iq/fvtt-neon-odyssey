@@ -357,7 +357,7 @@ class ShipHud {
           ${moveBtn("forward", "fa-angles-up", "Forward one hex", nextForwardCost(st.bands))}
           ${moveBtn("right", "fa-rotate-right", "Turn right one facing", nextFacingCost(st.facings))}
           ${(() => { const n = helmUndoStack(t).length; return `<button type="button" class="nsh-move nsh-mv-undo" data-nsh="undoSteer" ${n ? "" : "disabled"}
-            data-tooltip="Undo the last move this turn${n ? ` (${n} to undo)` : " (none yet)"}"><i class="fa-solid fa-arrow-rotate-left"></i></button>`; })()}
+            data-tooltip="Undo the last move${n ? ` (${n} to undo)` : " (nothing to undo: no move yet, or someone has acted since)"}"><i class="fa-solid fa-arrow-rotate-left"></i></button>`; })()}
         </div>` : ""}
         ${actions.length ? `<div class="nsh-actions" style="grid-template-columns: repeat(${Math.min(ACTION_COLUMNS, actions.length)}, 48px)">${actions.map(actionBtn).join("")}</div>` : ""}
         ${abilityRows}
@@ -604,6 +604,8 @@ Hooks.on("refreshToken", token => { if ( token.document === ShipHud.tokenDoc ) S
 window.addEventListener("resize", () => ShipHud.position());
 Hooks.on("deleteToken", doc => ShipHud.close(doc));
 Hooks.on("updateToken", doc => { if ( doc === ShipHud.tokenDoc ) ShipHud.render(); });
+// Undo stays open only until someone else acts, and every action posts a chat message.
+Hooks.on("createChatMessage", () => { if ( ShipHud.tokenDoc ) ShipHud.render(); });
 
 // Re-render when the ship, its crew or their role items change.
 const touchesHud = actor => {
