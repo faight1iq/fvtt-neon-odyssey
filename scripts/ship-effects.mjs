@@ -34,6 +34,11 @@
  *            "offline" the holder's `systems` are offline
  *            "noGain"  the holder gains no Tempo (only once its turn has started: `started`)
  *            "noReact" the holder can't take Reactions
+ *   (story #41, Engineer and Medic)
+ *            "strainCut" the next time the holder's Strain would rise, it rises `value` less (applied in setState)
+ *            "notYet"  the crew member crewId drops to 1 Hit Point instead of 0, once
+ *            "regen"   at the start of each of the holder's turns the crew member crewId regains `value` Hit Points;
+ *                      `charges` turns are left (Auto-Doc, proficiency-run.mjs)
  *   until    "shipTurn"   ends at the start of the turn of the ship whose actor uuid is turnOf
  *            "endTurn"    ends at the end of the next turn of the ship whose actor uuid is turnOf (marked
  *                         `started` when that turn starts)
@@ -176,6 +181,9 @@ export function describeEffect(e) {
     case "offline": what = `${esc(e.sysLabel ?? (e.systems ?? []).join(", "))} offline`; break;
     case "noGain": what = `gains no Tempo during its next turn${e.started ? " (now)" : ""}`; break;
     case "noReact": what = "can't take Reactions"; break;
+    case "strainCut": what = `the next Strain it gains is reduced by ${v || 1}`; break;
+    case "notYet": what = `the next time ${esc(e.crewName ?? "the crew member")} would drop to 0 Hit Points, they drop to 1 instead`; break;
+    case "regen": what = `${esc(e.crewName ?? "a crew member")} regains ${v} Hit Points at the start of each of its turns (${Number(e.charges) || 0} turn${Number(e.charges) === 1 ? "" : "s"} left)`; break;
     case "turn": what = "one facing change without spending Speed"; break;
     case "move": what = "one hex forward at any time (button on its chat card)"; break;
     case "halve": what = "the next hit on it deals half damage"; break;
@@ -184,7 +192,7 @@ export function describeEffect(e) {
     case "hunter": what = `can move 1 hex toward or away from ${esc(e.targetName ?? "that ship")} each time it moves${e.charges ? ` (${e.charges} ready)` : ""}`; break;
     default: what = esc(e.kind);
   }
-  return `<strong>${esc(e.label ?? e.kind)}</strong>: ${what}, ${UNTIL_LABEL[e.until] ?? "until used"}${e.once && !["check", "tempo", "atk", "dmg", "dmgDie", "crit", "dr", "decoy", "hardLock"].includes(e.kind) ? " (once)" : ""}`;
+  return `<strong>${esc(e.label ?? e.kind)}</strong>: ${what}, ${UNTIL_LABEL[e.until] ?? "until used"}${e.once && !["check", "tempo", "atk", "dmg", "dmgDie", "crit", "dr", "decoy", "hardLock", "strainCut", "notYet"].includes(e.kind) ? " (once)" : ""}`;
 }
 
 /* -------------------------------------------- */
@@ -341,6 +349,28 @@ Hooks.on("dnd5e.postBuildD20TestRollConfig", (process, config) => {
   spendEffects(ship, fx.ids);
 });
 
+// Not Yet, You Don't! (story #41): a crew member who would drop to 0 Hit Points drops to 1 instead, once. Runs on
+// the client making the change; the effect is used up through the active GM.
+Hooks.on("preUpdateActor", (actor, changes) => {
+  if ( !actor || (actor.type === "vehicle") ) return;
+  const KEY = "system.attributes.hp.value";
+  const flat = KEY in changes;
+  const next = flat ? changes[KEY] : foundry.utils.getProperty(changes, KEY);
+  if ( (next === undefined) || (Number(next) > 0) ) return;
+  if ( !((Number(actor.system?.attributes?.hp?.value) || 0) > 0) ) return;
+  const ships = shipsInPlay([shipForCrew(actor)]);
+  let ship = null, e = null;
+  for ( const s of ships ) {
+    e = effectsOf(s, "notYet").find(x => x.crewId === actor.id);
+    if ( e ) { ship = s; break; }
+  }
+  if ( !e ) return;
+  if ( flat ) changes[KEY] = 1;
+  else foundry.utils.setProperty(changes, KEY, 1);
+  spendEffects(ship, [e.id]);
+  card(ship, `<p><strong>${esc(e.label)}</strong>${e.byName ? ` (${esc(e.byName)})` : ""}: ${esc(actor.name)} would drop to 0 Hit Points and drops to <strong>1</strong> instead.</p>`);
+});
+
 /* -------------------------------------------- */
 /*  Effects the GM applies                      */
 /* -------------------------------------------- */
@@ -383,8 +413,8 @@ async function payTempoLocal(ship, n, why) {
   const st = getState(ship);
   const short = st.tempo < n;
   const tempo = short ? st.tempo : st.tempo - n;
-  const strain = st.strain + (short ? 2 * n : 0);
-  await setState(ship, { tempo, strain });
+  await setState(ship, { tempo, strain: st.strain + (short ? 2 * n : 0) });
+  const strain = getState(ship).strain;   // Spot the Spark may have cut the rise
   let mish = "";
   if ( strain > st.strain ) mish = await (await import("./ship-state.mjs")).strainAlerts(ship, st.strain, strain);
   return `${esc(why)}: ${short ? `out of Tempo, +${2 * n} Strain (${st.strain} → ${strain})` : `−${n} Tempo (${st.tempo} → ${tempo})`}.${mish}`;

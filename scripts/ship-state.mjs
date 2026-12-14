@@ -78,12 +78,33 @@ export const mustManeuver = actor => inCombat(actor) && !getState(actor).helm;
 /** Whether a ship has ever had its state written (old ships keep using the bridge drawings until then). */
 export const hasState = actor => !!actor?.flags?.[MODULE_ID]?.state;
 
-/** Write part of the state (GM). */
+/**
+ * Write part of the state (GM). Spot the Spark (story #41, kind "strainCut"): the next time Strain would rise,
+ * the rise is reduced by the effect's value and the effect is used up, in the same update. The HUD arrows pass
+ * { manual: true } and skip it.
+ */
 export async function setState(actor, patch, options = {}) {
   if ( !actor ) return;
-  const next = { ...getState(actor), ...patch };
+  const { manual = false, ...opts } = options;
+  const before = getState(actor);
+  const next = { ...before, ...patch };
   for ( const k of Object.keys(next) ) next[k] = Math.max(0, Math.trunc(Number(next[k]) || 0));
-  await actor.update({ [`flags.${MODULE_ID}.state`]: next }, options);
+  const upd = { [`flags.${MODULE_ID}.state`]: next };
+  let cut = null;
+  if ( !manual && (next.strain > before.strain) ) {
+    const e = effectsOf(actor, "strainCut")[0];
+    if ( e ) {
+      const after = Math.max(before.strain, next.strain - (Number(e.value) || 1));
+      cut = { e, from: next.strain, to: after };
+      next.strain = after;
+      upd[`flags.${MODULE_ID}.effects`] = effectsOf(actor).filter(x => x.id !== e.id);
+    }
+  }
+  await actor.update(upd, opts);
+  if ( cut ) {
+    const name = foundry.utils.escapeHTML(actor.token?.name ?? actor.name);
+    await card(actor, `<p><strong>${foundry.utils.escapeHTML(cut.e.label)}</strong>${cut.e.byName ? ` (${foundry.utils.escapeHTML(cut.e.byName)})` : ""}: ${name} gains ${cut.to - before.strain} Strain instead of ${cut.from - before.strain} (Strain ${before.strain} → ${cut.to}).</p>`);
+  }
 }
 
 /** A new round of maneuvering (Maneuver, or the GM's refill): Speed back to full, no hexes or facings spent. */
@@ -443,8 +464,8 @@ export async function applyHit(actor, { damage = 0, size = "Tiny", crit = false,
   const dr = await reduceDamageLocal(actor, rolled);
   const soak = await soakAblative(actor, dr.damage);   // the Ablative field takes damage first (John, 2026-12-13)
   damage = soak.damage;
-  const after = st.strain + Math.max(0, damage);
-  await setState(actor, { strain: after });
+  await setState(actor, { strain: st.strain + Math.max(0, damage) });
+  const after = getState(actor).strain;   // Spot the Spark may have cut the rise
   const name = tokenDoc?.name ?? actor.name;
   const lines = [`<strong>${foundry.utils.escapeHTML(weapon)}</strong>${attacker ? ` from ${foundry.utils.escapeHTML(attacker)}` : ""}: ${rolled} damage${crit ? " (critical)" : ""}${dr.line ? `. ${dr.line}` : ""}${soak.line ? `. ${soak.line} ${damage} gets through` : ""} → Strain ${st.strain} → ${after}.`];
 
@@ -844,7 +865,7 @@ async function adjust(actor, stat, delta) {
   const before = st[stat];
   const after = Math.max(0, before + delta);
   if ( after === before ) return { ok: true };
-  await setState(actor, { [stat]: after });
+  await setState(actor, { [stat]: after }, { manual: true });
   if ( stat === "strain" && after > before ) {
     const alert = await strainAlerts(actor, before, after);
     if ( alert ) await card(actor, `<h3>Strain ${before} → ${after}</h3>${alert}`);
@@ -1191,8 +1212,8 @@ async function payReaction(ship, kind, ready) {
   // Short of Tempo: 2 Strain per Tempo instead (checked again here; Tempo may have changed while asking).
   const short = st.tempo < r.tempo;
   const tempo = short ? st.tempo : st.tempo - r.tempo;
-  const after = st.strain + r.strain + (short ? 2 * r.tempo : 0);
-  await setState(ship, { tempo, strain: after });
+  await setState(ship, { tempo, strain: st.strain + r.strain + (short ? 2 * r.tempo : 0) });
+  const after = getState(ship).strain;   // Spot the Spark may have cut the rise
   await markSlot(ship, ready.key, "reaction", true, r.name);
   const mish = (after > st.strain) ? await strainMishap(ship, st.strain, after) : "";
   return `${r.name} (${reactionCost(r, short)}): ${short ? "" : `Tempo ${st.tempo} → ${tempo}${after !== st.strain ? ", " : ""}`}${after !== st.strain ? `Strain ${st.strain} → ${after}` : ""}.${mish}`;
@@ -1280,11 +1301,11 @@ async function ewEffect(target, data) {
   const st = getState(target);
   let line;
   if ( data.effect === "strain" ) {
-    const after = st.strain + amount;
-    await setState(target, { strain: after });
+    await setState(target, { strain: st.strain + amount });
+    const after = getState(target).strain;   // Spot the Spark may have cut the rise
     const mish = await strainMishap(target, st.strain, after);
     await syncDisabled(target);
-    line = `${name} gains ${amount} Strain: ${st.strain} → ${after}.${mish}`;
+    line = `${name} gains ${after - st.strain} Strain: ${st.strain} → ${after}.${mish}`;
   } else if ( data.effect === "tempo" ) {
     const after = Math.max(0, st.tempo - amount);
     await setState(target, { tempo: after });

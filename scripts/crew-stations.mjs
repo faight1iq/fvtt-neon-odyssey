@@ -619,7 +619,7 @@ export async function syncShipDrawings(actor) {
     const onDisplay = shipActor(scene);
     if ( onDisplay && (baseActor(onDisplay) === base) ) {
       if ( !hasState(onDisplay) ) {
-        await setState(onDisplay, { tempo: readDrawing(scene, "tempo") ?? 0, strain: readDrawing(scene, "strain") ?? 0 });
+        await setState(onDisplay, { tempo: readDrawing(scene, "tempo") ?? 0, strain: readDrawing(scene, "strain") ?? 0 }, { manual: true });
         continue;   // the update comes back here through updateActor
       }
       const st = getState(onDisplay);
@@ -1055,7 +1055,10 @@ export async function applyCost(scene, cost, { actor, label, ship } = {}) {
   tempo = Math.max(0, tempo);
 
   if ( ship ) {
-    if ( (tempo !== tempo0) || (strain !== strain0) ) await setState(ship, { tempo, strain });
+    if ( (tempo !== tempo0) || (strain !== strain0) ) {
+      await setState(ship, { tempo, strain });
+      strain = getState(ship).strain;   // Spot the Spark (story #41) may have cut the rise
+    }
   } else {
     if ( tempo !== tempo0 ) await statDrawing(scene, "Tempo").update({ text: String(tempo) });
     if ( strain !== strain0 ) await statDrawing(scene, "Strain").update({ text: String(strain) });

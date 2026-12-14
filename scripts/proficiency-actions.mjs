@@ -10,7 +10,7 @@
  * happens; on a failure only the Bonus Action is spent (no Strain).
  *
  * What the module applies by itself: Tempo, Strain, healing, temporary Hit Points, Comfort Food, Speed, and (story
- * #39, #40) timed ship effects (scripts/ship-effects.mjs) and enemy-ship effects chosen with buttons on the result card.
+ * #39, #40, #41) timed ship effects (scripts/ship-effects.mjs) and enemy-ship effects chosen with buttons on the result card.
  * Any effect an entry doesn't cover yet (entries marked more, or with none of the fields below) is posted on the
  * result card for the table to apply.
  *
@@ -33,7 +33,10 @@
  *            the user's PB when pb is set). who: "target" (the crew member picked), "targets" (one effect each),
  *            "self" (only the user's own rolls: the Gunner's "your next attack"). actions: Tempo discounts for any
  *            of these station actions. attack: a damage bonus that is used up by the next attack, hit or miss.
- *            button: post a chat card button that uses it (kind move).
+ *            button: post a chat card button that uses it (kind move). charges: how many times it works (regen:
+ *            the ship's next ten turns, one minute).
+ *   injured  the crew member picked must be below their maximum Hit Points
+ *   goTo     the success card has a button that moves the user's bridge token next to the crew member picked
  *   enemy    the success card has one button per enemy ship; the handler in proficiency-run.mjs applies the effect
  *            to the one picked: bluff, seen, status, feint, chicken, hunter, noGain, triangulate, ghost, hardLock,
  *            fakeLock, warn
@@ -111,21 +114,21 @@ export const PROF_ACTIONS = [
   A("engineer", "his", "NOpaEngVintage00", "Vintage Parts", "They stopped making these. You didn't stop keeping them.", "Gain 1 Tempo and reduce Strain by 2.", { strain: 2 }),
   A("engineer", "ins", "NOpaEngListenHer", "Listen to Her", "You can feel what the ship needs.", "Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).", { strain: { ab: "wis", min: 1 } }),
   A("engineer", "inv", "NOpaEngRootCause", "Root Cause", "Fix the problem, not the symptom.", "Gain 1 Tempo and reduce Strain by your Intelligence modifier + 1.", { strain: { ab: "int", min: 0, plus: 1 } }),
-  A("engineer", "prc", "NOpaEngSpark0000", "Spot the Spark", "You catch it before it catches.", "Gain 1 Tempo, reduce Strain by 1, and the next Strain the ship would gain this round is reduced by 1.", { strain: 1 , more: true}),
+  A("engineer", "prc", "NOpaEngSpark0000", "Spot the Spark", "You catch it before it catches.", "Gain 1 Tempo, reduce Strain by 1, and the next Strain the ship would gain this round is reduced by 1.", { strain: 1, fx: [{ kind: "strainCut", value: 1, until: "round", once: true }] }),
   A("engineer", "per", "NOpaEngSweetTalk", "Sweet Talk the Reactor", "\"Come on, baby. Just a little more.\"", "Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1).", { strain: { ab: "cha", min: 1 } }),
-  A("engineer", "slt", "NOpaEngHotSwap00", "Hot Swap", "You reroute power with the panel still live.", "Gain 1 Tempo, reduce Strain by 1, and the next weapon hit from this ship this round deals extra damage equal to your PB.", { strain: 1 , more: true}),
-  A("engineer", "technologytoolkit", "NOpaEngOverclock", "Overclock", "", "Gain 1 Tempo; the next weapon hit from this ship this round deals extra damage equal to your PB, and the ship gains 1 Strain.", { strain: -1 , more: true}),
+  A("engineer", "slt", "NOpaEngHotSwap00", "Hot Swap", "You reroute power with the panel still live.", "Gain 1 Tempo, reduce Strain by 1, and the next weapon hit from this ship this round deals extra damage equal to your PB.", { strain: 1, fx: [{ kind: "dmg", value: "pb", until: "round", once: true }] }),
+  A("engineer", "technologytoolkit", "NOpaEngOverclock", "Overclock", "", "Gain 1 Tempo; the next weapon hit from this ship this round deals extra damage equal to your PB, and the ship gains 1 Strain.", { strain: -1, fx: [{ kind: "dmg", value: "pb", until: "round", once: true }] }),
   // Medic
   A("medic", "computerinterface", "NOpaMedBiomon000", "Biomonitor", "", "Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Intelligence modifier.", { thp: { who: "one", pb: true, ab: "int" } }),
   A("medic", "his", "NOpaMedRecords00", "Field Records", "You've treated this injury before, in a worse place.", "Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Intelligence modifier.", { thp: { who: "one", pb: true, ab: "int" } }),
   A("medic", "ins", "NOpaMedBedside00", "Bedside Manner", "Steady voice, steady hands.", "Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Wisdom modifier.", { thp: { who: "one", pb: true, ab: "wis" } }),
   A("medic", "inv", "NOpaMedDiagnosis", "Diagnosis", "It isn't what it looks like.", "Gain 1 Tempo; one crew member gains temporary Hit Points equal to your Intelligence modifier + PB.", { thp: { who: "one", pb: true, ab: "int" } }),
-  A("medic", "med", "NOpaMedPressure0", "Put Pressure on It, I'll Be Right There!", "You shout the instructions over the comm and run.", "Gain 1 Tempo; one injured crew member anywhere aboard regains 1 Hit Point, and you can move to that crew member's location as a free action.", { heal: { who: "one", flat: 1 } , more: true}),
+  A("medic", "med", "NOpaMedPressure0", "Put Pressure on It, I'll Be Right There!", "You shout the instructions over the comm and run.", "Gain 1 Tempo; one injured crew member anywhere aboard regains 1 Hit Point, and you can move to that crew member's location as a free action.", { heal: { who: "one", flat: 1 }, injured: true, goTo: true }),
   A("medic", "nat", "NOpaMedRemedy000", "Home Remedy", "Something from the hydroponics bay.", "Gain 1 Tempo, and one crew member regains Hit Points equal to your Wisdom modifier + PB.", { heal: { who: "one", pb: true, ab: "wis" } }),
   A("medic", "prc", "NOpaMedBleeder00", "Spot the Bleeder", "", "Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Wisdom modifier.", { thp: { who: "one", pb: true, ab: "wis" } }),
-  A("medic", "per", "NOpaMedCalmDown0", "Calm Down", "Breathe. Again.", "Gain 1 Tempo; one crew member adds your Charisma modifier to their next Station Check this round."),
-  A("medic", "rel", "NOpaMedNotYet000", "Not Yet, You Don't!", "", "Gain 1 Tempo; choose a crew member. The next time they would drop to 0 Hit Points before your next turn, they drop to 1 instead."),
-  A("medic", "technologytoolkit", "NOpaMedAutoDoc00", "Auto-Doc", "You hook a crew member to the auto-doc.", "Gain 1 Tempo; at the start of each of the ship's turns for the next minute, they regain Hit Points equal to your PB."),
+  A("medic", "per", "NOpaMedCalmDown0", "Calm Down", "Breathe. Again.", "Gain 1 Tempo; one crew member adds your Charisma modifier to their next Station Check this round.", { crew: 1, fx: [{ kind: "check", value: { ab: "cha" }, who: "target", until: "round", once: true }] }),
+  A("medic", "rel", "NOpaMedNotYet000", "Not Yet, You Don't!", "", "Gain 1 Tempo; choose a crew member. The next time they would drop to 0 Hit Points before your next turn, they drop to 1 instead.", { crew: 1, fx: [{ kind: "notYet", who: "target", until: "shipTurn", once: true }] }),
+  A("medic", "technologytoolkit", "NOpaMedAutoDoc00", "Auto-Doc", "You hook a crew member to the auto-doc.", "Gain 1 Tempo; at the start of each of the ship's turns for the next minute, they regain Hit Points equal to your PB.", { crew: 1, fx: [{ kind: "regen", value: "pb", who: "target", until: "encounter", charges: 10 }] }),
   // Cook
   A("cook", "ath", "NOpaCookHeat0000", "If You Can't Stand the Heat", "Kitchens are hot, sweaty places of suffering, and you thrive there.", "Gain 1 Tempo, and you are fire resistant until the end of your next turn."),
   A("cook", "his", "NOpaCookGrandma0", "Grandmother's Recipe", "Some meals are older than the ship.", "Gain 2 Tempo.", { tempo: 2 }),

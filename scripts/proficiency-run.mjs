@@ -8,6 +8,8 @@
  * - The active GM reads the roll: on a success it adds the Tempo, removes the Strain, applies healing,
  *   temporary Hit Points, Comfort Food and extra Speed, puts timed effects on the ship (story #39,
  *   ship-effects.mjs), and posts a card with buttons when an enemy ship must be chosen or a move waits for later.
+ *   (Story #41) Auto-Doc heals at the start of each of the ship's turns; Put Pressure on It has a button that
+ *   moves the Medic's bridge token to the crew member healed.
  *   Anything an entry doesn't cover is posted for the table. On a failure only the Bonus Action is spent (no
  *   Strain). A natural 20 adds 1 Tempo, as on any ability check.
  */
@@ -15,7 +17,7 @@ import { PROF_BY_ID, PROF_SKILL_LABELS, PROF_TOOLS, automated } from "./proficie
 import { actionShip, applyCost, shipActor } from "./crew-stations.mjs";
 import { getState, setState, crewOf, baseActor, usesOwnStats, request, enqueue, activeMishaps, SYSTEM_LABELS } from "./ship-state.mjs";
 import { addEffectLocal, describeEffect, postFxCard, fxButtonsHtml, registerFxButton, enemyTokens, tokenOf, crewUsers,
-  card as fxCard, UNTIL_LABEL, postGhostCard } from "./ship-effects.mjs";
+  card as fxCard, UNTIL_LABEL, postGhostCard, combatFor, effectsOf, updateEffectLocal, removeEffectsLocal } from "./ship-effects.mjs";
 
 const MODULE_ID = "fvtt-neon-odyssey";
 const MIN_DC = 8;
@@ -72,8 +74,13 @@ Hooks.on("dnd5e.postUseActivity", async activity => {
   let targetIds = [];
   const n = crewToPick(a);
   if ( n ) {
-    const crew = ship ? crewActors(ship) : [];
+    let crew = ship ? crewActors(ship) : [];
     if ( !crew.some(c => c.id === actor.id) ) crew.unshift(actor);
+    // Put Pressure on It (story #41): only an injured crew member.
+    if ( a.injured ) {
+      crew = crew.filter(c => { const hp = c.system?.attributes?.hp ?? {}; return (Number(hp.value) || 0) < (Number(hp.effectiveMax ?? hp.max) || 0); });
+      if ( !crew.length ) return ui.notifications.warn(`${a.name}: no crew member is injured.`);
+    }
     const hpText = c => { const hp = c.system?.attributes?.hp ?? {}; return `HP ${hp.value ?? "?"}/${hp.max ?? "?"}${hp.temp ? `, temp ${hp.temp}` : ""}`; };
     if ( n === 1 ) {
       const opts = crew.map(c => `<option value="${c.id}">${esc(c.name)} (${hpText(c)})</option>`).join("");
@@ -186,10 +193,17 @@ async function applySuccess(a, actor, ship, targetId, targetIds = []) {
       if ( spec.action ) base.action = spec.action;
       if ( spec.actions ) base.actions = [...spec.actions];
       if ( spec.attack ) base.attack = true;
+      if ( spec.charges ) base.charges = spec.charges;
       const whoList = spec.who === "target" ? ids.slice(0, 1) : (spec.who === "targets" ? ids
         : ((spec.who === "self") && actor && (actor.type !== "vehicle")) ? [actor.id] : [null]);
       for ( const id of whoList ) {
         const who = id ? game.actors.get(id) : null;
+        // Auto-Doc outside an encounter: the ship takes no turns, so the whole minute of healing happens now.
+        if ( (spec.kind === "regen") && !combatFor(ship) ) {
+          const n = (Number(base.value) || 0) * (Number(base.charges) || 1);
+          lines.push(await heal(who ?? actor, n, `${a.name}, one minute outside an encounter: ${base.charges} × ${base.value}`));
+          continue;
+        }
         const entry = await enqueue(() => addEffectLocal(ship, { ...base, ...(who ? { crewId: who.id, crewName: who.name } : {}) }));
         if ( !entry?.id ) continue;
         lines.push(`${esc(shipLabel(ship))}: ${describeEffect(entry)}.`);
@@ -313,6 +327,56 @@ registerFxButton("prof-enemy", async (ship, { card, arg }) => {
   return { ok: true, line: res.line };
 });
 
+// Put Pressure on It, I'll Be Right There! (story #41): move the Medic's token on the ship's bridge scene to the
+// first free grid space beside the crew member's token (right, left, below, above, then the diagonals).
+registerFxButton("prof-goto", async (ship, { card }) => {
+  const d = card.data ?? {};
+  const medic = game.actors.get(d.actorId), target = game.actors.get(d.targetId);
+  if ( !medic || !target ) return { ok: false, error: "That crew member is gone." };
+  const { bridgeOf } = await import("./ship-hud.mjs");
+  const scenes = [bridgeOf(ship), canvas.scene, ...game.scenes].filter(Boolean);
+  const isCrewTok = (t, id) => (t.actorId === id) && !t.getFlag(MODULE_ID, "mishapEntry");
+  const scene = scenes.find(s => s.tokens.some(t => isCrewTok(t, medic.id)) && s.tokens.some(t => isCrewTok(t, target.id)));
+  if ( !scene ) return { ok: false, error: `${medic.name} and ${target.name} need tokens on the same scene (the ship's bridge).` };
+  const me = scene.tokens.find(t => isCrewTok(t, medic.id)), them = scene.tokens.find(t => isCrewTok(t, target.id));
+  const g = scene.grid.size, dims = scene.dimensions;
+  const w = me.width * g, h = me.height * g;
+  const tw = them.width * g, th = them.height * g;
+  const spots = [[tw, 0], [-w, 0], [0, th], [0, -h], [tw, th], [-w, th], [tw, -h], [-w, -h]].map(([dx, dy]) => ({ x: them.x + dx, y: them.y + dy }));
+  const overlaps = p => scene.tokens.some(t => (t.id !== me.id) && !t.hidden && (t.actor?.type !== "vehicle")
+    && (p.x < t.x + t.width * g) && (t.x < p.x + w) && (p.y < t.y + t.height * g) && (t.y < p.y + h));
+  const inside = p => (p.x >= dims.sceneX) && (p.y >= dims.sceneY) && (p.x + w <= dims.sceneX + dims.sceneWidth) && (p.y + h <= dims.sceneY + dims.sceneHeight);
+  const spot = spots.find(p => inside(p) && !overlaps(p)) ?? spots.find(inside);
+  if ( !spot ) return { ok: false, error: `No room beside ${target.name}.` };
+  await me.update({ x: Math.round(spot.x), y: Math.round(spot.y) });
+  return { ok: true, line: `${esc(me.name)} moves to ${esc(them.name)} (${esc(d.label ?? "free action")}).` };
+});
+
+// Auto-Doc (story #41, kind "regen"): at the start of each of the ship's turns, the crew member regains Hit
+// Points; the effect ends after its last turn (one minute: ten turns).
+let regenDone = null;
+Hooks.on("updateCombat", (combat, changes, options) => {
+  if ( !isActiveGM() || !combat.started || (options?.direction === -1) ) return;
+  if ( !("turn" in changes) && !("round" in changes) ) return;
+  const ship = combat.combatant ? (combat.combatant.token?.actor ?? combat.combatant.actor) : null;
+  if ( (ship?.type !== "vehicle") || !effectsOf(ship, "regen").length ) return;
+  const key = `${combat.id}.${combat.round}.${combat.turn}`;
+  if ( regenDone === key ) return;
+  regenDone = key;
+  enqueue(async () => {
+    const lines = [];
+    for ( const e of effectsOf(ship, "regen") ) {
+      const who = game.actors.get(e.crewId);
+      const left = (Number(e.charges) || 1) - 1;
+      if ( who ) lines.push(await heal(who, Number(e.value) || 0, `${e.label}${e.byName ? `, ${e.byName}` : ""}`) || `${esc(who.name)}: ${esc(e.label)} heals nothing.`);
+      if ( left > 0 ) await updateEffectLocal(ship, e.id, { charges: left });
+      else await removeEffectsLocal(ship, [e.id]);
+      lines.push(left > 0 ? `${esc(e.label)}: ${left} turn${left === 1 ? "" : "s"} left.` : `${esc(e.label)} ends (one minute).`);
+    }
+    if ( lines.length ) await fxCard(ship, lines.map(l => `<p>${l}</p>`).join(""));
+  });
+});
+
 /**
  * Read the Omens (story #37), on the client of the player who rolled it: on a success, roll the Omen die in
  * the open and bank it on the ship until the end of the encounter. The ship holds one; if it already has one,
@@ -397,6 +461,15 @@ Hooks.on("createChatMessage", message => {
       await postFxCard({ ship, kind: "move", speaker, users: crewUsers(ship, userId), data: { effectId: moveEffect.id },
         html: `<div class="no-crew-card"><h3>${esc(a.name)}</h3>${lines.map(l => `<p>${l}</p>`).join("")}
           ${fxButtonsHtml([{ op: "forward", label: "Move 1 hex forward" }])}</div>` });
+      return;
+    }
+    // Put Pressure on It (story #41): a button moves the Medic's bridge token to the crew member healed.
+    const goTo = a.goTo && f.targetId && (f.targetId !== actor?.id) ? game.actors.get(f.targetId) : null;
+    if ( goTo && ship && actor ) {
+      await postFxCard({ ship, kind: "prof-goto", speaker, users: userId ? [userId] : [],
+        data: { actorId: actor.id, targetId: goTo.id, label: a.name },
+        html: `<div class="no-crew-card"><h3>${esc(a.name)}</h3>${lines.map(l => `<p>${l}</p>`).join("")}<p>${esc(actor.name)} can move to ${esc(goTo.name)}'s location as a free action.</p>
+          ${fxButtonsHtml([{ op: "go", label: `Move to ${goTo.name}` }])}</div>` });
       return;
     }
     // Timed effects need a ship actor; without one (a bridge run from drawings) they are left to the table.
