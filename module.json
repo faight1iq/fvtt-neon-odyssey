@@ -243,6 +243,17 @@
         "ASSISTANT": "OWNER"
       },
       "flags": {}
+    },
+    {
+      "name": "playlists",
+      "label": "Playlists",
+      "path": "packs/playlists",
+      "type": "Playlist",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     }
   ],
   "packFolders": [
@@ -262,7 +273,8 @@
         "monster-features",
         "starship-components",
         "scenes",
-        "adventures"
+        "adventures",
+        "playlists"
       ]
     }
   ],
