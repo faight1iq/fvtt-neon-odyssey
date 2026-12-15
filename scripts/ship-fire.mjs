@@ -16,6 +16,7 @@ import { MODULE_ID, systemOfItem, systemOffline, request, baseActor, isSectorSce
 import { actionShip } from "./crew-stations.mjs";
 import { acEffects, spendEffects, payTaxFor, critEffect, damageEffects, hiddenFrom, hardLockOn, postHardLockCard, effectsOf } from "./ship-effects.mjs";
 import { launchOptions } from "./torpedoes.mjs";
+import { playSfx } from "./ship-sfx.mjs";
 
 const FIRE_ACTIONS = { "Fire": "normal", "Aimed Shot": "advantage", "Empowered Shot": "advantage", "Let 'em Have It!": "normal" };
 // Let 'em Have It! (John, 2026-10-25): the Gunner's Bonus Action fires a weapon slaved to the station that
@@ -155,7 +156,8 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
   if ( ghost.length ) await spendEffects(shooter.actor, ghost);
   // A missile gives the target's Navigator a Countermeasures reaction: Disadvantage on this attack.
   let counterDis = false;
-  if ( item.flags?.[MODULE_ID]?.component?.info?.Delivery === "Missile" ) {
+  const isMissile = item.flags?.[MODULE_ID]?.component?.info?.Delivery === "Missile";
+  if ( isMissile ) {
     const cm = await request({ action: "countermeasures", uuid: target.uuid, attackerUuid: shooter.uuid, weapon: item.name, attacker: shooter.name }, { timeout: 200000 });
     counterDis = !!cm?.use;
   }
@@ -163,6 +165,7 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
     { configure: false }, {});
   const roll = Array.isArray(rolls) ? rolls[0] : rolls;
   if ( !roll ) return null;   // e.g. out of ammo
+  playSfx(isMissile ? "missile" : "blaster");   // story #43
   let ac = (Number(target.actor?.system.attributes?.ac?.value) || 10) + (shieldsUp(target.actor) ? SHIELD_AC : 0) - disruptionAC(target.actor);
   // Timed effects on the target (story #39): Barrel Roll, Ride It, Running Dark, We've Seen This Before (an
   // attack penalty against the ship counts as AC here).
@@ -242,6 +245,8 @@ export async function fireShot({ solution, mode, empowered = false, shooter }) {
       ${roll.total} vs AC ${ac}${deflectNote}, <strong>${crit ? "critical hit" : hit ? "hit" : "miss"}</strong>${hit ? `, ${damage} damage${fxNotes.length ? ` (${esc(fxNotes.join(", "))})` : ""}` : ""}.</p></div>`,
     speaker: ChatMessage.implementation.getSpeaker({ actor: shooter.actor }), flags: { [MODULE_ID]: { crewResult: true } }
   });
+  // A miss the Deflector caused already played the Deflector sound (on the GM's client).
+  if ( !def?.spent ) playSfx(crit ? "critical" : hit ? "hit" : "miss");   // story #43
   if ( hit ) {
     await request({ action: "hit", uuid: target.uuid, attackerUuid: shooter.uuid, damage, crit,
       size: item.flags?.[MODULE_ID]?.component?.size ?? item.flags?.[MODULE_ID]?.component?.info?.Size ?? "Tiny",

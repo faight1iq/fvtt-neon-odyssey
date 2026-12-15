@@ -16,6 +16,7 @@
 import { MODULE_ID, nextForwardCost, nextFacingCost, getState, applyHit, rollWithThePunch, askReaction, beginShipTurn, markSlot, canUse, crewKey, crewOf,
   baseActor, shipProf, shipSpeed, systemOfItem, systemOffline, stationCheck, usesOwnStats, checkActor, isTorpedo, impairedReason, d20, countermeasures, disabledReason } from "./ship-state.mjs";
 import { spendEffects, hiddenFrom } from "./ship-effects.mjs";
+import { playSfx } from "./ship-sfx.mjs";
 
 import { ensureTemplates } from "./hud-templates.mjs";
 const TORPEDO_ACTOR = { Small: "M1-00 Small Torpedo", Medium: "M1-03 Medium Torpedo", Large: "M1-07 Large Torpedo" };
@@ -125,6 +126,7 @@ export async function launchGM(shooterTok, data) {
     misses: 0, turns: 0, launchRound: cmbt(scene)?.round ?? 0
   });
   const [tok] = await scene.createEmbeddedDocuments("Token", [td]);
+  playSfx("torpedo");   // story #43
   await say(`<strong>${esc(shooterTok.name)}</strong> launches a <strong>${size} ${kind}Torpedo</strong> from its ${esc(item.name)} at <strong>${esc(target.name)}</strong> (${hexd(scene, centerOf(tok), tc)} hexes). ${torpedoStock(ship, size)} ${size} left.`, shooterTok.name);
   // It joins the encounter right after its launcher.
   const combat = cmbt(scene);
