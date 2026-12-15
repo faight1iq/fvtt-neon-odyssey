@@ -17,6 +17,7 @@ import { mishapAlert, MISHAP_TIERS } from "./mishap-links.mjs";
 import { FACINGS, LOCATION_KEYS, stationLocation, MISHAP_ALIASES } from "./starship-calc.mjs";
 import { checkEffects, clearTurnEffects, halveHit, runFxButton, removeEffectsLocal, payTaxLocal, effectsOf,
   effectOffline, noReactions, noTempoGain, reduceDamageLocal, decoyLocal, endTurnEffects } from "./ship-effects.mjs";
+import { playSfx, isFireMishap } from "./ship-sfx.mjs";
 
 export const MODULE_ID = "fvtt-neon-odyssey";
 const QUERY = `${MODULE_ID}.ship`;
@@ -339,6 +340,7 @@ export async function addMishap(actor, { uuid, name, img, tier, system, key }) {
   const entry = { id: foundry.utils.randomID(), system, uuid: uuid ?? null, name: name ?? "Mishap",
     img: img ?? "icons/svg/hazard.svg", tier: tier ?? null };
   await actor.update({ [`flags.${MODULE_ID}.activeMishaps`]: [...activeMishaps(actor), entry] });
+  playSfx(isFireMishap(entry.name) ? "fire" : "mishap");   // story #43
   return entry;
 }
 
@@ -376,6 +378,15 @@ export function disabledReason(actor) {
  * defeated mark this code set before is cleared once the ship is back. (GM)
  */
 export async function syncDisabled(actor, tokenDoc = null) {
+  // The Disabled sound (story #43) plays once when the ship becomes disabled; the flag remembers it until the
+  // ship is back online.
+  if ( actor ) {
+    const now = !!disabledReason(actor), was = !!actor.getFlag(MODULE_ID, "sfxDisabled");
+    if ( now !== was ) {
+      await actor.update({ [`flags.${MODULE_ID}.sfxDisabled`]: now });
+      if ( now ) playSfx("disabled");
+    }
+  }
   const off = false;
   for ( const combat of game.combats ) {
     if ( !combat.started ) continue;
@@ -935,7 +946,7 @@ async function deflect(ship, total, baseAc, crit = false) {
   if ( st.deflector <= 0 ) return { bonus: 0, left: 0, down: true };
   const t = Number(total), ac = Number(baseAc);
   const spent = !crit && (t >= ac) && (t < ac + st.deflectorAc);
-  if ( spent ) await setShieldState(ship, { deflector: st.deflector - 1 });
+  if ( spent ) { await setShieldState(ship, { deflector: st.deflector - 1 }); playSfx("deflector"); }
   return { bonus: st.deflectorAc, spent, left: spent ? st.deflector - 1 : st.deflector };
 }
 /** Take damage off the Ablative field. Returns { damage (what is left for Strain), line }. */
@@ -1560,6 +1571,7 @@ async function encounterStart(combat) {
     lines.push(`<p><strong>${foundry.utils.escapeHTML(c.token?.name ?? actor.name)}</strong>: Tempo <strong>${b.tempo}</strong> (${b.crew} ${b.from} + ${b.pb} ship${meal ? ` + ${meal} Hot Meal` : ""}).${shields ? ` Shields up: ${shields}.` : ""}</p>`);
   }
   if ( lines.length ) {
+    playSfx("encounter");   // story #43: only when the encounter has ships in it
     await ChatMessage.implementation.create({
       content: `<div class="no-crew-card"><h3>Encounter start: base Tempo</h3>${lines.join("")}<p><em>Strain carries over. A surprised ship can be set to Tempo 0 with its HUD arrows or the bridge Reset. Each ship Maneuvers automatically at the start of its turn (Speed refills and it moves one hex forward) if someone is at the helm; half the Speed left at the end of a ship's turn (rounded up) goes back to Tempo.</em></p></div>`,
       speaker: { alias: "Encounter" }, flags: { [MODULE_ID]: { crewResult: true } }
