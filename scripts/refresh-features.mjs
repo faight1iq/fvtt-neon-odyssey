@@ -38,6 +38,29 @@ export function stableJSON(o) {
   return JSON.stringify(o ?? null);
 }
 
+/**
+ * stableJSON of a copy with what Foundry changes on save taken out, for comparing only: HTML comments are removed
+ * from strings (Foundry strips them from descriptions) and empty arrays and objects are dropped (Foundry drops
+ * dnd5e.riders when it is empty). Without this, an item refreshed a moment ago still reports changes.
+ */
+export function cmpJSON(o) {
+  const norm = v => {
+    if ( typeof v === "string" ) return v.replace(/<!--[\s\S]*?-->/g, "");
+    if ( Array.isArray(v) ) return v.map(norm);
+    if ( isObj(v) ) {
+      const out = {};
+      for ( const [k, x] of Object.entries(v) ) {
+        const n = norm(x);
+        if ( (Array.isArray(n) && !n.length) || (isObj(n) && !Object.keys(n).length) ) continue;
+        out[k] = n;
+      }
+      return out;
+    }
+    return v;
+  };
+  return stableJSON(norm(o));
+}
+
 /** The compendium UUID an embedded item was created from, or null. */
 export function sourceOf(item) {
   return item?._stats?.compendiumSource || item?.flags?.core?.sourceId || item?.flags?.dnd5e?.sourceId || null;
@@ -123,13 +146,13 @@ export function planRefresh(old, doc, sourceUuid) {
   const removedActs = Object.keys(oldActs).filter(id => !(id in newActs));
   const addedActs = Object.keys(newActs).filter(id => !(id in oldActs));
   if ( removedActs.length || addedActs.length ) changes.push(`activities ${Object.keys(oldActs).length} -> ${Object.keys(newActs).length}`);
-  else if ( stableJSON(oldActs) !== stableJSON(newActs) ) changes.push("activities edited");
+  else if ( cmpJSON(oldActs) !== cmpJSON(newActs) ) changes.push("activities edited");
   const { activities: _a, ...restOld } = old.system ?? {}; const { activities: _b, ...restNew } = sys;
-  if ( stableJSON(restOld) !== stableJSON(restNew) ) {
-    const keys = [...new Set([...Object.keys(restOld), ...Object.keys(restNew)])].filter(k => stableJSON(restOld[k]) !== stableJSON(restNew[k]));
+  if ( cmpJSON(restOld) !== cmpJSON(restNew) ) {
+    const keys = [...new Set([...Object.keys(restOld), ...Object.keys(restNew)])].filter(k => cmpJSON(restOld[k]) !== cmpJSON(restNew[k]));
     changes.push(`system: ${keys.join(", ")}`);
   }
-  if ( stableJSON(old.flags ?? {}) !== stableJSON(flags) ) changes.push("flags");
+  if ( cmpJSON(old.flags ?? {}) !== cmpJSON(flags) ) changes.push("flags");
 
   const update = { _id: old._id, name: doc.name, img: doc.img, system: sys, flags };
   // Activities the pack no longer has are deleted explicitly; an ordinary update would keep them.
@@ -192,11 +215,17 @@ async function loadCatalog() {
  * @param {{apply?: boolean}} options  apply false (default) only reports.
  * @returns {Promise<object[]>}  One entry per character: {actor, ...planActor result, errors}.
  */
+/** A backup copy (any folder up the chain named "zz Backup ...") is never refreshed or reported (John, 2026-12-21). */
+function inBackupFolder(actor) {
+  for ( let f = actor.folder; f; f = f.folder ) if ( /^zz backup/i.test(f.name ?? "") ) return true;
+  return false;
+}
+
 export async function refreshCharacterFeatures({ apply = false } = {}) {
   if ( !game.user.isGM ) throw new Error("Only a GM can refresh character features.");
   const catalog = await loadCatalog();
   const results = [];
-  for ( const actor of game.actors.filter(a => a.type === "character") ) {
+  for ( const actor of game.actors.filter(a => (a.type === "character") && !inBackupFolder(a)) ) {
     const plan = planActor(actor.items.map(i => i.toObject()), catalog);
     const errors = [];
     if ( apply && plan.refresh.length ) {
