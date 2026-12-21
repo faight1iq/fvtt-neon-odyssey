@@ -32,11 +32,153 @@
     },
     "properties": [],
     "requirements": "",
-    "activities": {},
+    "activities": {
+      "NOactEssAbsorb01": {
+        "_id": "NOactEssAbsorb01",
+        "type": "utility",
+        "name": "Essence Absorption",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you reduce an attack's damage to 0 with Centered Deflection, or when you succeed on a saving throw; once until the start of your next turn"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            },
+            {
+              "type": "itemUses",
+              "value": "-1",
+              "target": "channeled-essence",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Essence Absorption: you regain 1 Essence Point. You can't use this benefit again until the start of your next turn."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "turnStart",
+              "type": "recoverAll"
+            }
+          ],
+          "max": "1"
+        },
+        "effects": [],
+        "sort": 100000
+      }
+    },
     "enchant": {},
     "identifier": "perfect-alignment"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Unified Being",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "_id": "NOeffUnifiedBei1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.dex.value",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "system.abilities.wis.value",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "system.abilities.dex.max",
+          "mode": 4,
+          "value": "30",
+          "priority": null
+        },
+        {
+          "key": "system.abilities.wis.max",
+          "mode": 4,
+          "value": "30",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Your Dexterity and Wisdom scores increase by 4, to a maximum of 30. (The effect also raises the maximum of both scores to 30. If a score would go above 30, lower the base score by hand.)</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6f8a32a1fba493b8.NOeffUnifiedBei1"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

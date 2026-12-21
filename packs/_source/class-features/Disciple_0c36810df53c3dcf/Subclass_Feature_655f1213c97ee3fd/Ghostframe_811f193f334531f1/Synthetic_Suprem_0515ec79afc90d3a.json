@@ -23,7 +23,161 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactCyberAssa01": {
+        "_id": "NOactCyberAssa01",
+        "type": "utility",
+        "name": "Cyber Assassin",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "At the start of your turn"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "channeled-essence",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Cyber Assassin: for 10 minutes, or until you have the Incapacitated condition, your weapons that use Power Cells don't drain charges and can operate without a cell, and you score a Critical Hit with them on a roll of 19 or 20 on the d20."
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "special": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOeffCyberAssa01"
+          }
+        ],
+        "sort": 100000
+      },
+      "NOactPowerDrain1": {
+        "_id": "NOactPowerDrain1",
+        "type": "utility",
+        "name": "Power Drain",
+        "img": "",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "Drain and destroy a fully charged Power Cell you're carrying"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            },
+            {
+              "type": "itemUses",
+              "value": "-1d8",
+              "target": "channeled-essence",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Power Drain: you destroy a fully charged Power Cell you're carrying (remove it from your inventory) and regain 1d8 expended Essence Points. You can't use this benefit again until you finish a Short or Long Rest."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "sr",
+              "type": "recoverAll"
+            }
+          ],
+          "max": "1"
+        },
+        "effects": [],
+        "sort": 200000
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -39,7 +193,85 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Cyber Assassin",
+      "img": "icons/magic/lightning/bolt-strike-blue.webp",
+      "_id": "NOeffCyberAssa01",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 600,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Your weapons that use Power Cells don't drain charges from their cells or can operate without a cell, and you score a Critical Hit with them on a roll of 19 or 20 on the d20 (set the critical threshold on those weapons' attacks by hand). Ends after 10 minutes or when you have the Incapacitated condition.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!0515ec79afc90d3a.NOeffCyberAssa01"
+    },
+    {
+      "name": "Shielded Core",
+      "img": "systems/dnd5e/icons/svg/items/feature.svg",
+      "_id": "NOeffShieldCore1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.dr.value",
+          "mode": 2,
+          "value": "lightning",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>You have Resistance to Lightning damage.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!0515ec79afc90d3a.NOeffShieldCore1"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

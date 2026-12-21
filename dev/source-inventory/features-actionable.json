@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:00:07.306Z",
+  "generated": "2026-12-21T06:06:56.208Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,16 +16,15 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 240,
-    "noActivities": 170,
+    "flagged": 227,
+    "noActivities": 158,
     "spendsNothing": 0,
-    "passiveCheck": 70,
+    "passiveCheck": 69,
     "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
     "Feats": 23,
-    "Disciple": 14,
     "Tracer": 14,
     "Gridrunner": 13,
     "Primalist": 8,
@@ -35,6 +34,7 @@
     "Enforcer": 2,
     "Esper": 2,
     "Soldier": 2,
+    "Disciple": 1,
     "Icon": 1,
     "Oracle": 1
   },
@@ -130,21 +130,6 @@
     ],
     "Disciple": [
       {
-        "name": "Agile Escape",
-        "id": "9993de4ac24e287d",
-        "folder": "Disciple / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Class_Features_2ca5f89208711e16/Agile_Escape_9993de4ac24e287d.json"
-      },
-      {
         "name": "Extra Attack",
         "id": "4c7efcd1ada3291c",
         "folder": "Disciple / Class Features",
@@ -158,207 +143,6 @@
         ],
         "suggested": "utility, action",
         "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Class_Features_2ca5f89208711e16/Extra_Attack_4c7efcd1ada3291c.json"
-      },
-      {
-        "name": "Overflowing Essence",
-        "id": "a75a9e1c6a72b8f3",
-        "folder": "Disciple / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Class_Features_2ca5f89208711e16/Overflowing_Esse_a75a9e1c6a72b8f3.json"
-      },
-      {
-        "name": "Perfect Alignment",
-        "id": "6f8a32a1fba493b8",
-        "folder": "Disciple / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Class_Features_2ca5f89208711e16/Perfect_Alignmen_6f8a32a1fba493b8.json"
-      },
-      {
-        "name": "Glitch in the Hypergrid",
-        "id": "8707dc1dca18027f",
-        "folder": "Disciple / Subclass Features / Anomaly",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Anomaly_635ffb1c91a08821/Glitch_in_the_Hy_8707dc1dca18027f.json"
-      },
-      {
-        "name": "Impossible No More",
-        "id": "98dea84e809ad020",
-        "folder": "Disciple / Subclass Features / Anomaly",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, action; 10 ft emanation",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Anomaly_635ffb1c91a08821/Impossible_No_Mo_98dea84e809ad020.json"
-      },
-      {
-        "name": "Reality Override",
-        "id": "00907cdea74e07ae",
-        "folder": "Disciple / Subclass Features / Anomaly",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Anomaly_635ffb1c91a08821/Reality_Override_00907cdea74e07ae.json"
-      },
-      {
-        "name": "Rewrite Trajectory",
-        "id": "8b1f5405e8546851",
-        "folder": "Disciple / Subclass Features / Anomaly",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Anomaly_635ffb1c91a08821/Rewrite_Trajecto_8b1f5405e8546851.json"
-      },
-      {
-        "name": "Infiltration and Elimination",
-        "id": "5d4784927c63b15f",
-        "folder": "Disciple / Subclass Features / Ghostframe",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "once per",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Ghostframe_811f193f334531f1/Infiltration_and_5d4784927c63b15f.json"
-      },
-      {
-        "name": "Machine Soul",
-        "id": "b66c95db6f5b1fc0",
-        "folder": "Disciple / Subclass Features / Ghostframe",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Ghostframe_811f193f334531f1/Machine_Soul_b66c95db6f5b1fc0.json"
-      },
-      {
-        "name": "Synthetic Supremacy",
-        "id": "0515ec79afc90d3a",
-        "folder": "Disciple / Subclass Features / Ghostframe",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Ghostframe_811f193f334531f1/Synthetic_Suprem_0515ec79afc90d3a.json"
-      },
-      {
-        "name": "Hand of God",
-        "id": "c62754d2253ff6af",
-        "folder": "Disciple / Subclass Features / Godhand",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "damage",
-          "radius"
-        ],
-        "suggested": "utility, action; 30 ft radius",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Godhand_2eccd73c140810f8/Hand_of_God_c62754d2253ff6af.json"
-      },
-      {
-        "name": "Star Gauntlet",
-        "id": "fd37cfebb6350139",
-        "folder": "Disciple / Subclass Features / Godhand",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Godhand_2eccd73c140810f8/Star_Gauntlet_fd37cfebb6350139.json"
-      },
-      {
-        "name": "Harmonic Weapon",
-        "id": "9bbb2c8fdc08e09b",
-        "folder": "Disciple / Subclass Features / Symmetric",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "attack, bonus",
-        "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Symmetric_395e2423a99c1d7d/Harmonic_Weapon_9bbb2c8fdc08e09b.json"
       }
     ],
     "Enforcer": [
@@ -6780,16 +6564,23 @@
       "folder": "Disciple / Class Features",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Class_Features_2ca5f89208711e16/Agile_Escape_9993de4ac24e287d.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactDscAgilEsc1",
+          "type": "utility",
+          "name": "Agile Escape",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7195,15 +6986,22 @@
       "folder": "Disciple / Class Features",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Class_Features_2ca5f89208711e16/Overflowing_Esse_a75a9e1c6a72b8f3.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactOverflowEs1",
+          "type": "utility",
+          "name": "Overflowing Essence",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7214,18 +7012,28 @@
       "folder": "Disciple / Class Features",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Class_Features_2ca5f89208711e16/Perfect_Alignmen_6f8a32a1fba493b8.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactEssAbsorb01",
+          "type": "utility",
+          "name": "Essence Absorption",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1",
+            "itemUses:channeled-essencex-1"
+          ],
+          "activityUses": true
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "saving throw",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7388,16 +7196,23 @@
       "folder": "Disciple / Subclass Features / Anomaly",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Anomaly_635ffb1c91a08821/Glitch_in_the_Hy_8707dc1dca18027f.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactGridwarp001",
+          "type": "utility",
+          "name": "Gridwarped Strikes",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "once per"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7408,18 +7223,37 @@
       "folder": "Disciple / Subclass Features / Anomaly",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Anomaly_635ffb1c91a08821/Impossible_No_Mo_98dea84e809ad020.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactImpossible1",
+          "type": "utility",
+          "name": "Impossible No More",
+          "activation": "action",
+          "spends": [
+            "itemUses:channeled-essencex3"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactOverclock01",
+          "type": "utility",
+          "name": "Overclock: Ensouled Strikes",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:channeled-essencex1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; 10 ft emanation"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7430,7 +7264,28 @@
       "folder": "Disciple / Subclass Features / Anomaly",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Anomaly_635ffb1c91a08821/Reality_Override_00907cdea74e07ae.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactSeeSimula01",
+          "type": "utility",
+          "name": "See the Simulation",
+          "activation": "action",
+          "spends": [
+            "itemUses:channeled-essencex1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactGridBreach1",
+          "type": "utility",
+          "name": "Grid Breach",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:channeled-essencex1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -7438,10 +7293,8 @@
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7451,17 +7304,31 @@
       "subtype": "class",
       "folder": "Disciple / Subclass Features / Anomaly",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Anomaly_635ffb1c91a08821/Rewrite_Trajecto_8b1f5405e8546851.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "max(1, @abilities.wis.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRewriteTr01",
+          "type": "utility",
+          "name": "Rewrite Trajectory",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7504,7 +7371,36 @@
       "folder": "Disciple / Subclass Features / Ghostframe",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Ghostframe_811f193f334531f1/Infiltration_and_5d4784927c63b15f.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactInfilHide01",
+          "type": "utility",
+          "name": "Infiltration Mode: Hide",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactInfilStep01",
+          "type": "utility",
+          "name": "Infiltration Mode: Flowing Step",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:channeled-essencex1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactLivewire001",
+          "type": "damage",
+          "name": "Livewire Strike",
+          "activation": "special",
+          "spends": [
+            "itemUses:channeled-essencex1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -7514,10 +7410,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7528,8 +7422,33 @@
       "folder": "Disciple / Subclass Features / Ghostframe",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Ghostframe_811f193f334531f1/Machine_Soul_b66c95db6f5b1fc0.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactActCamo0001",
+          "type": "utility",
+          "name": "Active Camouflage",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCoreCondu01",
+          "type": "damage",
+          "name": "Core Conduit",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCutEdgeSe01",
+          "type": "utility",
+          "name": "Cutting Edge Sensors",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "bonus action",
@@ -7537,10 +7456,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7566,8 +7483,30 @@
       "folder": "Disciple / Subclass Features / Ghostframe",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Ghostframe_811f193f334531f1/Synthetic_Suprem_0515ec79afc90d3a.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactCyberAssa01",
+          "type": "utility",
+          "name": "Cyber Assassin",
+          "activation": "special",
+          "spends": [
+            "itemUses:channeled-essencex1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPowerDrain1",
+          "type": "utility",
+          "name": "Power Drain",
+          "activation": "bonus",
+          "spends": [
+            "activityUsesx1",
+            "itemUses:channeled-essencex-1d8"
+          ],
+          "activityUses": true
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "bonus action",
@@ -7576,10 +7515,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7674,8 +7611,43 @@
       "folder": "Disciple / Subclass Features / Godhand",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Godhand_2eccd73c140810f8/Hand_of_God_c62754d2253ff6af.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactHandOfGod01",
+          "type": "utility",
+          "name": "Hand of God",
+          "activation": "action",
+          "spends": [
+            "itemUses:channeled-essencex3"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBlazingHnd1",
+          "type": "damage",
+          "name": "Blazing Hand",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCorona00001",
+          "type": "utility",
+          "name": "Corona: Divine Resonance",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSoulStars01",
+          "type": "utility",
+          "name": "Soul of Stars: Ensouled Strikes",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
@@ -7683,10 +7655,8 @@
         "damage",
         "radius"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; 30 ft radius"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7697,16 +7667,23 @@
       "folder": "Disciple / Subclass Features / Godhand",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Godhand_2eccd73c140810f8/Star_Gauntlet_fd37cfebb6350139.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactStarGaunt01",
+          "type": "attack",
+          "name": "Radiant Blast",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7796,7 +7773,24 @@
       "folder": "Disciple / Subclass Features / Symmetric",
       "file": "packs/_source/class-features/Disciple_0c36810df53c3dcf/Subclass_Feature_655f1213c97ee3fd/Symmetric_395e2423a99c1d7d/Harmonic_Weapon_9bbb2c8fdc08e09b.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactHarmCreat01",
+          "type": "utility",
+          "name": "Create Harmonic Weapons",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHarmStrik01",
+          "type": "utility",
+          "name": "Harmonic Strike",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -7804,10 +7798,8 @@
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "attack, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
