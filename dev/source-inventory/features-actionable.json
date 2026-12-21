@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:12:39.349Z",
+  "generated": "2026-12-21T06:18:15.662Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,16 +16,15 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 217,
-    "noActivities": 150,
+    "flagged": 205,
+    "noActivities": 140,
     "spendsNothing": 0,
-    "passiveCheck": 67,
+    "passiveCheck": 65,
     "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
     "Feats": 23,
-    "Gridrunner": 13,
     "Primalist": 8,
     "Machinist": 7,
     "Cryptist": 6,
@@ -35,6 +34,7 @@
     "Esper": 2,
     "Soldier": 2,
     "Disciple": 1,
+    "Gridrunner": 1,
     "Icon": 1,
     "Oracle": 1
   },
@@ -212,21 +212,6 @@
     ],
     "Gridrunner": [
       {
-        "name": "Hypergrid Override",
-        "id": "HypergridOverrid",
-        "folder": "Gridrunner / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Class_Features_73ee574d6b2afac9/Hypergrid_Overri_HypergridOverrid.json"
-      },
-      {
         "name": "Spellcasting",
         "id": "276ed5dd05aa94e8",
         "folder": "Gridrunner / Class Features",
@@ -240,191 +225,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Class_Features_73ee574d6b2afac9/Spellcasting_276ed5dd05aa94e8.json"
-      },
-      {
-        "name": "Advanced Menu",
-        "id": "e0a66192cc08b3e2",
-        "folder": "Gridrunner / Subclass Features / Arc-Mage",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "heal, reaction",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Arc_Mage_61c307a66cc0eeec/Advanced_Menu_e0a66192cc08b3e2.json"
-      },
-      {
-        "name": "Bonus Upgrade",
-        "id": "6dba7dd5328a2a83",
-        "folder": "Gridrunner / Subclass Features / Arc-Mage",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Arc_Mage_61c307a66cc0eeec/Bonus_Upgrade_6dba7dd5328a2a83.json"
-      },
-      {
-        "name": "Magic Command",
-        "id": "e1d181b99477959d",
-        "folder": "Gridrunner / Subclass Features / Arc-Mage",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Arc_Mage_61c307a66cc0eeec/Magic_Command_e1d181b99477959d.json"
-      },
-      {
-        "name": "Ultimate Flare",
-        "id": "08618af92cda80ab",
-        "folder": "Gridrunner / Subclass Features / Arc-Mage",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, action; 30 ft cube; spends 1 use",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Arc_Mage_61c307a66cc0eeec/Ultimate_Flare_08618af92cda80ab.json"
-      },
-      {
-        "name": "Final Render",
-        "id": "8ef793d8ed2f2012",
-        "folder": "Gridrunner / Subclass Features / Cybertronic",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Final_Render_8ef793d8ed2f2012.json"
-      },
-      {
-        "name": "Gridline Trail",
-        "id": "755d19e41413f06f",
-        "folder": "Gridrunner / Subclass Features / Cybertronic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "damage"
-        ],
-        "suggested": "damage, special",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Gridline_Trail_755d19e41413f06f.json"
-      },
-      {
-        "name": "Hardlight Armory",
-        "id": "76db151b8ea8782c",
-        "folder": "Gridrunner / Subclass Features / Cybertronic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage",
-          "regain",
-          "radius"
-        ],
-        "suggested": "attack, bonus; 10 ft radius",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Hardlight_Armory_76db151b8ea8782c.json"
-      },
-      {
-        "name": "Hyper-Rendering",
-        "id": "9e157d71320ca67c",
-        "folder": "Gridrunner / Subclass Features / Cybertronic",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance lightning",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Hyper_Rendering_9e157d71320ca67c.json"
-      },
-      {
-        "name": "Ride the Light",
-        "id": "6487c0513db72f78",
-        "folder": "Gridrunner / Subclass Features / Cybertronic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Ride_the_Light_6487c0513db72f78.json"
-      },
-      {
-        "name": "Upgrade Algorithm",
-        "id": "5f230e8f145e676d",
-        "folder": "Gridrunner / Subclass Features / Cybertronic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Upgrade_Algorith_5f230e8f145e676d.json"
-      },
-      {
-        "name": "Upgraded Codebase",
-        "id": "1421775a2a2254ab",
-        "folder": "Gridrunner / Subclass Features / Hypercoder",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage",
-          "cone",
-          "radius"
-        ],
-        "suggested": "utility, special; 40 ft cone",
-        "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Hypercoder_eb1e685821ed17bd/Upgraded_Codebas_1421775a2a2254ab.json"
       }
     ],
     "Icon": [
@@ -10620,17 +10420,61 @@
       "subtype": "class",
       "folder": "Gridrunner / Class Features",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Class_Features_73ee574d6b2afac9/Hypergrid_Overri_HypergridOverrid.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactHypOvPlaneS",
+          "type": "cast",
+          "name": "Grid Surf: Plane Shift",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHypOvTelepo",
+          "type": "cast",
+          "name": "Grid Surf: Teleport",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHypOvHotke1",
+          "type": "utility",
+          "name": "Personal Hotkeys: First Spell",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOactHypOvHotke2",
+          "type": "utility",
+          "name": "Personal Hotkeys: Second Spell",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10725,7 +10569,38 @@
       "folder": "Gridrunner / Subclass Features / Arc-Mage",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Arc_Mage_61c307a66cc0eeec/Advanced_Menu_e0a66192cc08b3e2.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactAdvMenProte",
+          "type": "heal",
+          "name": "Protect",
+          "activation": "special",
+          "spends": [
+            "itemUses:magic-commandx5"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAdvMenRefle",
+          "type": "utility",
+          "name": "Reflect",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:magic-commandx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAdvMenReviv",
+          "type": "cast",
+          "name": "Revive: Revivify",
+          "activation": "action",
+          "spends": [
+            "itemUses:magic-commandx7"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -10734,10 +10609,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10765,18 +10638,67 @@
       "folder": "Gridrunner / Subclass Features / Arc-Mage",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Arc_Mage_61c307a66cc0eeec/Bonus_Upgrade_6dba7dd5328a2a83.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactBonUpCurati",
+          "type": "heal",
+          "name": "Upgraded Curative Remedy",
+          "activation": "special",
+          "spends": [
+            "itemUses:magic-commandx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBonUpElemen",
+          "type": "utility",
+          "name": "Upgraded Element Shift",
+          "activation": "special",
+          "spends": [
+            "itemUses:magic-commandx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBonUpFreeze",
+          "type": "save",
+          "name": "Upgraded Magic Boost: Freeze",
+          "activation": "special",
+          "spends": [
+            "itemUses:magic-commandx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBonUpIgnite",
+          "type": "save",
+          "name": "Upgraded Magic Boost: Ignite",
+          "activation": "special",
+          "spends": [
+            "itemUses:magic-commandx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBonUpShock0",
+          "type": "save",
+          "name": "Upgraded Magic Boost: Shock",
+          "activation": "special",
+          "spends": [
+            "itemUses:magic-commandx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "you can",
         "expend",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10786,19 +10708,99 @@
       "subtype": "class",
       "folder": "Gridrunner / Subclass Features / Arc-Mage",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Arc_Mage_61c307a66cc0eeec/Magic_Command_e1d181b99477959d.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "@classes.gridrunner.levels",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactMagCmdChrOr",
+          "type": "cast",
+          "name": "Chromatic Orb",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMagCmdCureW",
+          "type": "cast",
+          "name": "Cure Wounds",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMagCmdCurat",
+          "type": "utility",
+          "name": "Curative Remedy",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMagCmdElemS",
+          "type": "utility",
+          "name": "Element Shift",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMagCmdFreez",
+          "type": "utility",
+          "name": "Magic Boost: Freeze",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMagCmdIgnit",
+          "type": "utility",
+          "name": "Magic Boost: Ignite",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMagCmdShock",
+          "type": "utility",
+          "name": "Magic Boost: Shock",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMagCmdCache",
+          "type": "utility",
+          "name": "Regain MP (Cache Refresh)",
+          "activation": "special",
+          "spends": [
+            "itemUsesx-1 * max(1, @abilities.int.mod)"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "you can",
         "expend",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10808,8 +10810,45 @@
       "subtype": "class",
       "folder": "Gridrunner / Subclass Features / Arc-Mage",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Arc_Mage_61c307a66cc0eeec/Ultimate_Flare_08618af92cda80ab.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactUltFlCatacl",
+          "type": "save",
+          "name": "Cataclysm",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUltFlMiracl",
+          "type": "heal",
+          "name": "Miracle",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUltFlRestor",
+          "type": "utility",
+          "name": "Restore Ultimate Flare (10 MP)",
+          "activation": "special",
+          "spends": [
+            "itemUses:magic-commandx10",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -10818,10 +10857,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, action; 30 ft cube; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10831,17 +10868,49 @@
       "subtype": "class",
       "folder": "Gridrunner / Subclass Features / Cybertronic",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Final_Render_8ef793d8ed2f2012.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactFinRenModif",
+          "type": "utility",
+          "name": "Final Render",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactFinRenBonus",
+          "type": "damage",
+          "name": "Final Render: Force Bonus",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactFinRenCache",
+          "type": "utility",
+          "name": "Restore Final Render (Cache Refresh)",
+          "activation": "special",
+          "spends": [
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10852,17 +10921,24 @@
       "folder": "Gridrunner / Subclass Features / Cybertronic",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Gridline_Trail_755d19e41413f06f.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactGridTrailDm",
+          "type": "damage",
+          "name": "Gridline Trail",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "once per",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10872,9 +10948,62 @@
       "subtype": "class",
       "folder": "Gridrunner / Subclass Features / Cybertronic",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Hardlight_Armory_76db151b8ea8782c.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "2",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactHardArmDisc",
+          "type": "attack",
+          "name": "Digi-Disc: Create and Fire",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHardArmDisF",
+          "type": "attack",
+          "name": "Digi-Disc: Fire",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHardArmBlad",
+          "type": "attack",
+          "name": "Gridblade: Create and Strike",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHardArmBlaS",
+          "type": "attack",
+          "name": "Gridblade: Strike",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHardArmSlot",
+          "type": "utility",
+          "name": "Regain a Use (Spell Slot)",
+          "activation": "special",
+          "spends": [
+            "spellSlots:1x1",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
@@ -10883,10 +11012,8 @@
         "regain",
         "radius"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "attack, bonus; 10 ft radius"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10897,16 +11024,23 @@
       "folder": "Gridrunner / Subclass Features / Cybertronic",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Hyper_Rendering_9e157d71320ca67c.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactHypRenHarde",
+          "type": "heal",
+          "name": "Hardened Hardlight",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance lightning"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10916,18 +11050,50 @@
       "subtype": "class",
       "folder": "Gridrunner / Subclass Features / Cybertronic",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Ride_the_Light_6487c0513db72f78.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRideLightCr",
+          "type": "utility",
+          "name": "Create Racing Bike",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRideLightRe",
+          "type": "utility",
+          "name": "Reform Racing Bike",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRideLightCa",
+          "type": "utility",
+          "name": "Restore Ride the Light (Cache Refresh)",
+          "activation": "special",
+          "spends": [
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10954,19 +11120,33 @@
       "subtype": "class",
       "folder": "Gridrunner / Subclass Features / Cybertronic",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Cybertronic_6e719cb0c19c7664/Upgrade_Algorith_5f230e8f145e676d.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactUpgAlgMagWp",
+          "type": "cast",
+          "name": "Charge Sequence: Magic Weapon",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -11160,7 +11340,68 @@
       "folder": "Gridrunner / Subclass Features / Hypercoder",
       "file": "packs/_source/class-features/Gridrunner_f21480238cb5606c/Subclass_Feature_08063493b520c319/Hypercoder_eb1e685821ed17bd/Upgraded_Codebas_1421775a2a2254ab.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactUpgCodDecry",
+          "type": "utility",
+          "name": "Hotfix: Decrypt (Upgraded)",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:hotfixx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUpgCodCone0",
+          "type": "utility",
+          "name": "Hotfix: Refactor, 40-foot Cone",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:hotfixx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUpgCodEmana",
+          "type": "utility",
+          "name": "Hotfix: Refactor, 20-foot Emanation",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:hotfixx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUpgCodLine0",
+          "type": "utility",
+          "name": "Hotfix: Refactor, 60-foot Line",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:hotfixx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUpgCodSpher",
+          "type": "utility",
+          "name": "Hotfix: Refactor, 20-foot Sphere",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:hotfixx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUpgCodCylin",
+          "type": "utility",
+          "name": "Hotfix: Refactor, 15-foot Cylinder",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:hotfixx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
@@ -11168,10 +11409,8 @@
         "cone",
         "radius"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; 40 ft cone"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
