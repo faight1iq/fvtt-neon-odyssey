@@ -23,7 +23,75 @@
       "value": "subclass",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactBallistic01": {
+        "_id": "NOactBallistic01",
+        "type": "utility",
+        "name": "Ballistic Shielding",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "You or an ally in your Zone of Safety takes damage from a ranged attack (no action required)"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Reduce the damage taken by 3 (4 at Enforcer level 9, 5 at 13, 6 at 17)."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "@scale.enforcer.aura",
+          "special": "A creature in your Zone of Safety (you can choose yourself)",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": true,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "prompt": false,
+          "visible": true,
+          "name": "Damage reduction",
+          "formula": "max(3, floor((@classes.enforcer.levels - 5) / 4) + 3)"
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

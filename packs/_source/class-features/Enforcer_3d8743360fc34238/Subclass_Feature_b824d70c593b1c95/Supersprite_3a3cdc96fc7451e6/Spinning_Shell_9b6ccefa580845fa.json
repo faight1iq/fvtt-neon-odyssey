@@ -23,11 +23,88 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactSpinShell01": {
+        "_id": "NOactSpinShell01",
+        "type": "utility",
+        "name": "Spinning Shell",
+        "img": "",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "You or an ally in your Zone of Safety is hit by an attack roll (the creature hit takes the Reaction)"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": true,
+            "max": "3"
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "amount",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Add a bonus up to the number of remaining tokens to the creature's AC against that attack (choose the bonus with the scaling value); that many tokens vanish. Vanished tokens reappear at the start of each of your turns."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "@scale.enforcer.aura",
+          "special": "A creature in your Zone of Safety (you can choose yourself)",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": true,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "3",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "turnStart",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",

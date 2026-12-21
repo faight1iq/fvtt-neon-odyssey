@@ -23,7 +23,390 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactRareColoss1": {
+        "_id": "NOactRareColoss1",
+        "type": "utility",
+        "name": "Rare Power-Up: Colossus Roar",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you take the Attack action and activate Hero's Power-Up with this option"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "cosmic-conduit",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend one use of Cosmic Conduit. For 1 minute: your size becomes Large if there is room, and your weapon attacks and Unarmed Strikes deal an extra 1d12 Force damage."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefRareColossus"
+          }
+        ],
+        "sort": 100000
+      },
+      "NOactRareFairy01": {
+        "_id": "NOactRareFairy01",
+        "type": "utility",
+        "name": "Rare Power-Up: Fairy Dust",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you take the Attack action and activate Hero's Power-Up with this option"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "cosmic-conduit",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend one use of Cosmic Conduit. For 1 minute: Fly Speed 60 feet and you can hover."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefRareFairy001"
+          }
+        ],
+        "sort": 200000
+      },
+      "NOactRareSteel01": {
+        "_id": "NOactRareSteel01",
+        "type": "utility",
+        "name": "Rare Power-Up: Steel Block",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you take the Attack action and activate Hero's Power-Up with this option"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "cosmic-conduit",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend one use of Cosmic Conduit. For 1 minute: while not Incapacitated you can't be moved or teleported against your will, and damage you take is reduced by your Charisma modifier (minimum 1)."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefRareSteel001"
+          }
+        ],
+        "sort": 300000
+      },
+      "NOactRareColoss2": {
+        "_id": "NOactRareColoss2",
+        "type": "damage",
+        "name": "Colossus Roar: Extra Damage",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "Colossus Roar active; when you hit with a weapon attack or an Unarmed Strike"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Extra 1d12 Force damage."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 400000,
+        "damage": {
+          "critical": {
+            "allow": true,
+            "bonus": ""
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "1d12"
+              },
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        }
+      },
+      "NOactRareSwitch1": {
+        "_id": "NOactRareSwitch1",
+        "type": "utility",
+        "name": "Change to a Rare Power-Up",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "Hero's Power-Up active; at the start of each of your turns (no action required)"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Change the chosen power-up to a rare one without expending a use: remove the old effect and apply the new one."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefRareColossus"
+          },
+          {
+            "_id": "NOefRareFairy001"
+          },
+          {
+            "_id": "NOefRareSteel001"
+          }
+        ],
+        "sort": 500000
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -39,7 +422,218 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefRareColossus",
+      "name": "Rare Power-Up: Colossus Roar",
+      "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.size",
+          "mode": 5,
+          "value": "lg",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p><strong>Colossus Roar.</strong> Your size is Large (if there is room). Your attacks with weapons and Unarmed Strikes deal an extra 1d12 Force damage.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ff2989a9a9a944ce.NOefRareColossus"
+    },
+    {
+      "_id": "NOefRareFairy001",
+      "name": "Rare Power-Up: Fairy Dust",
+      "img": "icons/magic/air/wind-weather-sailing-ship.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly",
+          "mode": 4,
+          "value": "60",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.hover",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p><strong>Fairy Dust.</strong> Fly Speed of 60 feet, and you can hover.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ff2989a9a9a944ce.NOefRareFairy001"
+    },
+    {
+      "_id": "NOefRareSteel001",
+      "name": "Rare Power-Up: Steel Block",
+      "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.dm.amount.acid",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.bludgeoning",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.cold",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.fire",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.force",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.lightning",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.necrotic",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.piercing",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.poison",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.psychic",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.radiant",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.slashing",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        },
+        {
+          "key": "system.traits.dm.amount.thunder",
+          "mode": 2,
+          "value": "-max(1, @abilities.cha.mod)",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p><strong>Steel Block.</strong> While you don't have the Incapacitated condition, you can't be moved or teleported from your space against your will. When you take damage, reduce it by your Charisma modifier (minimum 1).</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ff2989a9a9a944ce.NOefRareSteel001"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

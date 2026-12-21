@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:35:46.268Z",
+  "generated": "2026-12-21T05:47:42.893Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,16 +16,15 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 280,
-    "noActivities": 199,
+    "flagged": 265,
+    "noActivities": 189,
     "spendsNothing": 0,
-    "passiveCheck": 81,
+    "passiveCheck": 76,
     "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
     "Feats": 23,
-    "Enforcer": 17,
     "Disciple": 14,
     "Tracer": 14,
     "Gridrunner": 13,
@@ -35,6 +34,7 @@
     "Machinist": 7,
     "Cryptist": 6,
     "Juggernaut": 4,
+    "Enforcer": 2,
     "Esper": 2,
     "Soldier": 2,
     "Icon": 1
@@ -379,21 +379,6 @@
         "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Class_Features_ac171404f2f55140/Extra_Attack_8b53878447173871.json"
       },
       {
-        "name": "Relentless Ride",
-        "id": "58475816582c3572",
-        "folder": "Enforcer / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Class_Features_ac171404f2f55140/Relentless_Ride_58475816582c3572.json"
-      },
-      {
         "name": "Spellcasting",
         "id": "b4a301ad7089402a",
         "folder": "Enforcer / Class Features",
@@ -407,228 +392,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Class_Features_ac171404f2f55140/Spellcasting_b4a301ad7089402a.json"
-      },
-      {
-        "name": "Aspect of Balance",
-        "id": "5721007030863fa3",
-        "folder": "Enforcer / Subclass Features / Arbiter",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "damage",
-          "regain"
-        ],
-        "suggested": "heal, action",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Aspect_of_Balanc_5721007030863fa3.json"
-      },
-      {
-        "name": "Embodiment of the Cycle",
-        "id": "b62a7bfb14397d6e",
-        "folder": "Enforcer / Subclass Features / Arbiter",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "heal, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Embodiment_of_th_b62a7bfb14397d6e.json"
-      },
-      {
-        "name": "Harmonic Vigil",
-        "id": "e9b9571911afa09e",
-        "folder": "Enforcer / Subclass Features / Arbiter",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "damage"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Harmonic_Vigil_e9b9571911afa09e.json"
-      },
-      {
-        "name": "Harmony’s Grasp",
-        "id": "89089b878addbe4a",
-        "folder": "Enforcer / Subclass Features / Arbiter",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "save, special; spends 1 use",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Harmony_s_Grasp_89089b878addbe4a.json"
-      },
-      {
-        "name": "Warden of Life and Death",
-        "id": "29284380aac64f67",
-        "folder": "Enforcer / Subclass Features / Arbiter",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Warden_of_Life_a_29284380aac64f67.json"
-      },
-      {
-        "name": "Ballistic Shielding",
-        "id": "04260a20e34554fb",
-        "folder": "Enforcer / Subclass Features / Cyberguard",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Cyberguard_8519e958b195abdf/Ballistic_Shield_04260a20e34554fb.json"
-      },
-      {
-        "name": "Full-System Upgrade",
-        "id": "16f046e4540a09fe",
-        "folder": "Enforcer / Subclass Features / Cyberguard",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Cyberguard_8519e958b195abdf/Full_System_Upgr_16f046e4540a09fe.json"
-      },
-      {
-        "name": "Dirty Fighting",
-        "id": "c4693b8933015d70",
-        "folder": "Enforcer / Subclass Features / Renegade",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Renegade_2f61085a588cfc0e/Dirty_Fighting_c4693b8933015d70.json"
-      },
-      {
-        "name": "Tough as Nails",
-        "id": "317985726bb1c812",
-        "folder": "Enforcer / Subclass Features / Renegade",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance bludgeoning",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Renegade_2f61085a588cfc0e/Tough_as_Nails_317985726bb1c812.json"
-      },
-      {
-        "name": "Extra Life",
-        "id": "88a421c80aeb4a64",
-        "folder": "Enforcer / Subclass Features / Supersprite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "heal, special; spends 1 use",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Extra_Life_88a421c80aeb4a64.json"
-      },
-      {
-        "name": "Hero’s Power-Up",
-        "id": "95a778b92f7fbd2c",
-        "folder": "Enforcer / Subclass Features / Supersprite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "once per",
-          "expend"
-        ],
-        "suggested": "heal, action",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Hero_s_Power_Up_95a778b92f7fbd2c.json"
-      },
-      {
-        "name": "Rare Power-Up",
-        "id": "ff2989a9a9a944ce",
-        "folder": "Enforcer / Subclass Features / Supersprite",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Rare_Power_Up_ff2989a9a9a944ce.json"
-      },
-      {
-        "name": "Spinning Shell",
-        "id": "9b6ccefa580845fa",
-        "folder": "Enforcer / Subclass Features / Supersprite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Spinning_Shell_9b6ccefa580845fa.json"
-      },
-      {
-        "name": "Super Prism",
-        "id": "408ee9f230d844aa",
-        "folder": "Enforcer / Subclass Features / Supersprite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "once per",
-          "damage"
-        ],
-        "suggested": "damage, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Super_Prism_408ee9f230d844aa.json"
       }
     ],
     "Esper": [
@@ -8958,17 +8721,31 @@
       "subtype": "class",
       "folder": "Enforcer / Class Features",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Class_Features_ac171404f2f55140/Relentless_Ride_58475816582c3572.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRelentRide1",
+          "type": "cast",
+          "name": "Cast Relentless Ride (no slot)",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9088,8 +8865,45 @@
       "folder": "Enforcer / Subclass Features / Arbiter",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Aspect_of_Balanc_5721007030863fa3.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactAspectSomb1",
+          "type": "utility",
+          "name": "Imbue Weapons: Somber",
+          "activation": "special",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAspectVita1",
+          "type": "utility",
+          "name": "Imbue Weapons: Vital",
+          "activation": "special",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAspectSomb2",
+          "type": "damage",
+          "name": "Somber Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAspectVita2",
+          "type": "heal",
+          "name": "Vital Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "you can",
@@ -9097,10 +8911,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9110,9 +8922,82 @@
       "subtype": "class",
       "folder": "Enforcer / Subclass Features / Arbiter",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Embodiment_of_th_b62a7bfb14397d6e.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactEmbodySomb1",
+          "type": "utility",
+          "name": "Embody the Somber Harmony",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactEmbodyVita1",
+          "type": "heal",
+          "name": "Embody the Vital Harmony",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactEmbodyChok1",
+          "type": "save",
+          "name": "Choking Grasp",
+          "activation": "special",
+          "spends": [
+            "itemUses:harmonys-graspx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactEmbodyDeat1",
+          "type": "damage",
+          "name": "Death Sentence",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactEmbodyReac1",
+          "type": "save",
+          "name": "Harmony's Reach",
+          "activation": "special",
+          "spends": [
+            "itemUses:harmonys-graspx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactEmbodyLife1",
+          "type": "heal",
+          "name": "Life Spring",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactEmbodyRest1",
+          "type": "utility",
+          "name": "Restore Embodiment of the Cycle",
+          "activation": "special",
+          "spends": [
+            "spellSlots:5x1",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "action",
         "bonus action",
@@ -9120,10 +9005,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9134,16 +9017,31 @@
       "folder": "Enforcer / Subclass Features / Arbiter",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Harmonic_Vigil_e9b9571911afa09e.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactVigilAlly01",
+          "type": "utility",
+          "name": "Harmonic Vigil: Allies",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactVigilDodge1",
+          "type": "utility",
+          "name": "Harmonic Vigil: Dodge",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "action",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9153,8 +9051,35 @@
       "subtype": "class",
       "folder": "Enforcer / Subclass Features / Arbiter",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Harmony_s_Grasp_89089b878addbe4a.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "max(1, @abilities.cha.mod)",
+        "recovery": [
+          "sr",
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactGraspCreat1",
+          "type": "save",
+          "name": "Harmony's Grasp: Creature",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactGraspObjec1",
+          "type": "utility",
+          "name": "Harmony's Grasp: Object",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -9162,10 +9087,8 @@
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9176,17 +9099,40 @@
       "folder": "Enforcer / Subclass Features / Arbiter",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Arbiter_7cecba0f6a529b21/Warden_of_Life_a_29284380aac64f67.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactWardenSomb1",
+          "type": "utility",
+          "name": "Somber Retribution: Attack",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactWardenSomb2",
+          "type": "save",
+          "name": "Somber Retribution: Harmony's Grasp",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactWardenVita1",
+          "type": "utility",
+          "name": "Vital Deflection",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9197,15 +9143,22 @@
       "folder": "Enforcer / Subclass Features / Cyberguard",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Cyberguard_8519e958b195abdf/Ballistic_Shield_04260a20e34554fb.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactBallistic01",
+          "type": "utility",
+          "name": "Ballistic Shielding",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9232,14 +9185,12 @@
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Cyberguard_8519e958b195abdf/Full_System_Upgr_16f046e4540a09fe.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9408,16 +9359,23 @@
       "folder": "Enforcer / Subclass Features / Renegade",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Renegade_2f61085a588cfc0e/Dirty_Fighting_c4693b8933015d70.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactDirtyBrawl1",
+          "type": "attack",
+          "name": "Street Brawler Strike",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9481,15 +9439,13 @@
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Renegade_2f61085a588cfc0e/Tough_as_Nails_317985726bb1c812.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance bludgeoning"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9543,18 +9499,33 @@
       "subtype": "class",
       "folder": "Enforcer / Subclass Features / Supersprite",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Extra_Life_88a421c80aeb4a64.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactExtraLife01",
+          "type": "heal",
+          "name": "Extra Life",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1",
+            "hitDice:d10x1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9565,18 +9536,55 @@
       "folder": "Enforcer / Subclass Features / Supersprite",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Hero_s_Power_Up_95a778b92f7fbd2c.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactPowerPeppr1",
+          "type": "utility",
+          "name": "Power-Up: Dragon Pepper",
+          "activation": "special",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPowerHoney1",
+          "type": "heal",
+          "name": "Power-Up: Hearty Honeycomb",
+          "activation": "special",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPowerSprng1",
+          "type": "utility",
+          "name": "Power-Up: Spring Sneakers",
+          "activation": "special",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPowerSwitc1",
+          "type": "utility",
+          "name": "Change Power-Up",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "action",
         "you can",
         "once per",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9587,16 +9595,61 @@
       "folder": "Enforcer / Subclass Features / Supersprite",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Rare_Power_Up_ff2989a9a9a944ce.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactRareColoss1",
+          "type": "utility",
+          "name": "Rare Power-Up: Colossus Roar",
+          "activation": "special",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRareFairy01",
+          "type": "utility",
+          "name": "Rare Power-Up: Fairy Dust",
+          "activation": "special",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRareSteel01",
+          "type": "utility",
+          "name": "Rare Power-Up: Steel Block",
+          "activation": "special",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRareColoss2",
+          "type": "damage",
+          "name": "Colossus Roar: Extra Damage",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRareSwitch1",
+          "type": "utility",
+          "name": "Change to a Rare Power-Up",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9606,16 +9659,30 @@
       "subtype": "class",
       "folder": "Enforcer / Subclass Features / Supersprite",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Spinning_Shell_9b6ccefa580845fa.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "3",
+        "recovery": [
+          "turnStart"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactSpinShell01",
+          "type": "utility",
+          "name": "Spinning Shell",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -9625,9 +9692,44 @@
       "subtype": "class",
       "folder": "Enforcer / Subclass Features / Supersprite",
       "file": "packs/_source/class-features/Enforcer_3d8743360fc34238/Subclass_Feature_b824d70c593b1c95/Supersprite_3a3cdc96fc7451e6/Super_Prism_408ee9f230d844aa.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactPrismActiv1",
+          "type": "utility",
+          "name": "Super Prism",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPrismSmash1",
+          "type": "damage",
+          "name": "Super Smash",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPrismRest01",
+          "type": "utility",
+          "name": "Restore Super Prism",
+          "activation": "special",
+          "spends": [
+            "spellSlots:5x1",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
@@ -9635,10 +9737,8 @@
         "once per",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",

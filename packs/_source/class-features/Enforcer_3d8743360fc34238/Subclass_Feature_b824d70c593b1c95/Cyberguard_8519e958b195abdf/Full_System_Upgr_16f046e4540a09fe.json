@@ -39,7 +39,64 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefFullSystem01",
+      "name": "Full-System Upgrade: Optical Scanner",
+      "img": "icons/magic/perception/eye-ringed-glow-angry-small-teal.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.senses.ranges.darkvision",
+          "mode": 4,
+          "value": "60",
+          "priority": null
+        },
+        {
+          "key": "system.skills.inv.roll.mode",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.skills.prc.roll.mode",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>All four Tactical Cybernetics implants. Optical Scanner: Darkvision 60 feet and Advantage on Intelligence (Investigation) and Wisdom (Perception) checks. Use the Pursuit Chassis and Vox Amplifier activities on Tactical Cybernetics; Dermal-Fused Armor applies to Invigorate. Enhanced targeting: while Peacekeeper is active, roll with Advantage against creatures that damaged you or an ally since the end of your last turn.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!16f046e4540a09fe.NOefFullSystem01"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0
