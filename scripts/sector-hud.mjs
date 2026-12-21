@@ -123,7 +123,8 @@ function actionsFor(tokenDoc, info) {
   if ( info.mode === "crew" ) {
     // Each crew member gets their own buttons (their own Action economy). The GM's HUD leaves out
     // characters a logged-in player runs (John, 2026-10-25: he plays Shaddahp, the GM runs the rest).
-    const playerRuns = a => game.users.some(u => u.active && !u.isGM && a.testUserPermission(u, "OWNER"));
+    // John, 2026-12-20: player characters never show on the GM's HUD, logged in or not; the GM runs the hired crew.
+    const playerRuns = a => game.users.some(u => !u.isGM && a.testUserPermission(u, "OWNER"));
     if ( game.user.isGM ) sources = sources.filter(c => !playerRuns(c.actor));
     const main = c => Math.min(...c.roles.filter(r => r !== "any").map(r => ROLE_ORDER.indexOf(r)).filter(i => i >= 0), 99);
     sources = [...sources].sort((a, b) => main(a) - main(b));
@@ -323,8 +324,10 @@ class ShipHud {
     const ship = t.actor;
     const info = hudMode(t);
     info.docked = this.docked;
-    // The bridge panel shows only the logged-in user's own character (John, 2026-12-20: it showed everyone's).
-    if ( this.docked && (info.mode === "crew") ) {
+    // Players see only their own character, on the bridge panel and on the sector map (John, 2026-12-20: both
+    // showed everyone's). The GM's sector HUD keeps the hired crew (see actionsFor); the GM's bridge panel shows
+    // only the GM's own assigned character.
+    if ( (info.mode === "crew") && (this.docked || !game.user.isGM) ) {
       info.crew = ownCrew(info.crew);
       info.pilot = info.crew.some(c => c.roles.includes("helmsman") || c.roles.includes("pilot"));
     }
