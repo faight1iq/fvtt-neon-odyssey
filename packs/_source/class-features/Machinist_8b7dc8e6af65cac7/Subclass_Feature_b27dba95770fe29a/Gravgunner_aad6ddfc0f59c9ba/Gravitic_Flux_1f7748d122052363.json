@@ -24,8 +24,8 @@
       "subtype": ""
     },
     "activities": {
-      "NOactGravFlux0001": {
-        "_id": "NOactGravFlux0001",
+      "NOactGravFlux001": {
+        "_id": "NOactGravFlux001",
         "type": "save",
         "name": "Gravitic Flux",
         "img": "icons/magic/control/debuff-chains-blue.webp",
@@ -114,6 +114,90 @@
           ]
         },
         "effects": []
+      },
+      "NOactGravFluxRgn": {
+        "_id": "NOactGravFluxRgn",
+        "type": "utility",
+        "name": "Regain Gravitic Flux (Spell Slot)",
+        "img": "icons/magic/control/debuff-chains-blue.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "No action required"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            },
+            {
+              "type": "spellSlots",
+              "target": "3",
+              "value": "1",
+              "scaling": {
+                "mode": "level",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend a level 3+ spell slot to restore your use of Gravitic Flux."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        }
       }
     },
     "uses": {

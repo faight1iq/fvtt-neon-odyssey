@@ -5,7 +5,52 @@
   "folder": "FoHypertechSchem",
   "img": "icons/svg/item-bag.svg",
   "sort": 0,
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefRepulsorAC01",
+      "name": "Reactive Repulsor (+1 AC)",
+      "img": "icons/svg/shield.svg",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.ac.bonus",
+          "mode": 2,
+          "value": "+1",
+          "priority": null
+        }
+      ],
+      "disabled": true,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>+1 bonus to AC while wielding the Shield or holding the device. Turn this on for the creature using the item.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ReactiveRepulsor.NOefRepulsorAC01"
+    }
+  ],
   "flags": {
     "fvtt-neon-odyssey": {
       "source": "book"
@@ -50,11 +95,92 @@
       "repeatable": false
     },
     "uses": {
+      "max": "3",
       "spent": 0,
-      "max": "",
-      "recovery": []
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "recoverAll"
+        }
+      ]
     },
-    "activities": {},
+    "activities": {
+      "NOactRepulsor001": {
+        "_id": "NOactRepulsor001",
+        "type": "utility",
+        "name": "Repulse",
+        "img": "icons/svg/item-bag.svg",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "When a creature using the item is hit by a Melee attack roll by a Large or smaller creature"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend 1 charge: push the attacker up to 15 feet straight away."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

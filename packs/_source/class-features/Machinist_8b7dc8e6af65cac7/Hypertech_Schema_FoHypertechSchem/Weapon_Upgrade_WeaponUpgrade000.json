@@ -5,7 +5,120 @@
   "folder": "FoHypertechSchem",
   "img": "icons/svg/item-bag.svg",
   "sort": 0,
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefWeapUpgrd1A0",
+      "name": "Weapon Upgrade +1",
+      "img": "icons/svg/upgrade.svg",
+      "type": "enchantment",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.magicalBonus",
+          "mode": 5,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.properties",
+          "mode": 2,
+          "value": "mgc",
+          "priority": null
+        },
+        {
+          "key": "name",
+          "mode": 5,
+          "value": "{} +1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!WeaponUpgrade000.NOefWeapUpgrd1A0"
+    },
+    {
+      "_id": "NOefWeapUpgrd2B0",
+      "name": "Weapon Upgrade +2",
+      "img": "icons/svg/upgrade.svg",
+      "type": "enchantment",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.magicalBonus",
+          "mode": 5,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.properties",
+          "mode": 2,
+          "value": "mgc",
+          "priority": null
+        },
+        {
+          "key": "name",
+          "mode": 5,
+          "value": "{} +2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!WeaponUpgrade000.NOefWeapUpgrd2B0"
+    }
+  ],
   "flags": {
     "fvtt-neon-odyssey": {
       "source": "book"
@@ -54,7 +167,111 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOactWeapUpgrd01": {
+        "_id": "NOactWeapUpgrd01",
+        "type": "enchant",
+        "name": "Upgrade Weapon",
+        "img": "icons/svg/item-bag.svg",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you apply the schematic after a Short or Long Rest"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "+1 bonus to attack and damage rolls with a Simple or Martial weapon (+2 at Machinist level 10). Doesn't stack with another magical bonus."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "touch",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefWeapUpgrd1A0",
+            "level": {
+              "min": null,
+              "max": 9
+            },
+            "riders": {
+              "activity": [],
+              "effect": [],
+              "item": []
+            }
+          },
+          {
+            "_id": "NOefWeapUpgrd2B0",
+            "level": {
+              "min": 10,
+              "max": null
+            },
+            "riders": {
+              "activity": [],
+              "effect": [],
+              "item": []
+            }
+          }
+        ],
+        "sort": 0,
+        "enchant": {
+          "self": false
+        },
+        "restrictions": {
+          "allowMagical": false,
+          "categories": [],
+          "properties": [],
+          "type": "weapon"
+        },
+        "visibility": {
+          "identifier": "machinist",
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

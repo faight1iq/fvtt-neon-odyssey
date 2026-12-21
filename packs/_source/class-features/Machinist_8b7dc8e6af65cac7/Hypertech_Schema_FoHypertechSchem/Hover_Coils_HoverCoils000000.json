@@ -50,11 +50,98 @@
       "repeatable": false
     },
     "uses": {
+      "max": "1",
       "spent": 0,
-      "max": "",
-      "recovery": []
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "recoverAll"
+        }
+      ]
     },
-    "activities": {},
+    "activities": {
+      "NOactHoverCoil01": {
+        "_id": "NOactHoverCoil01",
+        "type": "cast",
+        "name": "Levitate (Hover Coils)",
+        "img": "icons/svg/item-bag.svg",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "The wearer expends 1 charge to cast Levitate on itself without a spell slot. When you, the Machinist, use the item to cast it, the charge isn't expended (skip the use when you cast)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplLevitate00",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [],
+          "spellbook": true,
+          "ability": "",
+          "level": null
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

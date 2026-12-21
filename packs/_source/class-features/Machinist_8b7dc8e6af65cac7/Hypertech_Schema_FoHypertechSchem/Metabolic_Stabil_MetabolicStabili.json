@@ -54,7 +54,94 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOactMetabStab01": {
+        "_id": "NOactMetabStab01",
+        "type": "heal",
+        "name": "Metabolic Stabilizer",
+        "img": "icons/svg/item-bag.svg",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you cast a spell using a spell slot that restores Hit Points to a creature"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": true,
+            "max": "max(1, @abilities.int.mod)"
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "rapid-repair",
+              "value": "1",
+              "scaling": {
+                "mode": "amount",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend Rapid Repair dice, up to your Intelligence modifier (minimum of 1), and add them to the Hit Points the spell restores."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "healing": {
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "number": 1,
+          "denomination": 6,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "whole",
+            "number": 1,
+            "formula": ""
+          }
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

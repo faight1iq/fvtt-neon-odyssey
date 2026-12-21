@@ -54,7 +54,73 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOactWeapPeriph1": {
+        "_id": "NOactWeapPeriph1",
+        "type": "utility",
+        "name": "Activate Peripheral",
+        "img": "icons/svg/item-bag.svg",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "A Bonus Action, or in place of an attack when taking the Attack action"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Activate the built-in gear (Ascension Gun, Flamethrower, Grenade Launcher, Mesh Net or Scanner). Use the gear's own rules for its effect. The peripheral refills daily at dawn."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

@@ -23,9 +23,85 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactPerfRepair1": {
+        "_id": "NOactPerfRepair1",
+        "type": "utility",
+        "name": "Perfect Repair",
+        "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_machinist.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Magic action, touch. A dead Construct returns to life with all its Hit Points; a destroyed object or structure is restored to function with all its Hit Points. A vehicle also ends its mishaps and reduces its Exhaustion by 1. You can't do so again until you finish 1d4 Long Rests (rolled here); restore the use by hand when they have passed."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "touch",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": "A dead Construct, or a destroyed object or structure no larger than a 100-foot Cube"
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "roll": {
+          "name": "Long Rests before Perfect Repair returns",
+          "formula": "1d4",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
       "recovery": []
     },
@@ -39,7 +115,58 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefMechAscend01",
+      "name": "Mechanical Ascension",
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.int.value",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.abilities.int.max",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>While you are attuned to at least one magic item, have at least one Prosthetic Implant attached, or have at least one active schematic: your Intelligence score and its maximum increase by 2 (this effect), your creature type is Construct, and Critical Hits against you become normal hits. Turn this effect off while none of those is true.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8fe5925e107c4a16.NOefMechAscend01"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

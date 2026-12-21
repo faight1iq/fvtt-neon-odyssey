@@ -24,8 +24,8 @@
       "subtype": ""
     },
     "activities": {
-      "NOactDepTurret001": {
-        "_id": "NOactDepTurret001",
+      "NOactDepTurret01": {
+        "_id": "NOactDepTurret01",
         "type": "utility",
         "name": "Deploy Turret",
         "img": "icons/tools/hand/wrench-iron-grey.webp",
@@ -86,6 +86,90 @@
           "visible": false
         },
         "effects": []
+      },
+      "NOactDepTurretRg": {
+        "_id": "NOactDepTurretRg",
+        "type": "utility",
+        "name": "Regain a Turret (Spell Slot)",
+        "img": "icons/tools/hand/wrench-iron-grey.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "No action required"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            },
+            {
+              "type": "spellSlots",
+              "target": "1",
+              "value": "1",
+              "scaling": {
+                "mode": "level",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend a spell slot to regain one use of Deploy Turret."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        }
       }
     },
     "uses": {

@@ -23,7 +23,84 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactDivertEnrg1": {
+        "_id": "NOactDivertEnrg1",
+        "type": "utility",
+        "name": "Divert Energy",
+        "img": "modules/fvtt-neon-odyssey/assets/tiles/UI/icon_machinist.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "When you or a creature you can see within 30 feet of you fails a saving throw or is hit by an attack roll"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "rapid-repair",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend one Rapid Repair die. Roll it and add it to the target's saving throw or AC, as the trigger requires, possibly turning a failure into a success or making the attack miss."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "30",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "roll": {
+          "name": "Repair die (add to the save or to AC)",
+          "formula": "1d6",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

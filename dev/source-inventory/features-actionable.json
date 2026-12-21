@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T04:36:51.178Z",
+  "generated": "2026-12-21T04:47:02.366Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,15 +16,14 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 455,
-    "noActivities": 316,
+    "flagged": 420,
+    "noActivities": 291,
     "spendsNothing": 2,
-    "passiveCheck": 108,
-    "badActivityId": 31
+    "passiveCheck": 101,
+    "badActivityId": 28
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
-    "Machinist": 42,
     "Cryptist": 34,
     "Primalist": 29,
     "Soldier": 29,
@@ -37,7 +36,8 @@
     "Scoundrel": 16,
     "Disciple": 14,
     "Tracer": 14,
-    "Gridrunner": 13
+    "Gridrunner": 13,
+    "Machinist": 7
   },
   "groups": {
     "Cryptist": [
@@ -2425,39 +2425,6 @@
         "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Armory_Armory0000000000.json"
       },
       {
-        "name": "Divert Energy",
-        "id": "75fd381dbed7d645",
-        "folder": "Machinist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "expend",
-          "saving throw"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Divert_Energy_75fd381dbed7d645.json"
-      },
-      {
-        "name": "Hypertech Experimentation",
-        "id": "c421984dc1ce5348",
-        "folder": "Machinist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, action; spends 1 use",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Hypertech_Experi_c421984dc1ce5348.json"
-      },
-      {
         "name": "Hypertech Schematics",
         "id": "cde30b0fbd418659",
         "folder": "Machinist / Class Features",
@@ -2491,116 +2458,6 @@
         "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Invention_Specia_fd79963b749f2425.json"
       },
       {
-        "name": "Machine Perfection",
-        "id": "8fe5925e107c4a16",
-        "folder": "Machinist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, action; 100 ft cube; spends 1 use",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Machine_Perfecti_8fe5925e107c4a16.json"
-      },
-      {
-        "name": "Manufacture",
-        "id": "72e42351dddae651",
-        "folder": "Machinist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, action; spends 1 use",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Manufacture_72e42351dddae651.json"
-      },
-      {
-        "name": "Rapid Repair",
-        "id": "9f6c6822bfd9e5fe",
-        "folder": "Machinist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Rapid_Repair_9f6c6822bfd9e5fe.json"
-      },
-      {
-        "name": "Repair Recharge",
-        "id": "4f2e22ed9b6805e2",
-        "folder": "Machinist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Repair_Recharge_4f2e22ed9b6805e2.json"
-      },
-      {
-        "name": "Robotics",
-        "id": "Robotics00000000",
-        "folder": "Machinist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, action",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Robotics_Robotics00000000.json"
-      },
-      {
-        "name": "Specialist Culmination",
-        "id": "d3270969dab61372",
-        "folder": "Machinist / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Specialist_Culmi_d3270969dab61372.json"
-      },
-      {
-        "name": "Specialist Expansion",
-        "id": "d14955cd467a5d1f",
-        "folder": "Machinist / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Specialist_Expan_d14955cd467a5d1f.json"
-      },
-      {
         "name": "Spellcasting",
         "id": "69518201a2492896",
         "folder": "Machinist / Class Features",
@@ -2614,36 +2471,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Spellcasting_69518201a2492896.json"
-      },
-      {
-        "name": "Antigrav Generator",
-        "id": "AntigravGenerato",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "expend"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Antigrav_Generat_AntigravGenerato.json"
-      },
-      {
-        "name": "Bio-Regulator",
-        "id": "BioRegulator0000",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "expend"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Bio_Regulator_BioRegulator0000.json"
       },
       {
         "name": "Cutting-Edge Armory",
@@ -2661,254 +2488,6 @@
         "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Cutting_Edge_Arm_CuttingEdgeArmor.json"
       },
       {
-        "name": "Dimensional Inverter",
-        "id": "DimensionalInver",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "expend"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Dimensional_Inve_DimensionalInver.json"
-      },
-      {
-        "name": "Energy Reactor",
-        "id": "EnergyReactor000",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Energy_Reactor_EnergyReactor000.json"
-      },
-      {
-        "name": "Hover Coils",
-        "id": "HoverCoils000000",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "expend"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Hover_Coils_HoverCoils000000.json"
-      },
-      {
-        "name": "Hypertech Intensity Amplifier",
-        "id": "HypertechIntensi",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Hypertech_Intens_HypertechIntensi.json"
-      },
-      {
-        "name": "Ion Conduit",
-        "id": "IonConduit000000",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Ion_Conduit_IonConduit000000.json"
-      },
-      {
-        "name": "Metabolic Stabilizer",
-        "id": "MetabolicStabili",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Metabolic_Stabil_MetabolicStabili.json"
-      },
-      {
-        "name": "Reactive Repulsor",
-        "id": "ReactiveRepulsor",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "expend"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Reactive_Repulso_ReactiveRepulsor.json"
-      },
-      {
-        "name": "Refraction Generator",
-        "id": "RefractionGenera",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Refraction_Gener_RefractionGenera.json"
-      },
-      {
-        "name": "Robotic Ferocity Accelerator",
-        "id": "RoboticFerocityA",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Robotic_Ferocity_RoboticFerocityA.json"
-      },
-      {
-        "name": "Targeting Computer",
-        "id": "TargetingCompute",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Targeting_Comput_TargetingCompute.json"
-      },
-      {
-        "name": "Weapon Peripheral",
-        "id": "WeaponPeripheral",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Weapon_Periphera_WeaponPeripheral.json"
-      },
-      {
-        "name": "Weapon Upgrade",
-        "id": "WeaponUpgrade000",
-        "folder": "Machinist / Hypertech Schematics",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Weapon_Upgrade_WeaponUpgrade000.json"
-      },
-      {
-        "name": "Boom-inator",
-        "id": "67a46d15ac82a133",
-        "folder": "Machinist / Subclass Features / Boomdoctor",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "reaction",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, reaction; 30 ft emanation; spends 1 use",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Boomdoctor_f462b6c7153b520e/Boom_inator_67a46d15ac82a133.json"
-      },
-      {
-        "name": "Experimental Composition",
-        "id": "2433b6abb538e4fc",
-        "folder": "Machinist / Subclass Features / Boomdoctor",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "save, action; 10 ft sphere",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Boomdoctor_f462b6c7153b520e/Experimental_Com_2433b6abb538e4fc.json"
-      },
-      {
-        "name": "Inspired Invention",
-        "id": "ba2a5991f7c90d50",
-        "folder": "Machinist / Subclass Features / Boomdoctor",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "damage",
-          "radius"
-        ],
-        "suggested": "utility, action; 20 ft sphere",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Boomdoctor_f462b6c7153b520e/Inspired_Inventi_ba2a5991f7c90d50.json"
-      },
-      {
-        "name": "Ray Gun",
-        "id": "33f54558e2734de1",
-        "folder": "Machinist / Subclass Features / Boomdoctor",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "saving throw"
-        ],
-        "suggested": "attack, action",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Boomdoctor_f462b6c7153b520e/Ray_Gun_33f54558e2734de1.json"
-      },
-      {
         "name": "Unstable Reactions",
         "id": "b902320b2f174ff5",
         "folder": "Machinist / Subclass Features / Boomdoctor",
@@ -2924,136 +2503,6 @@
         "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Boomdoctor_f462b6c7153b520e/Unstable_Reactio_b902320b2f174ff5.json"
       },
       {
-        "name": "Big Brawny Buddy",
-        "id": "d95ec3339b12e7a0",
-        "folder": "Machinist / Subclass Features / Botnik",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "damage, action; spends 1 use",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Botnik_fc3d23184b25d381/Big_Brawny_Buddy_d95ec3339b12e7a0.json"
-      },
-      {
-        "name": "Buddy Bot",
-        "id": "5ab7ae0b65470ee8",
-        "folder": "Machinist / Subclass Features / Botnik",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Botnik_fc3d23184b25d381/Buddy_Bot_5ab7ae0b65470ee8.json"
-      },
-      {
-        "name": "Upgraded Parts",
-        "id": "72d1b50fbede1b7e",
-        "folder": "Machinist / Subclass Features / Botnik",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "heal, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Botnik_fc3d23184b25d381/Upgraded_Parts_72d1b50fbede1b7e.json"
-      },
-      {
-        "name": "Experimental Gunnery",
-        "id": "0b2db1bd6c0b6ebb",
-        "folder": "Machinist / Subclass Features / Gravgunner",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per"
-        ],
-        "suggested": "attack, special",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Gravgunner_aad6ddfc0f59c9ba/Experimental_Gun_0b2db1bd6c0b6ebb.json"
-      },
-      {
-        "name": "Grav Gun",
-        "id": "652dcc491a4fd662",
-        "folder": "Machinist / Subclass Features / Gravgunner",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "damage, action",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Gravgunner_aad6ddfc0f59c9ba/Grav_Gun_652dcc491a4fd662.json"
-      },
-      {
-        "name": "Gravitic Flux",
-        "id": "1f7748d122052363",
-        "folder": "Machinist / Subclass Features / Gravgunner",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage",
-          "radius"
-        ],
-        "suggested": "save, action; 20 ft sphere; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Gravgunner_aad6ddfc0f59c9ba/Gravitic_Flux_1f7748d122052363.json"
-      },
-      {
-        "name": "Deploy Turret",
-        "id": "e2b70a9c1ed47255",
-        "folder": "Machinist / Subclass Features / Riveter",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "max(@abilities.int.mod, 1)",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Riveter_e0709d6472f60845/Deploy_Turret_e2b70a9c1ed47255.json"
-      },
-      {
         "name": "Enhanced Emplacements",
         "id": "87363ddd630f785d",
         "folder": "Machinist / Subclass Features / Riveter",
@@ -3067,23 +2516,6 @@
         ],
         "suggested": "utility, special; 10 ft sphere",
         "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Riveter_e0709d6472f60845/Enhanced_Emplace_87363ddd630f785d.json"
-      },
-      {
-        "name": "Sentinel Mode",
-        "id": "ff1b8c80670b00fe",
-        "folder": "Machinist / Subclass Features / Riveter",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Riveter_e0709d6472f60845/Sentinel_Mode_ff1b8c80670b00fe.json"
       }
     ],
     "Oracle": [
@@ -15768,7 +15200,18 @@
       "folder": "Machinist / Class Features",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Divert_Energy_75fd381dbed7d645.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactDivertEnrg1",
+          "type": "utility",
+          "name": "Divert Energy",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:rapid-repairx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -15776,10 +15219,8 @@
         "expend",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -15804,18 +15245,43 @@
       "subtype": "class",
       "folder": "Machinist / Class Features",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Hypertech_Experi_c421984dc1ce5348.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "max(1, @abilities.int.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactHypExpUse01",
+          "type": "utility",
+          "name": "Apply a Schematic",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHypExpSlot1",
+          "type": "utility",
+          "name": "Regain a Use (Spell Slot)",
+          "activation": "special",
+          "spends": [
+            "itemUsesx-1",
+            "spellSlots:1x1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -15868,17 +15334,29 @@
       "subtype": "class",
       "folder": "Machinist / Class Features",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Machine_Perfecti_8fe5925e107c4a16.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": []
+      },
+      "activities": [
+        {
+          "id": "NOactPerfRepair1",
+          "type": "utility",
+          "name": "Perfect Repair",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; 100 ft cube; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -15888,18 +15366,32 @@
       "subtype": "class",
       "folder": "Machinist / Class Features",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Manufacture_72e42351dddae651.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "max(1, @abilities.int.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactManufItem01",
+          "type": "utility",
+          "name": "Manufacture Item",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -15909,8 +15401,24 @@
       "subtype": "class",
       "folder": "Machinist / Class Features",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Rapid_Repair_9f6c6822bfd9e5fe.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "max(2, 2 * @abilities.int.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRapidRepr01",
+          "type": "heal",
+          "name": "Rapid Repair",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -15919,10 +15427,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -15932,17 +15438,32 @@
       "subtype": "class",
       "folder": "Machinist / Class Features",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Repair_Recharge_4f2e22ed9b6805e2.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRepRechrg01",
+          "type": "utility",
+          "name": "Repair Recharge",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1",
+            "itemUses:rapid-repairx0 - max(1, @abilities.int.mod)"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -15953,17 +15474,32 @@
       "folder": "Machinist / Class Features",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Robotics_Robotics00000000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactRoboAssist1",
+          "type": "cast",
+          "name": "Autonomous Assistant",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRoboCmdAtk1",
+          "type": "utility",
+          "name": "Command Assistant to Attack",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "reaction",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -15990,17 +15526,51 @@
       "subtype": "class",
       "folder": "Machinist / Class Features",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Specialist_Culmi_d3270969dab61372.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactCulmArmory1",
+          "type": "utility",
+          "name": "Armory: Critical Hit",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCulmHypert1",
+          "type": "utility",
+          "name": "Hypertech: Ignore Resistance",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCulmRobot01",
+          "type": "heal",
+          "name": "Robotics: Sacrifice Assistant",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16011,16 +15581,23 @@
       "folder": "Machinist / Class Features",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Class_Features_326a695b6f884384/Specialist_Expan_d14955cd467a5d1f.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactExpArmory01",
+          "type": "damage",
+          "name": "Armory: Extra Force Damage",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16050,18 +15627,32 @@
       "subtype": "class",
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Antigrav_Generat_AntigravGenerato.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "3",
+        "recovery": [
+          "dawn"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactAntigravFl1",
+          "type": "utility",
+          "name": "Antigrav Flight",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16120,16 +15711,40 @@
       "subtype": "class",
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Bio_Regulator_BioRegulator0000.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "dawn"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactBioRegCond1",
+          "type": "utility",
+          "name": "Remove a Condition",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBioRegRest1",
+          "type": "utility",
+          "name": "Extra Lesser Restoration Target",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16159,17 +15774,31 @@
       "subtype": "class",
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Dimensional_Inve_DimensionalInver.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "dawn"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactDimInvert01",
+          "type": "utility",
+          "name": "Dimensional Shift",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16180,15 +15809,22 @@
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Energy_Reactor_EnergyReactor000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactEnergyReac1",
+          "type": "damage",
+          "name": "Energy Reactor",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16213,16 +15849,30 @@
       "subtype": "class",
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Hover_Coils_HoverCoils000000.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "dawn"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactHoverCoil01",
+          "type": "cast",
+          "name": "Levitate (Hover Coils)",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16248,16 +15898,23 @@
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Hypertech_Intens_HypertechIntensi.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactIntensAmp01",
+          "type": "damage",
+          "name": "Intensity Amplifier",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16285,15 +15942,22 @@
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Ion_Conduit_IonConduit000000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactIonConduit1",
+          "type": "damage",
+          "name": "Ion Arc",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16304,16 +15968,25 @@
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Metabolic_Stabil_MetabolicStabili.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactMetabStab01",
+          "type": "heal",
+          "name": "Metabolic Stabilizer",
+          "activation": "special",
+          "spends": [
+            "itemUses:rapid-repairx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16338,17 +16011,31 @@
       "subtype": "class",
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Reactive_Repulso_ReactiveRepulsor.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "3",
+        "recovery": [
+          "dawn"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRepulsor001",
+          "type": "utility",
+          "name": "Repulse",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "reaction",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16360,14 +16047,12 @@
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Refraction_Gener_RefractionGenera.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 8,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16378,17 +16063,24 @@
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Robotic_Ferocity_RoboticFerocityA.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactFerocAccel1",
+          "type": "utility",
+          "name": "Command Assistant to Attack",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16416,16 +16108,23 @@
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Targeting_Comput_TargetingCompute.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactTargetComp1",
+          "type": "utility",
+          "name": "Lock On",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16468,16 +16167,23 @@
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Weapon_Periphera_WeaponPeripheral.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactWeapPeriph1",
+          "type": "utility",
+          "name": "Activate Peripheral",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16488,16 +16194,23 @@
       "folder": "Machinist / Hypertech Schematics",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Hypertech_Schema_FoHypertechSchem/Weapon_Upgrade_WeaponUpgrade000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactWeapUpgrd01",
+          "type": "enchant",
+          "name": "Upgrade Weapon",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16507,8 +16220,44 @@
       "subtype": "class",
       "folder": "Machinist / Subclass Features / Boomdoctor",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Boomdoctor_f462b6c7153b520e/Boom_inator_67a46d15ac82a133.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactBigBoom0001",
+          "type": "save",
+          "name": "Big Boom",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactChaosBoom01",
+          "type": "utility",
+          "name": "Chaos Boom",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCureAllBoom",
+          "type": "heal",
+          "name": "Cure-All Boom",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -16517,10 +16266,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, reaction; 30 ft emanation; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16560,8 +16307,35 @@
       "subtype": "class",
       "folder": "Machinist / Subclass Features / Boomdoctor",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Boomdoctor_f462b6c7153b520e/Experimental_Com_2433b6abb538e4fc.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "max(2, 2 * @abilities.int.mod)",
+        "recovery": [
+          "sr",
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactImpBomb0001",
+          "type": "save",
+          "name": "Impromptu Bomb",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactImpBombMore",
+          "type": "save",
+          "name": "Impromptu Bomb (More Boom)",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -16571,10 +16345,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, action; 10 ft sphere"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16584,8 +16356,54 @@
       "subtype": "class",
       "folder": "Machinist / Subclass Features / Boomdoctor",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Boomdoctor_f462b6c7153b520e/Inspired_Inventi_ba2a5991f7c90d50.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactBoomsdayCnf",
+          "type": "cast",
+          "name": "Boomsday Device: Confusion",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBoomsdayDim",
+          "type": "cast",
+          "name": "Boomsday Device: Dimension Door",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBoomsdayInv",
+          "type": "cast",
+          "name": "Boomsday Device: Greater Invisibility",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBoomsdayPol",
+          "type": "cast",
+          "name": "Boomsday Device: Polymorph",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -16593,10 +16411,8 @@
         "damage",
         "radius"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; 20 ft sphere"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16607,7 +16423,36 @@
       "folder": "Machinist / Subclass Features / Boomdoctor",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Boomdoctor_f462b6c7153b520e/Ray_Gun_33f54558e2734de1.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactRayGunFire1",
+          "type": "attack",
+          "name": "Ray Gun",
+          "activation": "action",
+          "spends": [
+            "itemUses:experimental-compositionx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRayGunEffec",
+          "type": "utility",
+          "name": "Ray Gun Effect (roll)",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRayGunChose",
+          "type": "utility",
+          "name": "Ray Gun: Choose the Effect",
+          "activation": "special",
+          "spends": [
+            "itemUses:experimental-compositionx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -16615,10 +16460,8 @@
         "expend",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "attack, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16648,18 +16491,40 @@
       "subtype": "class",
       "folder": "Machinist / Subclass Features / Botnik",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Botnik_fc3d23184b25d381/Big_Brawny_Buddy_d95ec3339b12e7a0.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactOverdrive01",
+          "type": "utility",
+          "name": "Overdrive Protocols",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPowerAttack",
+          "type": "damage",
+          "name": "Powered Attacks",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16700,7 +16565,26 @@
       "folder": "Machinist / Subclass Features / Botnik",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Botnik_fc3d23184b25d381/Buddy_Bot_5ab7ae0b65470ee8.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactBuddyComnd1",
+          "type": "utility",
+          "name": "Command Buddy Bot",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBuddyRevive",
+          "type": "utility",
+          "name": "Repair Buddy Bot",
+          "activation": "action",
+          "spends": [
+            "spellSlots:1x1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -16709,10 +16593,8 @@
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16739,19 +16621,33 @@
       "subtype": "class",
       "folder": "Machinist / Subclass Features / Botnik",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Botnik_fc3d23184b25d381/Upgraded_Parts_72d1b50fbede1b7e.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactDefendUpgr1",
+          "type": "utility",
+          "name": "Defender Model: Enhanced Defenses",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16824,16 +16720,23 @@
       "folder": "Machinist / Subclass Features / Gravgunner",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Gravgunner_aad6ddfc0f59c9ba/Experimental_Gun_0b2db1bd6c0b6ebb.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactExpGunnery1",
+          "type": "utility",
+          "name": "Experimental Gunnery",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "once per"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "attack, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16844,7 +16747,18 @@
       "folder": "Machinist / Subclass Features / Gravgunner",
       "file": "packs/_source/class-features/Machinist_8b7dc8e6af65cac7/Subclass_Feature_b27dba95770fe29a/Gravgunner_aad6ddfc0f59c9ba/Grav_Gun_652dcc491a4fd662.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactGravGunNew1",
+          "type": "utility",
+          "name": "Create a New Grav Gun",
+          "activation": "action",
+          "spends": [
+            "spellSlots:1x1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -16852,10 +16766,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16903,12 +16815,23 @@
       },
       "activities": [
         {
-          "id": "NOactGravFlux0001",
+          "id": "NOactGravFlux001",
           "type": "save",
           "name": "Gravitic Flux",
           "activation": "action",
           "spends": [
             "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactGravFluxRgn",
+          "type": "utility",
+          "name": "Regain Gravitic Flux (Spell Slot)",
+          "activation": "special",
+          "spends": [
+            "itemUsesx-1",
+            "spellSlots:3x1"
           ],
           "activityUses": false
         }
@@ -16922,10 +16845,8 @@
         "damage",
         "radius"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, action; 20 ft sphere; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17003,12 +16924,23 @@
       },
       "activities": [
         {
-          "id": "NOactDepTurret001",
+          "id": "NOactDepTurret01",
           "type": "utility",
           "name": "Deploy Turret",
           "activation": "bonus",
           "spends": [
             "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDepTurretRg",
+          "type": "utility",
+          "name": "Regain a Turret (Spell Slot)",
+          "activation": "special",
+          "spends": [
+            "itemUsesx-1",
+            "spellSlots:1x1"
           ],
           "activityUses": false
         }
@@ -17021,10 +16953,8 @@
         "expend",
         "regain"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, bonus; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17142,7 +17072,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactSentinel0001",
+          "id": "NOactSentinel001",
           "type": "utility",
           "name": "Remote Fire",
           "activation": "bonus",
@@ -17150,7 +17080,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactSentinel0002",
+          "id": "NOactSentinel002",
           "type": "utility",
           "name": "Sentry Gun",
           "activation": "reaction",
@@ -17165,10 +17095,8 @@
         "reaction",
         "you can"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, reaction; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
