@@ -55,21 +55,32 @@ async function findSubclass(classIdentifier, want) {
 export async function planRebuild(actor, { subclass } = {}) {
   const items = actor.items.map(i => i.toObject());
   const notes = [], missing = [];
-  // Items granted by advancement on the original: id → uuid, and the original's data by uuid (for names, uses).
-  const grantedIds = new Set();
+  // The original's items by ID and by compendium source (for names, uses and choices).
+  const byId = new Map(items.map(i => [i._id, i]));
   const origByUuid = new Map();
-  for ( const it of items ) {
-    if ( it.flags?.dnd5e?.advancementOrigin ) grantedIds.add(it._id);
-    const s = srcOf(it); if ( s ) origByUuid.set(s, it);
-  }
-  const isProgression = it => PROGRESSION.has(it.type) || grantedIds.has(it._id)
-    || ((it.type === "feat") && String(srcOf(it) ?? "").startsWith(`Compendium.${MODULE_ID}.`) && !it.flags?.[MODULE_ID]?.crewRole);
+  for ( const it of items ) { const s = srcOf(it); if ( s ) origByUuid.set(s, it); }
+  // An item granted by advancement is progression only when the item that granted it is: a cantrip chosen through a
+  // player-made Magic Initiate item stays, a feature granted by the class goes.
+  const memo = new Map();
+  const isProgression = it => {
+    if ( memo.has(it._id) ) return memo.get(it._id);
+    memo.set(it._id, false);
+    let r = PROGRESSION.has(it.type);
+    const origin = it.flags?.dnd5e?.advancementOrigin;
+    if ( !r && origin ) { const parent = byId.get(origin.split(".")[0]); r = parent ? isProgression(parent) : true; }
+    if ( !r && !origin ) r = (it.type === "feat") && String(srcOf(it) ?? "").startsWith(`Compendium.${MODULE_ID}.`) && !it.flags?.[MODULE_ID]?.crewRole;
+    memo.set(it._id, r);
+    return r;
+  };
+  // A recorded pick counts only if the character still has it (by source, or by name: "Magic Initiate (Wizard)").
+  const stillHas = doc => origByUuid.has(doc.uuid) || items.some(i => i.name.toLowerCase().startsWith(doc.name.toLowerCase()));
   const deletes = items.filter(isProgression).map(i => i._id);
   const keep = items.filter(i => !isProgression(i));
   const creates = [];
+  const unlinked = [];   // kept items whose advancementOrigin must be cleared
 
-  /** Copy a compendium document as a new embedded item, keeping the player's name and spent uses. */
-  const embed = (doc, origin) => {
+  /** Copy a compendium document as a new embedded item, keeping the player's name, spent uses and own choices. */
+  const embed = async (doc, origin) => {
     const data = doc.toObject();
     const uuid = doc.uuid;
     data._id = newId();
@@ -81,16 +92,13 @@ export async function planRebuild(actor, { subclass } = {}) {
       if ( data.system?.uses && was.system?.uses?.spent ) data.system.uses.spent = was.system.uses.spent;
     }
     creates.push(data);
+    // A granted feat can have choices of its own (Planetary Adaptation, Magic Initiate): carry them over.
+    if ( advList(data).length ) await fill(data, was, 99);
     return data;
   };
 
-  /** Rebuild one progression item and everything its advancements give up to `level`. */
-  const rebuild = async (orig, doc, level, extra = {}) => {
-    const data = doc.toObject();
-    data._id = orig?._id ?? newId();       // the same ID keeps references to the class item working
-    foundry.utils.setProperty(data, "_stats.compendiumSource", doc.uuid);
-    if ( data.type === "class" ) data.system.levels = level;
-    Object.assign(data.system, extra);
+  /** Set every advancement value of `data` from the original item `orig`, embedding what they grant up to `level`. */
+  const fill = async (data, orig, level) => {
     const origAdv = new Map(advList(orig).map(a => [a._id, a]));
     const advs = Array.isArray(data.system.advancement) ? data.system.advancement : Object.values(data.system.advancement ?? {});
     for ( const adv of advs ) {
@@ -106,7 +114,7 @@ export async function planRebuild(actor, { subclass } = {}) {
             if ( (optional || entry.optional) && !origByUuid.has(uuid) ) continue;   // keep optional grants only if the original had them
             const g = await fromUuid(uuid);
             if ( !g ) { missing.push(`${data.name}: granted item ${uuid} not found`); continue; }
-            added[embed(g, `${data._id}.${adv._id}`)._id] = uuid;
+            added[(await embed(g, `${data._id}.${adv._id}`))._id] = uuid;
           }
           adv.value = { added };
           break;
@@ -119,7 +127,8 @@ export async function planRebuild(actor, { subclass } = {}) {
             for ( const uuid of Object.values(picks ?? {}) ) {
               const g = await fromUuid(uuid);
               if ( !g ) { missing.push(`${data.name}: chosen item ${uuid} not found`); continue; }
-              added[l][embed(g, `${data._id}.${adv._id}`)._id] = uuid;
+              if ( !stillHas(g) ) { notes.push(`${data.name}: left out ${g.name}, recorded as a choice but not on the sheet`); continue; }
+              added[l][(await embed(g, `${data._id}.${adv._id}`))._id] = uuid;
             }
           }
           adv.value = { ...(old?.value ?? {}), added };
@@ -127,13 +136,14 @@ export async function planRebuild(actor, { subclass } = {}) {
           break;
         }
         case "AbilityScoreImprovement": {
-          if ( !old?.value ) { missing.push(`${data.name}: Ability Score Improvement at level ${lv} has no original choice`); adv.value = {}; break; }
+          if ( !old?.value ) { missing.push(`${data.name}: Ability Score Improvement at level ${lv} has no original choice (ability scores are kept as they are)`); adv.value = {}; break; }
           const v = foundry.utils.deepClone(old.value);
           if ( v.type === "feat" ) {
             const feat = {};
             for ( const uuid of Object.values(v.feat ?? {}) ) {
               const g = await fromUuid(uuid);
-              if ( g ) feat[embed(g, `${data._id}.${adv._id}`)._id] = uuid;
+              if ( g && !stillHas(g) ) notes.push(`${data.name}: left out ${g.name}, recorded as a choice but not on the sheet`);
+              else if ( g ) feat[(await embed(g, `${data._id}.${adv._id}`))._id] = uuid;
               else missing.push(`${data.name}: feat ${uuid} not found`);
             }
             v.feat = feat;
@@ -151,10 +161,20 @@ export async function planRebuild(actor, { subclass } = {}) {
         case "Subclass": break;   // set below once the subclass item has an ID
         default:
           if ( old?.value !== undefined ) adv.value = foundry.utils.deepClone(old.value);
-          else if ( ["Trait", "Size"].includes(adv.type) && (lv <= level) && adv.configuration?.choices?.length ) missing.push(`${data.name}: ${adv.type} "${adv.title || ""}" at level ${lv} has no original choice`);
+          else if ( ["Trait", "Size"].includes(adv.type) && (lv <= level) && adv.configuration?.choices?.length ) missing.push(`${data.name}: ${adv.type} "${adv.title || ""}" at level ${lv} has no original choice (the sheet's current proficiencies are kept)`);
       }
     }
+  };
+
+  /** Rebuild one progression item and everything its advancements give up to `level`. */
+  const rebuild = async (orig, doc, level, extra = {}) => {
+    const data = doc.toObject();
+    data._id = orig?._id ?? newId();       // the same ID keeps references to the class item working
+    foundry.utils.setProperty(data, "_stats.compendiumSource", doc.uuid);
+    if ( data.type === "class" ) data.system.levels = level;
+    Object.assign(data.system, extra);
     creates.push(data);
+    await fill(data, orig, level);
     return data;
   };
 
@@ -182,14 +202,44 @@ export async function planRebuild(actor, { subclass } = {}) {
     if ( !doc ) { missing.push(`${orig.name}: not in the compendium; the original is kept`); deletes.splice(deletes.indexOf(orig._id), 1); keep.push(orig); continue; }
     await rebuild(orig, doc, 0);
   }
-  // Player-made feats with the same name as a rebuilt feature are dropped (the rebuilt one replaces them).
-  const fresh = new Set(creates.map(c => c.name.toLowerCase()));
+  // Duplicates between kept player items and fresh features.
+  //   Same name: the fresh compendium feature replaces the player-made copy.
+  //   A kept feat that is a more specific form of a fresh one ("Magic Initiate (Wizard)" for "Magic Initiate") holds the
+  //   player's picks, so the fresh one and everything it grants are left out.
+  const dropCreate = id => {
+    const i = creates.findIndex(c => c._id === id); if ( i < 0 ) return;
+    const [c] = creates.splice(i, 1);
+    for ( const child of creates.filter(x => String(x.flags?.dnd5e?.advancementOrigin ?? "").startsWith(`${c._id}.`)) ) dropCreate(child._id);
+    for ( const parent of creates ) for ( const adv of advList(parent) ) {
+      const a = adv.value?.added; if ( !a ) continue;
+      delete a[id]; for ( const v of Object.values(a) ) if ( v && (typeof v === "object") ) delete v[id];
+    }
+  };
   for ( const k of [...keep] ) {
-    if ( (k.type === "feat") && !k.flags?.[MODULE_ID]?.crewRole && fresh.has(k.name.toLowerCase()) ) {
-      keep.splice(keep.indexOf(k), 1); deletes.push(k._id); notes.push(`dropped a duplicate of ${k.name}`);
+    if ( (k.type !== "feat") || k.flags?.[MODULE_ID]?.crewRole ) continue;
+    const kn = k.name.toLowerCase();
+    if ( creates.some(c => c.name.toLowerCase() === kn) ) {
+      keep.splice(keep.indexOf(k), 1); deletes.push(k._id); notes.push(`dropped a duplicate of ${k.name}`); continue;
+    }
+    for ( const c of creates.filter(c => (c.type === "feat") && kn.startsWith(`${c.name.toLowerCase()} (`)) ) {
+      notes.push(`kept the player's ${k.name} in place of a fresh ${c.name}`); dropCreate(c._id);
     }
   }
-  return { actor, deletes, creates, keep, notes, missing };
+  // A player pick the new data no longer grants is kept rather than lost: spells, species traits, feats. Class features
+  // are not kept: a class feature that is not granted any more was renamed or replaced.
+  const made = new Set(creates.flatMap(c => [srcOf(c), c.name.toLowerCase()]));
+  for ( const id of [...deletes] ) {
+    const it = byId.get(id);
+    if ( !it || PROGRESSION.has(it.type) || made.has(srcOf(it)) || made.has(it.name.toLowerCase()) ) continue;
+    const src = String(srcOf(it) ?? "");
+    if ( (it.type === "spell") || ((it.type === "feat") && !src.includes(".class-features.") && !src.includes(".classes.")) ) {
+      deletes.splice(deletes.indexOf(id), 1);
+      const k = foundry.utils.deepClone(it); delete k.flags?.dnd5e?.advancementOrigin;
+      keep.push(k); notes.push(`kept ${it.name} (no longer granted by the new data)`);
+      if ( !unlinked.includes(id) ) unlinked.push(id);
+    }
+  }
+  return { actor, deletes, creates, keep, unlink: unlinked, notes, missing };
 }
 
 /** Rebuild (or plan) one actor. With apply, replaces its progression items and refills its Hit Points. */
@@ -204,6 +254,7 @@ export async function rebuildCharacter(actor, { apply = false, subclass } = {}) 
   if ( !apply ) return report;
   if ( plan.deletes.length ) await actor.deleteEmbeddedDocuments("Item", plan.deletes, { isUndo: true });
   if ( plan.creates.length ) await actor.createEmbeddedDocuments("Item", plan.creates, { keepId: true, isUndo: true });
+  if ( plan.unlink.length ) await actor.updateEmbeddedDocuments("Item", plan.unlink.map(_id => ({ _id, "flags.dnd5e.-=advancementOrigin": null })));
   const max = actor.system.attributes?.hp?.max;
   if ( Number.isFinite(max) ) await actor.update({ "system.attributes.hp.value": max });
   report.applied = true;
