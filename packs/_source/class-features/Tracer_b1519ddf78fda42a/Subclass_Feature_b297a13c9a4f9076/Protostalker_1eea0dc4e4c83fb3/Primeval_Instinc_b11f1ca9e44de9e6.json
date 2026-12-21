@@ -39,7 +39,58 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefPrimInstAC01",
+      "name": "Primeval Instinct (AC)",
+      "img": "icons/magic/symbols/runes-carved-stone-green.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.ac.calc",
+          "mode": 5,
+          "value": "custom",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.ac.formula",
+          "mode": 5,
+          "value": "@attributes.ac.armor + @abilities.wis.mod",
+          "priority": null
+        }
+      ],
+      "disabled": true,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Primeval Instinct: Wisdom instead of Dexterity for your Armor Class. Off by default; turn it on when your Wisdom modifier is higher than your Dexterity modifier and you wear no armor or Light armor (the formula does not apply the Medium armor limit). Shields and other bonuses still add. To use Wisdom for weapon attacks and Unarmed Strikes, set the attack ability on each weapon.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!b11f1ca9e44de9e6.NOefPrimInstAC01"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

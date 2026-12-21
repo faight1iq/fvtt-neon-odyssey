@@ -3,9 +3,49 @@
   "name": "Secure and Contain",
   "type": "feat",
   "folder": "35de8c208dcd88ea",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/magic/control/encase-creature-monster-hold.webp",
   "sort": 0,
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefSecContInc01",
+      "name": "Contained",
+      "img": "systems/dnd5e/icons/svg/statuses/incapacitated.svg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Contained by Secure and Contain: Incapacitated until the start of the X-Agent's next turn.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "incapacitated"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!SecureAndContain.NOefSecContInc01"
+    }
+  ],
   "flags": {
     "fvtt-neon-odyssey": {
       "source": "book"
@@ -54,7 +94,156 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOactSecContAtk1": {
+        "_id": "NOactSecContAtk1",
+        "type": "utility",
+        "name": "Containment Strike",
+        "img": "icons/magic/control/encase-creature-monster-hold.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "After you use your occultech weapon as a Spellcasting Focus to cast a level 1+ spell with a casting time of an action"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Make one attack with your occultech weapon (roll it from the weapon). If it hits and the target is Bloodied after the damage, use Contain."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactSecContSave": {
+        "_id": "NOactSecContSave",
+        "type": "save",
+        "name": "Contain",
+        "img": "icons/magic/control/encase-creature-monster-hold.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "Your Containment Strike hits a creature that is Bloodied after taking the damage"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Constitution saving throw against your spell save DC. On a failure, the target has the Incapacitated condition until the start of your next turn."
+        },
+        "duration": {
+          "value": "",
+          "units": "turn",
+          "special": "Until the start of your next turn",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefSecContInc01",
+            "onSave": false
+          }
+        ],
+        "sort": 200000,
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

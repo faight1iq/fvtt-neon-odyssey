@@ -3,7 +3,7 @@
   "name": "Split-Second Read",
   "type": "feat",
   "folder": "99c55ed9fdb0b3c2",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/skills/targeting/target-strike-triple-blue.webp",
   "sort": 0,
   "effects": [],
   "flags": {
@@ -50,11 +50,100 @@
       "repeatable": false
     },
     "uses": {
+      "max": "max(1, @abilities.wis.mod)",
       "spent": 0,
-      "max": "",
-      "recovery": []
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "formula",
+          "formula": "1"
+        },
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
-    "activities": {},
+    "activities": {
+      "NOactSplitSecRd1": {
+        "_id": "NOactSplitSecRd1",
+        "type": "utility",
+        "name": "Split-Second Read",
+        "img": "icons/skills/targeting/target-strike-triple-blue.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "When you miss with an attack roll or fail a Dexterity saving throw"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Add your Wisdom modifier (minimum +1) to the missed attack roll or failed Dexterity saving throw, possibly turning it into a hit or a success."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "max(1, @abilities.wis.mod)",
+          "name": "Bonus to the roll",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}
