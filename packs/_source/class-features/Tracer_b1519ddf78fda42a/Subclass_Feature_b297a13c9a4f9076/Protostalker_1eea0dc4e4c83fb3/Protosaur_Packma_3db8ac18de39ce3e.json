@@ -7,7 +7,7 @@
   "sort": 0,
   "system": {
     "description": {
-      "value": "<p>You have a mystical bond with a primeval protosaur to aid you in your hunts. Choose its stat block from the following protosaur options: Bonestomper, Bloodripper, or Skyterror. Choose its size from those noted in its stat block. You also determine the kind of dinosaur or prehistoric reptile it is, choosing a kind appropriate</p><p>Protostalker</p><p>Tracer for the stat block. Whatever dinosaur you choose, it bears luminous markings indicating its supernatural origin.</p><p>The protosaur is Friendly to you and your allies and obeys your commands. It vanishes if you die.</p><p><strong>The Protosaur in Combat.</strong> In combat, the protosaur acts during your turn. It can move and use its Reaction on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to command it to take an action in its stat block or some other action. You can also sacrifice one of your attacks when you take the Attack action to command the protosaur to take the Proto Strike action. If you have the Incapacitated condition, the protosaur acts on its own and isn’t limited to the Dodge action.</p><p><strong>Restoring or Replacing the Protosaur.</strong> If the protosaur has died within the last hour, you can take a Magic action to touch it and expend a spell slot. The protosaur returns to life after 1 minute with all its Hit Points restored.</p><p>Whenever you finish a Long Rest, you can summon a different protosaur, which appears in an unoccupied space within 5 feet of you. You choose its stat block and appearance. If you already have a protosaur from this feature, the old one vanishes when the new one appears. Protosaur Bloodripper Medium or Small Beast, Neutral AC 13 plus your Wisdom modifier HP 5 plus five times your Tracer level (the protosaur has a number of Hit Dice [d8s] equal to your Tracer level) Speed 40 ft., Climb 40 ft. (Land only), Swim 60 ft. (Sea only)</p><p>mOd save mOd save mOd save +2 +2 +2 +2 +2 +2 +0 +0 +2 +2 −2 −2 Senses Darkvision 60 ft., Passive Perception 12 Languages Understands the languages you know CR None (XP 0; PB equals your Proficiency Bonus)</p>",
+      "value": "<p>You have a mystical bond with a primeval protosaur to aid you in your hunts. Choose its stat block from the following protosaur options: Bonestomper, Bloodripper, or Skyterror. Choose its size from those noted in its stat block. You also determine the kind of dinosaur or prehistoric reptile it is, choosing a kind appropriate for the stat block. Whatever dinosaur you choose, it bears luminous markings indicating its supernatural origin.</p><p>The protosaur is Friendly to you and your allies and obeys your commands. It vanishes if you die.</p><p><strong>The Protosaur in Combat.</strong> In combat, the protosaur acts during your turn. It can move and use its Reaction on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to command it to take an action in its stat block or some other action. You can also sacrifice one of your attacks when you take the Attack action to command the protosaur to take the Proto Strike action. If you have the Incapacitated condition, the protosaur acts on its own and isn’t limited to the Dodge action.</p><p><strong>Restoring or Replacing the Protosaur.</strong> If the protosaur has died within the last hour, you can take a Magic action to touch it and expend a spell slot. The protosaur returns to life after 1 minute with all its Hit Points restored.</p><p>Whenever you finish a Long Rest, you can summon a different protosaur, which appears in an unoccupied space within 5 feet of you. You choose its stat block and appearance. If you already have a protosaur from this feature, the old one vanishes when the new one appears.</p><p>Stat blocks: @UUID[Compendium.fvtt-neon-odyssey.actors.Actor.NOnpcBonestompr1]{Protosaur Bonestomper}, @UUID[Compendium.fvtt-neon-odyssey.actors.Actor.NOnpcBloodrippr1]{Protosaur Bloodripper}, @UUID[Compendium.fvtt-neon-odyssey.actors.Actor.NOnpcSkyterror01]{Protosaur Skyterror}.</p><section class=\"secret\"><p><strong>Foundry Note</strong></p><p>The <strong>Summon Protosaur</strong> activity places the protosaur you pick and applies the values that scale with you: AC 13 plus your Wisdom modifier, its base Hit Points plus five times your Tracer level, Hit Dice equal to your Tracer level, your Proficiency Bonus, your spell attack modifier on Proto Strike and your Wisdom modifier on its damage. Pick a size allowed by the stat block (Bonestomper: Large or Medium; Bloodripper and Skyterror: Medium or Small). For the Bloodripper and Bonestomper, enable the Land Aspect or Sea Aspect effect on the summoned protosaur's Aspect trait. Removing the earlier protosaur is up to you.</p></section>",
       "chat": ""
     },
     "source": {
@@ -240,8 +240,8 @@
       },
       "NOactProtoSumm01": {
         "_id": "NOactProtoSumm01",
-        "type": "utility",
-        "name": "Summon a Different Protosaur",
+        "type": "summon",
+        "name": "Summon Protosaur",
         "img": "icons/magic/symbols/runes-carved-stone-green.webp",
         "activation": {
           "type": "special",
@@ -299,11 +299,79 @@
         },
         "effects": [],
         "sort": 400000,
-        "roll": {
-          "formula": "",
-          "name": "",
-          "prompt": false,
-          "visible": false
+        "bonuses": {
+          "ac": "@abilities.wis.mod",
+          "hd": "@classes.tracer.levels",
+          "hp": "5 * @classes.tracer.levels",
+          "attackDamage": "@abilities.wis.mod",
+          "saveDamage": "",
+          "healing": ""
+        },
+        "creatureSizes": [
+          "sm",
+          "med",
+          "lg"
+        ],
+        "creatureTypes": [],
+        "match": {
+          "ability": "wis",
+          "attacks": true,
+          "disposition": true,
+          "proficiency": true,
+          "saves": false
+        },
+        "profiles": [
+          {
+            "_id": "NOprofBonestomp1",
+            "count": "",
+            "cr": "",
+            "name": "Protosaur Bonestomper",
+            "uuid": "Compendium.fvtt-neon-odyssey.actors.Actor.NOnpcBonestompr1",
+            "types": [],
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "NOprofBloodripp1",
+            "count": "",
+            "cr": "",
+            "name": "Protosaur Bloodripper",
+            "uuid": "Compendium.fvtt-neon-odyssey.actors.Actor.NOnpcBloodrippr1",
+            "types": [],
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "NOprofSkyterror1",
+            "count": "",
+            "cr": "",
+            "name": "Protosaur Skyterror",
+            "uuid": "Compendium.fvtt-neon-odyssey.actors.Actor.NOnpcSkyterror01",
+            "types": [],
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "summon": {
+          "mode": "",
+          "prompt": true
+        },
+        "tempHP": "",
+        "visibility": {
+          "identifier": "tracer",
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
         }
       }
     },

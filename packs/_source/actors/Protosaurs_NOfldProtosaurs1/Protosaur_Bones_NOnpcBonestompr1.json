@@ -1,0 +1,835 @@
+{
+  "_id": "NOnpcBonestompr1",
+  "name": "Protosaur Bonestomper",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/lizard-iguana-green.webp",
+  "folder": "NOfldProtosaurs1",
+  "sort": 0,
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 16,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "dex": {
+        "value": 10,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "con": {
+        "value": 14,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "int": {
+        "value": 8,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "wis": {
+        "value": 15,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "cha": {
+        "value": 11,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      }
+    },
+    "attributes": {
+      "ac": {
+        "calc": "flat",
+        "flat": 13
+      },
+      "hp": {
+        "value": 5,
+        "max": 5,
+        "temp": 0,
+        "tempmax": 0,
+        "formula": "0d8 + 5"
+      },
+      "movement": {
+        "walk": 30,
+        "units": "ft",
+        "hover": false,
+        "ignoredDifficultTerrain": []
+      },
+      "senses": {
+        "ranges": {
+          "darkvision": 60,
+          "blindsight": null,
+          "tremorsense": null,
+          "truesight": null
+        },
+        "units": "ft",
+        "special": ""
+      },
+      "spellcasting": ""
+    },
+    "details": {
+      "biography": {
+        "value": "<p><em>Large or Medium Beast, Neutral</em></p><p><strong>AC</strong> 13 plus your Wisdom modifier<br><strong>HP</strong> 5 plus five times your Tracer level (the protosaur has a number of Hit Dice [d8s] equal to your Tracer level)<br><strong>Speed</strong> 30 ft., Swim 60 ft. (Sea only)</p><p><strong>Senses</strong> Darkvision 60 ft., Passive Perception 12<br><strong>Languages</strong> Understands the languages you know<br><strong>CR</strong> None (XP 0; PB equals your Proficiency Bonus)</p><p>You choose the protosaur's size from those in its stat block (Large or Medium) and the kind of dinosaur or prehistoric reptile it is (for example a horned or armored grazer). Whatever dinosaur you choose, it bears luminous markings indicating its supernatural origin.</p><section class=\"secret\"><p><strong>Foundry Note</strong></p><p>This actor holds the stat block's fixed values: AC 13, 5 Hit Points and no Hit Dice. Summon it with the Summon Protosaur activity on the Protosaur Packmate feature: the activity adds your Wisdom modifier to its AC, five times your Tracer level to its Hit Points, Hit Dice equal to your Tracer level, sets its Proficiency Bonus to yours and its Proto Strike attack bonus to your spell attack modifier, and adds your Wisdom modifier to Proto Strike damage.</p></section>",
+        "public": ""
+      },
+      "alignment": "Neutral",
+      "type": {
+        "value": "beast",
+        "subtype": "",
+        "swarm": "",
+        "custom": ""
+      },
+      "cr": 0
+    },
+    "traits": {
+      "size": "lg",
+      "languages": {
+        "value": [],
+        "custom": "Understands the languages you know",
+        "communication": {}
+      },
+      "di": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dr": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dv": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      }
+    },
+    "source": {
+      "custom": "Neon Odyssey (Avantris)",
+      "book": "Overdrive Expansion v0.1.1",
+      "page": "37",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    }
+  },
+  "prototypeToken": {
+    "name": "Protosaur Bonestomper",
+    "actorLink": false,
+    "disposition": 1,
+    "displayName": 20,
+    "displayBars": 20,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/reptiles/lizard-iguana-green.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff"
+    },
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "sight": {
+      "enabled": true,
+      "range": 60,
+      "angle": 360,
+      "visionMode": "darkvision"
+    },
+    "flags": {}
+  },
+  "items": [
+    {
+      "_id": "NOprBSaspect0001",
+      "name": "Aspect",
+      "type": "feat",
+      "img": "icons/magic/nature/leaf-glow-teal.webp",
+      "system": {
+        "description": {
+          "value": "<p>When you summon the protosaur, choose its aspect: Land or Sea.</p><section class=\"secret\"><p><strong>Foundry Note</strong></p><p>This trait carries a Sea Aspect effect, both disabled. Enable the one for the aspect you chose; it adds the speed that aspect grants.</p></section>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "37",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "identifier": "aspect",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "advancement": [],
+        "enchant": {}
+      },
+      "effects": [
+        {
+          "_id": "NOprBSsea0000001",
+          "name": "Sea Aspect",
+          "img": "icons/magic/water/wave-water-blue.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.attributes.movement.swim",
+              "mode": 5,
+              "value": "60",
+              "priority": null
+            }
+          ],
+          "disabled": true,
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "description": "<p>Enable this effect when you summon the protosaur with the Sea aspect.</p>",
+          "origin": null,
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "dnd5e",
+            "systemVersion": "5.3.3",
+            "createdTime": 1797811200000,
+            "modifiedTime": 1797811200000,
+            "lastModifiedBy": null
+          },
+          "_key": "!actors.items.effects!NOnpcBonestompr1.NOprBSaspect0001.NOprBSsea0000001"
+        }
+      ],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1797811200000,
+        "modifiedTime": 1797811200000,
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!NOnpcBonestompr1.NOprBSaspect0001"
+    },
+    {
+      "_id": "NOprBSamphib0001",
+      "name": "Amphibious (Sea Only)",
+      "type": "feat",
+      "img": "icons/magic/water/bubbles-air-water-light.webp",
+      "system": {
+        "description": {
+          "value": "<p>The protosaur can breathe air and water. While you and the protosaur are on the same plane of existence, you gain this trait.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "37",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "identifier": "amphibious-sea-only",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "advancement": [],
+        "enchant": {}
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1797811200000,
+        "modifiedTime": 1797811200000,
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!NOnpcBonestompr1.NOprBSamphib0001"
+    },
+    {
+      "_id": "NOprBSbond000001",
+      "name": "Primal Bond",
+      "type": "feat",
+      "img": "icons/magic/nature/wolf-paw-glow-large-green.webp",
+      "system": {
+        "description": {
+          "value": "<p>Add your Proficiency Bonus to any ability check or saving throw the protosaur makes.</p><section class=\"secret\"><p><strong>Foundry Note</strong></p><p>This trait carries an Active Effect that adds the protosaur's Proficiency Bonus to its ability checks and saving throws. Summoned with Protosaur Packmate, its Proficiency Bonus equals yours.</p></section>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "37",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "identifier": "primal-bond",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "advancement": [],
+        "enchant": {}
+      },
+      "effects": [
+        {
+          "_id": "NOprBSbondEff001",
+          "name": "Primal Bond",
+          "img": "icons/magic/nature/wolf-paw-glow-large-green.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.bonuses.abilities.check",
+              "mode": 2,
+              "value": "@prof",
+              "priority": null
+            },
+            {
+              "key": "system.bonuses.abilities.save",
+              "mode": 2,
+              "value": "@prof",
+              "priority": null
+            }
+          ],
+          "disabled": false,
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "description": "",
+          "origin": null,
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "dnd5e",
+            "systemVersion": "5.3.3",
+            "createdTime": 1797811200000,
+            "modifiedTime": 1797811200000,
+            "lastModifiedBy": null
+          },
+          "_key": "!actors.items.effects!NOnpcBonestompr1.NOprBSbond000001.NOprBSbondEff001"
+        }
+      ],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1797811200000,
+        "modifiedTime": 1797811200000,
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!NOnpcBonestompr1.NOprBSbond000001"
+    },
+    {
+      "_id": "NOprBSleap000001",
+      "name": "Standing Leap (Land Only)",
+      "type": "feat",
+      "img": "icons/skills/movement/feet-winged-boots-brown.webp",
+      "system": {
+        "description": {
+          "value": "<p>The protosaur's Long Jump is up to 20 feet and its High Jump is up to 10 feet with or without a running start.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "37",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "identifier": "standing-leap-land-only",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "advancement": [],
+        "enchant": {}
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1797811200000,
+        "modifiedTime": 1797811200000,
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!NOnpcBonestompr1.NOprBSleap000001"
+    },
+    {
+      "_id": "NOprBSstrike0001",
+      "name": "Proto Strike",
+      "type": "feat",
+      "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
+      "system": {
+        "description": {
+          "value": "<p><em>Melee Attack Roll:</em> Bonus equals your spell attack modifier, reach 5 ft. <em>Hit:</em> 1d8 + 2 plus your Wisdom modifier Bludgeoning, Piercing, or Slashing damage (your choice when you summon the protosaur).</p><p>If the protosaur moved at least 20 feet straight toward the target before the hit, the target takes an extra 1d6 damage of the same type, and the target has the Prone condition if it is a Large or smaller creature.</p><section class=\"secret\"><p><strong>Foundry Note</strong></p><p>When the protosaur is summoned with the Protosaur Packmate feature, the attack bonus is set to your spell attack modifier and your Wisdom modifier is added to the damage. Choose the damage type when you roll damage.</p></section>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "37",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "identifier": "proto-strike",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {
+          "NOactBSstrike001": {
+            "_id": "NOactBSstrike001",
+            "type": "attack",
+            "name": "",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "range": {
+              "value": "5",
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "",
+              "critical": {
+                "threshold": null
+              },
+              "flat": false,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": false,
+              "parts": [
+                {
+                  "number": 1,
+                  "denomination": 8,
+                  "bonus": "2",
+                  "types": [
+                    "bludgeoning",
+                    "piercing",
+                    "slashing"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "value": "",
+              "units": "inst",
+              "special": "",
+              "concentration": false,
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": "ft"
+              },
+              "affects": {
+                "count": "1",
+                "type": "creature",
+                "choice": false,
+                "special": ""
+              },
+              "override": false,
+              "prompt": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "effects": [],
+            "sort": 0
+          }
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "advancement": [],
+        "enchant": {}
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1797811200000,
+        "modifiedTime": 1797811200000,
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!NOnpcBonestompr1.NOprBSstrike0001"
+    },
+    {
+      "_id": "NOprBScharge0001",
+      "name": "Proto Strike: Charge",
+      "type": "feat",
+      "img": "icons/skills/movement/arrow-upward-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>If the protosaur moved at least 20 feet straight toward the target before the hit, the target takes an extra 1d6 damage of the same type, and the target has the Prone condition if it is a Large or smaller creature.</p><section class=\"secret\"><p><strong>Foundry Note</strong></p><p>Roll this extra damage after a Proto Strike hit that follows a 20-foot straight move, choosing the same damage type.</p></section>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Neon Odyssey (Avantris)",
+          "book": "Overdrive Expansion v0.1.1",
+          "page": "37",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "identifier": "proto-strike-charge",
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {
+          "NOactBScharge001": {
+            "_id": "NOactBScharge001",
+            "type": "damage",
+            "name": "",
+            "activation": {
+              "type": "special",
+              "value": null,
+              "condition": "A Proto Strike hit after moving at least 20 feet straight toward the target",
+              "override": false
+            },
+            "range": {
+              "value": "5",
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "damage": {
+              "critical": {
+                "allow": true,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": 1,
+                  "denomination": 6,
+                  "bonus": "",
+                  "types": [
+                    "bludgeoning",
+                    "piercing",
+                    "slashing"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "value": "",
+              "units": "inst",
+              "special": "",
+              "concentration": false,
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": "ft"
+              },
+              "affects": {
+                "count": "1",
+                "type": "creature",
+                "choice": false,
+                "special": ""
+              },
+              "override": false,
+              "prompt": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "effects": [],
+            "sort": 0
+          }
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "properties": [],
+        "requirements": "",
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "advancement": [],
+        "enchant": {}
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1797811200000,
+        "modifiedTime": 1797811200000,
+        "lastModifiedBy": null
+      },
+      "_key": "!actors.items!NOnpcBonestompr1.NOprBScharge0001"
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1797811200000,
+    "modifiedTime": 1797811200000,
+    "lastModifiedBy": null
+  },
+  "_key": "!actors!NOnpcBonestompr1"
+}
