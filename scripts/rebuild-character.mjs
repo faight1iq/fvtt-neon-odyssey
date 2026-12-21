@@ -72,6 +72,8 @@ export async function planRebuild(actor, { subclass } = {}) {
     memo.set(it._id, r);
     return r;
   };
+  // A recorded pick counts only if the character still has it (by source, or by name: "Magic Initiate (Wizard)").
+  const stillHas = doc => origByUuid.has(doc.uuid) || items.some(i => i.name.toLowerCase().startsWith(doc.name.toLowerCase()));
   const deletes = items.filter(isProgression).map(i => i._id);
   const keep = items.filter(i => !isProgression(i));
   const creates = [];
@@ -125,6 +127,7 @@ export async function planRebuild(actor, { subclass } = {}) {
             for ( const uuid of Object.values(picks ?? {}) ) {
               const g = await fromUuid(uuid);
               if ( !g ) { missing.push(`${data.name}: chosen item ${uuid} not found`); continue; }
+              if ( !stillHas(g) ) { notes.push(`${data.name}: left out ${g.name}, recorded as a choice but not on the sheet`); continue; }
               added[l][(await embed(g, `${data._id}.${adv._id}`))._id] = uuid;
             }
           }
@@ -139,7 +142,8 @@ export async function planRebuild(actor, { subclass } = {}) {
             const feat = {};
             for ( const uuid of Object.values(v.feat ?? {}) ) {
               const g = await fromUuid(uuid);
-              if ( g ) feat[(await embed(g, `${data._id}.${adv._id}`))._id] = uuid;
+              if ( g && !stillHas(g) ) notes.push(`${data.name}: left out ${g.name}, recorded as a choice but not on the sheet`);
+              else if ( g ) feat[(await embed(g, `${data._id}.${adv._id}`))._id] = uuid;
               else missing.push(`${data.name}: feat ${uuid} not found`);
             }
             v.feat = feat;
