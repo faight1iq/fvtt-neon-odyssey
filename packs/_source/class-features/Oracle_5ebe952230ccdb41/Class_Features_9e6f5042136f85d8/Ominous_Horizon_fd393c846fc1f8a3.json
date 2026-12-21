@@ -32,77 +32,7 @@
     },
     "properties": [],
     "requirements": "Cleric",
-    "activities": {
-      "Uy2oHO5lqVlXgVaE": {
-        "type": "heal",
-        "_id": "Uy2oHO5lqVlXgVaE",
-        "activation": {
-          "type": "",
-          "value": null,
-          "override": false,
-          "condition": "When you cast a Cleric cantrip and deal damage to a creature with it"
-        },
-        "consumption": {
-          "targets": [],
-          "scaling": {
-            "allowed": false
-          },
-          "spellSlot": true
-        },
-        "description": {
-          "chatFlavor": ""
-        },
-        "duration": {
-          "units": "inst",
-          "concentration": false,
-          "override": false
-        },
-        "effects": [],
-        "range": {
-          "override": false,
-          "units": "ft",
-          "special": "",
-          "value": "60"
-        },
-        "target": {
-          "template": {
-            "contiguous": false,
-            "units": "ft",
-            "type": ""
-          },
-          "affects": {
-            "choice": false,
-            "count": "1",
-            "type": "creature",
-            "special": ""
-          },
-          "override": false,
-          "prompt": false
-        },
-        "uses": {
-          "spent": 0,
-          "recovery": [],
-          "max": ""
-        },
-        "sort": 0,
-        "healing": {
-          "number": null,
-          "denomination": 0,
-          "types": [
-            "temphp"
-          ],
-          "custom": {
-            "enabled": true,
-            "formula": "2 * @abilities.wis.mod"
-          },
-          "scaling": {
-            "number": 1
-          },
-          "bonus": ""
-        },
-        "name": "Potent Spellcasting: Heal"
-      }
-    },
+    "activities": {},
     "enchant": {},
     "identifier": "ominous-horizon"
   },
