@@ -18,9 +18,14 @@
       "revision": 1
     },
     "uses": {
-      "max": "",
+      "max": "min(4, max(1, floor((@classes.cryptist.levels - 9) / 2)))",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "type": {
       "value": "class",
@@ -32,7 +37,83 @@
     },
     "properties": [],
     "requirements": "",
-    "activities": {},
+    "activities": {
+      "NOactEldRevCast0": {
+        "_id": "NOactEldRevCast0",
+        "type": "utility",
+        "name": "Cast a Revelation Spell",
+        "img": "icons/magic/unholy/orb-glowing-purple.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "Uses the casting time of the revelation spell"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Cast one of your revelation spells (level 6 at Cryptist level 11; level 7 at 13, level 8 at 15, level 9 at 17) without expending a spell slot. Each revelation spell can be cast this way once per Long Rest; uses equal the number of revelation spells you have."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "enchant": {},
     "identifier": "eldritch-revelation",
     "advancement": [

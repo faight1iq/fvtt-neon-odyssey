@@ -54,7 +54,74 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOactIntrAware00": {
+        "_id": "NOactIntrAware00",
+        "type": "utility",
+        "name": "Intrusive Awareness",
+        "img": "icons/magic/unholy/orb-glowing-purple.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Touch a willing creature and perceive through its senses until the end of your next turn. Take a Bonus Action on later turns to extend it (same plane). You gain its special senses, and within 60 feet you can cast spells as if from your space or its space."
+        },
+        "duration": {
+          "units": "turn",
+          "value": "1",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "touch",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

@@ -54,7 +54,144 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOactMystStrCast": {
+        "_id": "NOactMystStrCast",
+        "type": "cast",
+        "name": "Autonomous Assistant",
+        "img": "icons/magic/unholy/orb-glowing-purple.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Magic action, no spell slot. The assistant can be an Aberration, in its normal form or a special form (Chatterling, Jellikin, Pixpal, Starry Guide, Harmonic Kindred or Mindclinger)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "spell": {
+          "uuid": "Compendium.fvtt-neon-odyssey.spells.Item.AutonomousAssist",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [],
+          "spellbook": true,
+          "ability": "",
+          "level": null
+        }
+      },
+      "NOactMystStrAtk0": {
+        "_id": "NOactMystStrAtk0",
+        "type": "utility",
+        "name": "Assistant Attack",
+        "img": "icons/magic/unholy/orb-glowing-purple.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you take the Attack action, in place of one of your attacks (special form only)"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "A special-form assistant makes one attack of its own with its Reaction."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "any",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

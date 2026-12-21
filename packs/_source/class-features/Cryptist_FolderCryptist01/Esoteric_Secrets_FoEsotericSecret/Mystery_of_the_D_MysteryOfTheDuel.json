@@ -54,7 +54,73 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOactMystDuelBon": {
+        "_id": "NOactMystDuelBon",
+        "type": "utility",
+        "name": "Conjure or Bond Weapon",
+        "img": "icons/magic/unholy/orb-glowing-purple.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Conjure a Simple or Martial weapon in your hand, or bond with a magic weapon you touch (not one someone else is attuned to). You are proficient with it, can use it as a Spellcasting Focus, can use your spellcasting ability modifier for its attack and damage rolls, and can make it deal Necrotic, Psychic or Radiant damage. The bond ends if you use this again, the weapon is more than 5 feet away for 1 minute, or you die."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "touch",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

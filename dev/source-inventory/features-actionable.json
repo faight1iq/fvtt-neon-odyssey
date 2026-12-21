@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T04:52:52.669Z",
+  "generated": "2026-12-21T05:01:22.252Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,15 +16,14 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 394,
-    "noActivities": 291,
+    "flagged": 366,
+    "noActivities": 267,
     "spendsNothing": 2,
-    "passiveCheck": 101,
+    "passiveCheck": 97,
     "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
-    "Cryptist": 34,
     "Soldier": 29,
     "Primalist": 28,
     "Feats": 23,
@@ -37,40 +36,11 @@
     "Oracle": 13,
     "Scoundrel": 13,
     "Icon": 11,
-    "Machinist": 7
+    "Machinist": 7,
+    "Cryptist": 6
   },
   "groups": {
     "Cryptist": [
-      {
-        "name": "Eldritch Revelation",
-        "id": "NOcfEldritchRev0",
-        "folder": "Cryptist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Class_Features_FolderCryptClas1/Eldritch_Revelat_NOcfEldritchRev0.json"
-      },
-      {
-        "name": "Forbidden Knowledge",
-        "id": "NOcfForbiddenKn0",
-        "folder": "Cryptist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Class_Features_FolderCryptClas1/Forbidden_Knowle_NOcfForbiddenKn0.json"
-      },
       {
         "name": "Occult Magic",
         "id": "NOcfOccultMagic0",
@@ -85,54 +55,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Class_Features_FolderCryptClas1/Occult_Magic_NOcfOccultMagic0.json"
-      },
-      {
-        "name": "Call of the Deep",
-        "id": "CallOfTheDeep000",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Call_of_the_Deep_CallOfTheDeep000.json"
-      },
-      {
-        "name": "Cipher of the Watchers",
-        "id": "CipherOfTheWatch",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, action",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Cipher_of_the_Wa_CipherOfTheWatch.json"
-      },
-      {
-        "name": "Duelist’s Due",
-        "id": "DuelistsDue00000",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "expend",
-          "damage",
-          "regain"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Duelist_s_Due_DuelistsDue00000.json"
       },
       {
         "name": "Forbidden Form",
@@ -150,155 +72,6 @@
         "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Forbidden_Form_ForbiddenForm000.json"
       },
       {
-        "name": "Force of the Beyond",
-        "id": "ForceOfTheBeyond",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "expend",
-          "damage"
-        ],
-        "suggested": "damage, special",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Force_of_the_Bey_ForceOfTheBeyond.json"
-      },
-      {
-        "name": "Intrusive Awareness",
-        "id": "IntrusiveAwarene",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Intrusive_Awaren_IntrusiveAwarene.json"
-      },
-      {
-        "name": "Invest the Stranger",
-        "id": "InvestTheStrange",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Invest_the_Stran_InvestTheStrange.json"
-      },
-      {
-        "name": "Mystery of the Duel",
-        "id": "MysteryOfTheDuel",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Mystery_of_the_D_MysteryOfTheDuel.json"
-      },
-      {
-        "name": "Mystery of the Stranger",
-        "id": "MysteryOfTheStra",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, action",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Mystery_of_the_S_MysteryOfTheStra.json"
-      },
-      {
-        "name": "Reach of the Expanse",
-        "id": "ReachOfTheExpans",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Reach_of_the_Exp_ReachOfTheExpans.json"
-      },
-      {
-        "name": "Ruinous Power",
-        "id": "RuinousPower0000",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Ruinous_Power_RuinousPower0000.json"
-      },
-      {
-        "name": "Warping Impact",
-        "id": "WarpingImpact000",
-        "folder": "Cryptist / Esoteric Secrets",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Warping_Impact_WarpingImpact000.json"
-      },
-      {
-        "name": "Cacophonous Crescendo",
-        "id": "NOcfCacophCresc0",
-        "folder": "Cryptist / Subclass Features / Cacophonous",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "save, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Cacophonous_Cres_NOcfCacophCresc0.json"
-      },
-      {
         "name": "Discordant Tone",
         "id": "NOcfDiscordTone0",
         "folder": "Cryptist / Subclass Features / Cacophonous",
@@ -311,75 +84,6 @@
         ],
         "suggested": "Read the text: passive (Active Effect) or an activity",
         "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Discordant_Tone_NOcfDiscordTone0.json"
-      },
-      {
-        "name": "Invoke Cacophony",
-        "id": "NOcfInvokeCacop0",
-        "folder": "Cryptist / Subclass Features / Cacophonous",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "save, reaction; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Invoke_Cacophony_NOcfInvokeCacop0.json"
-      },
-      {
-        "name": "Mark of Discord",
-        "id": "NOcfMarkDiscord0",
-        "folder": "Cryptist / Subclass Features / Cacophonous",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, action; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Mark_of_Discord_NOcfMarkDiscord0.json"
-      },
-      {
-        "name": "Spreading Corruption",
-        "id": "NOcfSpreadCorru0",
-        "folder": "Cryptist / Subclass Features / Cacophonous",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Spreading_Corrup_NOcfSpreadCorru0.json"
-      },
-      {
-        "name": "Tone Dissonance",
-        "id": "NOcfToneDissonc0",
-        "folder": "Cryptist / Subclass Features / Cacophonous",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Tone_Dissonance_NOcfToneDissonc0.json"
       },
       {
         "name": "Abyssal Disintegration",
@@ -397,55 +101,6 @@
         "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Deepsworn_054a15f3554c4d3c/Abyssal_Disinteg_5f8bb37e51dfbf16.json"
       },
       {
-        "name": "Devour the Metaphysical",
-        "id": "3c4c8ed9daed8ffc",
-        "folder": "Cryptist / Subclass Features / Deepsworn",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Deepsworn_054a15f3554c4d3c/Devour_the_Metap_3c4c8ed9daed8ffc.json"
-      },
-      {
-        "name": "Inevitable Oblivion",
-        "id": "001f0b0f2cff6e6e",
-        "folder": "Cryptist / Subclass Features / Deepsworn",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, action; 5 ft cube; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Deepsworn_054a15f3554c4d3c/Inevitable_Obliv_001f0b0f2cff6e6e.json"
-      },
-      {
-        "name": "Sign of Annihilation",
-        "id": "d7caf6e56f751abe",
-        "folder": "Cryptist / Subclass Features / Deepsworn",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Deepsworn_054a15f3554c4d3c/Sign_of_Annihila_d7caf6e56f751abe.json"
-      },
-      {
         "name": "Unraveled Mind",
         "id": "c0d21d5b73f27780",
         "folder": "Cryptist / Subclass Features / Deepsworn",
@@ -460,57 +115,6 @@
         "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Deepsworn_054a15f3554c4d3c/Unraveled_Mind_c0d21d5b73f27780.json"
       },
       {
-        "name": "Calamity-Touched",
-        "id": "a7fa29008c26e6a9",
-        "folder": "Cryptist / Subclass Features / Primeval",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "heal, reaction; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Primeval_1cc6a01b67a3f6aa/Calamity_Touched_a7fa29008c26e6a9.json"
-      },
-      {
-        "name": "Herald of Calamity",
-        "id": "355cd71a55b46385",
-        "folder": "Cryptist / Subclass Features / Primeval",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Primeval_1cc6a01b67a3f6aa/Herald_of_Calami_355cd71a55b46385.json"
-      },
-      {
-        "name": "One with the Cataclysm",
-        "id": "d91512bc52c88105",
-        "folder": "Cryptist / Subclass Features / Primeval",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, reaction; 10 ft emanation; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Primeval_1cc6a01b67a3f6aa/One_with_the_Cat_d91512bc52c88105.json"
-      },
-      {
         "name": "Primeval Spells",
         "id": "157ebf3165e63c34",
         "folder": "Cryptist / Subclass Features / Primeval",
@@ -523,69 +127,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Primeval_1cc6a01b67a3f6aa/Primeval_Spells_157ebf3165e63c34.json"
-      },
-      {
-        "name": "Primordial Fury",
-        "id": "581ddaaf3aa4d788",
-        "folder": "Cryptist / Subclass Features / Primeval",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Primeval_1cc6a01b67a3f6aa/Primordial_Fury_581ddaaf3aa4d788.json"
-      },
-      {
-        "name": "Silent Proxy",
-        "id": "NOcfSilentProxy0",
-        "folder": "Cryptist / Subclass Features / Shadowtongue",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Shadowtongue_FolderCryptShad1/Silent_Proxy_NOcfSilentProxy0.json"
-      },
-      {
-        "name": "Spoken Severance",
-        "id": "NOcfSpokenSever0",
-        "folder": "Cryptist / Subclass Features / Shadowtongue",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Shadowtongue_FolderCryptShad1/Spoken_Severance_NOcfSpokenSever0.json"
-      },
-      {
-        "name": "Whispered Influence",
-        "id": "NOcfWhisperInfl0",
-        "folder": "Cryptist / Subclass Features / Shadowtongue",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Shadowtongue_FolderCryptShad1/Whispered_Influe_NOcfWhisperInfl0.json"
       }
     ],
     "Disciple": [
@@ -7526,17 +7067,31 @@
       "subtype": "class",
       "folder": "Cryptist / Class Features",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Class_Features_FolderCryptClas1/Eldritch_Revelat_NOcfEldritchRev0.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "min(4, max(1, floor((@classes.cryptist.levels - 9) / 2)))",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactEldRevCast0",
+          "type": "utility",
+          "name": "Cast a Revelation Spell",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7563,17 +7118,31 @@
       "subtype": "class",
       "folder": "Cryptist / Class Features",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Class_Features_FolderCryptClas1/Forbidden_Knowle_NOcfForbiddenKn0.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactForbKnowCOP",
+          "type": "cast",
+          "name": "Contact Other Plane",
+          "activation": "minute",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7681,17 +7250,31 @@
       "subtype": "class",
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Call_of_the_Deep_CallOfTheDeep000.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactCallDeepWB0",
+          "type": "cast",
+          "name": "Water Breathing",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7701,17 +7284,39 @@
       "subtype": "class",
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Cipher_of_the_Wa_CipherOfTheWatch.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactCipherWard0",
+          "type": "utility",
+          "name": "Codex Ward",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCipherErase",
+          "type": "utility",
+          "name": "Erase a Name",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7822,7 +7427,26 @@
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Duelist_s_Due_DuelistsDue00000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactDuelDueDmg0",
+          "type": "damage",
+          "name": "Duelist's Due",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDuelDueHeal",
+          "type": "heal",
+          "name": "Duelist's Due: Heal",
+          "activation": "special",
+          "spends": [
+            "hitDice:smallestx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
@@ -7831,10 +7455,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -7946,18 +7568,27 @@
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Force_of_the_Bey_ForceOfTheBeyond.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactForceBeyDmg",
+          "type": "damage",
+          "name": "Force of the Beyond",
+          "activation": "special",
+          "spends": [
+            "attribute:spells.pact.valuex1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "once per",
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8045,17 +7676,24 @@
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Intrusive_Awaren_IntrusiveAwarene.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactIntrAware00",
+          "type": "utility",
+          "name": "Intrusive Awareness",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8066,7 +7704,24 @@
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Invest_the_Stran_InvestTheStrange.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactInvStrQuick",
+          "type": "utility",
+          "name": "Quick Attack",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactInvStrResis",
+          "type": "utility",
+          "name": "Grant Resistance",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -8076,10 +7731,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8107,7 +7760,16 @@
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Mystery_of_the_D_MysteryOfTheDuel.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactMystDuelBon",
+          "type": "utility",
+          "name": "Conjure or Bond Weapon",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -8115,10 +7777,8 @@
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8129,17 +7789,32 @@
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Mystery_of_the_S_MysteryOfTheStra.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactMystStrCast",
+          "type": "cast",
+          "name": "Autonomous Assistant",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMystStrAtk0",
+          "type": "utility",
+          "name": "Assistant Attack",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "reaction",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8180,16 +7855,23 @@
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Reach_of_the_Exp_ReachOfTheExpans.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactReachExpEnc",
+          "type": "enchant",
+          "name": "Choose Cantrip",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8200,16 +7882,23 @@
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Ruinous_Power_RuinousPower0000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactRuinPowEnch",
+          "type": "enchant",
+          "name": "Choose Cantrip",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8318,16 +8007,23 @@
       "folder": "Cryptist / Esoteric Secrets",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Esoteric_Secrets_FoEsotericSecret/Warping_Impact_WarpingImpact000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactWarpImpPush",
+          "type": "utility",
+          "name": "Warping Push",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8337,9 +8033,43 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Cacophonous",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Cacophonous_Cres_NOcfCacophCresc0.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactCacCrescBre",
+          "type": "cast",
+          "name": "Cacophony Breach",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCacCrescAsc",
+          "type": "utility",
+          "name": "Discordant Ascension",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCacCrescFri",
+          "type": "save",
+          "name": "Ascension: Frightening Presence",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "bonus action",
@@ -8348,10 +8078,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8395,9 +8123,55 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Cacophonous",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Invoke_Cacophony_NOcfInvokeCacop0.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "max(1, @attributes.spell.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactInvCacEntro",
+          "type": "damage",
+          "name": "Entropy",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactInvCacInsti",
+          "type": "save",
+          "name": "Instinct",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactInvCacProgr",
+          "type": "damage",
+          "name": "Progress",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactInvCacThril",
+          "type": "save",
+          "name": "Thrill",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "reaction",
         "you can",
@@ -8405,10 +8179,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8418,19 +8190,42 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Cacophonous",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Mark_of_Discord_NOcfMarkDiscord0.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr",
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactMarkDiscSav",
+          "type": "save",
+          "name": "Mark of Discord",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMarkDiscTur",
+          "type": "damage",
+          "name": "Mark of Discord: Start of Turn",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8440,18 +8235,32 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Cacophonous",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Spreading_Corrup_NOcfSpreadCorru0.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactSprCorHex00",
+          "type": "cast",
+          "name": "Hex (Reaction)",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 4,
       "actionWords": [
         "reaction",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8461,8 +8270,24 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Cacophonous",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Cacophonous_FolderCryptCaco1/Tone_Dissonance_NOcfToneDissonc0.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "max(1, @attributes.spell.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactToneDissCas",
+          "type": "utility",
+          "name": "Tone Dissonance",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -8471,10 +8296,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8535,16 +8358,23 @@
       "folder": "Cryptist / Subclass Features / Deepsworn",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Deepsworn_054a15f3554c4d3c/Devour_the_Metap_3c4c8ed9daed8ffc.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactDevourMetaD",
+          "type": "damage",
+          "name": "Devour the Metaphysical",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8571,8 +8401,34 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Deepsworn",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Deepsworn_054a15f3554c4d3c/Inevitable_Obliv_001f0b0f2cff6e6e.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactInevOblivSa",
+          "type": "save",
+          "name": "Inevitable Oblivion",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactInevOblivRe",
+          "type": "save",
+          "name": "Inevitable Oblivion (Revelation)",
+          "activation": "action",
+          "spends": [
+            "itemUses:eldritch-revelationx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -8581,10 +8437,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, action; 5 ft cube; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8594,18 +8448,40 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Deepsworn",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Deepsworn_054a15f3554c4d3c/Sign_of_Annihila_d7caf6e56f751abe.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactSignAnnihHe",
+          "type": "cast",
+          "name": "Hex",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSignAnnihSa",
+          "type": "save",
+          "name": "Sign of Annihilation",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8634,19 +8510,33 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Primeval",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Primeval_1cc6a01b67a3f6aa/Calamity_Touched_a7fa29008c26e6a9.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "max(1, @attributes.spell.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactCalTchConsu",
+          "type": "utility",
+          "name": "Consuming Calamity",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 5,
       "actionWords": [
         "reaction",
         "you can",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8656,19 +8546,41 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Primeval",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Primeval_1cc6a01b67a3f6aa/Herald_of_Calami_355cd71a55b46385.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactHeraldQuake",
+          "type": "cast",
+          "name": "Earthquake",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHeraldFissu",
+          "type": "save",
+          "name": "Elemental Fissure",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 5,
       "actionWords": [
         "you can",
         "saving throw",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8678,19 +8590,41 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Primeval",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Primeval_1cc6a01b67a3f6aa/One_with_the_Cat_d91512bc52c88105.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "max(1, @attributes.spell.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactOneCatBarri",
+          "type": "utility",
+          "name": "Primordial Barrier",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactOneCatBurst",
+          "type": "damage",
+          "name": "Barrier Burst",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 6,
       "actionWords": [
         "reaction",
         "you can",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; 10 ft emanation; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8719,18 +8653,32 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Primeval",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Primeval_1cc6a01b67a3f6aa/Primordial_Fury_581ddaaf3aa4d788.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactPrimFuryWra",
+          "type": "cast",
+          "name": "Elemental Wrath",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8804,18 +8752,50 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Shadowtongue",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Shadowtongue_FolderCryptShad1/Silent_Proxy_NOcfSilentProxy0.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactSilProxAnim",
+          "type": "cast",
+          "name": "Animate Dead",
+          "activation": "minute",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSilProxSens",
+          "type": "utility",
+          "name": "Proxy Senses",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSilProxCast",
+          "type": "utility",
+          "name": "Cast Through Proxy",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8825,17 +8805,31 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Shadowtongue",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Shadowtongue_FolderCryptShad1/Spoken_Severance_NOcfSpokenSever0.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactSpokSevSumm",
+          "type": "cast",
+          "name": "Summon Silent (Reaction)",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -8845,18 +8839,32 @@
       "subtype": "class",
       "folder": "Cryptist / Subclass Features / Shadowtongue",
       "file": "packs/_source/class-features/Cryptist_FolderCryptist01/Subclass_Feature_FolderCryptSub01/Shadowtongue_FolderCryptShad1/Whispered_Influe_NOcfWhisperInfl0.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactWhispInfMas",
+          "type": "cast",
+          "name": "Mass Suggestion",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
