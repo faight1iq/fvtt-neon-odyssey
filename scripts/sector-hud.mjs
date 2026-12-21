@@ -98,6 +98,22 @@ function hudMode(tokenDoc, user = game.user) {
   return { mode: "observer", crew: [], pilot: false };
 }
 
+/**
+ * The crew entries that belong to this user on the bridge panel: their assigned character (Configure Player)
+ * when it crews the ship; otherwise player characters they own that no other logged-in user has as their
+ * character. The GM gets only their own assigned character, so the GM's bridge panel shows just the ship.
+ */
+function ownCrew(crew) {
+  const mine = game.user.character;
+  if ( mine ) {
+    const own = crew.filter(c => c.actor?.id === mine.id);
+    if ( own.length || game.user.isGM ) return own;
+  }
+  if ( game.user.isGM ) return [];
+  const others = new Set(game.users.filter(u => u.active && (u !== game.user) && u.character).map(u => u.character.id));
+  return crew.filter(c => (c.actor?.type === "character") && c.actor.testUserPermission(game.user, "OWNER") && !others.has(c.actor.id));
+}
+
 /** The action buttons: [{ item, activity, role, offline }] in role order, at most MAX_ACTIONS for the mode. */
 function actionsFor(tokenDoc, info) {
   const ship = tokenDoc.actor;
@@ -267,6 +283,18 @@ class ShipHud {
   /** True while the HUD is the fixed panel on a bridge scene (its ship token is on the sector map). */
   static docked = false;
 
+  /**
+   * The bridge panel starts collapsed to its title and stats (John, 2026-12-20) and remembers the choice in this
+   * browser. Browser storage can be missing or refuse writes, so both are guarded.
+   */
+  static get collapsed() {
+    try { return localStorage.getItem("fvtt-neon-odyssey.bridgePanelOpen") !== "1"; } catch(err) { return this._collapsed ?? true; }
+  }
+  static set collapsed(v) {
+    this._collapsed = v;
+    try { localStorage.setItem("fvtt-neon-odyssey.bridgePanelOpen", v ? "0" : "1"); } catch(err) { /* kept in memory */ }
+  }
+
   static async open(tokenDoc, { docked = false } = {}) {
     this.tokenDoc = tokenDoc;
     this.docked = docked;
@@ -295,6 +323,11 @@ class ShipHud {
     const ship = t.actor;
     const info = hudMode(t);
     info.docked = this.docked;
+    // The bridge panel shows only the logged-in user's own character (John, 2026-12-20: it showed everyone's).
+    if ( this.docked && (info.mode === "crew") ) {
+      info.crew = ownCrew(info.crew);
+      info.pilot = info.crew.some(c => c.roles.includes("helmsman") || c.roles.includes("pilot"));
+    }
     const st = getState(ship);
     const max = shipSpeed(ship);
     const canAdjust = game.user.isGM || info.mode === "crew";
@@ -379,7 +412,7 @@ class ShipHud {
           <span class="nsh-ab-k">${esc(v.abbreviation?.toUpperCase() ?? k.toUpperCase())}</span><span class="nsh-ab-m">${mod >= 0 ? "+" : ""}${mod}</span></button>`;
       }).join("")}</div>`).join("");
     const html = `
-      <div class="nsh-title">${esc(t.name)} <small>${title}</small></div>
+      <div class="nsh-title"${this.docked ? ` data-nsh="collapse" data-tooltip="${this.collapsed ? "Show" : "Hide"} the crew buttons"` : ""}>${this.docked ? `<i class="fa-solid ${this.collapsed ? "fa-chevron-up" : "fa-chevron-down"} nsh-collapse"></i> ` : ""}${esc(t.name)} <small>${title}</small></div>
       <div class="nsh-left">
         ${systems.has("shields") ? `<div class="nsh-shield" data-tooltip="Shields${shieldTip ? `<br>${shieldTip}` : ""}"><i class="fa-solid fa-shield-halved"></i>${sh.ablativeMax ? `<span class="nsh-shield-hp">${sh.ablative}</span>` : ""}</div>` : ""}
         ${stat("tempo", "Tempo", st.tempo, fx.length ? `<span class="nsh-fx-n">${fx.length}</span>` : "", "", fxTip)}
@@ -423,6 +456,7 @@ class ShipHud {
     this.el.innerHTML = html;
     this.el.classList.toggle("nsh-pilot", info.pilot);
     this.el.classList.toggle("nsh-docked", this.docked);
+    this.el.classList.toggle("nsh-collapsed", this.docked && this.collapsed);
     this._actions = actions;
     this._info = info;
     this.position();
@@ -457,6 +491,7 @@ class ShipHud {
     const ship = t?.actor;
     if ( !ship ) return;
     switch ( a.dataset.nsh ) {
+      case "collapse": this.collapsed = !this.collapsed; return this.render();
       case "adjust": return request({ action: "adjust", uuid: ship.uuid, stat: a.dataset.stat, delta: Number(a.dataset.delta) });
       case "refill": return request({ action: "refill", uuid: ship.uuid });
       case "undoSteer": return request({ action: "undoSteer", uuid: t.uuid });

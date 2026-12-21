@@ -176,3 +176,8 @@
 #no-ship-hud.nsh-docked .nsh-val { font-size: 24px; line-height: 24px; }
 #no-ship-hud.nsh-docked .nsh-side { flex-direction: row; }
 #no-ship-hud.nsh-docked .nsh-side-btn { width: 34px; height: 34px; font-size: 15px; }
+/* Bridge panel collapsed (sector-hud.mjs): title and stats only; click the title to show the crew buttons. */
+#no-ship-hud.nsh-docked .nsh-title[data-nsh="collapse"] { cursor: pointer; }
+#no-ship-hud.nsh-docked .nsh-collapse { font-size: 11px; opacity: 0.8; }
+#no-ship-hud.nsh-docked.nsh-collapsed .nsh-side,
+#no-ship-hud.nsh-docked.nsh-collapsed .nsh-bottom { display: none; }
