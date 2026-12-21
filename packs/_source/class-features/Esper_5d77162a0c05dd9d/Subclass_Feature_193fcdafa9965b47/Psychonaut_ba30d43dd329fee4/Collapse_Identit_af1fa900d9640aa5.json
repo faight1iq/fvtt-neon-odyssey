@@ -31,10 +31,10 @@
         "img": "",
         "sort": 0,
         "activation": {
-          "type": "magic",
+          "type": "action",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Magic action; a creature you can see within 60 feet"
         },
         "consumption": {
           "scaling": {
@@ -51,10 +51,11 @@
           ]
         },
         "description": {
-          "chatFlavor": "Magic action: a creature you can see within 60 feet makes a Wisdom save. On a failure it has the Charmed or Frightened condition (your choice) and repeats the save at the end of each of its turns; after 1 minute it succeeds automatically."
+          "chatFlavor": "On a failed Wisdom save the target is Charmed or Frightened (your choice; apply one of the two effects). It repeats the save at the end of each of its turns, ending the effect on a success, and succeeds automatically after 1 minute."
         },
         "duration": {
-          "units": "inst",
+          "units": "minute",
+          "value": "1",
           "concentration": false,
           "override": false
         },
@@ -69,7 +70,10 @@
             "units": "ft"
           },
           "affects": {
-            "choice": false
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
           },
           "override": false,
           "prompt": true
@@ -106,20 +110,30 @@
         "img": "",
         "sort": 0,
         "activation": {
-          "type": "magic",
+          "type": "action",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Magic action; a creature you are in telepathic contact with is Charmed or Frightened"
         },
         "consumption": {
           "scaling": {
             "allowed": false
           },
           "spellSlot": false,
-          "targets": []
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
         },
         "description": {
-          "chatFlavor": "A creature you are in telepathic contact with has the Charmed or Frightened condition: end one of those conditions and immediately use Ego Death, restoring an expended use of it if necessary (reduce the spent uses on this feature by 1 first if none remain)."
+          "chatFlavor": "End the Charmed or Frightened condition on that creature, then use Ego Death at once. This restores an expended use of Ego Death; if Ego Death was not spent, uncheck the consumption."
         },
         "duration": {
           "units": "inst",
@@ -136,7 +150,10 @@
             "units": "ft"
           },
           "affects": {
-            "choice": false
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": "In telepathic contact with you"
           },
           "override": false,
           "prompt": true

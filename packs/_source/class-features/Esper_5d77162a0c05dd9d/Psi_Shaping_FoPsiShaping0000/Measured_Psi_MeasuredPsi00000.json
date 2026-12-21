@@ -54,7 +54,85 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOactMeasurPsi01": {
+        "_id": "NOactMeasurPsi01",
+        "type": "utility",
+        "name": "Measured Psi",
+        "img": "icons/svg/item-bag.svg",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you cast a spell that forces other creatures to make a saving throw"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "psionic-wellspring",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Psi Shaping, 1 Psi Point. Choose up to your spellcasting ability modifier (minimum one) of those creatures. Each automatically succeeds on its save against the spell and takes no damage if it would take half on a success."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

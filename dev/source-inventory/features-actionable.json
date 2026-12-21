@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:18:36.743Z",
+  "generated": "2026-12-21T05:24:56.017Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,16 +16,15 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 319,
-    "noActivities": 227,
+    "flagged": 303,
+    "noActivities": 214,
     "spendsNothing": 2,
-    "passiveCheck": 90,
+    "passiveCheck": 87,
     "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
     "Feats": 23,
-    "Esper": 18,
     "Enforcer": 17,
     "Juggernaut": 17,
     "Disciple": 14,
@@ -37,6 +36,7 @@
     "Primalist": 8,
     "Machinist": 7,
     "Cryptist": 6,
+    "Esper": 2,
     "Soldier": 2
   },
   "groups": {
@@ -633,21 +633,6 @@
     ],
     "Esper": [
       {
-        "name": "Infinite Psyche",
-        "id": "InfinitePsyche00",
-        "folder": "Esper / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Class_Features_318faae5305a2436/Infinite_Psyche_InfinitePsyche00.json"
-      },
-      {
         "name": "Spellcasting",
         "id": "3c49f600d0261349",
         "folder": "Esper / Class Features",
@@ -664,181 +649,6 @@
         "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Class_Features_318faae5305a2436/Spellcasting_3c49f600d0261349.json"
       },
       {
-        "name": "Adapted Psi",
-        "id": "AdaptedPsi000000",
-        "folder": "Esper / Psi Shaping",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Adapted_Psi_AdaptedPsi000000.json"
-      },
-      {
-        "name": "Lingering Psi",
-        "id": "LingeringPsi0000",
-        "folder": "Esper / Psi Shaping",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Lingering_Psi_LingeringPsi0000.json"
-      },
-      {
-        "name": "Measured Psi",
-        "id": "MeasuredPsi00000",
-        "folder": "Esper / Psi Shaping",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Measured_Psi_MeasuredPsi00000.json"
-      },
-      {
-        "name": "Potent Psi",
-        "id": "PotentPsi0000000",
-        "folder": "Esper / Psi Shaping",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Potent_Psi_PotentPsi0000000.json"
-      },
-      {
-        "name": "Rapid Psi",
-        "id": "RapidPsi00000000",
-        "folder": "Esper / Psi Shaping",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Rapid_Psi_RapidPsi00000000.json"
-      },
-      {
-        "name": "Sharpened Psi",
-        "id": "SharpenedPsi0000",
-        "folder": "Esper / Psi Shaping",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Sharpened_Psi_SharpenedPsi0000.json"
-      },
-      {
-        "name": "Borrowed Time",
-        "id": "b9920527d7f8dd01",
-        "folder": "Esper / Subclass Features / Riftwalker",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Riftwalker_c1bc984ef68c135e/Borrowed_Time_b9920527d7f8dd01.json"
-      },
-      {
-        "name": "Rift Walk",
-        "id": "1dd33b5eeb3f67a6",
-        "folder": "Esper / Subclass Features / Riftwalker",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Riftwalker_c1bc984ef68c135e/Rift_Walk_1dd33b5eeb3f67a6.json"
-      },
-      {
-        "name": "Temporal Doorway",
-        "id": "5d82ae987c08d521",
-        "folder": "Esper / Subclass Features / Riftwalker",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Riftwalker_c1bc984ef68c135e/Temporal_Doorway_5d82ae987c08d521.json"
-      },
-      {
-        "name": "Unwound Future",
-        "id": "d755157cd553613c",
-        "folder": "Esper / Subclass Features / Riftwalker",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "once per",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special; spends 1 use",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Riftwalker_c1bc984ef68c135e/Unwound_Future_d755157cd553613c.json"
-      },
-      {
-        "name": "Abyssal Parasite",
-        "id": "ce0eab1dddf9a62d",
-        "folder": "Esper / Subclass Features / Symbiote",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "damage, reaction",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Abyssal_Parasite_ce0eab1dddf9a62d.json"
-      },
-      {
         "name": "Extra Attack",
         "id": "362335f51945dd29",
         "folder": "Esper / Subclass Features / Symbiote",
@@ -852,74 +662,6 @@
         ],
         "suggested": "utility, action",
         "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Extra_Attack_362335f51945dd29.json"
-      },
-      {
-        "name": "Hungering Host",
-        "id": "a73cc262cb22a711",
-        "folder": "Esper / Subclass Features / Symbiote",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Hungering_Host_a73cc262cb22a711.json"
-      },
-      {
-        "name": "Supreme Symbiosis",
-        "id": "77a55783c9356016",
-        "folder": "Esper / Subclass Features / Symbiote",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Supreme_Symbiosi_77a55783c9356016.json"
-      },
-      {
-        "name": "Survival At All Costs",
-        "id": "138f3c17c2d1be6e",
-        "folder": "Esper / Subclass Features / Symbiote",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "saving throw"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Survival_At_All_138f3c17c2d1be6e.json"
-      },
-      {
-        "name": "Symbiotic Carnage",
-        "id": "b6863b83e139088b",
-        "folder": "Esper / Subclass Features / Symbiote",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Symbiotic_Carnag_b6863b83e139088b.json"
       }
     ],
     "Gridrunner": [
@@ -10351,15 +10093,13 @@
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Class_Features_318faae5305a2436/Infinite_Psyche_InfinitePsyche00.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10543,16 +10283,25 @@
       "folder": "Esper / Psi Shaping",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Adapted_Psi_AdaptedPsi000000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactAdaptPsi001",
+          "type": "utility",
+          "name": "Adapted Psi",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10597,16 +10346,25 @@
       "folder": "Esper / Psi Shaping",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Lingering_Psi_LingeringPsi0000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactLingerPsi01",
+          "type": "utility",
+          "name": "Lingering Psi",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10617,17 +10375,26 @@
       "folder": "Esper / Psi Shaping",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Measured_Psi_MeasuredPsi00000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactMeasurPsi01",
+          "type": "utility",
+          "name": "Measured Psi",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10655,16 +10422,25 @@
       "folder": "Esper / Psi Shaping",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Potent_Psi_PotentPsi0000000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactPotentPsi01",
+          "type": "utility",
+          "name": "Potent Psi",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10675,17 +10451,26 @@
       "folder": "Esper / Psi Shaping",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Rapid_Psi_RapidPsi00000000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactRapidPsi001",
+          "type": "utility",
+          "name": "Rapid Psi",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx2"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10713,16 +10498,25 @@
       "folder": "Esper / Psi Shaping",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Sharpened_Psi_SharpenedPsi0000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactSharpnPsi01",
+          "type": "utility",
+          "name": "Sharpened Psi",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx2"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10743,7 +10537,7 @@
           "id": "NOactEgoDeath000",
           "type": "save",
           "name": "Ego Death",
-          "activation": "magic",
+          "activation": "action",
           "spends": [
             "itemUsesx1"
           ],
@@ -10753,8 +10547,10 @@
           "id": "NOactPersonaShif",
           "type": "utility",
           "name": "Persona Shift",
-          "activation": "magic",
-          "spends": [],
+          "activation": "action",
+          "spends": [
+            "itemUsesx-1"
+          ],
           "activityUses": false
         }
       ],
@@ -10826,6 +10622,14 @@
           "spends": [
             "itemUsesx1"
           ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCrackPsych1",
+          "type": "damage",
+          "name": "Crack Psyche",
+          "activation": "special",
+          "spends": [],
           "activityUses": false
         }
       ],
@@ -10914,6 +10718,17 @@
             "itemUsesx1"
           ],
           "activityUses": false
+        },
+        {
+          "id": "NOactShatterRst1",
+          "type": "utility",
+          "name": "Restore Use (5 Psi Points)",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx5",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
         }
       ],
       "effects": 1,
@@ -10933,17 +10748,60 @@
       "subtype": "class",
       "folder": "Esper / Subclass Features / Riftwalker",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Riftwalker_c1bc984ef68c135e/Borrowed_Time_b9920527d7f8dd01.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactBorrowHast1",
+          "type": "cast",
+          "name": "Cast Haste",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBorrowSlow1",
+          "type": "cast",
+          "name": "Cast Slow",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBorrowTemp1",
+          "type": "heal",
+          "name": "Slow: Temporary Hit Points",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBorrowRst01",
+          "type": "utility",
+          "name": "Restore Use (5 Psi Points)",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx5",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -10971,16 +10829,23 @@
       "folder": "Esper / Subclass Features / Riftwalker",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Riftwalker_c1bc984ef68c135e/Rift_Walk_1dd33b5eeb3f67a6.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactRiftWalk001",
+          "type": "utility",
+          "name": "Rift Walk",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -11006,7 +10871,24 @@
       "folder": "Esper / Subclass Features / Riftwalker",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Riftwalker_c1bc984ef68c135e/Temporal_Doorway_5d82ae987c08d521.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactTempDoorEn1",
+          "type": "save",
+          "name": "Rift: Enemy Enters",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactTempDoorAl1",
+          "type": "utility",
+          "name": "Rift: Ally Enters",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
@@ -11014,10 +10896,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -11027,9 +10907,46 @@
       "subtype": "class",
       "folder": "Esper / Subclass Features / Riftwalker",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Riftwalker_c1bc984ef68c135e/Unwound_Future_d755157cd553613c.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactUnwoundSpc1",
+          "type": "save",
+          "name": "Unwound Future: Space",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUnwoundTim1",
+          "type": "save",
+          "name": "Unwound Future: Time",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUnwoundRst1",
+          "type": "utility",
+          "name": "Restore Use (9 Psi Points)",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx9",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
@@ -11037,10 +10954,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -11050,9 +10965,33 @@
       "subtype": "class",
       "folder": "Esper / Subclass Features / Symbiote",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Abyssal_Parasite_ce0eab1dddf9a62d.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactBondedMind1",
+          "type": "utility",
+          "name": "Bonded Mind",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSymbShred01",
+          "type": "attack",
+          "name": "Symbiotic Shred",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "reaction",
         "you can",
@@ -11060,10 +10999,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -11094,7 +11031,28 @@
       "folder": "Esper / Subclass Features / Symbiote",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Hungering_Host_a73cc262cb22a711.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactConsumePai1",
+          "type": "heal",
+          "name": "Consume Pain",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx1 + @scaling"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactVoidRend001",
+          "type": "attack",
+          "name": "Void Rend",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:psionic-wellspringx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -11102,10 +11060,8 @@
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -11116,18 +11072,37 @@
       "folder": "Esper / Subclass Features / Symbiote",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Supreme_Symbiosi_77a55783c9356016.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactApexLiquid1",
+          "type": "utility",
+          "name": "Apex Adaptation: Walk on Liquid",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactWeAreOne001",
+          "type": "utility",
+          "name": "We Are One",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx-(1 + @scaling)"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "expend",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -11138,7 +11113,28 @@
       "folder": "Esper / Subclass Features / Symbiote",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Survival_At_All_138f3c17c2d1be6e.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactSurvEndTur1",
+          "type": "utility",
+          "name": "End of Turn (5 Psi Points)",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx5"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSurvDeathS1",
+          "type": "utility",
+          "name": "Death Save (5 Psi Points)",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx5"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -11146,10 +11142,8 @@
         "expend",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -11174,8 +11168,33 @@
       "subtype": "class",
       "folder": "Esper / Subclass Features / Symbiote",
       "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Symbiotic_Carnag_b6863b83e139088b.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "max(1, floor(@prof / 2))",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactCarnageDmg1",
+          "type": "damage",
+          "name": "Extra Damage",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCarnagePsi1",
+          "type": "utility",
+          "name": "Regain 1 Psi Point",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1",
+            "itemUses:psionic-wellspringx-1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
@@ -11183,10 +11202,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -11222,9 +11239,20 @@
           "id": "NOactGoNuclear00",
           "type": "save",
           "name": "Go Nuclear",
-          "activation": "magic",
+          "activation": "action",
           "spends": [
             "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactGoNuclRst01",
+          "type": "utility",
+          "name": "Restore Use (5 Psi Points)",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx5",
+            "itemUsesx-1"
           ],
           "activityUses": false
         }
@@ -11289,9 +11317,27 @@
       "activities": [
         {
           "id": "NOactDestructive",
-          "type": "utility",
+          "type": "damage",
           "name": "Destructive Psi",
           "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDestrSprea1",
+          "type": "damage",
+          "name": "Destructive Psi: Spread",
+          "activation": "special",
+          "spends": [
+            "itemUses:psionic-wellspringx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactViolentTK01",
+          "type": "cast",
+          "name": "Violent Telekinesis: Mage Hand",
+          "activation": "bonus",
           "spends": [],
           "activityUses": false
         }

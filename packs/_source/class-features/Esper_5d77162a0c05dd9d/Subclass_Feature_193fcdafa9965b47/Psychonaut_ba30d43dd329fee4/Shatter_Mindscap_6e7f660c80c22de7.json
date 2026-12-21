@@ -51,10 +51,11 @@
           ]
         },
         "description": {
-          "chatFlavor": "The target has the Stunned condition and repeats a Wisdom save at the end of each of its turns; after 1 minute it succeeds automatically. Spend 5 Psi Points (no action) to restore the use."
+          "chatFlavor": "The target has the Stunned condition (apply the effect without rolling; it already failed the spell's save). At the end of each of its turns it makes the Wisdom save from this card, ending the condition on a success; after 1 minute it succeeds automatically."
         },
         "duration": {
-          "units": "inst",
+          "units": "minute",
+          "value": "1",
           "concentration": false,
           "override": false
         },
@@ -68,7 +69,10 @@
             "units": "ft"
           },
           "affects": {
-            "choice": false
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": "Failed a save against your Divination, Enchantment or Illusion spell cast with a spell slot"
           },
           "override": false,
           "prompt": true
@@ -92,6 +96,92 @@
             "calculation": "spellcasting",
             "formula": ""
           }
+        }
+      },
+      "NOactShatterRst1": {
+        "_id": "NOactShatterRst1",
+        "type": "utility",
+        "name": "Restore Use (5 Psi Points)",
+        "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "No action required"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "psionic-wellspring",
+              "value": "5",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            },
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Spend 5 Psi Points to restore your expended use of Shatter Mindscape."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 200000,
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
         }
       }
     },

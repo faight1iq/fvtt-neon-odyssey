@@ -34,7 +34,7 @@
           "type": "bonus",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Bonus Action, or as part of the Bonus Action that activates Unbound Psyche"
         },
         "consumption": {
           "scaling": {
@@ -51,7 +51,7 @@
           ]
         },
         "description": {
-          "chatFlavor": "20-foot Emanation from you. A creature that fails the Strength save takes Force damage and is pushed up to 10 feet away. Can be part of the Bonus Action that activates Unbound Psyche."
+          "chatFlavor": "Each creature in a 20-foot Emanation from you must succeed on a Strength save or take 2d6 Force damage and be pushed up to 10 feet away from you."
         },
         "duration": {
           "units": "inst",
@@ -70,7 +70,10 @@
             "size": "20"
           },
           "affects": {
-            "choice": false
+            "count": "",
+            "type": "creature",
+            "choice": false,
+            "special": ""
           },
           "override": false,
           "prompt": true
@@ -91,7 +94,7 @@
           }
         },
         "damage": {
-          "onSave": "half",
+          "onSave": "none",
           "parts": [
             {
               "custom": {

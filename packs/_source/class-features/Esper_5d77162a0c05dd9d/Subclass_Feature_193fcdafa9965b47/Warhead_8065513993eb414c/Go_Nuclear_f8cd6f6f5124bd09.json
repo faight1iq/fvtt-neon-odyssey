@@ -31,10 +31,10 @@
         "img": "",
         "sort": 0,
         "activation": {
-          "type": "magic",
+          "type": "action",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Magic action"
         },
         "consumption": {
           "scaling": {
@@ -51,11 +51,11 @@
           ]
         },
         "description": {
-          "chatFlavor": "30-foot Emanation for 1 minute. A creature entering it for the first time on a turn, or starting its turn there, makes a Constitution save: on a failure it takes Force damage and is pushed up to 10 feet; half damage on a success. Spend 5 Psi Points (no action) to restore the use."
+          "chatFlavor": "30-foot Emanation from you for 1 minute. A creature that enters it for the first time on a turn (including when it appears) or starts its turn there makes a Constitution save: on a failure 1d10 Force damage and pushed up to 10 feet horizontally in a direction you choose; on a success, half damage only. Ends if you dismiss it or are Incapacitated. Roll the damage again from this card for later saves."
         },
         "duration": {
-          "value": "1",
           "units": "minute",
+          "value": "1",
           "concentration": false,
           "override": false
         },
@@ -71,7 +71,10 @@
             "size": "30"
           },
           "affects": {
-            "choice": false
+            "count": "",
+            "type": "creature",
+            "choice": false,
+            "special": "Each creature that enters the Emanation for the first time on a turn or starts its turn there"
           },
           "override": false,
           "prompt": true
@@ -109,6 +112,92 @@
               }
             }
           ]
+        }
+      },
+      "NOactGoNuclRst01": {
+        "_id": "NOactGoNuclRst01",
+        "type": "utility",
+        "name": "Restore Use (5 Psi Points)",
+        "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "No action required"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "psionic-wellspring",
+              "value": "5",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            },
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Spend 5 Psi Points to restore your expended use of Go Nuclear."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 200000,
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
         }
       }
     },
