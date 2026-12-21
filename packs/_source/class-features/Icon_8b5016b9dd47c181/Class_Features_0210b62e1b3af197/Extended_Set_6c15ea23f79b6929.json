@@ -48,16 +48,20 @@
             {
               "type": "itemUses",
               "value": "-1",
-              "target": "feat:bardic-inspiration"
+              "target": "iconic-inspiration"
             },
             {
               "type": "spellSlots",
               "value": "1",
-              "target": "1"
+              "target": "1",
+              "scaling": {
+                "mode": "level",
+                "formula": ""
+              }
             }
           ],
           "scaling": {
-            "allowed": false
+            "allowed": true
           },
           "spellSlot": true
         },
