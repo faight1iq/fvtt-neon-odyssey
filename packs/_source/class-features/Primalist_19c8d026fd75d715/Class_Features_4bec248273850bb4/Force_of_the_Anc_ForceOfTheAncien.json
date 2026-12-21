@@ -5,7 +5,52 @@
   "folder": "4bec248273850bb4",
   "img": "icons/svg/item-bag.svg",
   "sort": 0,
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefForceAncRng1",
+      "name": "Force of the Ancients: Range",
+      "img": "icons/svg/upgrade.svg",
+      "type": "enchantment",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.range.value",
+          "mode": 2,
+          "value": "300",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>This cantrip's range increases by 300 feet.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ForceOfTheAncien.NOefForceAncRng1"
+    }
+  ],
   "flags": {
     "fvtt-neon-odyssey": {
       "source": "book"
@@ -54,7 +99,91 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOactForceAnc001": {
+        "_id": "NOactForceAnc001",
+        "type": "enchant",
+        "name": "Ferocious Mysticism: Extend Cantrip Range",
+        "img": "icons/magic/nature/leaf-glow-teal.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Ferocious Mysticism option. Drop each Primalist cantrip with a range of 10 feet or greater on this card; its range increases by 300 feet. (The Elemental Chaos option needs nothing here: the Elemental Chaos damage becomes 2d8 at Primalist level 15 on its own.)"
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefForceAncRng1",
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "riders": {
+              "activity": [],
+              "effect": [],
+              "item": []
+            }
+          }
+        ],
+        "sort": 100000,
+        "enchant": {
+          "self": false
+        },
+        "restrictions": {
+          "allowMagical": true,
+          "categories": [],
+          "properties": [],
+          "type": "spell"
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

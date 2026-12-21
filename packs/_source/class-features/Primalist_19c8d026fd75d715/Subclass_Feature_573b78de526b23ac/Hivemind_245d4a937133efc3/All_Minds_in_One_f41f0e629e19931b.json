@@ -23,7 +23,75 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactAllMinds001": {
+        "_id": "NOactAllMinds001",
+        "type": "utility",
+        "name": "Perfect Hivemind: Spheres",
+        "img": "icons/creatures/invertebrates/wasp-swarm-tan.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "When you activate Cacophonous Swarm (as part of that Bonus Action), or as a Bonus Action to move them"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Manifest the swarm as two to four 5-foot-radius Spheres, each in a space you can see within 120 feet. As a Bonus Action, move each Sphere up to 30 feet (no farther than 120 feet from you). The swarm's damage is 2d6 while it is split; target one creature you can see in each Sphere. Choose a Sphere for Swarm Perception and Cast Spells; you can speak through it. Voracious Corruption (4d6 base damage, AC -2, half damage on a save) is built into the Cacophonous Swarm activities."
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "120",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "4",
+            "contiguous": false,
+            "type": "sphere",
+            "size": "5",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

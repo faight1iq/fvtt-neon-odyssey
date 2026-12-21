@@ -5,7 +5,47 @@
   "folder": "FoPrimalAspects0",
   "img": "icons/svg/item-bag.svg",
   "sort": 0,
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefWebRestrain1",
+      "name": "Webbed",
+      "img": "icons/creatures/webs/web-spider-glowing-purple.webp",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Restrained until the web is destroyed (AC 10; HP 5; Vulnerability to Fire damage; Immunity to Poison and Psychic damage).</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "restrained"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!WebSpinner000000.NOefWebRestrain1"
+    }
+  ],
   "flags": {
     "fvtt-neon-odyssey": {
       "source": "book"
@@ -51,10 +91,106 @@
     },
     "uses": {
       "spent": 0,
-      "max": "",
-      "recovery": []
+      "max": "1",
+      "recovery": [
+        {
+          "period": "recharge",
+          "type": "recoverAll",
+          "formula": "5"
+        }
+      ]
     },
-    "activities": {},
+    "activities": {
+      "NOactWebSpinner1": {
+        "_id": "NOactWebSpinner1",
+        "type": "save",
+        "name": "Web",
+        "img": "icons/creatures/webs/web-spider-glowing-purple.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Recharge 5-6. One creature you can see within 60 feet makes a Dexterity save against your spell save DC. Failure: Restrained until the web is destroyed (AC 10; HP 5; Vulnerability to Fire; Immunity to Poison and Psychic damage)."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefWebRestrain1",
+            "onSave": false
+          }
+        ],
+        "sort": 100000,
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

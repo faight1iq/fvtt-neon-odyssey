@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:01:22.252Z",
+  "generated": "2026-12-21T05:09:19.379Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,16 +16,15 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 366,
-    "noActivities": 267,
+    "flagged": 346,
+    "noActivities": 253,
     "spendsNothing": 2,
-    "passiveCheck": 97,
+    "passiveCheck": 91,
     "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
     "Soldier": 29,
-    "Primalist": 28,
     "Feats": 23,
     "Esper": 18,
     "Enforcer": 17,
@@ -36,6 +35,7 @@
     "Oracle": 13,
     "Scoundrel": 13,
     "Icon": 11,
+    "Primalist": 8,
     "Machinist": 7,
     "Cryptist": 6
   },
@@ -1921,82 +1921,6 @@
     ],
     "Primalist": [
       {
-        "name": "Elemental Chaos",
-        "id": "ElementalChaos00",
-        "folder": "Primalist / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Elemental_Chaos_ElementalChaos00.json"
-      },
-      {
-        "name": "Elemental Fury",
-        "id": "bd43caacb8824863",
-        "folder": "Primalist / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Elemental_Fury_bd43caacb8824863.json"
-      },
-      {
-        "name": "Ferocious Mysticism",
-        "id": "FerociousMystici",
-        "folder": "Primalist / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Ferocious_Mystic_FerociousMystici.json"
-      },
-      {
-        "name": "Force of the Ancients",
-        "id": "ForceOfTheAncien",
-        "folder": "Primalist / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Force_of_the_Anc_ForceOfTheAncien.json"
-      },
-      {
-        "name": "Primal Channel",
-        "id": "PrimalChannel000",
-        "folder": "Primalist / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "heal, bonus",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Primal_Channel_PrimalChannel000.json"
-      },
-      {
         "name": "Spellcasting",
         "id": "16415db58ae995f7",
         "folder": "Primalist / Class Features",
@@ -2027,170 +1951,6 @@
         "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Untamed_Wrath_971b4dd8a8c66643.json"
       },
       {
-        "name": "Diminutive",
-        "id": "Diminutive000000",
-        "folder": "Primalist / Primal Aspects",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Diminutive_Diminutive000000.json"
-      },
-      {
-        "name": "Environmental Adaptation",
-        "id": "EnvironmentalAda",
-        "folder": "Primalist / Primal Aspects",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Environmental_Ad_EnvironmentalAda.json"
-      },
-      {
-        "name": "Swallow",
-        "id": "Swallow000000000",
-        "folder": "Primalist / Primal Aspects",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "damage, special",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Swallow_Swallow000000000.json"
-      },
-      {
-        "name": "Venomous",
-        "id": "Venomous00000000",
-        "folder": "Primalist / Primal Aspects",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Venomous_Venomous00000000.json"
-      },
-      {
-        "name": "Web Spinner",
-        "id": "WebSpinner000000",
-        "folder": "Primalist / Primal Aspects",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Web_Spinner_WebSpinner000000.json"
-      },
-      {
-        "name": "Ambush Form",
-        "id": "AmbushForm000000",
-        "folder": "Primalist / Primal Forms",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "damage, special",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Forms_FoPrimalForms000/Ambush_Form_AmbushForm000000.json"
-      },
-      {
-        "name": "Battle Form",
-        "id": "BattleForm000000",
-        "folder": "Primalist / Primal Forms",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Forms_FoPrimalForms000/Battle_Form_BattleForm000000.json"
-      },
-      {
-        "name": "Swift Form",
-        "id": "SwiftForm0000000",
-        "folder": "Primalist / Primal Forms",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "damage, special",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Forms_FoPrimalForms000/Swift_Form_SwiftForm0000000.json"
-      },
-      {
-        "name": "All Minds in One",
-        "id": "f41f0e629e19931b",
-        "folder": "Primalist / Subclass Features / Hivemind",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage",
-          "radius"
-        ],
-        "suggested": "utility, bonus; 5 ft sphere",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Hivemind_245d4a937133efc3/All_Minds_in_One_f41f0e629e19931b.json"
-      },
-      {
-        "name": "Cacophonous Swarm",
-        "id": "a53b89320373dfab",
-        "folder": "Primalist / Subclass Features / Hivemind",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage",
-          "cone"
-        ],
-        "suggested": "save, bonus; 10 ft emanation",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Hivemind_245d4a937133efc3/Cacophonous_Swar_a53b89320373dfab.json"
-      },
-      {
         "name": "Discordant Tone",
         "id": "0abe10cf7de05c97",
         "folder": "Primalist / Subclass Features / Hivemind",
@@ -2204,23 +1964,6 @@
         ],
         "suggested": "Read the text: passive (Active Effect) or an activity",
         "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Hivemind_245d4a937133efc3/Discordant_Tone_0abe10cf7de05c97.json"
-      },
-      {
-        "name": "Heart of the Swarm",
-        "id": "ed6e3bd1cfd55a1c",
-        "folder": "Primalist / Subclass Features / Hivemind",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "radius"
-        ],
-        "suggested": "utility, bonus; 10 ft sphere",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Hivemind_245d4a937133efc3/Heart_of_the_Swa_ed6e3bd1cfd55a1c.json"
       },
       {
         "name": "Swarming Corruption",
@@ -2283,40 +2026,6 @@
         "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Worldspeaker_b6d9a26c3361acbe/World_Bond_83f97fb69c6af1d4.json"
       },
       {
-        "name": "World Soul’s Mantle",
-        "id": "d5427000b0176f64",
-        "folder": "Primalist / Subclass Features / Worldspeaker",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Worldspeaker_b6d9a26c3361acbe/World_Soul_s_Man_d5427000b0176f64.json"
-      },
-      {
-        "name": "Doubled Adaptation",
-        "id": "ca6bd5d308dd1348",
-        "folder": "Primalist / Subclass Features / Xenotrainer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Xenotrainer_bd1e77d580f9edea/Doubled_Adaptati_ca6bd5d308dd1348.json"
-      },
-      {
         "name": "Metamorphic Champion",
         "id": "0ef954bdac13a4de",
         "folder": "Primalist / Subclass Features / Xenotrainer",
@@ -2330,42 +2039,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Xenotrainer_bd1e77d580f9edea/Metamorphic_Cham_0ef954bdac13a4de.json"
-      },
-      {
-        "name": "Metamorphosis",
-        "id": "d7504d6e483b5130",
-        "folder": "Primalist / Subclass Features / Xenotrainer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, bonus; 10 ft emanation",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Xenotrainer_bd1e77d580f9edea/Metamorphosis_d7504d6e483b5130.json"
-      },
-      {
-        "name": "Xenomon Partner",
-        "id": "2a2f6c3864b974fd",
-        "folder": "Primalist / Subclass Features / Xenotrainer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Xenotrainer_bd1e77d580f9edea/Xenomon_Partner_2a2f6c3864b974fd.json"
       }
     ],
     "Scoundrel": [
@@ -17443,16 +17116,23 @@
       "folder": "Primalist / Class Features",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Elemental_Chaos_ElementalChaos00.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactElemChaos01",
+          "type": "damage",
+          "name": "Elemental Chaos",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17463,16 +17143,31 @@
       "folder": "Primalist / Class Features",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Elemental_Fury_bd43caacb8824863.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactElemFury001",
+          "type": "damage",
+          "name": "Primal Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactElemFury002",
+          "type": "enchant",
+          "name": "Potent Spellcasting: Choose Cantrip",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17483,15 +17178,22 @@
       "folder": "Primalist / Class Features",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Ferocious_Mystic_FerociousMystici.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactFerocMyst01",
+          "type": "enchant",
+          "name": "Choose Cantrip",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17502,15 +17204,22 @@
       "folder": "Primalist / Class Features",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Force_of_the_Anc_ForceOfTheAncien.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactForceAnc001",
+          "type": "enchant",
+          "name": "Ferocious Mysticism: Extend Cantrip Range",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17567,8 +17276,35 @@
       "subtype": "class",
       "folder": "Primalist / Class Features",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Class_Features_4bec248273850bb4/Primal_Channel_PrimalChannel000.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@scale.primalist.wild-shape-uses",
+        "recovery": [
+          "sr",
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactPrimChanCW1",
+          "type": "cast",
+          "name": "Call Wildling",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPrimChanPF1",
+          "type": "heal",
+          "name": "Primal Form",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -17577,10 +17313,8 @@
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17917,17 +17651,24 @@
       "folder": "Primalist / Primal Aspects",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Diminutive_Diminutive000000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactDiminutiv01",
+          "type": "utility",
+          "name": "Diminutive: Impose Disadvantage",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "reaction",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17954,14 +17695,12 @@
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Environmental_Ad_EnvironmentalAda.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 5,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18064,17 +17803,32 @@
       "folder": "Primalist / Primal Aspects",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Swallow_Swallow000000000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactSwallow0001",
+          "type": "utility",
+          "name": "Swallow",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSwallowAcid",
+          "type": "damage",
+          "name": "Swallow: Acid",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18132,15 +17886,22 @@
       "folder": "Primalist / Primal Aspects",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Venomous_Venomous00000000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactVenomous001",
+          "type": "damage",
+          "name": "Venomous",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18150,19 +17911,33 @@
       "subtype": "class",
       "folder": "Primalist / Primal Aspects",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Aspects_FoPrimalAspects0/Web_Spinner_WebSpinner000000.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "recharge"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactWebSpinner1",
+          "type": "save",
+          "name": "Web",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18188,17 +17963,40 @@
       "folder": "Primalist / Primal Forms",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Forms_FoPrimalForms000/Ambush_Form_AmbushForm000000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactAmbushPoun1",
+          "type": "attack",
+          "name": "Primal Pounce",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAmbushPoun2",
+          "type": "damage",
+          "name": "Primal Pounce: Moved 20 ft",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAmbushStalk",
+          "type": "utility",
+          "name": "Stalk",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18209,17 +18007,40 @@
       "folder": "Primalist / Primal Forms",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Forms_FoPrimalForms000/Battle_Form_BattleForm000000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactBattleThra1",
+          "type": "attack",
+          "name": "Primal Thrash",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBattleThra2",
+          "type": "save",
+          "name": "Primal Thrash: Knock Prone",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBattlePack1",
+          "type": "utility",
+          "name": "Pack Protection",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18230,17 +18051,32 @@
       "folder": "Primalist / Primal Forms",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Primal_Forms_FoPrimalForms000/Swift_Form_SwiftForm0000000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactSwiftStrik1",
+          "type": "attack",
+          "name": "Primal Strike",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSwiftDart01",
+          "type": "utility",
+          "name": "Swift Dart",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18251,7 +18087,16 @@
       "folder": "Primalist / Subclass Features / Hivemind",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Hivemind_245d4a937133efc3/All_Minds_in_One_f41f0e629e19931b.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactAllMinds001",
+          "type": "utility",
+          "name": "Perfect Hivemind: Spheres",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -18261,10 +18106,8 @@
         "damage",
         "radius"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; 5 ft sphere"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18275,8 +18118,49 @@
       "folder": "Primalist / Subclass Features / Hivemind",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Hivemind_245d4a937133efc3/Cacophonous_Swar_a53b89320373dfab.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactCacoSwarm01",
+          "type": "utility",
+          "name": "Manifest Swarm",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCacoEntropy",
+          "type": "save",
+          "name": "Swarm: Entropy",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCacoInstinc",
+          "type": "save",
+          "name": "Swarm: Instinct",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCacoProgres",
+          "type": "save",
+          "name": "Swarm: Progress",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCacoThrill1",
+          "type": "save",
+          "name": "Swarm: Thrill",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 6,
       "actionWords": [
         "action",
         "bonus action",
@@ -18286,10 +18170,8 @@
         "damage",
         "cone"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus; 10 ft emanation"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18320,7 +18202,32 @@
       "folder": "Primalist / Subclass Features / Hivemind",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Hivemind_245d4a937133efc3/Heart_of_the_Swa_ed6e3bd1cfd55a1c.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactHeartSwarm1",
+          "type": "utility",
+          "name": "Heart of the Swarm: Sphere",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHeartSwarm2",
+          "type": "utility",
+          "name": "Heart of the Swarm: Move",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactHeartSwarm3",
+          "type": "utility",
+          "name": "Swarm Perception",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -18328,10 +18235,8 @@
         "you can",
         "radius"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; 10 ft sphere"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18358,7 +18263,7 @@
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Hivemind_245d4a937133efc3/Swarming_Corrupt_6700558b839a9eb7.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 4,
       "actionWords": [
         "saving throw",
         "damage"
@@ -18674,18 +18579,25 @@
       "folder": "Primalist / Subclass Features / Worldspeaker",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Worldspeaker_b6d9a26c3361acbe/World_Soul_s_Man_d5427000b0176f64.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactWorldMantl1",
+          "type": "utility",
+          "name": "Planetary Travel: Dash",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 12,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18710,8 +18622,30 @@
       "subtype": "class",
       "folder": "Primalist / Subclass Features / Xenotrainer",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Xenotrainer_bd1e77d580f9edea/Doubled_Adaptati_ca6bd5d308dd1348.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": []
+      },
+      "activities": [
+        {
+          "id": "NOactDoubAdapt01",
+          "type": "utility",
+          "name": "Cosmic Infusion",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDoubAdapt02",
+          "type": "utility",
+          "name": "New Move",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -18719,10 +18653,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18753,7 +18685,16 @@
       "folder": "Primalist / Subclass Features / Xenotrainer",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Xenotrainer_bd1e77d580f9edea/Metamorphosis_d7504d6e483b5130.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactMetamorph01",
+          "type": "save",
+          "name": "Switch Out",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -18762,10 +18703,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus; 10 ft emanation"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18776,7 +18715,24 @@
       "folder": "Primalist / Subclass Features / Xenotrainer",
       "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Xenotrainer_bd1e77d580f9edea/Xenomon_Partner_2a2f6c3864b974fd.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactXenoPartn01",
+          "type": "utility",
+          "name": "Summon Xenomon",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactXenoPartn02",
+          "type": "utility",
+          "name": "Command Xenomon",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -18785,10 +18741,8 @@
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",

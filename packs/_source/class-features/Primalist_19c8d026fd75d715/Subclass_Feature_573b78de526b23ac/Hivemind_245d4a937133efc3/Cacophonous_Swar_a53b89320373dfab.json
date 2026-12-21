@@ -23,7 +23,511 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactCacoSwarm01": {
+        "_id": "NOactCacoSwarm01",
+        "type": "utility",
+        "name": "Manifest Swarm",
+        "img": "icons/creatures/invertebrates/wasp-swarm-tan.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Bonus Action: expend a use of Primal Channel (spend it on the Primal Channel feature) to manifest a 10-foot Emanation swarm (15 feet from Primalist level 6, Tide of Discord) for 10 minutes. It ends early if you dismiss it, manifest it again, have the Unconscious condition, or die. When you manifest it, and as a Bonus Action on later turns, use your tone's activity on one creature you can see in the Emanation."
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "radius",
+            "size": "10 + 5 * min(1, floor(@classes.primalist.levels / 6))",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactCacoEntropy": {
+        "_id": "NOactCacoEntropy",
+        "type": "save",
+        "name": "Swarm: Entropy",
+        "img": "icons/creatures/invertebrates/wasp-swarm-tan.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "When you manifest the swarm, or as a Bonus Action on later turns; one creature you can see in the swarm"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Constitution save against your spell save DC. Failure: Necrotic damage (1d6; 2d6 from level 6; 4d6 from level 14; 2d6 when split into Spheres by Perfect Hivemind) and the target takes an extra 1d6 Necrotic damage and gains 1 Exhaustion level (no higher than 1). From level 6 (Devouring Swarm) a failed save also lowers its AC by 1, from level 14 (Voracious Corruption) by 2, until the start of your next turn; apply the matching effect. From level 14 a success takes half damage (roll the half by hand). You can change the damage type to your Discordant Tone's."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefCacoExhaust1",
+            "onSave": false
+          },
+          {
+            "_id": "NOefCacoDevour01",
+            "onSave": false
+          },
+          {
+            "_id": "NOefCacoVoraci01",
+            "onSave": false
+          }
+        ],
+        "sort": 200000,
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + min(1, floor(@classes.primalist.levels / 6)) + 2 * min(1, floor(@classes.primalist.levels / 14)))d6 + 1d6"
+              },
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "necrotic",
+                "cold",
+                "acid",
+                "lightning",
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        }
+      },
+      "NOactCacoInstinc": {
+        "_id": "NOactCacoInstinc",
+        "type": "save",
+        "name": "Swarm: Instinct",
+        "img": "icons/creatures/invertebrates/wasp-swarm-tan.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "When you manifest the swarm, or as a Bonus Action on later turns; one creature you can see in the swarm"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Constitution save against your spell save DC. Failure: Necrotic damage (1d6; 2d6 from level 6; 4d6 from level 14; 2d6 when split into Spheres by Perfect Hivemind) and the target has the Restrained condition until the start of your next turn. From level 6 (Devouring Swarm) a failed save also lowers its AC by 1, from level 14 (Voracious Corruption) by 2, until the start of your next turn; apply the matching effect. From level 14 a success takes half damage (roll the half by hand). You can change the damage type to your Discordant Tone's."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefCacoRestrai1",
+            "onSave": false
+          },
+          {
+            "_id": "NOefCacoDevour01",
+            "onSave": false
+          },
+          {
+            "_id": "NOefCacoVoraci01",
+            "onSave": false
+          }
+        ],
+        "sort": 300000,
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + min(1, floor(@classes.primalist.levels / 6)) + 2 * min(1, floor(@classes.primalist.levels / 14)))d6"
+              },
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "necrotic",
+                "cold",
+                "acid",
+                "lightning",
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        }
+      },
+      "NOactCacoProgres": {
+        "_id": "NOactCacoProgres",
+        "type": "save",
+        "name": "Swarm: Progress",
+        "img": "icons/creatures/invertebrates/wasp-swarm-tan.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "When you manifest the swarm, or as a Bonus Action on later turns; one creature you can see in the swarm"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Constitution save against your spell save DC. Failure: Necrotic damage (1d6; 2d6 from level 6; 4d6 from level 14; 2d6 when split into Spheres by Perfect Hivemind) and the target has the Blinded condition until the start of your next turn. From level 6 (Devouring Swarm) a failed save also lowers its AC by 1, from level 14 (Voracious Corruption) by 2, until the start of your next turn; apply the matching effect. From level 14 a success takes half damage (roll the half by hand). You can change the damage type to your Discordant Tone's."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefCacoBlinded1",
+            "onSave": false
+          },
+          {
+            "_id": "NOefCacoDevour01",
+            "onSave": false
+          },
+          {
+            "_id": "NOefCacoVoraci01",
+            "onSave": false
+          }
+        ],
+        "sort": 400000,
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + min(1, floor(@classes.primalist.levels / 6)) + 2 * min(1, floor(@classes.primalist.levels / 14)))d6"
+              },
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "necrotic",
+                "cold",
+                "acid",
+                "lightning",
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        }
+      },
+      "NOactCacoThrill1": {
+        "_id": "NOactCacoThrill1",
+        "type": "save",
+        "name": "Swarm: Thrill",
+        "img": "icons/creatures/invertebrates/wasp-swarm-tan.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "When you manifest the swarm, or as a Bonus Action on later turns; one creature you can see in the swarm"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Constitution save against your spell save DC. Failure: Necrotic damage (1d6; 2d6 from level 6; 4d6 from level 14; 2d6 when split into Spheres by Perfect Hivemind) and the target takes an extra 1d6 Necrotic damage and has the Frightened condition until the start of your next turn. From level 6 (Devouring Swarm) a failed save also lowers its AC by 1, from level 14 (Voracious Corruption) by 2, until the start of your next turn; apply the matching effect. From level 14 a success takes half damage (roll the half by hand). You can change the damage type to your Discordant Tone's."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefCacoFrighte1",
+            "onSave": false
+          },
+          {
+            "_id": "NOefCacoDevour01",
+            "onSave": false
+          },
+          {
+            "_id": "NOefCacoVoraci01",
+            "onSave": false
+          }
+        ],
+        "sort": 500000,
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + min(1, floor(@classes.primalist.levels / 6)) + 2 * min(1, floor(@classes.primalist.levels / 14)))d6 + 1d6"
+              },
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "necrotic",
+                "cold",
+                "acid",
+                "lightning",
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -39,7 +543,252 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefCacoExhaust1",
+      "name": "Swarm: Entropy",
+      "img": "systems/dnd5e/icons/svg/statuses/exhaustion.svg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>1 Exhaustion level from the Entropy swarm (it can't raise Exhaustion above 1).</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "exhaustion"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!a53b89320373dfab.NOefCacoExhaust1"
+    },
+    {
+      "_id": "NOefCacoRestrai1",
+      "name": "Swarm: Instinct",
+      "img": "systems/dnd5e/icons/svg/statuses/restrained.svg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Restrained until the start of your next turn.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "restrained"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!a53b89320373dfab.NOefCacoRestrai1"
+    },
+    {
+      "_id": "NOefCacoBlinded1",
+      "name": "Swarm: Progress",
+      "img": "systems/dnd5e/icons/svg/statuses/blinded.svg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Blinded until the start of your next turn.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "blinded"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!a53b89320373dfab.NOefCacoBlinded1"
+    },
+    {
+      "_id": "NOefCacoFrighte1",
+      "name": "Swarm: Thrill",
+      "img": "systems/dnd5e/icons/svg/statuses/frightened.svg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Frightened until the start of your next turn.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "frightened"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!a53b89320373dfab.NOefCacoFrighte1"
+    },
+    {
+      "_id": "NOefCacoDevour01",
+      "name": "Devouring Swarm (AC -1)",
+      "img": "icons/magic/defensive/shield-barrier-flaming-diamond-red.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.ac.bonus",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Primalist level 6 to 13: AC reduced by 1 until the start of your next turn.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!a53b89320373dfab.NOefCacoDevour01"
+    },
+    {
+      "_id": "NOefCacoVoraci01",
+      "name": "Voracious Corruption (AC -2)",
+      "img": "icons/magic/defensive/shield-barrier-flaming-diamond-red.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.ac.bonus",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Primalist level 14 and up: AC reduced by 2 until the start of your next turn.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!a53b89320373dfab.NOefCacoVoraci01"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0
