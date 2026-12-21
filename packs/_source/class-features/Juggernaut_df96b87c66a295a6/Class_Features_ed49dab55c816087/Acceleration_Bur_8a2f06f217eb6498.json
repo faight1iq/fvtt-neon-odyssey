@@ -31,7 +31,73 @@
     },
     "properties": [],
     "requirements": "Barbarian",
-    "activities": {},
+    "activities": {
+      "NOactAccelBurst1": {
+        "_id": "NOactAccelBurst1",
+        "type": "utility",
+        "name": "Acceleration Burst",
+        "img": "icons/creatures/mammals/wolf-shadow-black.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "Part of the Bonus Action you take to activate your Surge"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "As part of the Bonus Action that activates your Surge, you move up to half your Speed."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 100000,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        },
+        "effects": []
+      }
+    },
     "enchant": {},
     "identifier": "acceleration-burst"
   },

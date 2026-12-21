@@ -33,7 +33,7 @@
           "type": "bonus",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Surge active, or when you activate your Surge"
         },
         "consumption": {
           "scaling": {
@@ -69,7 +69,8 @@
           "spent": 0,
           "recovery": [],
           "max": ""
-        }
+        },
+        "sort": 100000
       },
       "NOactLeapSlam000": {
         "_id": "NOactLeapSlam000",
@@ -80,7 +81,7 @@
           "type": "special",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "When you land from the leap"
         },
         "consumption": {
           "scaling": {
@@ -151,7 +152,8 @@
             }
           ]
         },
-        "effects": []
+        "effects": [],
+        "sort": 200000
       }
     },
     "uses": {

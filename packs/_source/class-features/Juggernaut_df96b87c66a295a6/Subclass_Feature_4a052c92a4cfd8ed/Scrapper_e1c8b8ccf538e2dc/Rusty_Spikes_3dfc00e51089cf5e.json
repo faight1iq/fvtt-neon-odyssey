@@ -33,7 +33,7 @@
           "type": "reaction",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "When a creature hits you with an attack roll"
         },
         "consumption": {
           "scaling": {
@@ -75,7 +75,8 @@
           "prompt": false,
           "visible": true
         },
-        "effects": []
+        "effects": [],
+        "sort": 100000
       }
     },
     "uses": {

@@ -33,14 +33,24 @@
           "type": "bonus",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Surge active, or when you activate your Surge"
         },
         "consumption": {
           "scaling": {
             "allowed": false
           },
           "spellSlot": true,
-          "targets": []
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
         },
         "description": {
           "chatFlavor": "Magically create a Cruising Bike within 10 feet (when you activate your Surge, or as a Bonus Action while it is active). It lasts until it reaches 0 HP, you create another, your Surge ends, or you die. Once per Long Rest unless you expend a use of your Surge to restore it."
@@ -51,6 +61,9 @@
           "override": false
         },
         "range": {
+          "units": "ft",
+          "value": "10",
+          "special": "",
           "override": false
         },
         "target": {
@@ -75,7 +88,8 @@
           "prompt": false,
           "visible": false
         },
-        "effects": []
+        "effects": [],
+        "sort": 100000
       },
       "NOactFurySlash00": {
         "_id": "NOactFurySlash00",
@@ -86,7 +100,7 @@
           "type": "special",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Riding the bike, when you move within 5 feet of a creature (once per turn for each creature)"
         },
         "consumption": {
           "scaling": {
@@ -112,7 +126,10 @@
             "units": "ft"
           },
           "affects": {
-            "choice": false
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
           },
           "override": false,
           "prompt": true
@@ -145,7 +162,8 @@
               }
             }
           ]
-        }
+        },
+        "sort": 200000
       },
       "NOactFuryDetonat": {
         "_id": "NOactFuryDetonat",
@@ -156,7 +174,7 @@
           "type": "action",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Magic action while the bike exists"
         },
         "consumption": {
           "scaling": {
@@ -178,11 +196,19 @@
         },
         "target": {
           "template": {
+            "count": "",
             "contiguous": false,
+            "type": "sphere",
+            "size": "30",
+            "width": "",
+            "height": "",
             "units": "ft"
           },
           "affects": {
-            "choice": false
+            "count": "",
+            "type": "creature",
+            "choice": false,
+            "special": ""
           },
           "override": false,
           "prompt": true
@@ -197,8 +223,8 @@
             "dex"
           ],
           "dc": {
-            "calculation": "",
-            "formula": "8 + @abilities.str.mod + @prof"
+            "calculation": "str",
+            "formula": ""
           }
         },
         "damage": {
@@ -239,6 +265,91 @@
               }
             }
           ]
+        },
+        "effects": [],
+        "sort": 300000
+      },
+      "NOactFuryRestor1": {
+        "_id": "NOactFuryRestor1",
+        "type": "utility",
+        "name": "Restore Use (1 Surge)",
+        "img": "icons/tools/hand/drill-steel-brown-grey.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "No action required"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "surge",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            },
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend a use of your Surge to restore your use of Fury of the Road."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 400000,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
         },
         "effects": []
       }

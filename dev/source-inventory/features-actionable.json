@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:24:56.017Z",
+  "generated": "2026-12-21T05:30:33.687Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,17 +16,16 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 303,
-    "noActivities": 214,
-    "spendsNothing": 2,
-    "passiveCheck": 87,
+    "flagged": 290,
+    "noActivities": 207,
+    "spendsNothing": 0,
+    "passiveCheck": 83,
     "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
     "Feats": 23,
     "Enforcer": 17,
-    "Juggernaut": 17,
     "Disciple": 14,
     "Tracer": 14,
     "Gridrunner": 13,
@@ -36,6 +35,7 @@
     "Primalist": 8,
     "Machinist": 7,
     "Cryptist": 6,
+    "Juggernaut": 4,
     "Esper": 2,
     "Soldier": 2
   },
@@ -1062,22 +1062,6 @@
     ],
     "Juggernaut": [
       {
-        "name": "Acceleration Burst",
-        "id": "8a2f06f217eb6498",
-        "folder": "Juggernaut / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Class_Features_ed49dab55c816087/Acceleration_Bur_8a2f06f217eb6498.json"
-      },
-      {
         "name": "Extra Attack",
         "id": "5f336775cbb3ba22",
         "folder": "Juggernaut / Class Features",
@@ -1123,68 +1107,6 @@
         "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Class_Features_ed49dab55c816087/Overcharged_Migh_b34b5031968b5529.json"
       },
       {
-        "name": "Shattered Limits",
-        "id": "ShatteredLimits0",
-        "folder": "Juggernaut / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Class_Features_ed49dab55c816087/Shattered_Limits_ShatteredLimits0.json"
-      },
-      {
-        "name": "Call the Power",
-        "id": "7ccdd7bda09f54fb",
-        "folder": "Juggernaut / Subclass Features / Eternal",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special; 10 ft emanation",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Call_the_Power_7ccdd7bda09f54fb.json"
-      },
-      {
-        "name": "Eternal Flare",
-        "id": "986347237917f6ba",
-        "folder": "Juggernaut / Subclass Features / Eternal",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Eternal_Flare_986347237917f6ba.json"
-      },
-      {
-        "name": "Master of the Eternal",
-        "id": "c74b728f553b0174",
-        "folder": "Juggernaut / Subclass Features / Eternal",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, bonus; 30 ft emanation",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Master_of_the_Et_c74b728f553b0174.json"
-      },
-      {
         "name": "Mythic Awakening",
         "id": "62485d68e92417a5",
         "folder": "Juggernaut / Subclass Features / Eternal",
@@ -1198,146 +1120,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Mythic_Awakening_62485d68e92417a5.json"
-      },
-      {
-        "name": "Revealed Power",
-        "id": "7689f6a893552199",
-        "folder": "Juggernaut / Subclass Features / Eternal",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Revealed_Power_7689f6a893552199.json"
-      },
-      {
-        "name": "Grotesque Horror",
-        "id": "906b426f322dde1b",
-        "folder": "Juggernaut / Subclass Features / Mutant",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "saving throw"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Mutant_3f5ec12645e9bcf8/Grotesque_Horror_906b426f322dde1b.json"
-      },
-      {
-        "name": "Mutagenic Flesh",
-        "id": "c621003925e6c4d7",
-        "folder": "Juggernaut / Subclass Features / Mutant",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "damage, reaction",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Mutant_3f5ec12645e9bcf8/Mutagenic_Flesh_c621003925e6c4d7.json"
-      },
-      {
-        "name": "Mutation Unleashed",
-        "id": "34c635af24f128eb",
-        "folder": "Juggernaut / Subclass Features / Mutant",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Mutant_3f5ec12645e9bcf8/Mutation_Unleash_34c635af24f128eb.json"
-      },
-      {
-        "name": "Warping Form",
-        "id": "474d8034aea88e37",
-        "folder": "Juggernaut / Subclass Features / Mutant",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Mutant_3f5ec12645e9bcf8/Warping_Form_474d8034aea88e37.json"
-      },
-      {
-        "name": "Rampaging Destruction",
-        "id": "2d4a9cf565944cfa",
-        "folder": "Juggernaut / Subclass Features / Rampager",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Rampager_afebd5df77930c02/Rampaging_Destru_2d4a9cf565944cfa.json"
-      },
-      {
-        "name": "Roaring Devastation",
-        "id": "238a2fddc354d66e",
-        "folder": "Juggernaut / Subclass Features / Rampager",
-        "flags": [
-          "spends-nothing"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, bonus; 20 ft emanation; spends 1 use; existing activities must spend the item's uses",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Rampager_afebd5df77930c02/Roaring_Devastat_238a2fddc354d66e.json"
-      },
-      {
-        "name": "Fury of the Road",
-        "id": "29b2a39d45121b74",
-        "folder": "Juggernaut / Subclass Features / Scrapper",
-        "flags": [
-          "spends-nothing"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "once per",
-          "expend",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, bonus; 30 ft sphere; spends 1 use; existing activities must spend the item's uses",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Scrapper_e1c8b8ccf538e2dc/Fury_of_the_Road_29b2a39d45121b74.json"
       }
     ],
     "Machinist": [
@@ -12953,17 +12735,24 @@
       "folder": "Juggernaut / Class Features",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Class_Features_ed49dab55c816087/Acceleration_Bur_8a2f06f217eb6498.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactAccelBurst1",
+          "type": "utility",
+          "name": "Acceleration Burst",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13190,14 +12979,12 @@
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Class_Features_ed49dab55c816087/Shattered_Limits_ShatteredLimits0.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13358,17 +13145,32 @@
       "folder": "Juggernaut / Subclass Features / Eternal",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Call_the_Power_7ccdd7bda09f54fb.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactEnergyBeam1",
+          "type": "save",
+          "name": "Energy Beam",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMythicPres1",
+          "type": "utility",
+          "name": "Mythic Presence",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special; 10 ft emanation"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13379,16 +13181,23 @@
       "folder": "Juggernaut / Subclass Features / Eternal",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Eternal_Flare_986347237917f6ba.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactEnergyBeam2",
+          "type": "save",
+          "name": "Energy Beam (Eternal Flare)",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13399,18 +13208,33 @@
       "folder": "Juggernaut / Subclass Features / Eternal",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Master_of_the_Et_c74b728f553b0174.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactBondedReli1",
+          "type": "utility",
+          "name": "Bonded Relic",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactGloriousPr1",
+          "type": "utility",
+          "name": "Glorious Presence",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; 30 ft emanation"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13422,7 +13246,7 @@
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Mythic_Awakening_62485d68e92417a5.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 4,
       "actionWords": [
         "you can",
         "saving throw"
@@ -13440,18 +13264,32 @@
       "subtype": "class",
       "folder": "Juggernaut / Subclass Features / Eternal",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Eternal_9511ae77231320fe/Revealed_Power_7689f6a893552199.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRevealedPw1",
+          "type": "utility",
+          "name": "Revealed Power",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13496,15 +13334,22 @@
       "folder": "Juggernaut / Subclass Features / Mutant",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Mutant_3f5ec12645e9bcf8/Grotesque_Horror_906b426f322dde1b.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactGrotesque01",
+          "type": "save",
+          "name": "Grotesque Horror",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13515,8 +13360,33 @@
       "folder": "Juggernaut / Subclass Features / Mutant",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Mutant_3f5ec12645e9bcf8/Mutagenic_Flesh_c621003925e6c4d7.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactCaustic0001",
+          "type": "damage",
+          "name": "Caustic Secretions",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactShrieking01",
+          "type": "utility",
+          "name": "Shrieking Mouths",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSprouted001",
+          "type": "attack",
+          "name": "Sprouted Appendage",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
@@ -13524,10 +13394,8 @@
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13538,15 +13406,22 @@
       "folder": "Juggernaut / Subclass Features / Mutant",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Mutant_3f5ec12645e9bcf8/Mutation_Unleash_34c635af24f128eb.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactSanityShrd1",
+          "type": "damage",
+          "name": "Sanity Shred",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13557,15 +13432,22 @@
       "folder": "Juggernaut / Subclass Features / Mutant",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Mutant_3f5ec12645e9bcf8/Warping_Form_474d8034aea88e37.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactWarpingAcd1",
+          "type": "damage",
+          "name": "Corrosive Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13642,16 +13524,39 @@
       "folder": "Juggernaut / Subclass Features / Rampager",
       "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Rampager_afebd5df77930c02/Rampaging_Destru_2d4a9cf565944cfa.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactSmashApart1",
+          "type": "damage",
+          "name": "Smash Apart",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactTitanicWpn1",
+          "type": "attack",
+          "name": "Titanic Weapon",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactTitanicCrt1",
+          "type": "damage",
+          "name": "Creature Used as a Weapon",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13673,11 +13578,24 @@
           "type": "save",
           "name": "Roar",
           "activation": "special",
-          "spends": [],
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRoarRestor1",
+          "type": "utility",
+          "name": "Restore Use (1 Surge)",
+          "activation": "special",
+          "spends": [
+            "itemUses:surgex1",
+            "itemUsesx-1"
+          ],
           "activityUses": false
         }
       ],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
@@ -13686,10 +13604,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "spends-nothing"
-      ],
-      "suggested": "save, bonus; 20 ft emanation; spends 1 use; existing activities must spend the item's uses"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13711,7 +13627,9 @@
           "type": "utility",
           "name": "Create Bike",
           "activation": "bonus",
-          "spends": [],
+          "spends": [
+            "itemUsesx1"
+          ],
           "activityUses": false
         },
         {
@@ -13729,6 +13647,17 @@
           "activation": "action",
           "spends": [],
           "activityUses": false
+        },
+        {
+          "id": "NOactFuryRestor1",
+          "type": "utility",
+          "name": "Restore Use (1 Surge)",
+          "activation": "special",
+          "spends": [
+            "itemUses:surgex1",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
         }
       ],
       "effects": 0,
@@ -13741,10 +13670,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "spends-nothing"
-      ],
-      "suggested": "save, bonus; 30 ft sphere; spends 1 use; existing activities must spend the item's uses"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",

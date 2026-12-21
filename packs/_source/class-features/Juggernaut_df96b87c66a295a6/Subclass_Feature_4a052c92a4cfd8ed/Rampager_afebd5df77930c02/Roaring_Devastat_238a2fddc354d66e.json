@@ -33,17 +33,27 @@
           "type": "special",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "When you activate your Surge, or when you take a Bonus Action to maintain it"
         },
         "consumption": {
           "scaling": {
             "allowed": false
           },
           "spellSlot": true,
-          "targets": []
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
         },
         "description": {
-          "chatFlavor": "When you activate your Surge, or when you take a Bonus Action to maintain it for another round, unleash a 20-foot Emanation. Constitution save; on a failure the target takes Force damage and has the Prone condition; on a success, half damage only. Once the Surge ends, you can't use this again until a Long Rest unless you expend a use of your Surge (no action required) to restore your use: reduce Spent by hand."
+          "chatFlavor": "Each creature in a 20-foot Emanation makes a Constitution save: on a failure it takes 4d6 Force damage and has the Prone condition; on a success, half damage only. The first roar of a Surge spends the use; you can roar again each time you maintain that Surge (clear the consume box in the usage dialog). After the Surge ends, use Restore Use or wait for a Long Rest."
         },
         "duration": {
           "units": "inst",
@@ -63,7 +73,10 @@
             "units": "ft"
           },
           "affects": {
-            "choice": false
+            "count": "",
+            "type": "creature",
+            "choice": false,
+            "special": ""
           },
           "override": false,
           "prompt": true
@@ -78,8 +91,8 @@
             "con"
           ],
           "dc": {
-            "calculation": "",
-            "formula": "8 + @abilities.str.mod + @prof"
+            "calculation": "str",
+            "formula": ""
           }
         },
         "damage": {
@@ -104,6 +117,96 @@
             }
           ]
         },
+        "effects": [
+          {
+            "_id": "NOefRoarProne001",
+            "onSave": false
+          }
+        ],
+        "sort": 100000
+      },
+      "NOactRoarRestor1": {
+        "_id": "NOactRoarRestor1",
+        "type": "utility",
+        "name": "Restore Use (1 Surge)",
+        "img": "icons/tools/hand/screwdriver-flat-steel-black.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "No action required"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "surge",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            },
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend a use of your Surge to restore your use of Roaring Devastation."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 200000,
+        "roll": {
+          "name": "",
+          "formula": "",
+          "prompt": false,
+          "visible": false
+        },
         "effects": []
       }
     },
@@ -127,7 +230,47 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefRoarProne001",
+      "name": "Prone",
+      "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Knocked Prone by Roaring Devastation.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "prone"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!238a2fddc354d66e.NOefRoarProne001"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0
