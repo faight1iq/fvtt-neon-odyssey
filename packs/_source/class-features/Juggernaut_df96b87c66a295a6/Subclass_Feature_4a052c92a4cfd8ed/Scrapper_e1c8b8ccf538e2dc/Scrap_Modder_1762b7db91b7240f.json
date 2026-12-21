@@ -24,8 +24,8 @@
       "subtype": ""
     },
     "activities": {
-      "NOactJunkerbuss00": {
-        "_id": "NOactJunkerbuss00",
+      "NOactJunkerbus01": {
+        "_id": "NOactJunkerbus01",
         "type": "save",
         "name": "Junkerbuss",
         "img": "icons/tools/hand/wrench-steel-grey.webp",
@@ -33,17 +33,28 @@
           "type": "special",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Surge active and holding a Simple or Martial weapon; replaces one attack when you take the Attack action"
         },
         "consumption": {
           "scaling": {
-            "allowed": false
+            "allowed": false,
+            "max": ""
           },
           "spellSlot": true,
-          "targets": []
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
         },
         "description": {
-          "chatFlavor": "Surge must be active. In place of one attack when you take the Attack action: 30-foot Cone. Roll a number of d8s equal to your Surge Damage bonus. On a failed save the target takes Fire damage and begins burning; on a success, half damage only."
+          "chatFlavor": "Surge must be active. In place of one attack of the Attack action, a blast of red-hot scrap fills a 30-foot Cone. Each creature in it makes a Dexterity save: on a failure it takes the full Fire damage and begins burning (&Reference[burning]); on a success, half damage only. GM: apply the Burning effect from this card to each creature that failed."
         },
         "duration": {
           "units": "inst",
@@ -51,15 +62,25 @@
           "override": false
         },
         "range": {
+          "units": "self",
+          "special": "",
           "override": false
         },
         "target": {
           "template": {
+            "count": "",
             "contiguous": false,
+            "type": "cone",
+            "size": "30",
+            "width": "",
+            "height": "",
             "units": "ft"
           },
           "affects": {
-            "choice": false
+            "count": "",
+            "type": "creature",
+            "choice": false,
+            "special": ""
           },
           "override": false,
           "prompt": true
@@ -74,8 +95,8 @@
             "dex"
           ],
           "dc": {
-            "calculation": "",
-            "formula": "8 + @abilities.str.mod + @prof"
+            "calculation": "str",
+            "formula": ""
           }
         },
         "damage": {
@@ -100,10 +121,16 @@
             }
           ]
         },
-        "effects": []
+        "effects": [
+          {
+            "_id": "NOefScrapBurn001",
+            "onSave": false
+          }
+        ],
+        "sort": 100000
       },
-      "NOactScrapburst000": {
-        "_id": "NOactScrapburst000",
+      "NOactScrapburs01": {
+        "_id": "NOactScrapburs01",
         "type": "damage",
         "name": "Scrapburst",
         "img": "icons/tools/hand/wrench-steel-grey.webp",
@@ -111,17 +138,28 @@
           "type": "special",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Surge active; once on each of your turns, when you hit with an attack roll using a Melee weapon"
         },
         "consumption": {
           "scaling": {
-            "allowed": false
+            "allowed": false,
+            "max": ""
           },
           "spellSlot": true,
-          "targets": []
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
         },
         "description": {
-          "chatFlavor": "Surge must be active. Once on each of your turns when you hit with a Melee weapon: extra Thunder damage (2d8 at Juggernaut level 9, 3d8 at 16). You can also activate the Push or Topple mastery property."
+          "chatFlavor": "Surge must be active. Once on each of your turns, when you hit with a Melee weapon attack: extra Thunder damage (1d8; 2d8 at Juggernaut level 9; 3d8 at 16). You can also activate the Push or Topple mastery property in addition to another property you are using."
         },
         "duration": {
           "units": "inst",
@@ -129,18 +167,28 @@
           "override": false
         },
         "range": {
+          "units": "self",
+          "special": "",
           "override": false
         },
         "target": {
           "template": {
+            "count": "",
             "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
             "units": "ft"
           },
           "affects": {
-            "choice": false
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
           },
           "override": false,
-          "prompt": true
+          "prompt": false
         },
         "uses": {
           "spent": 0,
@@ -149,15 +197,16 @@
         },
         "damage": {
           "critical": {
-            "allow": false
+            "allow": true,
+            "bonus": ""
           },
           "parts": [
             {
               "custom": {
-                "enabled": false,
-                "formula": ""
+                "enabled": true,
+                "formula": "(@scale.juggernaut.rage-damage - 1)d8"
               },
-              "number": 1,
+              "number": null,
               "denomination": 8,
               "bonus": "",
               "types": [
@@ -170,7 +219,8 @@
               }
             }
           ]
-        }
+        },
+        "sort": 200000
       }
     },
     "uses": {
@@ -198,7 +248,47 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefScrapBurn001",
+      "name": "Burning",
+      "img": "systems/dnd5e/icons/svg/statuses/burning.svg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Burning from Junkerbuss. See &Reference[burning].</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "burning"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1762b7db91b7240f.NOefScrapBurn001"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0
