@@ -434,6 +434,8 @@ class ShipHud {
         ${omenBtn}
         ${game.user.isGM ? `<button type="button" class="nsh-side-btn" data-nsh="hide" data-tooltip="${hidden ? "Show Mishap icons to players" : "Hide Mishap icons from players"}"><i class="fa-solid ${hidden ? "fa-eye-slash" : "fa-eye"}"></i></button>` : ""}
       </div>
+      ${(this.docked && (actions.length || abilityRows || info.pilot)) ? `<button type="button" class="nsh-toggle" data-nsh="collapse">
+        <i class="fa-solid ${this.collapsed ? "fa-chevron-down" : "fa-chevron-up"}"></i> ${this.collapsed ? "Show my actions" : "Hide my actions"}</button>` : ""}
       <div class="nsh-bottom">
         ${info.pilot && (info.mode !== "observer") ? `<div class="nsh-moves">
           ${moveBtn("left", "fa-rotate-left", `Turn left one facing${freeTurn ? " (free: Ride It or Feather Touch)" : ""}`, freeTurn ? 0 : nextFacingCost(st.facings))}

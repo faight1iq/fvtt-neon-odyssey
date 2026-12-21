@@ -181,3 +181,10 @@
 #no-ship-hud.nsh-docked .nsh-collapse { font-size: 11px; opacity: 0.8; }
 #no-ship-hud.nsh-docked.nsh-collapsed .nsh-side,
 #no-ship-hud.nsh-docked.nsh-collapsed .nsh-bottom { display: none; }
+/* Bridge panel open/close button: a labeled bar under the stats so the crew can see how to open their actions. */
+#no-ship-hud.nsh-docked .nsh-toggle {
+  display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-width: 220px; height: 30px;
+  font-size: 14px; font-weight: bold; color: #001018; background: #ffcc55; border: 1px solid #c9a23a; border-radius: 6px; cursor: pointer;
+}
+#no-ship-hud.nsh-docked .nsh-toggle:hover { background: #ffe08a; box-shadow: 0 0 6px #ffcc55; }
+#no-ship-hud:not(.nsh-docked) .nsh-toggle { display: none; }
