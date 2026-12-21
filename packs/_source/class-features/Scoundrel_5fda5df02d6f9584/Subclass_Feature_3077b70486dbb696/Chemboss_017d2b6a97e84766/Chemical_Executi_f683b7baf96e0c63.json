@@ -23,7 +23,73 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactChemExec001": {
+        "_id": "NOactChemExec001",
+        "type": "utility",
+        "name": "Quick Mixing",
+        "img": "icons/consumables/potions/bottle-round-corked-green.webp",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false,
+          "condition": "With Chemist's Supplies or a Toxin Kit"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Quick Mixing: you take the Utilize action with Chemist's Supplies or a Toxin Kit as a Bonus Action."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "",
+          "formula": ""
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

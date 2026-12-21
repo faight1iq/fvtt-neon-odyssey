@@ -23,7 +23,84 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactSpecSupp001": {
+        "_id": "NOactSpecSupp001",
+        "type": "utility",
+        "name": "Emergency Stim",
+        "img": "icons/consumables/potions/bottle-round-corked-green.webp",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": false,
+          "condition": "When a creature you can see within 30 feet is reduced to 0 Hit Points but not killed outright; needs a Toxin Kit"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "unstable-compounds",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Emergency Stim (1 unstable compound): the target is reduced to 1 Hit Point instead. Tailored Cocktail: your Poison damage ignores Resistance, and your Poisoned condition ignores Immunity to it. Unstable Adaptation: when you deal Poison damage, you can change it to Acid, Necrotic or Psychic."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "",
+          "formula": ""
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

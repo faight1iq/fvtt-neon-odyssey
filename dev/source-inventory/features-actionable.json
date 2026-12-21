@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:55:17.482Z",
+  "generated": "2026-12-21T06:00:07.306Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,10 +16,10 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 253,
-    "noActivities": 181,
+    "flagged": 240,
+    "noActivities": 170,
     "spendsNothing": 0,
-    "passiveCheck": 72,
+    "passiveCheck": 70,
     "badActivityId": 0
   },
   "flaggedByGroup": {
@@ -28,7 +28,6 @@
     "Disciple": 14,
     "Tracer": 14,
     "Gridrunner": 13,
-    "Scoundrel": 13,
     "Primalist": 8,
     "Machinist": 7,
     "Cryptist": 6,
@@ -970,225 +969,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Xenotrainer_bd1e77d580f9edea/Metamorphic_Cham_0ef954bdac13a4de.json"
-      }
-    ],
-    "Scoundrel": [
-      {
-        "name": "Agile Escape",
-        "id": "0fa965f87b7fa02b",
-        "folder": "Scoundrel / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Class_Features_e9c7facb753f6521/Agile_Escape_0fa965f87b7fa02b.json"
-      },
-      {
-        "name": "Dirty Trick",
-        "id": "a08694dea6dc7e01",
-        "folder": "Scoundrel / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Class_Features_e9c7facb753f6521/Dirty_Trick_a08694dea6dc7e01.json"
-      },
-      {
-        "name": "Biohazard Broker",
-        "id": "b6e516b6e92da265",
-        "folder": "Scoundrel / Subclass Features / Chemboss",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Biohazard_Broker_b6e516b6e92da265.json"
-      },
-      {
-        "name": "Chemical Executive",
-        "id": "f683b7baf96e0c63",
-        "folder": "Scoundrel / Subclass Features / Chemboss",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Chemical_Executi_f683b7baf96e0c63.json"
-      },
-      {
-        "name": "Nerve Agent",
-        "id": "5e3536daff7b5e05",
-        "folder": "Scoundrel / Subclass Features / Chemboss",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, reaction",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Nerve_Agent_5e3536daff7b5e05.json"
-      },
-      {
-        "name": "Specialized Supply",
-        "id": "238f979107c05d91",
-        "folder": "Scoundrel / Subclass Features / Chemboss",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Specialized_Supp_238f979107c05d91.json"
-      },
-      {
-        "name": "Unstable Compounds",
-        "id": "08466fb4b04339ff",
-        "folder": "Scoundrel / Subclass Features / Chemboss",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "expend",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Unstable_Compoun_08466fb4b04339ff.json"
-      },
-      {
-        "name": "Afterimage",
-        "id": "e58b04fdfdfb4996",
-        "folder": "Scoundrel / Subclass Features / Echo",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Afterimage_e58b04fdfdfb4996.json"
-      },
-      {
-        "name": "Chrono Control",
-        "id": "09511c4c80df3fb6",
-        "folder": "Scoundrel / Subclass Features / Echo",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special; spends 1 use",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Chrono_Control_09511c4c80df3fb6.json"
-      },
-      {
-        "name": "Diverging Timelines",
-        "id": "798c6fc3fbb783b8",
-        "folder": "Scoundrel / Subclass Features / Echo",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Diverging_Timeli_798c6fc3fbb783b8.json"
-      },
-      {
-        "name": "Temporal Rewind",
-        "id": "c046d8912ff53570",
-        "folder": "Scoundrel / Subclass Features / Echo",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "heal, reaction",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Temporal_Rewind_c046d8912ff53570.json"
-      },
-      {
-        "name": "Time Skip",
-        "id": "aaab7142c35963b2",
-        "folder": "Scoundrel / Subclass Features / Echo",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Time_Skip_aaab7142c35963b2.json"
-      },
-      {
-        "name": "Phantom Strike",
-        "id": "6a49ddd1909e0fde",
-        "folder": "Scoundrel / Subclass Features / Operative",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Operative_03eb41cfeb93fece/Phantom_Strike_6a49ddd1909e0fde.json"
       }
     ],
     "Soldier": [
@@ -18447,17 +18227,24 @@
       "folder": "Scoundrel / Class Features",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Class_Features_e9c7facb753f6521/Agile_Escape_0fa965f87b7fa02b.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactAgileEsc001",
+          "type": "utility",
+          "name": "Agile Escape",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18541,17 +18328,40 @@
       "folder": "Scoundrel / Class Features",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Class_Features_e9c7facb753f6521/Dirty_Trick_a08694dea6dc7e01.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactDirtyTrk001",
+          "type": "utility",
+          "name": "Quick Getaway",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDirtyTrk002",
+          "type": "save",
+          "name": "Tendon Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDirtyTrk003",
+          "type": "save",
+          "name": "Toxic Payload",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18888,16 +18698,23 @@
       "folder": "Scoundrel / Subclass Features / Chemboss",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Biohazard_Broker_b6e516b6e92da265.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactBioBroker01",
+          "type": "damage",
+          "name": "Lethal Dose",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18908,17 +18725,24 @@
       "folder": "Scoundrel / Subclass Features / Chemboss",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Chemical_Executi_f683b7baf96e0c63.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactChemExec001",
+          "type": "utility",
+          "name": "Quick Mixing",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18929,17 +18753,24 @@
       "folder": "Scoundrel / Subclass Features / Chemboss",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Nerve_Agent_5e3536daff7b5e05.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactNerveAgnt01",
+          "type": "save",
+          "name": "Berserk Toxin",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18950,7 +18781,18 @@
       "folder": "Scoundrel / Subclass Features / Chemboss",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Specialized_Supp_238f979107c05d91.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactSpecSupp001",
+          "type": "utility",
+          "name": "Emergency Stim",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:unstable-compoundsx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -18958,10 +18800,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18971,9 +18811,46 @@
       "subtype": "class",
       "folder": "Scoundrel / Subclass Features / Chemboss",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Chemboss_017d2b6a97e84766/Unstable_Compoun_08466fb4b04339ff.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "2 * floor((@classes.scoundrel.levels + 3) / 4) + 2",
+        "recovery": [
+          "sr",
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactUnstCmpd001",
+          "type": "utility",
+          "name": "Chem Strike",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUnstCmpd002",
+          "type": "utility",
+          "name": "Stim Injection",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUnstCmpd003",
+          "type": "damage",
+          "name": "Toxic Delegation",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "action",
         "bonus action",
@@ -18983,10 +18860,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -18996,17 +18871,31 @@
       "subtype": "class",
       "folder": "Scoundrel / Subclass Features / Echo",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Afterimage_e58b04fdfdfb4996.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "max(1, @abilities.dex.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactAfterimg001",
+          "type": "utility",
+          "name": "Try Again",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19016,18 +18905,32 @@
       "subtype": "class",
       "folder": "Scoundrel / Subclass Features / Echo",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Chrono_Control_09511c4c80df3fb6.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactChronoCtl01",
+          "type": "save",
+          "name": "Chrono Control",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19037,8 +18940,40 @@
       "subtype": "class",
       "folder": "Scoundrel / Subclass Features / Echo",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Diverging_Timeli_798c6fc3fbb783b8.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactDivTimeln01",
+          "type": "utility",
+          "name": "Split Timeline",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDivTimeln02",
+          "type": "utility",
+          "name": "Switch Timelines (Action)",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDivTimeln03",
+          "type": "utility",
+          "name": "Switch Timelines (Harm)",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -19048,10 +18983,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19062,7 +18995,18 @@
       "folder": "Scoundrel / Subclass Features / Echo",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Temporal_Rewind_c046d8912ff53570.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactTempRewnd01",
+          "type": "heal",
+          "name": "Temporal Rewind",
+          "activation": "special",
+          "spends": [
+            "hitDice:d8x1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -19072,10 +19016,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19085,8 +19027,32 @@
       "subtype": "class",
       "folder": "Scoundrel / Subclass Features / Echo",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Echo_63e9bea32ba6b65d/Time_Skip_aaab7142c35963b2.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "2",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactTimeSkip001",
+          "type": "utility",
+          "name": "Time Skip",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactTimeSkip002",
+          "type": "utility",
+          "name": "Time Skip (Rewind)",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -19095,10 +19061,8 @@
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19154,15 +19118,30 @@
       "folder": "Scoundrel / Subclass Features / Operative",
       "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Operative_03eb41cfeb93fece/Phantom_Strike_6a49ddd1909e0fde.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactPhantStrk01",
+          "type": "damage",
+          "name": "Phantom Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPhantStrk02",
+          "type": "utility",
+          "name": "Phantom Strike: Panic",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19219,7 +19198,7 @@
           "activityUses": true
         }
       ],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "you can",
         "regain"
