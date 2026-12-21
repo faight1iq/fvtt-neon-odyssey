@@ -137,13 +137,17 @@
         "startRound": null,
         "startTurn": null
       },
-      "description": "<p>The spell save DC of your Esper spells increases by 1. (Automated; the bonus applies to all your spells.)</p><p>You have Advantage on the attack rolls of Esper spells you cast. (Not automated)</p>",
+      "description": "<p>The spell save DC of your Esper spells increases by 1. (Automated; the bonus applies to all your spells.)</p><p>You have Advantage on the attack rolls of Esper spells you cast. (Automated by the module for spells with the Esper source class.)</p>",
       "origin": null,
       "tint": "#ffffff",
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "esperSpellAdvantage": true
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,

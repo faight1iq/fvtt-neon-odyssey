@@ -52,7 +52,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true,
+          "spellSlot": false,
           "targets": [
             {
               "type": "itemUses",
@@ -63,7 +63,7 @@
             {
               "type": "itemUses",
               "value": "-(floor(@classes.esper.levels / 2))",
-              "target": "Compendium.dnd5e.classes24.Item.phbscrFontOfMagi",
+              "target": "psionic-wellspring",
               "scaling": {}
             }
           ]
@@ -108,7 +108,7 @@
           "name": "",
           "formula": ""
         },
-        "name": "Restore Sorcery Points"
+        "name": "Restore Psi Points"
       }
     },
     "enchant": {},

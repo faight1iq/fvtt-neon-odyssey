@@ -35,36 +35,42 @@
     "activities": {
       "qSLk2DaH21SNZxve": {
         "type": "utility",
-        "name": "Restore Innate Sorcery",
+        "name": "Awaken Unbound Psyche",
         "_id": "qSLk2DaH21SNZxve",
         "activation": {
-          "type": "",
+          "type": "bonus",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "No uses of Unbound Psyche left"
         },
         "consumption": {
           "scaling": {
             "allowed": false
           },
-          "spellSlot": true,
+          "spellSlot": false,
           "targets": [
             {
               "type": "itemUses",
+              "target": "psionic-wellspring",
               "value": "2",
-              "target": "Compendium.dnd5e.classes24.Item.phbscrFontOfMagi",
-              "scaling": {}
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
             },
             {
               "type": "itemUses",
+              "target": "unbound-psyche",
               "value": "-1",
-              "target": "Compendium.dnd5e.classes24.Item.phbscrInnateSorc",
-              "scaling": {}
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
             }
           ]
         },
         "description": {
-          "chatFlavor": ""
+          "chatFlavor": "Bonus Action, 2 Psi Points: gain one use of Unbound Psyche when you have none left. Then use Unbound Psyche to start it."
         },
         "duration": {
           "units": "inst",
