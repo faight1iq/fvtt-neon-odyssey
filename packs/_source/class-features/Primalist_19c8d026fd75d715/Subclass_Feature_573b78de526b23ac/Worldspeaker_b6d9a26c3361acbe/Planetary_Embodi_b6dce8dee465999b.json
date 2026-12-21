@@ -40,10 +40,17 @@
             "allowed": false
           },
           "spellSlot": false,
-          "targets": []
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "primal-channel",
+              "value": "1",
+              "scaling": {}
+            }
+          ]
         },
         "description": {
-          "chatFlavor": "Bonus Action: expend a use of Primal Channel (spend it on the Primal Channel feature by hand) to embody the power of a world soul for 10 minutes. It ends early if you dismiss it, have the Incapacitated condition, or use this feature again. Choose an embodiment: Abundant, Defiled, Turbulent or Unforgiving."
+          "chatFlavor": "Bonus Action: expend a use of Primal Channel (spent automatically from the Primal Channel feature) to embody the power of a world soul for 10 minutes. It ends early if you dismiss it, have the Incapacitated condition, or use this feature again. Choose an embodiment: Abundant, Defiled, Turbulent or Unforgiving."
         },
         "duration": {
           "value": "10",

@@ -41,10 +41,17 @@
             "max": ""
           },
           "spellSlot": true,
-          "targets": []
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "primal-channel",
+              "value": "1",
+              "scaling": {}
+            }
+          ]
         },
         "description": {
-          "chatFlavor": "Bonus Action: expend a use of Primal Channel (spend it on the Primal Channel feature) to manifest a 10-foot Emanation swarm (15 feet from Primalist level 6, Tide of Discord) for 10 minutes. It ends early if you dismiss it, manifest it again, have the Unconscious condition, or die. When you manifest it, and as a Bonus Action on later turns, use your tone's activity on one creature you can see in the Emanation."
+          "chatFlavor": "Bonus Action: expend a use of Primal Channel (spent automatically from the Primal Channel feature) to manifest a 10-foot Emanation swarm (15 feet from Primalist level 6, Tide of Discord) for 10 minutes. It ends early if you dismiss it, manifest it again, have the Unconscious condition, or die. When you manifest it, and as a Bonus Action on later turns, use your tone's activity on one creature you can see in the Emanation."
         },
         "duration": {
           "value": "10",
