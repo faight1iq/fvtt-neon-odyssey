@@ -23,11 +23,124 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactAbysMaw0001": {
+        "_id": "NOactAbysMaw0001",
+        "type": "save",
+        "name": "Devouring Collapse",
+        "img": "icons/magic/symbols/runes-carved-stone-green.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": "Your Abyssal Breach is active; this ends it"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Magic action, once per Long Rest. End your Abyssal Breach: each affected creature in the Sphere takes 5d8 Force damage and must succeed on a Charisma saving throw or be affected by the Banishment spell (you maintain Concentration as normal). Oblivion's Touch (Necrotic and Psychic damage ignores Resistance; against Immunity, half as Force damage) is applied by hand."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": true,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "spec",
+          "special": "Each affected creature in your Abyssal Breach",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOefAbysMawBan01",
+            "onSave": false
+          }
+        ],
+        "sort": 100000,
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        }
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",
@@ -39,7 +152,47 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefAbysMawBan01",
+      "name": "Banished (Devouring Collapse)",
+      "img": "icons/magic/unholy/orb-swirling-teal.webp",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Affected by the Banishment spell from Devouring Collapse: transported to a harmless demiplane and Incapacitated while there, for up to 1 minute while the Oracle maintains Concentration.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "incapacitated"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!d94da812d4b6bf9b.NOefAbysMawBan01"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

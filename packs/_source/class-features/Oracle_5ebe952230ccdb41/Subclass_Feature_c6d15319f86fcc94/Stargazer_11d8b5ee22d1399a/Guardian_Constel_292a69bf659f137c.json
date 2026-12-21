@@ -33,7 +33,7 @@
           "type": "special",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "When you roll Initiative and aren't surprised"
         },
         "consumption": {
           "scaling": {
@@ -50,7 +50,7 @@
           ]
         },
         "description": {
-          "chatFlavor": "If you are not surprised when you roll Initiative, activate your Field of Stars without using an action. Expend a use of Cosmic Conduit as normal."
+          "chatFlavor": "If you are not surprised when you roll Initiative, activate your Field of Stars without using an action. Expend a use of Cosmic Conduit as normal. Apply the Guardian Constellation effect for your triad to creatures in the field (it also applies when you create the field with the Magic action)."
         },
         "duration": {
           "value": "1",
@@ -83,7 +83,22 @@
           "name": "",
           "prompt": false,
           "visible": false
-        }
+        },
+        "effects": [
+          {
+            "_id": "NOeffGuardCon001"
+          },
+          {
+            "_id": "NOeffGuardCon002"
+          },
+          {
+            "_id": "NOeffGuardCon003"
+          },
+          {
+            "_id": "NOeffGuardCon004"
+          }
+        ],
+        "sort": 100000
       }
     },
     "uses": {
@@ -104,7 +119,7 @@
   "effects": [
     {
       "_id": "NOeffGuardCon001",
-      "name": "Guardian Constellation",
+      "name": "Guardian Constellation: Beacon (Str, Dex)",
       "img": "icons/magic/holy/angel-wings-gray.webp",
       "type": "base",
       "system": {},
@@ -132,7 +147,7 @@
         "startRound": null,
         "startTurn": null
       },
-      "description": "<p>Bonus to two saving throws equal to your Wisdom modifier (minimum of +1). Beacon: Str and Dex. Chronicle: Wis and Int. Fountain: Str and Con. Tower: Con and Cha. Edit the changes to match your triad (Str and Dex are set here).</p>",
+      "description": "<p>Bonus to Strength and Dexterity saving throws equal to the Oracle's Wisdom modifier (minimum of +1), while in the Field of Stars.</p>",
       "origin": null,
       "tint": "#ffffff",
       "transfer": false,
@@ -150,6 +165,156 @@
       },
       "sort": 0,
       "_key": "!items.effects!292a69bf659f137c.NOeffGuardCon001"
+    },
+    {
+      "_id": "NOeffGuardCon002",
+      "name": "Guardian Constellation: Chronicle (Wis, Int)",
+      "img": "icons/magic/holy/angel-wings-gray.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.wis.bonuses.save",
+          "mode": 2,
+          "value": "max(1, @abilities.wis.mod)",
+          "priority": 20
+        },
+        {
+          "key": "system.abilities.int.bonuses.save",
+          "mode": 2,
+          "value": "max(1, @abilities.wis.mod)",
+          "priority": 20
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Bonus to Wisdom and Intelligence saving throws equal to the Oracle's Wisdom modifier (minimum of +1), while in the Field of Stars.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!292a69bf659f137c.NOeffGuardCon002"
+    },
+    {
+      "_id": "NOeffGuardCon003",
+      "name": "Guardian Constellation: Fountain (Str, Con)",
+      "img": "icons/magic/holy/angel-wings-gray.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.str.bonuses.save",
+          "mode": 2,
+          "value": "max(1, @abilities.wis.mod)",
+          "priority": 20
+        },
+        {
+          "key": "system.abilities.con.bonuses.save",
+          "mode": 2,
+          "value": "max(1, @abilities.wis.mod)",
+          "priority": 20
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Bonus to Strength and Constitution saving throws equal to the Oracle's Wisdom modifier (minimum of +1), while in the Field of Stars.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!292a69bf659f137c.NOeffGuardCon003"
+    },
+    {
+      "_id": "NOeffGuardCon004",
+      "name": "Guardian Constellation: Tower (Con, Cha)",
+      "img": "icons/magic/holy/angel-wings-gray.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.abilities.con.bonuses.save",
+          "mode": 2,
+          "value": "max(1, @abilities.wis.mod)",
+          "priority": 20
+        },
+        {
+          "key": "system.abilities.cha.bonuses.save",
+          "mode": 2,
+          "value": "max(1, @abilities.wis.mod)",
+          "priority": 20
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Bonus to Constitution and Charisma saving throws equal to the Oracle's Wisdom modifier (minimum of +1), while in the Field of Stars.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!292a69bf659f137c.NOeffGuardCon004"
     }
   ],
   "flags": {},

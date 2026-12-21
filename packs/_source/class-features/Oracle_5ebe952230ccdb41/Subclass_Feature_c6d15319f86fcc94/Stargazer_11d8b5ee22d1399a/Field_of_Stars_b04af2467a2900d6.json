@@ -50,7 +50,7 @@
           ]
         },
         "description": {
-          "chatFlavor": "Magic action: present your Cosmic Symbol and expend a use of Cosmic Conduit. 20-foot Emanation for 1 minute, Dim Light; Frightened is suppressed for you and allies in it. You and allies gain the benefit of your Guiding Starlight triad (Beacon, Chronicle, Fountain or Tower), applied by hand."
+          "chatFlavor": "Magic action: present your Cosmic Symbol and expend a use of Cosmic Conduit. 20-foot Emanation for 1 minute, Dim Light; Frightened is suppressed for you and allies in it. You and allies gain the benefit of your Guiding Starlight triad: Beacon, Fountain and Tower are activities on this item; Chronicle is an effect (+5 feet, or +10 feet from Oracle level 6)."
         },
         "duration": {
           "value": "1",
@@ -86,6 +86,235 @@
           "name": "",
           "prompt": false,
           "visible": false
+        },
+        "effects": [
+          {
+            "_id": "NOefFieldChron05"
+          },
+          {
+            "_id": "NOefFieldChron10"
+          }
+        ],
+        "sort": 100000
+      },
+      "NOactFieldStar02": {
+        "_id": "NOactFieldStar02",
+        "type": "damage",
+        "name": "Beacon",
+        "img": "icons/magic/holy/angel-wings-gray.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "Beacon triad; once per turn, when an affected creature hits with an attack roll and deals damage"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Extra Radiant damage: 1d4, or 1d6 from Oracle level 6."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 200000,
+        "damage": {
+          "critical": {
+            "allow": true,
+            "bonus": ""
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "1d(4 + 2 * min(1, floor(@classes.oracle.levels / 6)))"
+              },
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        }
+      },
+      "NOactFieldStar03": {
+        "_id": "NOactFieldStar03",
+        "type": "utility",
+        "name": "Fountain",
+        "img": "icons/magic/holy/angel-wings-gray.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "Fountain triad; when a creature affected by your field fails a saving throw"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Add the roll (1d4, or 1d6 from Oracle level 6) to the total, possibly turning the failure into a success."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "20",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 300000,
+        "roll": {
+          "formula": "1d(4 + 2 * min(1, floor(@classes.oracle.levels / 6)))",
+          "name": "Add to the saving throw",
+          "prompt": false,
+          "visible": true
+        }
+      },
+      "NOactFieldStar04": {
+        "_id": "NOactFieldStar04",
+        "type": "utility",
+        "name": "Tower",
+        "img": "icons/magic/holy/angel-wings-gray.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "Tower triad; when a creature affected by your field takes damage, it can take a Reaction"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "The creature reduces the damage by 1d4 (1d8 from Oracle level 6) plus your Wisdom modifier (minimum of +1)."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "20",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 400000,
+        "roll": {
+          "formula": "1d(4 + 4 * min(1, floor(@classes.oracle.levels / 6))) + max(1, @abilities.wis.mod)",
+          "name": "Damage reduction",
+          "prompt": false,
+          "visible": true
         }
       }
     },
@@ -104,7 +333,96 @@
     "advancement": [],
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefFieldChron05",
+      "name": "Field of Stars: Chronicle (+5 ft)",
+      "img": "icons/magic/movement/trail-streak-impact-blue.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Your Speed increases; an ally that moves into the field or starts its turn there has its Speed increased until the end of its next turn. While a creature's Speed is increased in this way, it doesn't provoke Opportunity Attacks.</p><p>Oracle levels 3 to 5.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!b04af2467a2900d6.NOefFieldChron05"
+    },
+    {
+      "_id": "NOefFieldChron10",
+      "name": "Field of Stars: Chronicle (+10 ft)",
+      "img": "icons/magic/movement/trail-streak-impact-blue.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": 60,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Your Speed increases; an ally that moves into the field or starts its turn there has its Speed increased until the end of its next turn. While a creature's Speed is increased in this way, it doesn't provoke Opportunity Attacks.</p><p>Oracle level 6 and higher.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!b04af2467a2900d6.NOefFieldChron10"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

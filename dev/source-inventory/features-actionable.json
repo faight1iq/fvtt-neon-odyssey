@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:47:42.893Z",
+  "generated": "2026-12-21T05:55:17.482Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,10 +16,10 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 265,
-    "noActivities": 189,
+    "flagged": 253,
+    "noActivities": 181,
     "spendsNothing": 0,
-    "passiveCheck": 76,
+    "passiveCheck": 72,
     "badActivityId": 0
   },
   "flaggedByGroup": {
@@ -28,7 +28,6 @@
     "Disciple": 14,
     "Tracer": 14,
     "Gridrunner": 13,
-    "Oracle": 13,
     "Scoundrel": 13,
     "Primalist": 8,
     "Machinist": 7,
@@ -37,7 +36,8 @@
     "Enforcer": 2,
     "Esper": 2,
     "Soldier": 2,
-    "Icon": 1
+    "Icon": 1,
+    "Oracle": 1
   },
   "groups": {
     "Cryptist": [
@@ -835,50 +835,6 @@
     ],
     "Oracle": [
       {
-        "name": "Ascendant Edge",
-        "id": "AscendantEdge000",
-        "folder": "Oracle / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Class_Features_9e6f5042136f85d8/Ascendant_Edge_AscendantEdge000.json"
-      },
-      {
-        "name": "Fatal Omen",
-        "id": "37e15e2a10119487",
-        "folder": "Oracle / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Class_Features_9e6f5042136f85d8/Fatal_Omen_37e15e2a10119487.json"
-      },
-      {
-        "name": "Mystic Flare",
-        "id": "MysticFlare00000",
-        "folder": "Oracle / Class Features",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Class_Features_9e6f5042136f85d8/Mystic_Flare_MysticFlare00000.json"
-      },
-      {
         "name": "Spellcasting",
         "id": "567993d7458ed714",
         "folder": "Oracle / Class Features",
@@ -892,156 +848,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Class_Features_9e6f5042136f85d8/Spellcasting_567993d7458ed714.json"
-      },
-      {
-        "name": "Dream Figment",
-        "id": "8450afea28e9966f",
-        "folder": "Oracle / Subclass Features / Dreamer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "once per",
-          "expend",
-          "damage"
-        ],
-        "suggested": "heal, bonus",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Dreamer_7425ef3c21a5cb3a/Dream_Figment_8450afea28e9966f.json"
-      },
-      {
-        "name": "Unbroken Reverie",
-        "id": "cdae2be3774d4203",
-        "folder": "Oracle / Subclass Features / Dreamer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Dreamer_7425ef3c21a5cb3a/Unbroken_Reverie_cdae2be3774d4203.json"
-      },
-      {
-        "name": "Vivid Imagination",
-        "id": "aa0b9927e3968e12",
-        "folder": "Oracle / Subclass Features / Dreamer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "damage"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Dreamer_7425ef3c21a5cb3a/Vivid_Imaginatio_aa0b9927e3968e12.json"
-      },
-      {
-        "name": "Waking Dream",
-        "id": "c071e0453ea37b52",
-        "folder": "Oracle / Subclass Features / Dreamer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus; 5 ft cube; spends 1 use",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Dreamer_7425ef3c21a5cb3a/Waking_Dream_c071e0453ea37b52.json"
-      },
-      {
-        "name": "Branching Currents",
-        "id": "8f731c2293f43daf",
-        "folder": "Oracle / Subclass Features / Harmonious",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Harmonious_779478f1a5f493e7/Branching_Curren_8f731c2293f43daf.json"
-      },
-      {
-        "name": "Weave Duality",
-        "id": "5ee935fe1b4710a8",
-        "folder": "Oracle / Subclass Features / Harmonious",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage",
-          "regain"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Harmonious_779478f1a5f493e7/Weave_Duality_5ee935fe1b4710a8.json"
-      },
-      {
-        "name": "Abyssal Breach",
-        "id": "9fa9d2f53da2277d",
-        "folder": "Oracle / Subclass Features / Voidcaller",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, bonus; 10 ft sphere",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Voidcaller_9fd0027dff99b1bd/Abyssal_Breach_9fa9d2f53da2277d.json"
-      },
-      {
-        "name": "Abyssal Maw",
-        "id": "d94da812d4b6bf9b",
-        "folder": "Oracle / Subclass Features / Voidcaller",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, action; spends 1 use",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Voidcaller_9fd0027dff99b1bd/Abyssal_Maw_d94da812d4b6bf9b.json"
-      },
-      {
-        "name": "Call of the Void",
-        "id": "9644899113748982",
-        "folder": "Oracle / Subclass Features / Voidcaller",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, action; 20 ft sphere; spends 1 use",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Voidcaller_9fd0027dff99b1bd/Call_of_the_Void_9644899113748982.json"
       }
     ],
     "Primalist": [
@@ -15864,16 +15670,23 @@
       "folder": "Oracle / Class Features",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Class_Features_9e6f5042136f85d8/Ascendant_Edge_AscendantEdge000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactAscendEdge1",
+          "type": "damage",
+          "name": "Ascendant Edge",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16056,16 +15869,23 @@
       "folder": "Oracle / Class Features",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Class_Features_9e6f5042136f85d8/Fatal_Omen_37e15e2a10119487.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactFatalOmenTH",
+          "type": "heal",
+          "name": "Mystic Flare: Temporary Hit Points",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16104,15 +15924,22 @@
       "folder": "Oracle / Class Features",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Class_Features_9e6f5042136f85d8/Mystic_Flare_MysticFlare00000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactMystFlare01",
+          "type": "enchant",
+          "name": "Mystic Flare: Choose Cantrip",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16200,8 +16027,43 @@
       "folder": "Oracle / Subclass Features / Dreamer",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Dreamer_7425ef3c21a5cb3a/Dream_Figment_8450afea28e9966f.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactDreamFig001",
+          "type": "utility",
+          "name": "Dream Figment",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDreamFig002",
+          "type": "utility",
+          "name": "Change Benefit or Move Figment",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDreamFig003",
+          "type": "heal",
+          "name": "Cozy Bubble: Temporary Hit Points",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactDreamFig004",
+          "type": "damage",
+          "name": "Glitter Burst",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "action",
         "bonus action",
@@ -16210,10 +16072,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16255,8 +16115,32 @@
       "subtype": "class",
       "folder": "Oracle / Subclass Features / Dreamer",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Dreamer_7425ef3c21a5cb3a/Unbroken_Reverie_cdae2be3774d4203.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "max(1, @abilities.wis.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactUnbrRever01",
+          "type": "utility",
+          "name": "Unbroken Reverie",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUnbrRever02",
+          "type": "utility",
+          "name": "Unbroken Reverie (Dream Figment Target)",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -16264,10 +16148,8 @@
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16278,16 +16160,47 @@
       "folder": "Oracle / Subclass Features / Dreamer",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Dreamer_7425ef3c21a5cb3a/Vivid_Imaginatio_aa0b9927e3968e12.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactVividImag01",
+          "type": "utility",
+          "name": "Improved Figment Benefit",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactVividImag02",
+          "type": "heal",
+          "name": "Cozy Bubble: Temporary Hit Points (Improved)",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactVividImag03",
+          "type": "damage",
+          "name": "Glitter Burst (Improved)",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactVividImag04",
+          "type": "utility",
+          "name": "Rainbow Boost: Teleport",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "action",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16297,18 +16210,48 @@
       "subtype": "class",
       "folder": "Oracle / Subclass Features / Dreamer",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Dreamer_7425ef3c21a5cb3a/Waking_Dream_c071e0453ea37b52.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactWakeDream01",
+          "type": "utility",
+          "name": "Lucid Dreamer",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactWakeDream02",
+          "type": "utility",
+          "name": "Spark of Creativity",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactWakeDream03",
+          "type": "utility",
+          "name": "Move Figments",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; 5 ft cube; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16319,16 +16262,35 @@
       "folder": "Oracle / Subclass Features / Harmonious",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Harmonious_779478f1a5f493e7/Branching_Curren_8f731c2293f43daf.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactBranchCur01",
+          "type": "save",
+          "name": "Cosmic Pulse (Branching Currents)",
+          "activation": "action",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactBranchCur02",
+          "type": "heal",
+          "name": "Cosmic Pulse (Branching Currents): Heal Only",
+          "activation": "action",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16426,16 +16388,31 @@
       "folder": "Oracle / Subclass Features / Harmonious",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Harmonious_779478f1a5f493e7/Weave_Duality_5ee935fe1b4710a8.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactWeaveDual01",
+          "type": "damage",
+          "name": "Somber Grasp",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactWeaveDual02",
+          "type": "heal",
+          "name": "Vital Surge",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16456,9 +16433,33 @@
             "itemUses:cosmic-conduitx1"
           ],
           "activityUses": false
+        },
+        {
+          "id": "NOactFieldStar02",
+          "type": "damage",
+          "name": "Beacon",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactFieldStar03",
+          "type": "utility",
+          "name": "Fountain",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactFieldStar04",
+          "type": "utility",
+          "name": "Tower",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
         }
       ],
-      "effects": 0,
+      "effects": 2,
       "actionWords": [
         "action",
         "reaction",
@@ -16492,7 +16493,7 @@
           "activityUses": false
         }
       ],
-      "effects": 1,
+      "effects": 4,
       "actionWords": [
         "action",
         "you can",
@@ -16594,8 +16595,43 @@
       "folder": "Oracle / Subclass Features / Voidcaller",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Voidcaller_9fd0027dff99b1bd/Abyssal_Breach_9fa9d2f53da2277d.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactAbysBrch001",
+          "type": "utility",
+          "name": "Open Abyssal Breach",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:cosmic-conduitx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAbysBrch002",
+          "type": "utility",
+          "name": "Move Breach",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAbysBrch003",
+          "type": "save",
+          "name": "Crushing Deep",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAbysBrch004",
+          "type": "save",
+          "name": "Hunger Beyond",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "bonus action",
@@ -16604,10 +16640,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus; 10 ft sphere"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16617,19 +16651,33 @@
       "subtype": "class",
       "folder": "Oracle / Subclass Features / Voidcaller",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Voidcaller_9fd0027dff99b1bd/Abyssal_Maw_d94da812d4b6bf9b.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactAbysMaw0001",
+          "type": "save",
+          "name": "Devouring Collapse",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -16639,19 +16687,42 @@
       "subtype": "class",
       "folder": "Oracle / Subclass Features / Voidcaller",
       "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Voidcaller_9fd0027dff99b1bd/Call_of_the_Void_9644899113748982.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": []
+      },
+      "activities": [
+        {
+          "id": "NOactCallVoid001",
+          "type": "save",
+          "name": "Drowned Revelation",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCallVoid002",
+          "type": "utility",
+          "name": "Open Abyssal Breach (Yawning Breach)",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:cosmic-conduitx1",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, action; 20 ft sphere; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",

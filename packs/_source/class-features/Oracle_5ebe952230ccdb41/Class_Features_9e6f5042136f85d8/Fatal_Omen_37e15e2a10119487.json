@@ -32,7 +32,86 @@
     },
     "properties": [],
     "requirements": "Cleric",
-    "activities": {},
+    "activities": {
+      "NOactFatalOmenTH": {
+        "_id": "NOactFatalOmenTH",
+        "type": "heal",
+        "name": "Mystic Flare: Temporary Hit Points",
+        "img": "icons/magic/holy/projectiles-blades-salvo-yellow.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you cast an Oracle cantrip and deal damage to a creature with it"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "You or another creature within 60 feet gains Temporary Hit Points equal to twice your Wisdom modifier. (The Ascendant Edge increase to 2d8 is built into Ascendant Edge's damage.)"
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "2 * @abilities.wis.mod"
+          },
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "temphp"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          }
+        }
+      }
+    },
     "enchant": {},
     "identifier": "fatal-omen"
   },
