@@ -9,6 +9,7 @@
 //          Adventure contents written to their own files inside the adventure's directory).
 // Output:  packs/<pack>/  (LevelDB, as Foundry reads it).
 // Foundry must be closed: it locks the LevelDB packs while a world is open.
+// build first checks that every ID in the source is 16 letters or digits (tools/check-ids.mjs) and stops if not.
 
 import fs from "node:fs";
 import os from "node:os";
@@ -16,6 +17,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { ClassicLevel } from "classic-level";
 import { compilePack, extractPack } from "@foundryvtt/foundryvtt-cli";
+import { findBadIds } from "./check-ids.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifest = JSON.parse(fs.readFileSync(path.join(root, "module.json"), "utf8"));
@@ -160,6 +162,17 @@ const action = { unpack, build }[command];
 if ( !action ) {
   console.error("Usage: node tools/pack-source.mjs unpack|build [--dest <dir>] [pack ...]");
   process.exit(1);
+}
+
+// Before a build, every ID in the source must be 16 letters or digits (tools/check-ids.mjs, story #49). Foundry
+// rejects other IDs when it loads the document, so a bad ID stops the build here instead.
+if ( command === "build" ) {
+  const problems = findBadIds(sourceRoot, packs.map(p => p.name));
+  if ( problems.length ) {
+    for ( const p of problems ) console.error(`${path.relative(root, p.file)} ${p.where}: "${p.id}"`);
+    console.error(`${problems.length} IDs are not 16 letters or digits. Fix them in packs/_source; nothing was built.`);
+    process.exit(1);
+  }
 }
 
 try {

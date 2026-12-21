@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T04:47:02.366Z",
+  "generated": "2026-12-21T04:52:52.669Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,27 +16,27 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 420,
+    "flagged": 394,
     "noActivities": 291,
     "spendsNothing": 2,
     "passiveCheck": 101,
-    "badActivityId": 28
+    "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
     "Cryptist": 34,
-    "Primalist": 29,
     "Soldier": 29,
-    "Esper": 25,
+    "Primalist": 28,
     "Feats": 23,
-    "Juggernaut": 21,
-    "Icon": 18,
+    "Esper": 18,
     "Enforcer": 17,
-    "Oracle": 17,
-    "Scoundrel": 16,
+    "Juggernaut": 17,
     "Disciple": 14,
     "Tracer": 14,
     "Gridrunner": 13,
+    "Oracle": 13,
+    "Scoundrel": 13,
+    "Icon": 11,
     "Machinist": 7
   },
   "groups": {
@@ -1215,87 +1215,6 @@
         "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Psi_Shaping_FoPsiShaping0000/Sharpened_Psi_SharpenedPsi0000.json"
       },
       {
-        "name": "Collapse Identity",
-        "id": "af1fa900d9640aa5",
-        "folder": "Esper / Subclass Features / Psychonaut",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "save, action; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Psychonaut_ba30d43dd329fee4/Collapse_Identit_af1fa900d9640aa5.json"
-      },
-      {
-        "name": "Mind Dive",
-        "id": "d68b680a66b8e757",
-        "folder": "Esper / Subclass Features / Psychonaut",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "max(1, @attributes.spell.mod)",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Psychonaut_ba30d43dd329fee4/Mind_Dive_d68b680a66b8e757.json"
-      },
-      {
-        "name": "Psycho-Synchronicity",
-        "id": "5dd09425b5c146c5",
-        "folder": "Esper / Subclass Features / Psychonaut",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "save, bonus; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Psychonaut_ba30d43dd329fee4/Psycho_Synchroni_5dd09425b5c146c5.json"
-      },
-      {
-        "name": "Shatter Mindscape",
-        "id": "6e7f660c80c22de7",
-        "folder": "Esper / Subclass Features / Psychonaut",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "save, special; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Psychonaut_ba30d43dd329fee4/Shatter_Mindscap_6e7f660c80c22de7.json"
-      },
-      {
         "name": "Borrowed Time",
         "id": "b9920527d7f8dd01",
         "folder": "Esper / Subclass Features / Riftwalker",
@@ -1460,70 +1379,6 @@
         ],
         "suggested": "utility, special; spends 1 use",
         "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Symbiote_bc19d0b965de6ec7/Symbiotic_Carnag_b6863b83e139088b.json"
-      },
-      {
-        "name": "Go Nuclear",
-        "id": "f8cd6f6f5124bd09",
-        "folder": "Esper / Subclass Features / Warhead",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, action; 30 ft emanation; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Warhead_8065513993eb414c/Go_Nuclear_f8cd6f6f5124bd09.json"
-      },
-      {
-        "name": "Unstable Detonation",
-        "id": "a0cb5fde02f0f116",
-        "folder": "Esper / Subclass Features / Warhead",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "max(1, @attributes.spell.mod)",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "save, bonus; 20 ft emanation; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Warhead_8065513993eb414c/Unstable_Detonat_a0cb5fde02f0f116.json"
-      },
-      {
-        "name": "Volatile Mind",
-        "id": "1cd6bb02d268f811",
-        "folder": "Esper / Subclass Features / Warhead",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage",
-          "radius"
-        ],
-        "suggested": "damage, bonus; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Esper_5d77162a0c05dd9d/Subclass_Feature_193fcdafa9965b47/Warhead_8065513993eb414c/Volatile_Mind_1cd6bb02d268f811.json"
       }
     ],
     "Gridrunner": [
@@ -1853,143 +1708,6 @@
         "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Thunderstruck_477a2da56ef1d5d1.json"
       },
       {
-        "name": "Dazzling Display",
-        "id": "6475cd8891fd721e",
-        "folder": "Icon / Subclass Features / Holostar",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Holostar_d6c58dab8ad1f5e9/Dazzling_Display_6475cd8891fd721e.json"
-      },
-      {
-        "name": "Glitz and Glamour",
-        "id": "d2f1b7268309fefb",
-        "folder": "Icon / Subclass Features / Holostar",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "utility, special; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Holostar_d6c58dab8ad1f5e9/Glitz_and_Glamou_d2f1b7268309fefb.json"
-      },
-      {
-        "name": "Holo-Headliner",
-        "id": "b720373ebf846516",
-        "folder": "Icon / Subclass Features / Holostar",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "max(1, @abilities.cha.mod)",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Holostar_d6c58dab8ad1f5e9/Holo_Headliner_b720373ebf846516.json"
-      },
-      {
-        "name": "Prismatic Hologram",
-        "id": "ae073cf37df158f8",
-        "folder": "Icon / Subclass Features / Holostar",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "sr",
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Holostar_d6c58dab8ad1f5e9/Prismatic_Hologr_ae073cf37df158f8.json"
-      },
-      {
-        "name": "Pump It Up",
-        "id": "043650111d7b6640",
-        "folder": "Icon / Subclass Features / Remix",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can"
-        ],
-        "suggested": "attack, reaction; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Remix_e0309cfc38b36806/Pump_It_Up_043650111d7b6640.json"
-      },
-      {
-        "name": "Remix Reality",
-        "id": "8fc2ce4c32c7a109",
-        "folder": "Icon / Subclass Features / Remix",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "saving throw"
-        ],
-        "suggested": "save, action; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Remix_e0309cfc38b36806/Remix_Reality_8fc2ce4c32c7a109.json"
-      },
-      {
-        "name": "Upbeat Aura",
-        "id": "d1449717d9f5645f",
-        "folder": "Icon / Subclass Features / Remix",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "once per",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, action; 30 ft emanation; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Remix_e0309cfc38b36806/Upbeat_Aura_d1449717d9f5645f.json"
-      },
-      {
         "name": "Rhapsody in Blues",
         "id": "2ffc7924b9774fbf",
         "folder": "Icon / Subclass Features / Souljammer",
@@ -2275,40 +1993,6 @@
         "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Mutant_3f5ec12645e9bcf8/Warping_Form_474d8034aea88e37.json"
       },
       {
-        "name": "Earthshaking Leap",
-        "id": "b0db0288984b34b1",
-        "folder": "Juggernaut / Subclass Features / Rampager",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, bonus; 10 ft emanation; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Rampager_afebd5df77930c02/Earthshaking_Lea_b0db0288984b34b1.json"
-      },
-      {
-        "name": "Monstrous Charge",
-        "id": "22367f4ca934e6b8",
-        "folder": "Juggernaut / Subclass Features / Rampager",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "saving throw"
-        ],
-        "suggested": "save, special; 10 ft cube; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Rampager_afebd5df77930c02/Monstrous_Charge_22367f4ca934e6b8.json"
-      },
-      {
         "name": "Rampaging Destruction",
         "id": "2d4a9cf565944cfa",
         "folder": "Juggernaut / Subclass Features / Rampager",
@@ -2328,8 +2012,7 @@
         "id": "238a2fddc354d66e",
         "folder": "Juggernaut / Subclass Features / Rampager",
         "flags": [
-          "spends-nothing",
-          "bad-activity-id"
+          "spends-nothing"
         ],
         "uses": {
           "max": "1",
@@ -2345,7 +2028,7 @@
           "saving throw",
           "damage"
         ],
-        "suggested": "save, bonus; 20 ft emanation; spends 1 use; existing activities must spend the item's uses; replace activity IDs that are not 16 characters",
+        "suggested": "save, bonus; 20 ft emanation; spends 1 use; existing activities must spend the item's uses",
         "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Rampager_afebd5df77930c02/Roaring_Devastat_238a2fddc354d66e.json"
       },
       {
@@ -2353,8 +2036,7 @@
         "id": "29b2a39d45121b74",
         "folder": "Juggernaut / Subclass Features / Scrapper",
         "flags": [
-          "spends-nothing",
-          "bad-activity-id"
+          "spends-nothing"
         ],
         "uses": {
           "max": "1",
@@ -2371,41 +2053,8 @@
           "saving throw",
           "damage"
         ],
-        "suggested": "save, bonus; 30 ft sphere; spends 1 use; existing activities must spend the item's uses; replace activity IDs that are not 16 characters",
+        "suggested": "save, bonus; 30 ft sphere; spends 1 use; existing activities must spend the item's uses",
         "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Scrapper_e1c8b8ccf538e2dc/Fury_of_the_Road_29b2a39d45121b74.json"
-      },
-      {
-        "name": "Junkyard Ingenuity",
-        "id": "387a7c3f91bad7c4",
-        "folder": "Juggernaut / Subclass Features / Scrapper",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "save, bonus; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Scrapper_e1c8b8ccf538e2dc/Junkyard_Ingenui_387a7c3f91bad7c4.json"
-      },
-      {
-        "name": "Rusty Spikes",
-        "id": "3dfc00e51089cf5e",
-        "folder": "Juggernaut / Subclass Features / Scrapper",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, reaction; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Juggernaut_df96b87c66a295a6/Subclass_Feature_4a052c92a4cfd8ed/Scrapper_e1c8b8ccf538e2dc/Rusty_Spikes_3dfc00e51089cf5e.json"
       }
     ],
     "Machinist": [
@@ -2674,83 +2323,6 @@
         ],
         "suggested": "heal, special",
         "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Harmonious_779478f1a5f493e7/Weave_Duality_5ee935fe1b4710a8.json"
-      },
-      {
-        "name": "Field of Stars",
-        "id": "b04af2467a2900d6",
-        "folder": "Oracle / Subclass Features / Stargazer",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "reaction",
-          "you can",
-          "once per",
-          "expend",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "damage, reaction; 20 ft emanation; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Stargazer_11d8b5ee22d1399a/Field_of_Stars_b04af2467a2900d6.json"
-      },
-      {
-        "name": "Guardian Constellation",
-        "id": "292a69bf659f137c",
-        "folder": "Oracle / Subclass Features / Stargazer",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, special; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Stargazer_11d8b5ee22d1399a/Guardian_Constel_292a69bf659f137c.json"
-      },
-      {
-        "name": "Guiding Starlight",
-        "id": "643ea9207e957182",
-        "folder": "Oracle / Subclass Features / Stargazer",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "max(1, @abilities.wis.mod)",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "reaction",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, reaction; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Stargazer_11d8b5ee22d1399a/Guiding_Starligh_643ea9207e957182.json"
-      },
-      {
-        "name": "Will of the Gods",
-        "id": "8b1799a184aeaad3",
-        "folder": "Oracle / Subclass Features / Stargazer",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": {
-          "max": "1",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Oracle_5ebe952230ccdb41/Subclass_Feature_c6d15319f86fcc94/Stargazer_11d8b5ee22d1399a/Will_of_the_Gods_8b1799a184aeaad3.json"
       },
       {
         "name": "Abyssal Breach",
@@ -3155,25 +2727,6 @@
         "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Splicer_b6723eec365ea380/Warping_Biology_2ea7c55b8f33fb10.json"
       },
       {
-        "name": "The World Speaks",
-        "id": "88dcdb019d36d6aa",
-        "folder": "Primalist / Subclass Features / Worldspeaker",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Primalist_19c8d026fd75d715/Subclass_Feature_573b78de526b23ac/Worldspeaker_b6d9a26c3361acbe/The_World_Speaks_88dcdb019d36d6aa.json"
-      },
-      {
         "name": "World Bond",
         "id": "83f97fb69c6af1d4",
         "folder": "Primalist / Subclass Features / Worldspeaker",
@@ -3491,53 +3044,6 @@
         ],
         "suggested": "Read the text: passive (Active Effect) or an activity",
         "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Operative_03eb41cfeb93fece/Phantom_Strike_6a49ddd1909e0fde.json"
-      },
-      {
-        "name": "Precision Protocol",
-        "id": "8e48ec77a022061b",
-        "folder": "Scoundrel / Subclass Features / Operative",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Operative_03eb41cfeb93fece/Precision_Protoc_8e48ec77a022061b.json"
-      },
-      {
-        "name": "Smooth Operator",
-        "id": "53f7bc673751ef71",
-        "folder": "Scoundrel / Subclass Features / Operative",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "damage, special; spends 1 use; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Operative_03eb41cfeb93fece/Smooth_Operator_53f7bc673751ef71.json"
-      },
-      {
-        "name": "Gunslinging Legend",
-        "id": "c19d099a8616038d",
-        "folder": "Scoundrel / Subclass Features / Quickdraw",
-        "flags": [
-          "bad-activity-id"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, special; replace activity IDs that are not 16 characters",
-        "file": "packs/_source/class-features/Scoundrel_5fda5df02d6f9584/Subclass_Feature_3077b70486dbb696/Quickdraw_83f4373f46f21c5e/Gunslinging_Lege_c19d099a8616038d.json"
       }
     ],
     "Soldier": [
@@ -12032,7 +11538,7 @@
       },
       "activities": [
         {
-          "id": "NOactEgoDeath0000",
+          "id": "NOactEgoDeath000",
           "type": "save",
           "name": "Ego Death",
           "activation": "magic",
@@ -12042,7 +11548,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactPersonaShift0",
+          "id": "NOactPersonaShif",
           "type": "utility",
           "name": "Persona Shift",
           "activation": "magic",
@@ -12057,10 +11563,8 @@
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, action; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12113,7 +11617,7 @@
       },
       "activities": [
         {
-          "id": "NOactThoughtReader0",
+          "id": "NOactThoughtRead",
           "type": "utility",
           "name": "Thought Reader",
           "activation": "special",
@@ -12129,10 +11633,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, special; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12145,7 +11647,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactPsychoSync000",
+          "id": "NOactPsychoSync0",
           "type": "utility",
           "name": "Borrow Senses",
           "activation": "bonus",
@@ -12153,7 +11655,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactPsychoXfer000",
+          "id": "NOactPsychoXfer0",
           "type": "save",
           "name": "Transfer Spell",
           "activation": "special",
@@ -12168,10 +11670,8 @@
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, bonus; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12204,7 +11704,7 @@
       },
       "activities": [
         {
-          "id": "NOactShatterMind000",
+          "id": "NOactShatterMind",
           "type": "save",
           "name": "Shatter Mindscape",
           "activation": "special",
@@ -12220,10 +11720,8 @@
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, special; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12519,7 +12017,7 @@
       },
       "activities": [
         {
-          "id": "NOactGoNuclear0000",
+          "id": "NOactGoNuclear00",
           "type": "save",
           "name": "Go Nuclear",
           "activation": "magic",
@@ -12536,10 +12034,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, action; 30 ft emanation; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12557,7 +12053,7 @@
       },
       "activities": [
         {
-          "id": "NOactUnstableDet000",
+          "id": "NOactUnstableDet",
           "type": "save",
           "name": "Unstable Detonation",
           "activation": "bonus",
@@ -12576,10 +12072,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, bonus; 20 ft emanation; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12592,7 +12086,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactDestructivePsi0",
+          "id": "NOactDestructive",
           "type": "utility",
           "name": "Destructive Psi",
           "activation": "special",
@@ -12608,10 +12102,8 @@
         "damage",
         "radius"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "damage, bonus; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13826,7 +13318,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactDazzleSwap",
+          "id": "NOactDazzleSwap0",
           "type": "utility",
           "name": "Switch Places with Hologram",
           "activation": "bonus",
@@ -13840,10 +13332,8 @@
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, bonus; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13861,7 +13351,7 @@
       },
       "activities": [
         {
-          "id": "NOactGlitzLight",
+          "id": "NOactGlitzLight0",
           "type": "utility",
           "name": "Lightshow",
           "activation": "",
@@ -13871,7 +13361,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactGlitzRest0",
+          "id": "NOactGlitzRest00",
           "type": "utility",
           "name": "Restore Lightshow",
           "activation": "",
@@ -13888,10 +13378,8 @@
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, special; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13909,7 +13397,7 @@
       },
       "activities": [
         {
-          "id": "NOactHoloHead00",
+          "id": "NOactHoloHead000",
           "type": "utility",
           "name": "Hologram Inspiration",
           "activation": "",
@@ -13924,10 +13412,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, special; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -13946,7 +13432,7 @@
       },
       "activities": [
         {
-          "id": "NOactPrismConj0",
+          "id": "NOactPrismConj00",
           "type": "utility",
           "name": "Conjure Hologram",
           "activation": "bonus",
@@ -13956,7 +13442,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactPrismHarm0",
+          "id": "NOactPrismHarm00",
           "type": "utility",
           "name": "Harmonize",
           "activation": "reaction",
@@ -13964,7 +13450,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactPrismMoon0",
+          "id": "NOactPrismMoon00",
           "type": "utility",
           "name": "Moonwalk",
           "activation": "bonus",
@@ -13979,10 +13465,8 @@
         "reaction",
         "you can"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, reaction; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -14010,7 +13494,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactPumpDouble",
+          "id": "NOactPumpDouble0",
           "type": "utility",
           "name": "Double Time",
           "activation": "bonus",
@@ -14018,7 +13502,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactPumpRecord",
+          "id": "NOactPumpRecord0",
           "type": "utility",
           "name": "Record Scratch",
           "activation": "reaction",
@@ -14033,10 +13517,8 @@
         "reaction",
         "you can"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "attack, reaction; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -14054,7 +13536,7 @@
       },
       "activities": [
         {
-          "id": "NOactRemixDrop0",
+          "id": "NOactRemixDrop00",
           "type": "save",
           "name": "Drop the Beat",
           "activation": "magic",
@@ -14064,7 +13546,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactRemixRest0",
+          "id": "NOactRemixRest00",
           "type": "utility",
           "name": "Restore Drop the Beat",
           "activation": "",
@@ -14082,10 +13564,8 @@
         "expend",
         "saving throw"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, action; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -14098,7 +13578,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactUpbeatAura",
+          "id": "NOactUpbeatAura0",
           "type": "utility",
           "name": "Upbeat Aura",
           "activation": "magic",
@@ -14108,7 +13588,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactUpbeatTag0",
+          "id": "NOactUpbeatTag00",
           "type": "utility",
           "name": "Tempo Tag",
           "activation": "",
@@ -14124,10 +13604,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, action; 30 ft emanation; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -14852,7 +14330,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactLeapMove0000",
+          "id": "NOactLeapMove000",
           "type": "utility",
           "name": "Leap",
           "activation": "bonus",
@@ -14860,7 +14338,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactLeapSlam0000",
+          "id": "NOactLeapSlam000",
           "type": "save",
           "name": "Landing Shockwave",
           "activation": "special",
@@ -14876,10 +14354,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, bonus; 10 ft emanation; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -14892,7 +14368,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactChargeToss00",
+          "id": "NOactChargeToss0",
           "type": "save",
           "name": "Toss Aside",
           "activation": "special",
@@ -14906,10 +14382,8 @@
         "once per",
         "saving throw"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, special; 10 ft cube; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -14947,7 +14421,7 @@
       },
       "activities": [
         {
-          "id": "NOactRoarBlast000",
+          "id": "NOactRoarBlast00",
           "type": "save",
           "name": "Roar",
           "activation": "special",
@@ -14965,10 +14439,9 @@
         "damage"
       ],
       "flags": [
-        "spends-nothing",
-        "bad-activity-id"
+        "spends-nothing"
       ],
-      "suggested": "save, bonus; 20 ft emanation; spends 1 use; existing activities must spend the item's uses; replace activity IDs that are not 16 characters"
+      "suggested": "save, bonus; 20 ft emanation; spends 1 use; existing activities must spend the item's uses"
     },
     {
       "pack": "class-features",
@@ -14986,7 +14459,7 @@
       },
       "activities": [
         {
-          "id": "NOactFuryBike0000",
+          "id": "NOactFuryBike000",
           "type": "utility",
           "name": "Create Bike",
           "activation": "bonus",
@@ -14994,7 +14467,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactFurySlash000",
+          "id": "NOactFurySlash00",
           "type": "damage",
           "name": "Bike Slash",
           "activation": "special",
@@ -15002,7 +14475,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactFuryDetonate",
+          "id": "NOactFuryDetonat",
           "type": "save",
           "name": "Detonate Bike",
           "activation": "action",
@@ -15021,10 +14494,9 @@
         "damage"
       ],
       "flags": [
-        "spends-nothing",
-        "bad-activity-id"
+        "spends-nothing"
       ],
-      "suggested": "save, bonus; 30 ft sphere; spends 1 use; existing activities must spend the item's uses; replace activity IDs that are not 16 characters"
+      "suggested": "save, bonus; 30 ft sphere; spends 1 use; existing activities must spend the item's uses"
     },
     {
       "pack": "class-features",
@@ -15064,7 +14536,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactDragline0000",
+          "id": "NOactDragline000",
           "type": "save",
           "name": "Dragline",
           "activation": "bonus",
@@ -15072,7 +14544,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactBoombounce00",
+          "id": "NOactBoombounce0",
           "type": "utility",
           "name": "Boombounce",
           "activation": "bonus",
@@ -15087,10 +14559,8 @@
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "save, bonus; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -15103,7 +14573,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactRustySpikes0",
+          "id": "NOactRustySpikes",
           "type": "utility",
           "name": "Rusty Spikes",
           "activation": "reaction",
@@ -15117,10 +14587,8 @@
         "you can",
         "damage"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, reaction; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17691,7 +17159,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactFieldStar001",
+          "id": "NOactFieldStar01",
           "type": "utility",
           "name": "Field of Stars",
           "activation": "action",
@@ -17711,10 +17179,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "damage, reaction; 20 ft emanation; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17727,7 +17193,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactGuardCons001",
+          "id": "NOactGuardCons01",
           "type": "utility",
           "name": "Field of Stars Without an Action",
           "activation": "special",
@@ -17743,10 +17209,8 @@
         "you can",
         "expend"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, special; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17764,7 +17228,7 @@
       },
       "activities": [
         {
-          "id": "NOactGuidStar0001",
+          "id": "NOactGuidStar001",
           "type": "utility",
           "name": "Adjust Fate",
           "activation": "reaction",
@@ -17780,10 +17244,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, reaction; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -17816,7 +17278,7 @@
       },
       "activities": [
         {
-          "id": "NOactWillGods0001",
+          "id": "NOactWillGods001",
           "type": "utility",
           "name": "Will of the Gods",
           "activation": "reaction",
@@ -17831,10 +17293,8 @@
         "reaction",
         "you can"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, reaction; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19117,7 +18577,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactWorldSpeak01",
+          "id": "NOactWorldSpeak1",
           "type": "utility",
           "name": "Commune with Nature",
           "activation": "minute",
@@ -19125,7 +18585,7 @@
           "activityUses": true
         },
         {
-          "id": "NOactWorldSpeak02",
+          "id": "NOactWorldSpeak2",
           "type": "utility",
           "name": "Empower Emanation",
           "activation": "bonus",
@@ -19133,7 +18593,7 @@
           "activityUses": true
         },
         {
-          "id": "NOactWorldSpeak03",
+          "id": "NOactWorldSpeak3",
           "type": "save",
           "name": "Empowered Abundant",
           "activation": "special",
@@ -19141,7 +18601,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactWorldSpeak04",
+          "id": "NOactWorldSpeak4",
           "type": "save",
           "name": "Empowered Defiled",
           "activation": "special",
@@ -19149,7 +18609,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactWorldSpeak05",
+          "id": "NOactWorldSpeak5",
           "type": "save",
           "name": "Empowered Turbulent",
           "activation": "special",
@@ -19157,7 +18617,7 @@
           "activityUses": false
         },
         {
-          "id": "NOactWorldSpeak06",
+          "id": "NOactWorldSpeak6",
           "type": "save",
           "name": "Empowered Unforgiving",
           "activation": "special",
@@ -19174,10 +18634,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, bonus; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20076,7 +19534,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactPrecProt01",
+          "id": "NOactPrecProt001",
           "type": "utility",
           "name": "Gadget Savvy",
           "activation": "bonus",
@@ -20090,10 +19548,8 @@
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, bonus; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20106,7 +19562,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactSmoothOp01",
+          "id": "NOactSmoothOp001",
           "type": "utility",
           "name": "Grace Under Pressure",
           "activation": "reaction",
@@ -20114,7 +19570,7 @@
           "activityUses": true
         },
         {
-          "id": "NOactSmoothOp02",
+          "id": "NOactSmoothOp002",
           "type": "utility",
           "name": "One Shot, One Kill",
           "activation": "special",
@@ -20127,10 +19583,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "damage, special; spends 1 use; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20236,7 +19690,7 @@
       "uses": null,
       "activities": [
         {
-          "id": "NOactGunsLeg001",
+          "id": "NOactGunsLeg0001",
           "type": "utility",
           "name": "Deadshot",
           "activation": "special",
@@ -20250,10 +19704,8 @@
         "you can",
         "damage"
       ],
-      "flags": [
-        "bad-activity-id"
-      ],
-      "suggested": "utility, special; replace activity IDs that are not 16 characters"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",

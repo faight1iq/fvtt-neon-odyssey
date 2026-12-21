@@ -59,6 +59,7 @@ ordinary story.
 | Tool | Builds | State | How to run |
 |---|---|---|---|
 | `pack-source.mjs` | LevelDB packs from `packs/_source`, and the reverse | live | `npm run build:packs` / `npm run unpack:packs` |
+| `check-ids.mjs` | nothing; fails when an ID in `packs/_source` is not 16 letters or digits | live; `build:packs` runs it first | `node tools/check-ids.mjs [pack ...]` |
 | `extract-equipment.py` | `dev/source-inventory/equipment.json` from the Outrunner's Handbook PDF | live (needs pdfplumber and the PDF) | `python tools/extract-equipment.py <pdf>` |
 | `extract-features.py` | `dev/source-inventory/features.json` from the two book PDFs | live (same needs) | `python tools/extract-features.py <handbook.pdf> <overdrive.pdf>` |
 | `equipment-coverage.mjs`, `features-audit.mjs` | read-only reports in `dev/source-inventory/` (read the LevelDB packs, Foundry closed) | live | `node tools/equipment-coverage.mjs`, `node tools/features-audit.mjs` |
