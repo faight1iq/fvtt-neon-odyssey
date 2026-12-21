@@ -23,11 +23,88 @@
       "subtype": ""
     },
     "identifier": "spore-puff",
-    "activities": {},
+    "activities": {
+      "NOspSporePuff010": {
+        "_id": "NOspSporePuff010",
+        "type": "utility",
+        "name": "Spore Puff",
+        "img": "icons/magic/acid/dissolve-bone-white.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "You take the Dash action. Your space is Heavily Obscured by spores until the end of the turn; you can see through the cloud."
+        },
+        "duration": {
+          "value": "1",
+          "units": "turn",
+          "concentration": false,
+          "override": false,
+          "special": ""
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",

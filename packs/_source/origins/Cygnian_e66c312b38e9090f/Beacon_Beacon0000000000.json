@@ -54,7 +54,67 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOspBeaconRero01": {
+        "_id": "NOspBeaconRero01",
+        "type": "utility",
+        "name": "Beacon Reroll",
+        "img": "icons/svg/item-bag.svg",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "Within 1 minute after you use Glory of Agathos, when you miss with an attack roll"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Reroll the d20 and use the new roll."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

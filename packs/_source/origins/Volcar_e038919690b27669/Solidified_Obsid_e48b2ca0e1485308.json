@@ -23,11 +23,92 @@
       "subtype": ""
     },
     "identifier": "solidified-obsidian",
-    "activities": {},
+    "activities": {
+      "NOspSolidified01": {
+        "_id": "NOspSolidified01",
+        "type": "utility",
+        "name": "Solidified Obsidian",
+        "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "When you are hit by an attack roll"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Add your Proficiency Bonus to your AC against that attack, possibly causing it to miss."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "@prof",
+          "name": "Bonus to AC",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "@prof",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",

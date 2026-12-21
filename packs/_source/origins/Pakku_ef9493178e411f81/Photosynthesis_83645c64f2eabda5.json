@@ -23,7 +23,67 @@
       "subtype": ""
     },
     "identifier": "photosynthesis",
-    "activities": {},
+    "activities": {
+      "NOspPhotosynth01": {
+        "_id": "NOspPhotosynth01",
+        "type": "utility",
+        "name": "Photosynthesis",
+        "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you finish a Short Rest in Bright Light and spend Hit Point Dice"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Roll each expended Hit Point Die twice and use the higher roll. For 24 hours you gain no Exhaustion from malnutrition."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

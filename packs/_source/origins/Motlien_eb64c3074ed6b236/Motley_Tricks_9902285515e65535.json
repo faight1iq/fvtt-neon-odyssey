@@ -23,7 +23,354 @@
       "subtype": ""
     },
     "identifier": "motley-tricks",
-    "activities": {},
+    "activities": {
+      "NOspMinorIllus01": {
+        "_id": "NOspMinorIllus01",
+        "type": "cast",
+        "name": "Minor Illusion",
+        "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Cantrip. Spellcasting ability: the one you chose for this species (Intelligence, Wisdom or Charisma)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplMinorIllus",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [
+            "somatic",
+            "material"
+          ],
+          "spellbook": true,
+          "ability": "",
+          "level": null
+        }
+      },
+      "NOspViciousMoc01": {
+        "_id": "NOspViciousMoc01",
+        "type": "cast",
+        "name": "Vicious Mockery",
+        "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Cantrip. Spellcasting ability: the one you chose for this species (Intelligence, Wisdom or Charisma)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 200000,
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplViciousMoc",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [
+            "vocal"
+          ],
+          "spellbook": true,
+          "ability": "",
+          "level": null
+        }
+      },
+      "NOspHideousLau01": {
+        "_id": "NOspHideousLau01",
+        "type": "cast",
+        "name": "Hideous Laughter",
+        "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Character level 3+. Once per Long Rest without a spell slot; you can also cast it with your spell slots. Spellcasting ability: the one you chose for this species (Intelligence, Wisdom or Charisma)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "effects": [],
+        "sort": 300000,
+        "visibility": {
+          "identifier": "",
+          "level": {
+            "min": 3,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplTashasHide",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": true,
+          "ability": "",
+          "level": null
+        }
+      },
+      "NOspSuggestion01": {
+        "_id": "NOspSuggestion01",
+        "type": "cast",
+        "name": "Suggestion",
+        "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Character level 5+. Once per Long Rest without a spell slot; you can also cast it with your spell slots. Spellcasting ability: the one you chose for this species (Intelligence, Wisdom or Charisma)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "effects": [],
+        "sort": 400000,
+        "visibility": {
+          "identifier": "",
+          "level": {
+            "min": 5,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplSuggestion",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [
+            "vocal",
+            "material"
+          ],
+          "spellbook": true,
+          "ability": "",
+          "level": null
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

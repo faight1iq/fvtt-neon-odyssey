@@ -23,11 +23,331 @@
       "subtype": ""
     },
     "identifier": "storm-magic",
-    "activities": {},
+    "activities": {
+      "NOspShockingGr01": {
+        "_id": "NOspShockingGr01",
+        "type": "cast",
+        "name": "Shocking Grasp",
+        "img": "icons/magic/lightning/orb-ball-blue.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Cantrip. Spellcasting ability: the one you chose for this species (Intelligence, Wisdom or Charisma)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplShockingGr",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": true,
+          "ability": "",
+          "level": null
+        }
+      },
+      "NOspThunderBla01": {
+        "_id": "NOspThunderBla01",
+        "type": "cast",
+        "name": "Thunder Blast",
+        "img": "icons/magic/lightning/orb-ball-blue.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Cantrip. Spellcasting ability: the one you chose for this species (Intelligence, Wisdom or Charisma)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 200000,
+        "spell": {
+          "uuid": "Compendium.fvtt-neon-odyssey.spells.Item.ThunderBlast0000",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [
+            "somatic"
+          ],
+          "spellbook": true,
+          "ability": "",
+          "level": null
+        }
+      },
+      "NOspShockingGr02": {
+        "_id": "NOspShockingGr02",
+        "type": "cast",
+        "name": "Shocking Grasp (Bonus Action)",
+        "img": "icons/magic/lightning/orb-ball-blue.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": true,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Cast as a Bonus Action (Proficiency Bonus times per Long Rest)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 300000,
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplShockingGr",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": false,
+          "ability": "",
+          "level": null
+        }
+      },
+      "NOspThunderBla02": {
+        "_id": "NOspThunderBla02",
+        "type": "cast",
+        "name": "Thunder Blast (Bonus Action)",
+        "img": "icons/magic/lightning/orb-ball-blue.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": true,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Cast as a Bonus Action (Proficiency Bonus times per Long Rest)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 400000,
+        "spell": {
+          "uuid": "Compendium.fvtt-neon-odyssey.spells.Item.ThunderBlast0000",
+          "challenge": {
+            "override": false,
+            "attack": null,
+            "save": null
+          },
+          "properties": [
+            "somatic"
+          ],
+          "spellbook": false,
+          "ability": "",
+          "level": null
+        }
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "@prof",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",

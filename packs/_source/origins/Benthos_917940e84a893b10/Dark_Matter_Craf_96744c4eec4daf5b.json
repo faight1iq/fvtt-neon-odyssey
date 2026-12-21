@@ -23,11 +23,88 @@
       "subtype": ""
     },
     "identifier": "dark-matter-crafting",
-    "activities": {},
+    "activities": {
+      "NOspDarkMatter01": {
+        "_id": "NOspDarkMatter01",
+        "type": "utility",
+        "name": "Dark Matter Crafting",
+        "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": "Magic action, while not in Bright Light"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Shape shadows into one Small or smaller nonmagical item worth up to $1,000, in your hand or your space. It lasts a number of hours equal to your Proficiency Bonus or until reduced to 0 Hit Points. Intelligence (Investigation) DC to see through it: 8 + your Proficiency Bonus + the ability modifier you chose for Lure of the Deep."
+        },
+        "duration": {
+          "value": "@prof",
+          "units": "hour",
+          "concentration": false,
+          "override": false,
+          "special": ""
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",

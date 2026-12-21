@@ -23,11 +23,88 @@
       "subtype": ""
     },
     "identifier": "frozen-soul",
-    "activities": {},
+    "activities": {
+      "NOspFrozenSoul01": {
+        "_id": "NOspFrozenSoul01",
+        "type": "utility",
+        "name": "Frozen Soul",
+        "img": "icons/magic/water/snowflake-ice-blue.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": "Magic action"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Create ice, freeze water, or shape existing ice filling up to a 5-foot Cube. Unless it is freezing cold, the ice lasts 1 minute."
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": false,
+          "special": ""
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "cube",
+            "size": "5",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",

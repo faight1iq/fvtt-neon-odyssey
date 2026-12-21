@@ -50,11 +50,93 @@
       "repeatable": false
     },
     "uses": {
+      "max": "@prof",
       "spent": 0,
-      "max": "",
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
-    "activities": {},
+    "activities": {
+      "NOspCollective01": {
+        "_id": "NOspCollective01",
+        "type": "utility",
+        "name": "Collective Protocol",
+        "img": "icons/svg/item-bag.svg",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "While you can see an ally within 60 feet, when you or such an ally fails a D20 Test"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Add your Proficiency Bonus to the total, possibly turning the failure into a success."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "@prof",
+          "name": "Bonus to the total",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

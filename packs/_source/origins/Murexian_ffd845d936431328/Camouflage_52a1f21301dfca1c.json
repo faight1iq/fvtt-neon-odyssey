@@ -23,7 +23,84 @@
       "subtype": ""
     },
     "identifier": "camouflage",
-    "activities": {},
+    "activities": {
+      "NOspCamouflage01": {
+        "_id": "NOspCamouflage01",
+        "type": "utility",
+        "name": "Camouflage",
+        "img": "icons/magic/holy/angel-wings-gray.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "Character level 3+; spend a use of Touch of Karkosa"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "You have the Invisible condition until the start of your next turn; it ends early if you make an attack roll, cast a spell, or force a creature to make a saving throw."
+        },
+        "duration": {
+          "value": "1",
+          "units": "round",
+          "concentration": false,
+          "override": false,
+          "special": ""
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [
+          {
+            "_id": "NOseCamouflage01",
+            "onSave": false
+          }
+        ],
+        "sort": 100000,
+        "visibility": {
+          "identifier": "",
+          "level": {
+            "min": 3,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -39,7 +116,47 @@
     "enchant": {},
     "advancement": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOseCamouflage01",
+      "name": "Camouflage: Invisible",
+      "img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": 1,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Invisible until the start of your next turn; ends early if you make an attack roll, cast a spell, or force a creature to make a saving throw.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "invisible"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!52a1f21301dfca1c.NOseCamouflage01"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

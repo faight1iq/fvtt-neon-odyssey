@@ -54,7 +54,73 @@
       "max": "",
       "recovery": []
     },
-    "activities": {},
+    "activities": {
+      "NOspTower0100000": {
+        "_id": "NOspTower0100000",
+        "type": "utility",
+        "name": "Tower",
+        "img": "icons/svg/item-bag.svg",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "Within 1 minute after you use Glory of Agathos, when you take damage"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Reduce the damage taken by 1d12 + your Proficiency Bonus."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "1d12 + @prof",
+          "name": "Damage reduced",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
     "advancement": [],
     "crewed": false,
     "enchant": {}

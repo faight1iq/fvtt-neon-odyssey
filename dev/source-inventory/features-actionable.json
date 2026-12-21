@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:24:03.859Z",
+  "generated": "2026-12-21T06:36:01.383Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,14 +16,14 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 185,
-    "noActivities": 130,
+    "flagged": 51,
+    "noActivities": 35,
     "spendsNothing": 0,
-    "passiveCheck": 55,
+    "passiveCheck": 16,
     "badActivityId": 0
   },
   "flaggedByGroup": {
-    "Species traits and origins": 143,
+    "Species traits and origins": 9,
     "Primalist": 8,
     "Machinist": 7,
     "Cryptist": 6,
@@ -696,203 +696,6 @@
     ],
     "Species traits and origins": [
       {
-        "name": "Unyielding Density",
-        "id": "02269071192db56d",
-        "folder": "Aetheron",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/origins/Aetheron_a4aec6a8691a09ff/Unyielding_Densi_02269071192db56d.json"
-      },
-      {
-        "name": "Fungal Resistance",
-        "id": "4db7208fa56e7d7c",
-        "folder": "Amanite",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance acid",
-        "file": "packs/_source/origins/Amanite_d9c8674e37e5ad7b/Fungal_Resistanc_4db7208fa56e7d7c.json"
-      },
-      {
-        "name": "Spore Casting",
-        "id": "0909adeb0a5c68c1",
-        "folder": "Amanite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Amanite_d9c8674e37e5ad7b/Spore_Casting_0909adeb0a5c68c1.json"
-      },
-      {
-        "name": "Spore Puff",
-        "id": "54a381bc78d8e2d3",
-        "folder": "Amanite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Amanite_d9c8674e37e5ad7b/Spore_Puff_54a381bc78d8e2d3.json"
-      },
-      {
-        "name": "Diplomacy",
-        "id": "8231ecbe7281b005",
-        "folder": "Anitron",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Anitron_07d93a5a69098c0b/Diplomacy_8231ecbe7281b005.json"
-      },
-      {
-        "name": "Integrated Tech",
-        "id": "bf37da1cf31f1d4d",
-        "folder": "Anitron",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/origins/Anitron_07d93a5a69098c0b/Integrated_Tech_bf37da1cf31f1d4d.json"
-      },
-      {
-        "name": "Robotic Resilience",
-        "id": "41462df9f77db372",
-        "folder": "Anitron",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance poison",
-        "file": "packs/_source/origins/Anitron_07d93a5a69098c0b/Robotic_Resilien_41462df9f77db372.json"
-      },
-      {
-        "name": "Technical",
-        "id": "66795bffd64d627a",
-        "folder": "Anitron",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Anitron_07d93a5a69098c0b/Technical_66795bffd64d627a.json"
-      },
-      {
-        "name": "Born of the Deep",
-        "id": "38da8527e8015840",
-        "folder": "Benthos",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance necrotic",
-        "file": "packs/_source/origins/Benthos_917940e84a893b10/Born_of_the_Deep_38da8527e8015840.json"
-      },
-      {
-        "name": "Dark Matter Crafting",
-        "id": "96744c4eec4daf5b",
-        "folder": "Benthos",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, action; spends 1 use",
-        "file": "packs/_source/origins/Benthos_917940e84a893b10/Dark_Matter_Craf_96744c4eec4daf5b.json"
-      },
-      {
-        "name": "Lure of the Deep",
-        "id": "21f3f09929e2f900",
-        "folder": "Benthos",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Benthos_917940e84a893b10/Lure_of_the_Deep_21f3f09929e2f900.json"
-      },
-      {
-        "name": "One with Shadows",
-        "id": "28670c8ec77f6ba9",
-        "folder": "Benthos",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Benthos_917940e84a893b10/One_with_Shadows_28670c8ec77f6ba9.json"
-      },
-      {
-        "name": "Swarming Shoal",
-        "id": "194214da24bbcf2b",
-        "folder": "Benthos",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "damage"
-        ],
-        "suggested": "damage, special",
-        "file": "packs/_source/origins/Benthos_917940e84a893b10/Swarming_Shoal_194214da24bbcf2b.json"
-      },
-      {
         "name": "Arcade Archetype",
         "id": "bbb8b2f064376477",
         "folder": "Bitling",
@@ -910,215 +713,6 @@
         ],
         "suggested": "utility, bonus",
         "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Arcade_Archetype_bbb8b2f064376477.json"
-      },
-      {
-        "name": "Checkpoint",
-        "id": "670d13f05cce2d88",
-        "folder": "Bitling",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, action",
-        "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Checkpoint_670d13f05cce2d88.json"
-      },
-      {
-        "name": "Collectible Drop",
-        "id": "11a6c075af5d6a88",
-        "folder": "Bitling",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Collectible_Drop_11a6c075af5d6a88.json"
-      },
-      {
-        "name": "Respawn",
-        "id": "b5ebdddaa2a120f5",
-        "folder": "Bitling",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Respawn_b5ebdddaa2a120f5.json"
-      },
-      {
-        "name": "Soaring",
-        "id": "Soaring000000000",
-        "folder": "Bitling",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, action",
-        "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Soaring_Soaring000000000.json"
-      },
-      {
-        "name": "Strong",
-        "id": "Strong0000000000",
-        "folder": "Bitling",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Strong_Strong0000000000.json"
-      },
-      {
-        "name": "Swift",
-        "id": "Swift00000000000",
-        "folder": "Bitling",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Swift_Swift00000000000.json"
-      },
-      {
-        "name": "Beacon",
-        "id": "Beacon0000000000",
-        "folder": "Cygnian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Beacon_Beacon0000000000.json"
-      },
-      {
-        "name": "Glory of Agathos",
-        "id": "5d668996b1324c6e",
-        "folder": "Cygnian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "heal, reaction; spends 1 use",
-        "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Glory_of_Agathos_5d668996b1324c6e.json"
-      },
-      {
-        "name": "Made of Stars",
-        "id": "ccacd64aa59b4c4d",
-        "folder": "Cygnian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "damage, reaction",
-        "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Made_of_Stars_ccacd64aa59b4c4d.json"
-      },
-      {
-        "name": "Starfall",
-        "id": "cb41c5b4ae86d2af",
-        "folder": "Cygnian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "damage, reaction",
-        "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Starfall_cb41c5b4ae86d2af.json"
-      },
-      {
-        "name": "Tower",
-        "id": "Tower00000000000",
-        "folder": "Cygnian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Tower_Tower00000000000.json"
-      },
-      {
-        "name": "Acid Spray",
-        "id": "9c7b96b48f312e01",
-        "folder": "Dathu",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, bonus; 30 ft line; spends 1 use",
-        "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Acid_Spray_9c7b96b48f312e01.json"
-      },
-      {
-        "name": "Corrosive Blood",
-        "id": "6e8b2cac25e2448f",
-        "folder": "Dathu",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance acid",
-        "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Corrosive_Blood_6e8b2cac25e2448f.json"
       },
       {
         "name": "Path of Instinct",
@@ -1139,525 +733,6 @@
         "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Path_of_Instinct_3e76f3156cd4252e.json"
       },
       {
-        "name": "Swarm Survival",
-        "id": "SwarmSurvival000",
-        "folder": "Dathu",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Swarm_Survival_SwarmSurvival000.json"
-      },
-      {
-        "name": "Unending Hunger",
-        "id": "UnendingHunger00",
-        "folder": "Dathu",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Unending_Hunger_UnendingHunger00.json"
-      },
-      {
-        "name": "Wrathful Devour",
-        "id": "9d493731be4f14e0",
-        "folder": "Dathu",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "heal, action",
-        "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Wrathful_Devour_9d493731be4f14e0.json"
-      },
-      {
-        "name": "Celebrant’s Revelry",
-        "id": "048665399fd955ba",
-        "folder": "Flambego",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Flambego_ff62d2f67d78231d/Celebrant_s_Reve_048665399fd955ba.json"
-      },
-      {
-        "name": "Dazzle",
-        "id": "814b324721255ffb",
-        "folder": "Glowblin",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Glowblin_c6d8dd705aa42d95/Dazzle_814b324721255ffb.json"
-      },
-      {
-        "name": "Emotional Spectrum",
-        "id": "7f47aaaae0fa1ccf",
-        "folder": "Glowblin",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "heal, bonus; 10 ft emanation; spends 1 use",
-        "file": "packs/_source/origins/Glowblin_c6d8dd705aa42d95/Emotional_Spectr_7f47aaaae0fa1ccf.json"
-      },
-      {
-        "name": "Green",
-        "id": "159f89e4bb9a89a8",
-        "folder": "Glowblin",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "regain"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/origins/Glowblin_c6d8dd705aa42d95/Green_159f89e4bb9a89a8.json"
-      },
-      {
-        "name": "Beam",
-        "id": "70de4a46b7a24c6d",
-        "folder": "Gorgonite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Beam_70de4a46b7a24c6d.json"
-      },
-      {
-        "name": "Gorgon’s Gaze",
-        "id": "c4a20f1cc457ab4f",
-        "folder": "Gorgonite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Gorgon_s_Gaze_c4a20f1cc457ab4f.json"
-      },
-      {
-        "name": "Hypnotic",
-        "id": "a38f851212551986",
-        "folder": "Gorgonite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Hypnotic_a38f851212551986.json"
-      },
-      {
-        "name": "Petrifying",
-        "id": "b24ac94265f62dd3",
-        "folder": "Gorgonite",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "saving throw"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Petrifying_b24ac94265f62dd3.json"
-      },
-      {
-        "name": "Toxin Resistant",
-        "id": "8a0d4db266b26233",
-        "folder": "Gorgonite",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance poison",
-        "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Toxin_Resistant_8a0d4db266b26233.json"
-      },
-      {
-        "name": "Navigator’s Heading",
-        "id": "40066f4d0deb4331",
-        "folder": "Greeble",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Greeble_7f355c9705004849/Navigator_s_Head_40066f4d0deb4331.json"
-      },
-      {
-        "name": "Segmented Biology",
-        "id": "c0c189ca603c7863",
-        "folder": "Greeble",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/origins/Greeble_7f355c9705004849/Segmented_Biolog_c0c189ca603c7863.json"
-      },
-      {
-        "name": "Squirm",
-        "id": "f2b8983a3f7c4aef",
-        "folder": "Greeble",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/origins/Greeble_7f355c9705004849/Squirm_f2b8983a3f7c4aef.json"
-      },
-      {
-        "name": "Harmonic Control",
-        "id": "d3fb8015fd1ce1cb",
-        "folder": "Human",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "heal, bonus",
-        "file": "packs/_source/origins/Human_3f7683c5f68b7818/Harmonic_Control_d3fb8015fd1ce1cb.json"
-      },
-      {
-        "name": "Indomitable Spirit",
-        "id": "4b4426fb11742062",
-        "folder": "Human",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/origins/Human_3f7683c5f68b7818/Indomitable_Spir_4b4426fb11742062.json"
-      },
-      {
-        "name": "Data Jump",
-        "id": "4ce22ffd507485c7",
-        "folder": "Isotron",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/origins/Isotron_14f85919875eca74/Data_Jump_4ce22ffd507485c7.json"
-      },
-      {
-        "name": "Surge Protection",
-        "id": "74949b8364f382ee",
-        "folder": "Isotron",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance lightning",
-        "file": "packs/_source/origins/Isotron_14f85919875eca74/Surge_Protection_74949b8364f382ee.json"
-      },
-      {
-        "name": "Final Form",
-        "id": "d35b43d3e790634c",
-        "folder": "Jenovan",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Jenovan_9f24cf056e5a2a73/Final_Form_d35b43d3e790634c.json"
-      },
-      {
-        "name": "Psionic Deflection",
-        "id": "5af30c885018059d",
-        "folder": "Jenovan",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "attack, reaction; spends 1 use",
-        "file": "packs/_source/origins/Jenovan_9f24cf056e5a2a73/Psionic_Deflecti_5af30c885018059d.json"
-      },
-      {
-        "name": "Ignore Pain",
-        "id": "4507848e1450410f",
-        "folder": "Jozza",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/origins/Jozza_eeff361a8ea3af32/Ignore_Pain_4507848e1450410f.json"
-      },
-      {
-        "name": "Violent Delight",
-        "id": "474d0331cb5a73ba",
-        "folder": "Jozza",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "damage"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Jozza_eeff361a8ea3af32/Violent_Delight_474d0331cb5a73ba.json"
-      },
-      {
-        "name": "Bite",
-        "id": "4f2678e8eb4fa821",
-        "folder": "Laika",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Laika_17a6c2b4e7b47908/Bite_4f2678e8eb4fa821.json"
-      },
-      {
-        "name": "Guardian Lineage",
-        "id": "GuardianLineage0",
-        "folder": "Laika",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Laika_17a6c2b4e7b47908/Guardian_Lineage_GuardianLineage0.json"
-      },
-      {
-        "name": "Laika Lineage",
-        "id": "85fa9364dfee95f7",
-        "folder": "Laika",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "heal, reaction; spends 1 use",
-        "file": "packs/_source/origins/Laika_17a6c2b4e7b47908/Laika_Lineage_85fa9364dfee95f7.json"
-      },
-      {
-        "name": "Cratering Jump",
-        "id": "9b1b920186f2b276",
-        "folder": "Marsoom",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "save, bonus; 10 ft emanation; spends 1 use",
-        "file": "packs/_source/origins/Marsoom_ed5a7ad34eec5809/Cratering_Jump_9b1b920186f2b276.json"
-      },
-      {
-        "name": "Herd Instinct",
-        "id": "3e567d8b37bf0fb5",
-        "folder": "Marsoom",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Marsoom_ed5a7ad34eec5809/Herd_Instinct_3e567d8b37bf0fb5.json"
-      },
-      {
-        "name": "Mighty Horns",
-        "id": "c990bbd533c0f1ab",
-        "folder": "Marsoom",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Marsoom_ed5a7ad34eec5809/Mighty_Horns_c990bbd533c0f1ab.json"
-      },
-      {
-        "name": "Split-Second Warning",
-        "id": "3c4b186f5afa46fa",
-        "folder": "Marsoom",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/origins/Marsoom_ed5a7ad34eec5809/Split_Second_War_3c4b186f5afa46fa.json"
-      },
-      {
-        "name": "Honkweave",
-        "id": "Honkweave0000000",
-        "folder": "Motlien",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Honkweave_Honkweave0000000.json"
-      },
-      {
-        "name": "Laugh It Off",
-        "id": "LaughItOff000000",
-        "folder": "Motlien",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Laugh_It_Off_LaughItOff000000.json"
-      },
-      {
-        "name": "Motley Tricks",
-        "id": "9902285515e65535",
-        "folder": "Motlien",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Motley_Tricks_9902285515e65535.json"
-      },
-      {
         "name": "Path of Thrill",
         "id": "c9467124610ddae7",
         "folder": "Motlien",
@@ -1676,303 +751,6 @@
         "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Path_of_Thrill_c9467124610ddae7.json"
       },
       {
-        "name": "Toon Force",
-        "id": "d93d6aa70e0d497a",
-        "folder": "Motlien",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Toon_Force_d93d6aa70e0d497a.json"
-      },
-      {
-        "name": "Twisted Mind",
-        "id": "36a6f20cb061d495",
-        "folder": "Motlien",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance psychic",
-        "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Twisted_Mind_36a6f20cb061d495.json"
-      },
-      {
-        "name": "Camouflage",
-        "id": "52a1f21301dfca1c",
-        "folder": "Murexian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "attack, bonus",
-        "file": "packs/_source/origins/Murexian_ffd845d936431328/Camouflage_52a1f21301dfca1c.json"
-      },
-      {
-        "name": "Carapace",
-        "id": "8edab88e02f73ac5",
-        "folder": "Murexian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/origins/Murexian_ffd845d936431328/Carapace_8edab88e02f73ac5.json"
-      },
-      {
-        "name": "Cold Resistance",
-        "id": "27ffa047c53a8d03",
-        "folder": "Murexian",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance cold",
-        "file": "packs/_source/origins/Murexian_ffd845d936431328/Cold_Resistance_27ffa047c53a8d03.json"
-      },
-      {
-        "name": "Spines",
-        "id": "9064efd532112e51",
-        "folder": "Murexian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "damage, reaction",
-        "file": "packs/_source/origins/Murexian_ffd845d936431328/Spines_9064efd532112e51.json"
-      },
-      {
-        "name": "Touch of Karkosa",
-        "id": "fed7ef4116c102b3",
-        "folder": "Murexian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/origins/Murexian_ffd845d936431328/Touch_of_Karkosa_fed7ef4116c102b3.json"
-      },
-      {
-        "name": "Inventory Management",
-        "id": "a9ba3c246672489c",
-        "folder": "Navili",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, action",
-        "file": "packs/_source/origins/Navili_0e09fd4299b99dfb/Inventory_Manage_a9ba3c246672489c.json"
-      },
-      {
-        "name": "Virtue of the Sages",
-        "id": "d100e5eb731105b0",
-        "folder": "Navili",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Navili_0e09fd4299b99dfb/Virtue_of_the_Sa_d100e5eb731105b0.json"
-      },
-      {
-        "name": "Gourmand of Variety",
-        "id": "eed5e9ae61047abf",
-        "folder": "Nematoan",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/origins/Nematoan_7a4d559e6895f28a/Gourmand_of_Vari_eed5e9ae61047abf.json"
-      },
-      {
-        "name": "Magic in the Meal",
-        "id": "2dcd3544f021c2c9",
-        "folder": "Nematoan",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Nematoan_7a4d559e6895f28a/Magic_in_the_Mea_2dcd3544f021c2c9.json"
-      },
-      {
-        "name": "Tongue Lash",
-        "id": "069c042bd811723b",
-        "folder": "Nematoan",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/origins/Nematoan_7a4d559e6895f28a/Tongue_Lash_069c042bd811723b.json"
-      },
-      {
-        "name": "Breath Weapon",
-        "id": "37a5a058d473f172",
-        "folder": "Nilari",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain",
-          "cone"
-        ],
-        "suggested": "save, action; 15 ft cone; spends 1 use",
-        "file": "packs/_source/origins/Nilari_0aab7e37c871f690/Breath_Weapon_37a5a058d473f172.json"
-      },
-      {
-        "name": "Void Acclimation",
-        "id": "4988670016d82a2d",
-        "folder": "Nilari",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance necrotic",
-        "file": "packs/_source/origins/Nilari_0aab7e37c871f690/Void_Acclimation_4988670016d82a2d.json"
-      },
-      {
-        "name": "Wyrmhole Slip",
-        "id": "9204ba231b5c3264",
-        "folder": "Nilari",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Nilari_0aab7e37c871f690/Wyrmhole_Slip_9204ba231b5c3264.json"
-      },
-      {
-        "name": "Metal Shaper",
-        "id": "ca8e9b9f28bbbfcd",
-        "folder": "Oculok",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, bonus; 5 ft cube; spends 1 use",
-        "file": "packs/_source/origins/Oculok_573faa726bccabc9/Metal_Shaper_ca8e9b9f28bbbfcd.json"
-      },
-      {
-        "name": "Stonebreaking Tail",
-        "id": "ff839977eb2c7b24",
-        "folder": "Oculok",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Oculok_573faa726bccabc9/Stonebreaking_Ta_ff839977eb2c7b24.json"
-      },
-      {
-        "name": "Tunnel Vision",
-        "id": "7b33c037de5c96b1",
-        "folder": "Oculok",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Oculok_573faa726bccabc9/Tunnel_Vision_7b33c037de5c96b1.json"
-      },
-      {
-        "name": "Acid Resistance",
-        "id": "b85a131e764e0db5",
-        "folder": "Oozoid",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance acid",
-        "file": "packs/_source/origins/Oozoid_326de1084a2e73fa/Acid_Resistance_b85a131e764e0db5.json"
-      },
-      {
         "name": "Elastic Lunge",
         "id": "3d7c69d1f94a5e6f",
         "folder": "Oozoid",
@@ -1985,288 +763,6 @@
         ],
         "suggested": "Read the text: passive (Active Effect) or an activity",
         "file": "packs/_source/origins/Oozoid_326de1084a2e73fa/Elastic_Lunge_3d7c69d1f94a5e6f.json"
-      },
-      {
-        "name": "Malleable Reach",
-        "id": "f03e1a69fa610cf6",
-        "folder": "Oozoid",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Oozoid_326de1084a2e73fa/Malleable_Reach_f03e1a69fa610cf6.json"
-      },
-      {
-        "name": "Reconstitution",
-        "id": "e6f6e1e11b7d279a",
-        "folder": "Oozoid",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "heal, action",
-        "file": "packs/_source/origins/Oozoid_326de1084a2e73fa/Reconstitution_e6f6e1e11b7d279a.json"
-      },
-      {
-        "name": "Cactus Spines",
-        "id": "c5697edce78226bd",
-        "folder": "Pakku",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Pakku_ef9493178e411f81/Cactus_Spines_c5697edce78226bd.json"
-      },
-      {
-        "name": "Dissolving Enzymes",
-        "id": "ebfe3e0d4647c330",
-        "folder": "Pakku",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "damage, special; spends 1 use",
-        "file": "packs/_source/origins/Pakku_ef9493178e411f81/Dissolving_Enzym_ebfe3e0d4647c330.json"
-      },
-      {
-        "name": "Fibrous Body",
-        "id": "780e7619cf441b74",
-        "folder": "Pakku",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance acid",
-        "file": "packs/_source/origins/Pakku_ef9493178e411f81/Fibrous_Body_780e7619cf441b74.json"
-      },
-      {
-        "name": "Photosynthesis",
-        "id": "83645c64f2eabda5",
-        "folder": "Pakku",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/origins/Pakku_ef9493178e411f81/Photosynthesis_83645c64f2eabda5.json"
-      },
-      {
-        "name": "Prickly Skin",
-        "id": "ea0f698dbeff5d98",
-        "folder": "Pakku",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Pakku_ef9493178e411f81/Prickly_Skin_ea0f698dbeff5d98.json"
-      },
-      {
-        "name": "Dealer’s Favor",
-        "id": "48dbe77021486776",
-        "folder": "Poggle",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/origins/Poggle_cde5787844f1919a/Dealer_s_Favor_48dbe77021486776.json"
-      },
-      {
-        "name": "Storm Magic",
-        "id": "81ae996b9fcd3dab",
-        "folder": "Raizo",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Raizo_3edc6deb221f3aeb/Storm_Magic_81ae996b9fcd3dab.json"
-      },
-      {
-        "name": "Tempest Resistance",
-        "id": "c5a0d40a47d0c0e8",
-        "folder": "Raizo",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance lightning",
-        "file": "packs/_source/origins/Raizo_3edc6deb221f3aeb/Tempest_Resistan_c5a0d40a47d0c0e8.json"
-      },
-      {
-        "name": "Unleash the Storm",
-        "id": "261128b7c3f67298",
-        "folder": "Raizo",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, bonus; 10 ft emanation; spends 1 use",
-        "file": "packs/_source/origins/Raizo_3edc6deb221f3aeb/Unleash_the_Stor_261128b7c3f67298.json"
-      },
-      {
-        "name": "Wrathful Resilience",
-        "id": "7f1498503fd6e4ee",
-        "folder": "Raizo",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "saving throw"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Raizo_3edc6deb221f3aeb/Wrathful_Resilie_7f1498503fd6e4ee.json"
-      },
-      {
-        "name": "Claws",
-        "id": "41fb91ee788aa4fb",
-        "folder": "Rangor",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Rangor_58a6f60fc3b008f7/Claws_41fb91ee788aa4fb.json"
-      },
-      {
-        "name": "Momentum",
-        "id": "cd32ba508a25db0a",
-        "folder": "Rangor",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Rangor_58a6f60fc3b008f7/Momentum_cd32ba508a25db0a.json"
-      },
-      {
-        "name": "Unstoppable Force",
-        "id": "079d7d73aaedd45a",
-        "folder": "Rangor",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Rangor_58a6f60fc3b008f7/Unstoppable_Forc_079d7d73aaedd45a.json"
-      },
-      {
-        "name": "Deepfin Lineage",
-        "id": "DeepfinLineage00",
-        "folder": "Saurian",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance cold",
-        "file": "packs/_source/origins/Saurian_7237c1be024f840e/Deepfin_Lineage_DeepfinLineage00.json"
-      },
-      {
-        "name": "Harmonious Conduit",
-        "id": "956b7315b19ea859",
-        "folder": "Saurian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "heal, action; spends 1 use",
-        "file": "packs/_source/origins/Saurian_7237c1be024f840e/Harmonious_Condu_956b7315b19ea859.json"
-      },
-      {
-        "name": "Natural Weapon",
-        "id": "d5252010d902d9bc",
-        "folder": "Saurian",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Saurian_7237c1be024f840e/Natural_Weapon_d5252010d902d9bc.json"
       },
       {
         "name": "Saurian Lineage",
@@ -2287,225 +783,6 @@
         "file": "packs/_source/origins/Saurian_7237c1be024f840e/Saurian_Lineage_603731dad35cc558.json"
       },
       {
-        "name": "Sharptooth Lineage",
-        "id": "SharptoothLineag",
-        "folder": "Saurian",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "heal, bonus; spends 1 use",
-        "file": "packs/_source/origins/Saurian_7237c1be024f840e/Sharptooth_Linea_SharptoothLineag.json"
-      },
-      {
-        "name": "Carrion Eater",
-        "id": "44dd85f6388e0f1d",
-        "folder": "Skettik",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance poison",
-        "file": "packs/_source/origins/Skettik_7e5cfc4c124918fb/Carrion_Eater_44dd85f6388e0f1d.json"
-      },
-      {
-        "name": "Channeled Necrosis",
-        "id": "ae002df0a91f3878",
-        "folder": "Skettik",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Skettik_7e5cfc4c124918fb/Channeled_Necros_ae002df0a91f3878.json"
-      },
-      {
-        "name": "Necromantic Curse",
-        "id": "28cc626c2caf47d7",
-        "folder": "Skettik",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Skettik_7e5cfc4c124918fb/Necromantic_Curs_28cc626c2caf47d7.json"
-      },
-      {
-        "name": "Rotproof",
-        "id": "06ea40c6012a6901",
-        "folder": "Skettik",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance necrotic",
-        "file": "packs/_source/origins/Skettik_7e5cfc4c124918fb/Rotproof_06ea40c6012a6901.json"
-      },
-      {
-        "name": "Enduring Passion",
-        "id": "e799d4aeee11658d",
-        "folder": "Solari",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/origins/Solari_a8f068026ad5a308/Enduring_Passion_e799d4aeee11658d.json"
-      },
-      {
-        "name": "Lightbringer’s Glare",
-        "id": "e537e2df6e645e73",
-        "folder": "Solari",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, bonus; 15 ft emanation; spends 1 use",
-        "file": "packs/_source/origins/Solari_a8f068026ad5a308/Lightbringer_s_G_e537e2df6e645e73.json"
-      },
-      {
-        "name": "Phoenix Rising",
-        "id": "d767860255f0cce2",
-        "folder": "Solari",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "heal, special; spends 1 use",
-        "file": "packs/_source/origins/Solari_a8f068026ad5a308/Phoenix_Rising_d767860255f0cce2.json"
-      },
-      {
-        "name": "Solar Mettle",
-        "id": "6cd4721d6ce5ddde",
-        "folder": "Solari",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance radiant",
-        "file": "packs/_source/origins/Solari_a8f068026ad5a308/Solar_Mettle_6cd4721d6ce5ddde.json"
-      },
-      {
-        "name": "Crystalline Resilience",
-        "id": "e3e47dd8f36eea55",
-        "folder": "Tekal",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance poison",
-        "file": "packs/_source/origins/Tekal_22b7d30165bb6c96/Crystalline_Resi_e3e47dd8f36eea55.json"
-      },
-      {
-        "name": "Nature Affinity",
-        "id": "12aadf72402f7219",
-        "folder": "Tekal",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Tekal_22b7d30165bb6c96/Nature_Affinity_12aadf72402f7219.json"
-      },
-      {
-        "name": "Adaptive Plating",
-        "id": "AdaptivePlating0",
-        "folder": "Terminox",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "reaction",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Adaptive_Plating_AdaptivePlating0.json"
-      },
-      {
-        "name": "Collective Protocol",
-        "id": "CollectiveProtoc",
-        "folder": "Terminox",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Collective_Proto_CollectiveProtoc.json"
-      },
-      {
-        "name": "Conductive Frame",
-        "id": "13b3321b18ea77a3",
-        "folder": "Terminox",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance lightning",
-        "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Conductive_Frame_13b3321b18ea77a3.json"
-      },
-      {
         "name": "Path of Progress",
         "id": "9d938c2293a77a84",
         "folder": "Terminox",
@@ -2522,82 +799,6 @@
         ],
         "suggested": "utility, reaction; spends 1 use",
         "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Path_of_Progress_9d938c2293a77a84.json"
-      },
-      {
-        "name": "Relentless March",
-        "id": "9de284b66baf5573",
-        "folder": "Terminox",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "heal, action; spends 1 use",
-        "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Relentless_March_9de284b66baf5573.json"
-      },
-      {
-        "name": "Strength of Metal",
-        "id": "3292c094de05aaf1",
-        "folder": "Terminox",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance poison",
-        "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Strength_of_Meta_3292c094de05aaf1.json"
-      },
-      {
-        "name": "Distant Desire",
-        "id": "DistantDesire000",
-        "folder": "Varg",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Varg_696c017d3c72c2b6/Distant_Desire_DistantDesire000.json"
-      },
-      {
-        "name": "Drain Energy",
-        "id": "f3aeee8022cf5e30",
-        "folder": "Varg",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Varg_696c017d3c72c2b6/Drain_Energy_f3aeee8022cf5e30.json"
-      },
-      {
-        "name": "Hollow Flesh",
-        "id": "bf6c245b4e06b591",
-        "folder": "Varg",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance cold",
-        "file": "packs/_source/origins/Varg_696c017d3c72c2b6/Hollow_Flesh_bf6c245b4e06b591.json"
       },
       {
         "name": "Path of Entropy",
@@ -2630,210 +831,6 @@
         "file": "packs/_source/origins/Varg_696c017d3c72c2b6/The_Pit_Within_8b433c70beaae458.json"
       },
       {
-        "name": "Igneous Hide",
-        "id": "5c15683351f2fe58",
-        "folder": "Volcar",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance fire",
-        "file": "packs/_source/origins/Volcar_e038919690b27669/Igneous_Hide_5c15683351f2fe58.json"
-      },
-      {
-        "name": "Molten Form",
-        "id": "4eb4af9544986c5b",
-        "folder": "Volcar",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "once per",
-          "damage"
-        ],
-        "suggested": "damage, bonus; spends 1 use",
-        "file": "packs/_source/origins/Volcar_e038919690b27669/Molten_Form_4eb4af9544986c5b.json"
-      },
-      {
-        "name": "Solidified Obsidian",
-        "id": "e48b2ca0e1485308",
-        "folder": "Volcar",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/origins/Volcar_e038919690b27669/Solidified_Obsid_e48b2ca0e1485308.json"
-      },
-      {
-        "name": "Blizzard Cunning",
-        "id": "6be20ac417343f41",
-        "folder": "Yaungu",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Yaungu_068ad6acf07e9ad4/Blizzard_Cunning_6be20ac417343f41.json"
-      },
-      {
-        "name": "Frigid Resilience",
-        "id": "7a50659325449a81",
-        "folder": "Yaungu",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance cold",
-        "file": "packs/_source/origins/Yaungu_068ad6acf07e9ad4/Frigid_Resilienc_7a50659325449a81.json"
-      },
-      {
-        "name": "Frozen Soul",
-        "id": "92a77efcafc11040",
-        "folder": "Yaungu",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, action; 5 ft cube; spends 1 use",
-        "file": "packs/_source/origins/Yaungu_068ad6acf07e9ad4/Frozen_Soul_92a77efcafc11040.json"
-      },
-      {
-        "name": "Torpid Chill",
-        "id": "f47dcdaf9dcc7e53",
-        "folder": "Yaungu",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "damage, special; spends 1 use",
-        "file": "packs/_source/origins/Yaungu_068ad6acf07e9ad4/Torpid_Chill_f47dcdaf9dcc7e53.json"
-      },
-      {
-        "name": "Hypnagogic Droning",
-        "id": "88926bc17cdc2696",
-        "folder": "Yoggoth",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "save, bonus; 20 ft emanation; spends 1 use",
-        "file": "packs/_source/origins/Yoggoth_c770904c3d39bc12/Hypnagogic_Droni_88926bc17cdc2696.json"
-      },
-      {
-        "name": "Desert Adaptation",
-        "id": "f4cf89617a76c16e",
-        "folder": "Zamani",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance fire",
-        "file": "packs/_source/origins/Zamani_e1f95ac6b64b36a8/Desert_Adaptatio_f4cf89617a76c16e.json"
-      },
-      {
-        "name": "Reversion",
-        "id": "09e1bf98f8097032",
-        "folder": "Zamani",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/origins/Zamani_e1f95ac6b64b36a8/Reversion_09e1bf98f8097032.json"
-      },
-      {
-        "name": "Timing Is Everything",
-        "id": "TimingIsEverythi",
-        "folder": "Zamani",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/origins/Zamani_e1f95ac6b64b36a8/Timing_Is_Everyt_TimingIsEverythi.json"
-      },
-      {
-        "name": "Children of the Skies",
-        "id": "0502995f9b9049f9",
-        "folder": "Zephursa",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Zephursa_90096494a7c3b305/Children_of_the_0502995f9b9049f9.json"
-      },
-      {
-        "name": "Cloud Puff",
-        "id": "5099ae7de9562ad1",
-        "folder": "Zephursa",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/origins/Zephursa_90096494a7c3b305/Cloud_Puff_5099ae7de9562ad1.json"
-      },
-      {
         "name": "Gentle Descent",
         "id": "e270bf45921776cc",
         "folder": "Zephursa",
@@ -2846,102 +843,6 @@
         ],
         "suggested": "Read the text: passive (Active Effect) or an activity",
         "file": "packs/_source/origins/Zephursa_90096494a7c3b305/Gentle_Descent_e270bf45921776cc.json"
-      },
-      {
-        "name": "Soothing Stare",
-        "id": "1e66c226c42c5b13",
-        "folder": "Zephursa",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, action; spends 1 use",
-        "file": "packs/_source/origins/Zephursa_90096494a7c3b305/Soothing_Stare_1e66c226c42c5b13.json"
-      },
-      {
-        "name": "Alien Mind",
-        "id": "8d19c792cd89d518",
-        "folder": "Zeticulan",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance psychic",
-        "file": "packs/_source/origins/Zeticulan_2e2e8850e864f802/Alien_Mind_8d19c792cd89d518.json"
-      },
-      {
-        "name": "Repulsion Field",
-        "id": "c8458bcc860ba4ec",
-        "folder": "Zeticulan",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, bonus; 15 ft emanation; spends 1 use",
-        "file": "packs/_source/origins/Zeticulan_2e2e8850e864f802/Repulsion_Field_c8458bcc860ba4ec.json"
-      },
-      {
-        "name": "Telepathic",
-        "id": "d6aac37656288e6a",
-        "folder": "Zeticulan",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/origins/Zeticulan_2e2e8850e864f802/Telepathic_d6aac37656288e6a.json"
-      },
-      {
-        "name": "Scything Claws",
-        "id": "6c789e992ec8a364",
-        "folder": "Zorbrak",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/origins/Zorbrak_627a316557759baa/Scything_Claws_6c789e992ec8a364.json"
-      },
-      {
-        "name": "Wraithform",
-        "id": "da59c3051a349b0e",
-        "folder": "Zorbrak",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/origins/Zorbrak_627a316557759baa/Wraithform_da59c3051a349b0e.json"
       }
     ]
   },
@@ -22770,8 +20671,32 @@
       "subtype": "race",
       "folder": "Aetheron",
       "file": "packs/_source/origins/Aetheron_a4aec6a8691a09ff/Unyielding_Densi_02269071192db56d.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspUnyielding01",
+          "type": "utility",
+          "name": "Unyielding Density",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspDensityStr01",
+          "type": "damage",
+          "name": "Density Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -22779,10 +20704,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -22824,14 +20747,12 @@
       "file": "packs/_source/origins/Amanite_d9c8674e37e5ad7b/Fungal_Resistanc_4db7208fa56e7d7c.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance acid"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -22857,16 +20778,43 @@
       "folder": "Amanite",
       "file": "packs/_source/origins/Amanite_d9c8674e37e5ad7b/Spore_Casting_0909adeb0a5c68c1.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspAcidSplash01",
+          "type": "cast",
+          "name": "Acid Splash",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspJump01000000",
+          "type": "cast",
+          "name": "Jump",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspEnlargeRed01",
+          "type": "cast",
+          "name": "Enlarge/Reduce",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -22876,18 +20824,32 @@
       "subtype": "race",
       "folder": "Amanite",
       "file": "packs/_source/origins/Amanite_d9c8674e37e5ad7b/Spore_Puff_54a381bc78d8e2d3.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspSporePuff010",
+          "type": "utility",
+          "name": "Spore Puff",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -22944,17 +20906,31 @@
       "subtype": "race",
       "folder": "Anitron",
       "file": "packs/_source/origins/Anitron_07d93a5a69098c0b/Diplomacy_8231ecbe7281b005.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspComprehend01",
+          "type": "cast",
+          "name": "Comprehend Languages",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -22965,16 +20941,31 @@
       "folder": "Anitron",
       "file": "packs/_source/origins/Anitron_07d93a5a69098c0b/Integrated_Tech_bf37da1cf31f1d4d.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspDeployItem01",
+          "type": "utility",
+          "name": "Deploy Item",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspStowItem0100",
+          "type": "utility",
+          "name": "Stow Item",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23003,14 +20994,12 @@
       "file": "packs/_source/origins/Anitron_07d93a5a69098c0b/Robotic_Resilien_41462df9f77db372.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance poison"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23021,15 +21010,22 @@
       "folder": "Anitron",
       "file": "packs/_source/origins/Anitron_07d93a5a69098c0b/Technical_66795bffd64d627a.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspMending01000",
+          "type": "cast",
+          "name": "Mending",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23086,14 +21082,12 @@
       "file": "packs/_source/origins/Benthos_917940e84a893b10/Born_of_the_Deep_38da8527e8015840.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance necrotic"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23103,17 +21097,31 @@
       "subtype": "race",
       "folder": "Benthos",
       "file": "packs/_source/origins/Benthos_917940e84a893b10/Dark_Matter_Craf_96744c4eec4daf5b.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspDarkMatter01",
+          "type": "utility",
+          "name": "Dark Matter Crafting",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23139,7 +21147,36 @@
       "folder": "Benthos",
       "file": "packs/_source/origins/Benthos_917940e84a893b10/Lure_of_the_Deep_21f3f09929e2f900.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspDimness01000",
+          "type": "cast",
+          "name": "Dimness",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspDissonantW01",
+          "type": "cast",
+          "name": "Dissonant Whispers",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspWeb010000000",
+          "type": "cast",
+          "name": "Web",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -23147,10 +21184,8 @@
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23161,16 +21196,23 @@
       "folder": "Benthos",
       "file": "packs/_source/origins/Benthos_917940e84a893b10/One_with_Shadows_28670c8ec77f6ba9.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspHide01000000",
+          "type": "check",
+          "name": "Hide",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23181,17 +21223,24 @@
       "folder": "Benthos",
       "file": "packs/_source/origins/Benthos_917940e84a893b10/Swarming_Shoal_194214da24bbcf2b.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspSwarmingSh01",
+          "type": "damage",
+          "name": "Swarming Shoal",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "once per",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23241,17 +21290,32 @@
       "folder": "Bitling",
       "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Checkpoint_670d13f05cce2d88.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspCreateChec01",
+          "type": "utility",
+          "name": "Create Checkpoint",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspTeleportto01",
+          "type": "utility",
+          "name": "Teleport to Checkpoint",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23261,17 +21325,51 @@
       "subtype": "race",
       "folder": "Bitling",
       "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Collectible_Drop_11a6c075af5d6a88.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspLuckyToken01",
+          "type": "utility",
+          "name": "Lucky Token",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspExpendaTok01",
+          "type": "utility",
+          "name": "Expend a Token",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspCollectaTo01",
+          "type": "utility",
+          "name": "Collect a Token",
+          "activation": "special",
+          "spends": [
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23281,17 +21379,31 @@
       "subtype": "race",
       "folder": "Bitling",
       "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Respawn_b5ebdddaa2a120f5.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspRespawn01000",
+          "type": "utility",
+          "name": "Respawn",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23302,17 +21414,24 @@
       "folder": "Bitling",
       "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Soaring_Soaring000000000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspGiveFlight01",
+          "type": "utility",
+          "name": "Give Flight",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23323,18 +21442,25 @@
       "folder": "Bitling",
       "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Strong_Strong0000000000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspStrongPush01",
+          "type": "utility",
+          "name": "Strong Push",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "once per",
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23345,18 +21471,25 @@
       "folder": "Bitling",
       "file": "packs/_source/origins/Bitling_8761a80fc69f5b8c/Swift_Swift00000000000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspSwiftDash010",
+          "type": "utility",
+          "name": "Swift Dash",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23478,16 +21611,23 @@
       "folder": "Cygnian",
       "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Beacon_Beacon0000000000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspBeaconRero01",
+          "type": "utility",
+          "name": "Beacon Reroll",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23574,8 +21714,32 @@
       "subtype": "race",
       "folder": "Cygnian",
       "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Glory_of_Agathos_5d668996b1324c6e.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspGloryofAga01",
+          "type": "utility",
+          "name": "Glory of Agathos",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspGloryofAga02",
+          "type": "utility",
+          "name": "Glory of Agathos (Heroic Inspiration)",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -23585,10 +21749,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23599,17 +21761,24 @@
       "folder": "Cygnian",
       "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Made_of_Stars_ccacd64aa59b4c4d.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspMadeofStar01",
+          "type": "damage",
+          "name": "Made of Stars",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "reaction",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23620,17 +21789,32 @@
       "folder": "Cygnian",
       "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Starfall_cb41c5b4ae86d2af.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspSlowFall0100",
+          "type": "utility",
+          "name": "Slow Fall",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspCometFall010",
+          "type": "damage",
+          "name": "Comet Fall",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23641,17 +21825,24 @@
       "folder": "Cygnian",
       "file": "packs/_source/origins/Cygnian_e66c312b38e9090f/Tower_Tower00000000000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspTower0100000",
+          "type": "utility",
+          "name": "Tower",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23661,8 +21852,32 @@
       "subtype": "race",
       "folder": "Dathu",
       "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Acid_Spray_9c7b96b48f312e01.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspAcidSplash02",
+          "type": "cast",
+          "name": "Acid Splash",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspAcidSprayB01",
+          "type": "cast",
+          "name": "Acid Spray (Bonus Action Line)",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -23670,10 +21885,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; 30 ft line; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23700,14 +21913,12 @@
       "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Corrosive_Blood_6e8b2cac25e2448f.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance acid"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23771,16 +21982,31 @@
       "folder": "Dathu",
       "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Swarm_Survival_SwarmSurvival000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspFormHiveMi01",
+          "type": "utility",
+          "name": "Form Hive Mind",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspShareWrath01",
+          "type": "utility",
+          "name": "Share Wrathful Devour",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23791,18 +22017,27 @@
       "folder": "Dathu",
       "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Unending_Hunger_UnendingHunger00.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspWrathfulDe01",
+          "type": "heal",
+          "name": "Wrathful Devour (Bonus Action)",
+          "activation": "bonus",
+          "spends": [
+            "hitDice:smallestx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23813,7 +22048,18 @@
       "folder": "Dathu",
       "file": "packs/_source/origins/Dathu_f1a9d7cc242e9516/Wrathful_Devour_9d493731be4f14e0.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspWrathfulDe02",
+          "type": "heal",
+          "name": "Wrathful Devour",
+          "activation": "action",
+          "spends": [
+            "hitDice:smallestx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -23821,10 +22067,8 @@
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23835,16 +22079,43 @@
       "folder": "Flambego",
       "file": "packs/_source/origins/Flambego_ff62d2f67d78231d/Celebrant_s_Reve_048665399fd955ba.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspBefriend0100",
+          "type": "cast",
+          "name": "Befriend",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspHeroism01000",
+          "type": "cast",
+          "name": "Heroism",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspLesserRest01",
+          "type": "cast",
+          "name": "Lesser Restoration",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23919,16 +22190,43 @@
       "folder": "Glowblin",
       "file": "packs/_source/origins/Glowblin_c6d8dd705aa42d95/Dazzle_814b324721255ffb.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspDancingLig01",
+          "type": "cast",
+          "name": "Dancing Lights",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspColorSpray01",
+          "type": "cast",
+          "name": "Color Spray",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspCalmEmotio01",
+          "type": "cast",
+          "name": "Calm Emotions",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23938,9 +22236,65 @@
       "subtype": "race",
       "folder": "Glowblin",
       "file": "packs/_source/origins/Glowblin_c6d8dd705aa42d95/Emotional_Spectr_7f47aaaae0fa1ccf.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspBlueorTeal01",
+          "type": "utility",
+          "name": "Blue or Teal Light",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspGreenLight01",
+          "type": "utility",
+          "name": "Green Light",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspOrangeLigh01",
+          "type": "utility",
+          "name": "Orange Light",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspPinkorPurp01",
+          "type": "utility",
+          "name": "Pink or Purple Light",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspYellowLigh01",
+          "type": "utility",
+          "name": "Yellow Light",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "action",
         "bonus action",
@@ -23948,10 +22302,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, bonus; 10 ft emanation; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -23977,15 +22329,22 @@
       "folder": "Glowblin",
       "file": "packs/_source/origins/Glowblin_c6d8dd705aa42d95/Green_159f89e4bb9a89a8.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspGreenLight02",
+          "type": "heal",
+          "name": "Green Light Bonus",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24041,16 +22400,23 @@
       "folder": "Gorgonite",
       "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Beam_70de4a46b7a24c6d.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspBeam01000000",
+          "type": "save",
+          "name": "Beam",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24075,8 +22441,24 @@
       "subtype": "race",
       "folder": "Gorgonite",
       "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Gorgon_s_Gaze_c4a20f1cc457ab4f.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspGorgonsGaz01",
+          "type": "utility",
+          "name": "Gorgon's Gaze",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -24084,10 +22466,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24113,16 +22493,23 @@
       "folder": "Gorgonite",
       "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Hypnotic_a38f851212551986.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspHypnotic0100",
+          "type": "save",
+          "name": "Hypnotic",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24148,15 +22535,22 @@
       "folder": "Gorgonite",
       "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Petrifying_b24ac94265f62dd3.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspPetrifying01",
+          "type": "save",
+          "name": "Petrifying",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24168,14 +22562,12 @@
       "file": "packs/_source/origins/Gorgonite_4c2280ea11fc0cd9/Toxin_Resistant_8a0d4db266b26233.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance poison"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24230,17 +22622,31 @@
       "subtype": "race",
       "folder": "Greeble",
       "file": "packs/_source/origins/Greeble_7f355c9705004849/Navigator_s_Head_40066f4d0deb4331.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspAugury010000",
+          "type": "cast",
+          "name": "Augury",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24250,17 +22656,31 @@
       "subtype": "race",
       "folder": "Greeble",
       "file": "packs/_source/origins/Greeble_7f355c9705004849/Segmented_Biolog_c0c189ca603c7863.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspSegmentedB01",
+          "type": "utility",
+          "name": "Segmented Biology",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24271,17 +22691,26 @@
       "folder": "Greeble",
       "file": "packs/_source/origins/Greeble_7f355c9705004849/Squirm_f2b8983a3f7c4aef.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspSquirm010000",
+          "type": "utility",
+          "name": "Squirm",
+          "activation": "reaction",
+          "spends": [
+            "hitDice:smallestx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "reaction",
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24308,8 +22737,24 @@
       "subtype": "race",
       "folder": "Human",
       "file": "packs/_source/origins/Human_3f7683c5f68b7818/Harmonic_Control_d3fb8015fd1ce1cb.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspHarmonicCo01",
+          "type": "heal",
+          "name": "Harmonic Control",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -24317,10 +22762,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24330,17 +22773,31 @@
       "subtype": "race",
       "folder": "Human",
       "file": "packs/_source/origins/Human_3f7683c5f68b7818/Indomitable_Spir_4b4426fb11742062.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspIndomitabl01",
+          "type": "utility",
+          "name": "Indomitable Spirit",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24395,18 +22852,40 @@
       "subtype": "race",
       "folder": "Isotron",
       "file": "packs/_source/origins/Isotron_14f85919875eca74/Data_Jump_4ce22ffd507485c7.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspMistyStep010",
+          "type": "cast",
+          "name": "Misty Step",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspMistyStepC01",
+          "type": "cast",
+          "name": "Misty Step (Connection)",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24480,14 +22959,12 @@
       "file": "packs/_source/origins/Isotron_14f85919875eca74/Surge_Protection_74949b8364f382ee.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance lightning"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24512,19 +22989,33 @@
       "subtype": "race",
       "folder": "Jenovan",
       "file": "packs/_source/origins/Jenovan_9f24cf056e5a2a73/Final_Form_d35b43d3e790634c.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspFinalForm010",
+          "type": "utility",
+          "name": "Final Form",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24549,8 +23040,32 @@
       "subtype": "race",
       "folder": "Jenovan",
       "file": "packs/_source/origins/Jenovan_9f24cf056e5a2a73/Psionic_Deflecti_5af30c885018059d.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspPsionicDef01",
+          "type": "utility",
+          "name": "Psionic Deflection",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspDeflection01",
+          "type": "damage",
+          "name": "Deflection Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -24558,10 +23073,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "attack, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24649,7 +23162,18 @@
       "folder": "Jozza",
       "file": "packs/_source/origins/Jozza_eeff361a8ea3af32/Ignore_Pain_4507848e1450410f.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspIgnorePain01",
+          "type": "utility",
+          "name": "Ignore Pain",
+          "activation": "reaction",
+          "spends": [
+            "hitDice:smallestx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -24657,10 +23181,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24686,17 +23208,24 @@
       "folder": "Jozza",
       "file": "packs/_source/origins/Jozza_eeff361a8ea3af32/Violent_Delight_474d0331cb5a73ba.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspViolentDel01",
+          "type": "damage",
+          "name": "Violent Delight",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "once per",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24707,16 +23236,31 @@
       "folder": "Laika",
       "file": "packs/_source/origins/Laika_17a6c2b4e7b47908/Bite_4f2678e8eb4fa821.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspBiteStreng01",
+          "type": "attack",
+          "name": "Bite (Strength)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspBiteDexter01",
+          "type": "attack",
+          "name": "Bite (Dexterity)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24742,15 +23286,30 @@
       "folder": "Laika",
       "file": "packs/_source/origins/Laika_17a6c2b4e7b47908/Guardian_Lineage_GuardianLineage0.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspGuardianIn01",
+          "type": "utility",
+          "name": "Guardian Instinct",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspPackMinded01",
+          "type": "utility",
+          "name": "Pack Minded (Guardian)",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24790,8 +23349,24 @@
       "subtype": "race",
       "folder": "Laika",
       "file": "packs/_source/origins/Laika_17a6c2b4e7b47908/Laika_Lineage_85fa9364dfee95f7.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspPackMinded02",
+          "type": "utility",
+          "name": "Pack Minded",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -24799,10 +23374,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24827,8 +23400,24 @@
       "subtype": "race",
       "folder": "Marsoom",
       "file": "packs/_source/origins/Marsoom_ed5a7ad34eec5809/Cratering_Jump_9b1b920186f2b276.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspCrateringJ01",
+          "type": "save",
+          "name": "Cratering Jump",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -24838,10 +23427,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus; 10 ft emanation; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24869,16 +23456,23 @@
       "folder": "Marsoom",
       "file": "packs/_source/origins/Marsoom_ed5a7ad34eec5809/Herd_Instinct_3e567d8b37bf0fb5.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspHerdInstin01",
+          "type": "damage",
+          "name": "Herd Instinct",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24904,16 +23498,23 @@
       "folder": "Marsoom",
       "file": "packs/_source/origins/Marsoom_ed5a7ad34eec5809/Mighty_Horns_c990bbd533c0f1ab.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspHorns0100000",
+          "type": "attack",
+          "name": "Horns",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24923,18 +23524,32 @@
       "subtype": "race",
       "folder": "Marsoom",
       "file": "packs/_source/origins/Marsoom_ed5a7ad34eec5809/Split_Second_War_3c4b186f5afa46fa.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspSplitSecon01",
+          "type": "utility",
+          "name": "Split-Second Warning",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24959,19 +23574,33 @@
       "subtype": "race",
       "folder": "Motlien",
       "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Honkweave_Honkweave0000000.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspHonkweave010",
+          "type": "utility",
+          "name": "Honkweave",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -24982,16 +23611,31 @@
       "folder": "Motlien",
       "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Laugh_It_Off_LaughItOff000000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspToonForceA01",
+          "type": "utility",
+          "name": "Toon Force (Ally)",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspLaughItOff01",
+          "type": "save",
+          "name": "Laugh It Off",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25002,16 +23646,51 @@
       "folder": "Motlien",
       "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Motley_Tricks_9902285515e65535.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspMinorIllus01",
+          "type": "cast",
+          "name": "Minor Illusion",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspViciousMoc01",
+          "type": "cast",
+          "name": "Vicious Mockery",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspHideousLau01",
+          "type": "cast",
+          "name": "Hideous Laughter",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspSuggestion01",
+          "type": "cast",
+          "name": "Suggestion",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25059,18 +23738,32 @@
       "subtype": "race",
       "folder": "Motlien",
       "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Toon_Force_d93d6aa70e0d497a.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspToonForce010",
+          "type": "utility",
+          "name": "Toon Force",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25082,14 +23775,12 @@
       "file": "packs/_source/origins/Motlien_eb64c3074ed6b236/Twisted_Mind_36a6f20cb061d495.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance psychic"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25117,18 +23808,25 @@
       "folder": "Murexian",
       "file": "packs/_source/origins/Murexian_ffd845d936431328/Camouflage_52a1f21301dfca1c.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspCamouflage01",
+          "type": "utility",
+          "name": "Camouflage",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "attack, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25139,16 +23837,23 @@
       "folder": "Murexian",
       "file": "packs/_source/origins/Murexian_ffd845d936431328/Carapace_8edab88e02f73ac5.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspCarapace0100",
+          "type": "utility",
+          "name": "Carapace",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25175,14 +23880,12 @@
       "file": "packs/_source/origins/Murexian_ffd845d936431328/Cold_Resistance_27ffa047c53a8d03.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance cold"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25253,17 +23956,24 @@
       "folder": "Murexian",
       "file": "packs/_source/origins/Murexian_ffd845d936431328/Spines_9064efd532112e51.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspSpines010000",
+          "type": "damage",
+          "name": "Spines",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "reaction",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25273,17 +23983,31 @@
       "subtype": "race",
       "folder": "Murexian",
       "file": "packs/_source/origins/Murexian_ffd845d936431328/Touch_of_Karkosa_fed7ef4116c102b3.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspTouchofKar01",
+          "type": "utility",
+          "name": "Touch of Karkosa",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25309,16 +24033,31 @@
       "folder": "Navili",
       "file": "packs/_source/origins/Navili_0e09fd4299b99dfb/Inventory_Manage_a9ba3c246672489c.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspDigitizeIt01",
+          "type": "utility",
+          "name": "Digitize Item",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspRetrieveIt01",
+          "type": "utility",
+          "name": "Retrieve Item",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25359,16 +24098,99 @@
       "folder": "Navili",
       "file": "packs/_source/origins/Navili_0e09fd4299b99dfb/Virtue_of_the_Sa_d100e5eb731105b0.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspClarityMes01",
+          "type": "cast",
+          "name": "Clarity: Message",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspClarityDet01",
+          "type": "cast",
+          "name": "Clarity: Detect Magic",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspClarityZon01",
+          "type": "cast",
+          "name": "Clarity: Zone of Truth",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspMightThund01",
+          "type": "cast",
+          "name": "Might: Thunder Blast",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspMightDivin01",
+          "type": "cast",
+          "name": "Might: Divine Favor",
+          "activation": "bonus",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspMightMagic01",
+          "type": "cast",
+          "name": "Might: Magic Weapon",
+          "activation": "bonus",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspValorResis01",
+          "type": "cast",
+          "name": "Valor: Resistance",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspValorHeroi01",
+          "type": "cast",
+          "name": "Valor: Heroism",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspValorAid0100",
+          "type": "cast",
+          "name": "Valor: Aid",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
+      "effects": 3,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25413,17 +24235,34 @@
       "folder": "Nematoan",
       "file": "packs/_source/origins/Nematoan_7a4d559e6895f28a/Gourmand_of_Vari_eed5e9ae61047abf.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspGourmandof01",
+          "type": "heal",
+          "name": "Gourmand of Variety",
+          "activation": "minute",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspGourmandHi01",
+          "type": "heal",
+          "name": "Gourmand: Hit Point Die",
+          "activation": "special",
+          "spends": [
+            "hitDice:smallestx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25434,16 +24273,75 @@
       "folder": "Nematoan",
       "file": "packs/_source/origins/Nematoan_7a4d559e6895f28a/Magic_in_the_Mea_2dcd3544f021c2c9.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspMealStreng01",
+          "type": "utility",
+          "name": "Meal: Strength",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspMealDexter01",
+          "type": "utility",
+          "name": "Meal: Dexterity",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspMealConsti01",
+          "type": "utility",
+          "name": "Meal: Constitution",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspMealIntell01",
+          "type": "utility",
+          "name": "Meal: Intelligence",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspMealWisdom01",
+          "type": "utility",
+          "name": "Meal: Wisdom",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspMealCharis01",
+          "type": "utility",
+          "name": "Meal: Charisma",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
+      "effects": 6,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25469,17 +24367,24 @@
       "folder": "Nematoan",
       "file": "packs/_source/origins/Nematoan_7a4d559e6895f28a/Tongue_Lash_069c042bd811723b.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspTongueLash01",
+          "type": "utility",
+          "name": "Tongue Lash",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25489,8 +24394,34 @@
       "subtype": "race",
       "folder": "Nilari",
       "file": "packs/_source/origins/Nilari_0aab7e37c871f690/Breath_Weapon_37a5a058d473f172.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspBreathWeap01",
+          "type": "save",
+          "name": "Breath Weapon (Cone)",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspBreathWeap02",
+          "type": "save",
+          "name": "Breath Weapon (Line)",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -25500,10 +24431,8 @@
         "regain",
         "cone"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, action; 15 ft cone; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25560,14 +24489,12 @@
       "file": "packs/_source/origins/Nilari_0aab7e37c871f690/Void_Acclimation_4988670016d82a2d.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance necrotic"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25577,8 +24504,24 @@
       "subtype": "race",
       "folder": "Nilari",
       "file": "packs/_source/origins/Nilari_0aab7e37c871f690/Wyrmhole_Slip_9204ba231b5c3264.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspWyrmholeSl01",
+          "type": "utility",
+          "name": "Wyrmhole Slip",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -25586,10 +24529,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25629,8 +24570,40 @@
       "subtype": "race",
       "folder": "Oculok",
       "file": "packs/_source/origins/Oculok_573faa726bccabc9/Metal_Shaper_ca8e9b9f28bbbfcd.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspMending01000",
+          "type": "cast",
+          "name": "Mending",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspMendingMet01",
+          "type": "cast",
+          "name": "Mending (Metal, Bonus Action)",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspShapeMetal01",
+          "type": "utility",
+          "name": "Shape Metal",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -25638,10 +24611,8 @@
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; 5 ft cube; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25667,16 +24638,23 @@
       "folder": "Oculok",
       "file": "packs/_source/origins/Oculok_573faa726bccabc9/Stonebreaking_Ta_ff839977eb2c7b24.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspTail01000000",
+          "type": "attack",
+          "name": "Tail",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25686,8 +24664,24 @@
       "subtype": "race",
       "folder": "Oculok",
       "file": "packs/_source/origins/Oculok_573faa726bccabc9/Tunnel_Vision_7b33c037de5c96b1.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspTunnelVisi01",
+          "type": "utility",
+          "name": "Tunnel Vision",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -25695,10 +24689,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25710,14 +24702,12 @@
       "file": "packs/_source/origins/Oozoid_326de1084a2e73fa/Acid_Resistance_b85a131e764e0db5.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance acid"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25764,16 +24754,23 @@
       "folder": "Oozoid",
       "file": "packs/_source/origins/Oozoid_326de1084a2e73fa/Malleable_Reach_f03e1a69fa610cf6.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspMalleableS01",
+          "type": "attack",
+          "name": "Malleable Strike",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25798,8 +24795,35 @@
       "subtype": "race",
       "folder": "Oozoid",
       "file": "packs/_source/origins/Oozoid_326de1084a2e73fa/Reconstitution_e6f6e1e11b7d279a.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspReconstitu01",
+          "type": "heal",
+          "name": "Reconstitution",
+          "activation": "action",
+          "spends": [
+            "hitDice:smallestx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspReconstitu02",
+          "type": "heal",
+          "name": "Reconstitution (at 0 Hit Points)",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1",
+            "hitDice:smallestx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -25807,10 +24831,8 @@
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25836,16 +24858,31 @@
       "folder": "Pakku",
       "file": "packs/_source/origins/Pakku_ef9493178e411f81/Cactus_Spines_c5697edce78226bd.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspSpinesMele01",
+          "type": "attack",
+          "name": "Spines (Melee)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspSpinesThro01",
+          "type": "attack",
+          "name": "Spines (Thrown)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25855,18 +24892,32 @@
       "subtype": "race",
       "folder": "Pakku",
       "file": "packs/_source/origins/Pakku_ef9493178e411f81/Dissolving_Enzym_ebfe3e0d4647c330.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspDissolving01",
+          "type": "damage",
+          "name": "Dissolving Enzymes",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25878,14 +24929,12 @@
       "file": "packs/_source/origins/Pakku_ef9493178e411f81/Fibrous_Body_780e7619cf441b74.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance acid"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25911,17 +24960,24 @@
       "folder": "Pakku",
       "file": "packs/_source/origins/Pakku_ef9493178e411f81/Photosynthesis_83645c64f2eabda5.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspPhotosynth01",
+          "type": "utility",
+          "name": "Photosynthesis",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25932,15 +24988,22 @@
       "folder": "Pakku",
       "file": "packs/_source/origins/Pakku_ef9493178e411f81/Prickly_Skin_ea0f698dbeff5d98.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspPricklySki01",
+          "type": "damage",
+          "name": "Prickly Skin",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -25950,8 +25013,24 @@
       "subtype": "race",
       "folder": "Poggle",
       "file": "packs/_source/origins/Poggle_cde5787844f1919a/Dealer_s_Favor_48dbe77021486776.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "4 + 2 * floor((@details.level + 1) / 6)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspLuckDie01000",
+          "type": "utility",
+          "name": "Luck Die",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -25959,10 +25038,8 @@
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26064,8 +25141,50 @@
       "subtype": "race",
       "folder": "Raizo",
       "file": "packs/_source/origins/Raizo_3edc6deb221f3aeb/Storm_Magic_81ae996b9fcd3dab.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspShockingGr01",
+          "type": "cast",
+          "name": "Shocking Grasp",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspThunderBla01",
+          "type": "cast",
+          "name": "Thunder Blast",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspShockingGr02",
+          "type": "cast",
+          "name": "Shocking Grasp (Bonus Action)",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspThunderBla02",
+          "type": "cast",
+          "name": "Thunder Blast (Bonus Action)",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -26073,10 +25192,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26088,14 +25205,12 @@
       "file": "packs/_source/origins/Raizo_3edc6deb221f3aeb/Tempest_Resistan_c5a0d40a47d0c0e8.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance lightning"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26105,8 +25220,68 @@
       "subtype": "race",
       "folder": "Raizo",
       "file": "packs/_source/origins/Raizo_3edc6deb221f3aeb/Unleash_the_Stor_261128b7c3f67298.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspLightningS01",
+          "type": "utility",
+          "name": "Lightning Spirit",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspTempestBor01",
+          "type": "utility",
+          "name": "Tempest Born",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspThunderSou01",
+          "type": "utility",
+          "name": "Thunder Soul",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspStormStrik01",
+          "type": "damage",
+          "name": "Storm Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspLightningS02",
+          "type": "damage",
+          "name": "Lightning Spirit Pulse",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspThunderSou02",
+          "type": "save",
+          "name": "Thunder Soul Push",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -26115,10 +25290,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus; 10 ft emanation; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26129,17 +25302,26 @@
       "folder": "Raizo",
       "file": "packs/_source/origins/Raizo_3edc6deb221f3aeb/Wrathful_Resilie_7f1498503fd6e4ee.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspWrathfulRe01",
+          "type": "utility",
+          "name": "Wrathful Resilience",
+          "activation": "special",
+          "spends": [
+            "hitDice:smallestx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26165,16 +25347,23 @@
       "folder": "Rangor",
       "file": "packs/_source/origins/Rangor_58a6f60fc3b008f7/Claws_41fb91ee788aa4fb.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspClaws0100000",
+          "type": "attack",
+          "name": "Claws",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26199,8 +25388,32 @@
       "subtype": "race",
       "folder": "Rangor",
       "file": "packs/_source/origins/Rangor_58a6f60fc3b008f7/Momentum_cd32ba508a25db0a.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspMomentum0100",
+          "type": "utility",
+          "name": "Momentum",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspMomentumSt01",
+          "type": "damage",
+          "name": "Momentum Strike",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -26209,10 +25422,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26253,16 +25464,23 @@
       "folder": "Rangor",
       "file": "packs/_source/origins/Rangor_58a6f60fc3b008f7/Unstoppable_Forc_079d7d73aaedd45a.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOspClawsUnsto01",
+          "type": "attack",
+          "name": "Claws (Unstoppable Force)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26289,15 +25507,13 @@
       "file": "packs/_source/origins/Saurian_7237c1be024f840e/Deepfin_Lineage_DeepfinLineage00.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance cold"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26307,17 +25523,31 @@
       "subtype": "race",
       "folder": "Saurian",
       "file": "packs/_source/origins/Saurian_7237c1be024f840e/Harmonious_Condu_956b7315b19ea859.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspHarmonious01",
+          "type": "heal",
+          "name": "Harmonious Conduit",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26328,16 +25558,23 @@
       "folder": "Saurian",
       "file": "packs/_source/origins/Saurian_7237c1be024f840e/Natural_Weapon_d5252010d902d9bc.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspNaturalWea01",
+          "type": "attack",
+          "name": "Natural Weapon",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26417,8 +25654,40 @@
       "subtype": "race",
       "folder": "Saurian",
       "file": "packs/_source/origins/Saurian_7237c1be024f840e/Sharptooth_Linea_SharptoothLineag.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspBiteBonusA01",
+          "type": "attack",
+          "name": "Bite (Bonus Action)",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspSharptooth01",
+          "type": "damage",
+          "name": "Sharptooth Feast",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspSharptooth02",
+          "type": "heal",
+          "name": "Sharptooth Regain",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -26427,10 +25696,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26489,15 +25756,13 @@
       "file": "packs/_source/origins/Skettik_7e5cfc4c124918fb/Carrion_Eater_44dd85f6388e0f1d.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance poison"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26508,16 +25773,23 @@
       "folder": "Skettik",
       "file": "packs/_source/origins/Skettik_7e5cfc4c124918fb/Channeled_Necros_ae002df0a91f3878.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspChanneledN01",
+          "type": "utility",
+          "name": "Channeled Necrosis",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26528,16 +25800,43 @@
       "folder": "Skettik",
       "file": "packs/_source/origins/Skettik_7e5cfc4c124918fb/Necromantic_Curs_28cc626c2caf47d7.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspCulling01000",
+          "type": "cast",
+          "name": "Culling",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspInflictWou01",
+          "type": "cast",
+          "name": "Inflict Wounds",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspConstructC01",
+          "type": "cast",
+          "name": "Construct Companion",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26549,14 +25848,12 @@
       "file": "packs/_source/origins/Skettik_7e5cfc4c124918fb/Rotproof_06ea40c6012a6901.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance necrotic"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26581,17 +25878,31 @@
       "subtype": "race",
       "folder": "Solari",
       "file": "packs/_source/origins/Solari_a8f068026ad5a308/Enduring_Passion_e799d4aeee11658d.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspEnduringPa01",
+          "type": "utility",
+          "name": "Enduring Passion",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26616,8 +25927,24 @@
       "subtype": "race",
       "folder": "Solari",
       "file": "packs/_source/origins/Solari_a8f068026ad5a308/Lightbringer_s_G_e537e2df6e645e73.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspLightbring01",
+          "type": "damage",
+          "name": "Lightbringer's Glare",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -26626,10 +25953,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; 15 ft emanation; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26639,8 +25964,40 @@
       "subtype": "race",
       "folder": "Solari",
       "file": "packs/_source/origins/Solari_a8f068026ad5a308/Phoenix_Rising_d767860255f0cce2.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspPhoenixRis01",
+          "type": "heal",
+          "name": "Phoenix Rising",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspPhoenixGla01",
+          "type": "damage",
+          "name": "Phoenix Glare",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspPhoenixWar01",
+          "type": "heal",
+          "name": "Phoenix Warmth",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -26649,10 +26006,8 @@
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26664,14 +26019,12 @@
       "file": "packs/_source/origins/Solari_a8f068026ad5a308/Solar_Mettle_6cd4721d6ce5ddde.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance radiant"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26758,14 +26111,12 @@
       "file": "packs/_source/origins/Tekal_22b7d30165bb6c96/Crystalline_Resi_e3e47dd8f36eea55.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance poison"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26825,16 +26176,23 @@
       "folder": "Tekal",
       "file": "packs/_source/origins/Tekal_22b7d30165bb6c96/Nature_Affinity_12aadf72402f7219.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspSwayNature01",
+          "type": "check",
+          "name": "Sway Nature (Influence)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26859,9 +26217,25 @@
       "subtype": "race",
       "folder": "Terminox",
       "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Adaptive_Plating_AdaptivePlating0.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspAdaptivePl01",
+          "type": "utility",
+          "name": "Adaptive Plating",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "reaction",
@@ -26869,10 +26243,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26897,18 +26269,32 @@
       "subtype": "race",
       "folder": "Terminox",
       "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Collective_Proto_CollectiveProtoc.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspCollective01",
+          "type": "utility",
+          "name": "Collective Protocol",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26920,14 +26306,12 @@
       "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Conductive_Frame_13b3321b18ea77a3.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance lightning"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26975,8 +26359,24 @@
       "subtype": "race",
       "folder": "Terminox",
       "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Relentless_March_9de284b66baf5573.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspRelentless01",
+          "type": "utility",
+          "name": "Relentless March",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -26984,10 +26384,8 @@
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -26999,14 +26397,12 @@
       "file": "packs/_source/origins/Terminox_b3a9660318e262d1/Strength_of_Meta_3292c094de05aaf1.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance poison"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27062,15 +26458,22 @@
       "folder": "Varg",
       "file": "packs/_source/origins/Varg_696c017d3c72c2b6/Distant_Desire_DistantDesire000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspDistantDes01",
+          "type": "heal",
+          "name": "Distant Desire",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27080,8 +26483,32 @@
       "subtype": "race",
       "folder": "Varg",
       "file": "packs/_source/origins/Varg_696c017d3c72c2b6/Drain_Energy_f3aeee8022cf5e30.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspChillTouch01",
+          "type": "cast",
+          "name": "Chill Touch",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspChillTouch02",
+          "type": "cast",
+          "name": "Chill Touch (Bonus Action)",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -27089,10 +26516,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27104,14 +26529,12 @@
       "file": "packs/_source/origins/Varg_696c017d3c72c2b6/Hollow_Flesh_bf6c245b4e06b591.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance cold"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27227,14 +26650,12 @@
       "file": "packs/_source/origins/Volcar_e038919690b27669/Igneous_Hide_5c15683351f2fe58.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance fire"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27244,9 +26665,33 @@
       "subtype": "race",
       "folder": "Volcar",
       "file": "packs/_source/origins/Volcar_e038919690b27669/Molten_Form_4eb4af9544986c5b.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspMoltenForm01",
+          "type": "utility",
+          "name": "Molten Form",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspMoltenPass01",
+          "type": "damage",
+          "name": "Molten Passage",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
@@ -27254,10 +26699,8 @@
         "once per",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27267,18 +26710,32 @@
       "subtype": "race",
       "folder": "Volcar",
       "file": "packs/_source/origins/Volcar_e038919690b27669/Solidified_Obsid_e48b2ca0e1485308.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspSolidified01",
+          "type": "utility",
+          "name": "Solidified Obsidian",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27303,18 +26760,32 @@
       "subtype": "race",
       "folder": "Yaungu",
       "file": "packs/_source/origins/Yaungu_068ad6acf07e9ad4/Blizzard_Cunning_6be20ac417343f41.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspBlizzardCu01",
+          "type": "utility",
+          "name": "Blizzard Cunning",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27326,14 +26797,12 @@
       "file": "packs/_source/origins/Yaungu_068ad6acf07e9ad4/Frigid_Resilienc_7a50659325449a81.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance cold"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27343,17 +26812,31 @@
       "subtype": "race",
       "folder": "Yaungu",
       "file": "packs/_source/origins/Yaungu_068ad6acf07e9ad4/Frozen_Soul_92a77efcafc11040.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspFrozenSoul01",
+          "type": "utility",
+          "name": "Frozen Soul",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; 5 ft cube; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27393,18 +26876,32 @@
       "subtype": "race",
       "folder": "Yaungu",
       "file": "packs/_source/origins/Yaungu_068ad6acf07e9ad4/Torpid_Chill_f47dcdaf9dcc7e53.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspTorpidChil01",
+          "type": "damage",
+          "name": "Torpid Chill",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27446,19 +26943,41 @@
       "subtype": "race",
       "folder": "Yoggoth",
       "file": "packs/_source/origins/Yoggoth_c770904c3d39bc12/Hypnagogic_Droni_88926bc17cdc2696.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspHypnagogic01",
+          "type": "save",
+          "name": "Hypnagogic Droning",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspDroningSta01",
+          "type": "save",
+          "name": "Droning (Start of Turn)",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus; 20 ft emanation; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27517,14 +27036,12 @@
       "file": "packs/_source/origins/Zamani_e1f95ac6b64b36a8/Desert_Adaptatio_f4cf89617a76c16e.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance fire"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27534,8 +27051,24 @@
       "subtype": "race",
       "folder": "Zamani",
       "file": "packs/_source/origins/Zamani_e1f95ac6b64b36a8/Reversion_09e1bf98f8097032.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspReversion010",
+          "type": "utility",
+          "name": "Reversion",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -27543,10 +27076,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27590,17 +27121,31 @@
       "subtype": "race",
       "folder": "Zamani",
       "file": "packs/_source/origins/Zamani_e1f95ac6b64b36a8/Timing_Is_Everyt_TimingIsEverythi.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspTimingIsEv01",
+          "type": "utility",
+          "name": "Timing Is Everything",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27626,16 +27171,43 @@
       "folder": "Zephursa",
       "file": "packs/_source/origins/Zephursa_90096494a7c3b305/Children_of_the_0502995f9b9049f9.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspBefriend0100",
+          "type": "cast",
+          "name": "Befriend",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspFogCloud0100",
+          "type": "cast",
+          "name": "Fog Cloud",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspGustofWind01",
+          "type": "cast",
+          "name": "Gust of Wind",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27645,19 +27217,41 @@
       "subtype": "race",
       "folder": "Zephursa",
       "file": "packs/_source/origins/Zephursa_90096494a7c3b305/Cloud_Puff_5099ae7de9562ad1.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspCloudPuff010",
+          "type": "utility",
+          "name": "Cloud Puff",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOspCloudCushi01",
+          "type": "utility",
+          "name": "Cloud Cushion",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "reaction",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27686,18 +27280,32 @@
       "subtype": "race",
       "folder": "Zephursa",
       "file": "packs/_source/origins/Zephursa_90096494a7c3b305/Soothing_Stare_1e66c226c42c5b13.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspSoothingSt01",
+          "type": "utility",
+          "name": "Soothing Stare",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27724,14 +27332,12 @@
       "file": "packs/_source/origins/Zeticulan_2e2e8850e864f802/Alien_Mind_8d19c792cd89d518.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance psychic"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27771,8 +27377,24 @@
       "subtype": "race",
       "folder": "Zeticulan",
       "file": "packs/_source/origins/Zeticulan_2e2e8850e864f802/Repulsion_Field_c8458bcc860ba4ec.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspRepulsionF01",
+          "type": "utility",
+          "name": "Repulsion Field",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -27780,10 +27402,8 @@
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; 15 ft emanation; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27794,16 +27414,43 @@
       "folder": "Zeticulan",
       "file": "packs/_source/origins/Zeticulan_2e2e8850e864f802/Telepathic_d6aac37656288e6a.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspPsychicNee01",
+          "type": "cast",
+          "name": "Psychic Needle",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspCommand01000",
+          "type": "cast",
+          "name": "Command",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        },
+        {
+          "id": "NOspDetectThou01",
+          "type": "cast",
+          "name": "Detect Thoughts",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27889,16 +27536,31 @@
       "folder": "Zorbrak",
       "file": "packs/_source/origins/Zorbrak_627a316557759baa/Scything_Claws_6c789e992ec8a364.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOspScythingCl01",
+          "type": "attack",
+          "name": "Scything Claws (Strength)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOspScythingCl02",
+          "type": "attack",
+          "name": "Scything Claws (Dexterity)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",
@@ -27908,9 +27570,25 @@
       "subtype": "race",
       "folder": "Zorbrak",
       "file": "packs/_source/origins/Zorbrak_627a316557759baa/Wraithform_da59c3051a349b0e.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOspWraithform01",
+          "type": "utility",
+          "name": "Wraithform",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
@@ -27919,10 +27597,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "origins",

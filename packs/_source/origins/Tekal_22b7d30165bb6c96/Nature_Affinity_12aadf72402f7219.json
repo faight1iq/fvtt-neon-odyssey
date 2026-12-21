@@ -23,7 +23,77 @@
       "subtype": ""
     },
     "identifier": "nature-affinity",
-    "activities": {},
+    "activities": {
+      "NOspSwayNature01": {
+        "_id": "NOspSwayNature01",
+        "type": "check",
+        "name": "Sway Nature (Influence)",
+        "img": "icons/magic/nature/elemental-plant-humanoid.webp",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": "Influence action toward a Beast, Monstrosity or Plant"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "You can communicate in a limited manner with Beasts, Monstrosities, Plants and vegetation (they understand you; you can't understand them). Roll with Advantage."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "check": {
+          "ability": "cha",
+          "associated": [
+            "per"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": ""
+          }
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

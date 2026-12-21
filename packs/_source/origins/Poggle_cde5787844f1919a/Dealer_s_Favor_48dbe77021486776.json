@@ -23,11 +23,94 @@
       "subtype": ""
     },
     "identifier": "dealers-favor",
-    "activities": {},
+    "activities": {
+      "NOspLuckDie01000": {
+        "_id": "NOspLuckDie01000",
+        "type": "utility",
+        "name": "Luck Die",
+        "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "When you or a creature you can see within 10 feet of you makes a D20 Test"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend and roll a Luck Die (d6) and apply it as a bonus or penalty to the total. Luck Dice: 4 (6 at level 5, 8 at 11, 10 at 17); a Long Rest restores 1d4 (1d6, 1d8, 1d10)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "10",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "1d6",
+          "name": "Luck Die (bonus or penalty)",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
     "uses": {
-      "max": "",
+      "max": "4 + 2 * floor((@details.level + 1) / 6)",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "formula",
+          "formula": "1d(4 + 2 * floor((@details.level + 1) / 6))"
+        }
+      ]
     },
     "properties": [],
     "requirements": "",
