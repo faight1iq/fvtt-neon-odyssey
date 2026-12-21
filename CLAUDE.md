@@ -41,6 +41,16 @@ engine, and the adventure Twelve Easy Parsecs (solo 5LGT-1, party 5LGT-2). See R
 - Plain, literal language in code comments, commit messages and issue comments. No slang.
 - Commit messages name the story (`#7 ...`) and end with the Co-Authored-By trailer for the model that wrote them.
 
+## Adventure content (John, 2026-12-20)
+Rules for building or converting any adventure, solo or party:
+- **Travel in a star system makes physical sense.** Ships are bound by light speed until they reach a jump point
+  (interstellar jumps only from a planet's L1 or L2 Lagrange point, about 1.5 million km out; micro-jumps from a
+  planet-moon L1 or L2). A ship running from a planet to its jump point is a chase of hours (about 7 h at 1 g, 4 h at
+  3 g), crossing between planets takes days, and messages between planets lag by minutes. Fix converted adventures
+  whose travel times don't fit.
+- **Every encounter has something for everyone to do.** Every player character, and in a ship fight every station,
+  gets a meaningful thing to do in each encounter. Check each encounter against the party before it ships.
+
 ## Generators (`tools/`)
 Dependencies live in the root `package.json` only (`npm install` at the repository root). The packs' source of record is
 `packs/_source`; a generator that rewrites whole documents would overwrite later edits, so none runs as part of an

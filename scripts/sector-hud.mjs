@@ -668,14 +668,25 @@ Hooks.on("controlToken", (token, controlled) => {
 Hooks.on("canvasTearDown", () => ShipHud.close());
 // The bridge panel (John, 2026-12-13): on a bridge scene, crew get the ship HUD as a fixed panel, for the ship
 // on the display, driven through its token on the sector map.
-Hooks.on("canvasReady", () => {
+/**
+ * Open the bridge panel if this user crews the ship on the bridge scene being viewed. On a fresh page load the
+ * first canvasReady comes before Foundry's ready step (2026-12-20 game: players saw no panel until they went to
+ * the sector map and back), so this also runs at ready and when a ship's crew record or a crew token changes.
+ */
+function openBridgePanel() {
+  if ( !game.ready || ShipHud.docked || !canvas.ready ) return;
   const scene = canvas.scene;
   if ( !scene || !isBridgeScene(scene) ) return;
   const ship = game.modules.get(MODULE_ID).crew?.shipActor?.(scene);
   const tok = ship ? sectorToken(ship) : null;
   if ( !tok?.actor || (hudMode(tok).mode !== "crew") ) return;
   ShipHud.open(tok, { docked: true });
-});
+}
+Hooks.on("canvasReady", () => openBridgePanel());
+Hooks.once("ready", () => setTimeout(openBridgePanel, 250));
+Hooks.on("updateActor", actor => { if ( (actor.type === "vehicle") && !ShipHud.docked ) openBridgePanel(); });
+Hooks.on("createToken", doc => { if ( doc.parent?.isView && !ShipHud.docked ) setTimeout(openBridgePanel, 250); });
+Hooks.on("updateToken", doc => { if ( doc.parent?.isView && !ShipHud.docked ) openBridgePanel(); });
 Hooks.on("canvasPan", () => ShipHud.position());
 Hooks.on("refreshToken", token => { if ( token.document === ShipHud.tokenDoc ) ShipHud.position(); });
 window.addEventListener("resize", () => ShipHud.position());
