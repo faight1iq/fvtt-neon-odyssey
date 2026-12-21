@@ -1,0 +1,30 @@
+{
+  "dnd5e": {
+    "aliases": {
+      "Glow Globe": "Glowglobe",
+      "Glow-globe": "Glowglobe"
+    },
+    "sources": {
+      "Glowglobe": {
+        "name": "Glowglobe",
+        "type": "equipment",
+        "consumable": false,
+        "states": 2,
+        "light": {
+          "bright": 30, "dim": 60, "angle": 360, "color": "#9fd8ff", "alpha": 0.35,
+          "animation": { "type": "pulse", "speed": 1, "intensity": 1, "reverse": false }
+        }
+      },
+      "Flashlight": {
+        "name": "Flashlight",
+        "type": "equipment",
+        "consumable": false,
+        "states": 2,
+        "light": {
+          "bright": 30, "dim": 60, "angle": 360, "color": "#f4f8ff", "alpha": 0.3,
+          "animation": { "type": "none", "speed": 1, "intensity": 1, "reverse": false }
+        }
+      }
+    }
+  }
+}

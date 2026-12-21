@@ -25,7 +25,7 @@ jobs:
 
       - name: Build module.zip
         run: |
-          zip -r module.zip module.json scripts styles templates lang packs assets \
+          zip -r module.zip module.json scripts styles templates lang packs assets data \
             -x "packs/*/LOCK" "packs/*/LOG" "packs/*/LOG.old" "packs/_source/*"
 
       - uses: softprops/action-gh-release@v2

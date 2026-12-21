@@ -9,8 +9,12 @@ A Foundry VTT (v13) module for the dnd5e system (5.3+): Neon Odyssey classes, sp
 1. In Foundry's Setup screen, open **Add-on Modules → Install Module**.
 2. Paste this manifest URL and install:
    `https://github.com/faight1iq/fvtt-neon-odyssey/releases/latest/download/module.json`
-3. Install the required modules Foundry lists: libWrapper, Tagger, Monk's Active Tiles, Token Magic FX, Tile Scroll, Token Attacher, Stairways, and the rest named in the module's dependencies.
+3. Install the required modules Foundry lists: libWrapper, Tagger, Monk's Active Tiles, Token Magic FX, Tile Scroll, Token Attacher, Stairways, Torch, and the rest named in the module's dependencies.
 4. Enable the module in your dnd5e world.
+
+## Light sources (Torch)
+
+The Torch module is required. A token whose actor carries a **Glowglobe** (30 ft bright, 30 ft more dim) or a **Flashlight** (its Ambient mode, the same radii) lights up from the torch button on the Token HUD. Right-click the button to choose between them when the actor carries both. The module puts its light-source file, `modules/fvtt-neon-odyssey/data/torch-light-sources.json`, into Torch's **Additional Light Sources** setting when that setting is empty; if your world already names another file there, the GM gets a one-time notice and can copy the entries across.
 
 ## Run Twelve Easy Parsecs
 

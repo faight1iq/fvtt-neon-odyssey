@@ -85,6 +85,15 @@
           "minimum": "4.6.12"
         },
         "reason": "Keeps each spinning asteroid tile attached to its asteroid token on sector maps, and builds the bridge HUD components."
+      },
+      {
+        "id": "torch",
+        "type": "module",
+        "manifest": "https://github.com/League-of-Foundry-Developers/torch/releases/download/v3.3.0/module.json",
+        "compatibility": {
+          "minimum": "3"
+        },
+        "reason": "Lights a token from a Glowglobe or Flashlight it carries (Token HUD torch button)."
       }
     ]
   },
@@ -300,7 +309,8 @@
     "scripts/sector-hud.mjs",
     "scripts/radar-link.mjs",
     "scripts/melee-ring.mjs",
-    "scripts/party-cards.js"
+    "scripts/party-cards.js",
+    "scripts/torch-sources.mjs"
   ],
   "styles": [
     "styles/starship-sheet.css",
