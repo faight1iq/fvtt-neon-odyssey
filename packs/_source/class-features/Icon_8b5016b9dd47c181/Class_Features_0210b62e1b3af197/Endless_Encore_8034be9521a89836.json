@@ -32,7 +32,79 @@
     },
     "properties": [],
     "requirements": "Bard",
-    "activities": {},
+    "activities": {
+      "NOactEncoreRegn1": {
+        "_id": "NOactEncoreRegn1",
+        "type": "utility",
+        "name": "Endless Encore",
+        "img": "",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you roll Initiative and have fewer than two uses of Iconic Inspiration"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": true,
+            "max": "2"
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "iconic-inspiration",
+              "value": "-1",
+              "scaling": {
+                "mode": "amount",
+                "formula": "-1"
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Regain expended uses of Iconic Inspiration until you have two. Regain 1 if you had one use left, 2 if you had none."
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000
+      }
+    },
     "enchant": {},
     "identifier": "endless-encore"
   },

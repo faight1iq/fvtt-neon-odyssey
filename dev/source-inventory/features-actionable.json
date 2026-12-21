@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:30:33.687Z",
+  "generated": "2026-12-21T05:35:46.268Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,10 +16,10 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 290,
-    "noActivities": 207,
+    "flagged": 280,
+    "noActivities": 199,
     "spendsNothing": 0,
-    "passiveCheck": 83,
+    "passiveCheck": 81,
     "badActivityId": 0
   },
   "flaggedByGroup": {
@@ -31,13 +31,13 @@
     "Gridrunner": 13,
     "Oracle": 13,
     "Scoundrel": 13,
-    "Icon": 11,
     "Primalist": 8,
     "Machinist": 7,
     "Cryptist": 6,
     "Juggernaut": 4,
     "Esper": 2,
-    "Soldier": 2
+    "Soldier": 2,
+    "Icon": 1
   },
   "groups": {
     "Cryptist": [
@@ -883,20 +883,6 @@
     ],
     "Icon": [
       {
-        "name": "Endless Encore",
-        "id": "8034be9521a89836",
-        "folder": "Icon / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Class_Features_0210b62e1b3af197/Endless_Encore_8034be9521a89836.json"
-      },
-      {
         "name": "Spellcasting",
         "id": "3145fdc9b14108e2",
         "folder": "Icon / Class Features",
@@ -910,154 +896,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Class_Features_0210b62e1b3af197/Spellcasting_3145fdc9b14108e2.json"
-      },
-      {
-        "name": "Facemelter",
-        "id": "29a4b8d992e80aa8",
-        "folder": "Icon / Subclass Features / Headbanger",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, action; 15 ft emanation",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Facemelter_29a4b8d992e80aa8.json"
-      },
-      {
-        "name": "Iron Anthem",
-        "id": "1c688bdef8bfd424",
-        "folder": "Icon / Subclass Features / Headbanger",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "reaction",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Iron_Anthem_1c688bdef8bfd424.json"
-      },
-      {
-        "name": "Metal Mayhem",
-        "id": "fc1f9aceb785e0d9",
-        "folder": "Icon / Subclass Features / Headbanger",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "saving throw"
-        ],
-        "suggested": "save, special",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Metal_Mayhem_fc1f9aceb785e0d9.json"
-      },
-      {
-        "name": "Shredder",
-        "id": "555cda9405185732",
-        "folder": "Icon / Subclass Features / Headbanger",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Shredder_555cda9405185732.json"
-      },
-      {
-        "name": "Thunderstruck",
-        "id": "477a2da56ef1d5d1",
-        "folder": "Icon / Subclass Features / Headbanger",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Thunderstruck_477a2da56ef1d5d1.json"
-      },
-      {
-        "name": "Rhapsody in Blues",
-        "id": "2ffc7924b9774fbf",
-        "folder": "Icon / Subclass Features / Souljammer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "once per",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Souljammer_637c1171a8fe3180/Rhapsody_in_Blue_2ffc7924b9774fbf.json"
-      },
-      {
-        "name": "Smooth Jazz",
-        "id": "8404495675a829a7",
-        "folder": "Icon / Subclass Features / Souljammer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend"
-        ],
-        "suggested": "heal, special; spends 1 use",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Souljammer_637c1171a8fe3180/Smooth_Jazz_8404495675a829a7.json"
-      },
-      {
-        "name": "Soul Jamming",
-        "id": "496b96cb66a1dc97",
-        "folder": "Icon / Subclass Features / Souljammer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "expend",
-          "saving throw"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Souljammer_637c1171a8fe3180/Soul_Jamming_496b96cb66a1dc97.json"
-      },
-      {
-        "name": "Syncopated Swing",
-        "id": "a9b4d62178a871fd",
-        "folder": "Icon / Subclass Features / Souljammer",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Souljammer_637c1171a8fe3180/Syncopated_Swing_a9b4d62178a871fd.json"
       }
     ],
     "Juggernaut": [
@@ -12052,15 +11890,24 @@
       "folder": "Icon / Class Features",
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Class_Features_0210b62e1b3af197/Endless_Encore_8034be9521a89836.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactEncoreRegn1",
+          "type": "utility",
+          "name": "Endless Encore",
+          "activation": "special",
+          "spends": [
+            "itemUses:iconic-inspirationx-1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12242,16 +12089,23 @@
       "folder": "Icon / Subclass Features / Headbanger",
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Facemelter_29a4b8d992e80aa8.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactFaceMosh001",
+          "type": "utility",
+          "name": "Mosh Pit",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; 15 ft emanation"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12261,9 +12115,44 @@
       "subtype": "class",
       "folder": "Icon / Subclass Features / Headbanger",
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Iron_Anthem_1c688bdef8bfd424.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactAnthemInvk1",
+          "type": "utility",
+          "name": "Iron Anthem",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAnthemChrd1",
+          "type": "damage",
+          "name": "Power Chord",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAnthemRest1",
+          "type": "utility",
+          "name": "Restore Iron Anthem",
+          "activation": "special",
+          "spends": [
+            "spellSlots:7x1",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "reaction",
@@ -12271,10 +12160,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12285,18 +12172,33 @@
       "folder": "Icon / Subclass Features / Headbanger",
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Metal_Mayhem_fc1f9aceb785e0d9.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactMayhemFury1",
+          "type": "heal",
+          "name": "Metal Mayhem",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMayhemSlam1",
+          "type": "save",
+          "name": "Steel Slam",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "you can",
         "expend",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12308,15 +12210,13 @@
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Shredder_555cda9405185732.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 3,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12327,15 +12227,22 @@
       "folder": "Icon / Subclass Features / Headbanger",
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Headbanger_8e33d9f8ca6eb36c/Thunderstruck_477a2da56ef1d5d1.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactThunderStr1",
+          "type": "damage",
+          "name": "Thunderstruck",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12384,7 +12291,7 @@
           "id": "NOactGlitzLight0",
           "type": "utility",
           "name": "Lightshow",
-          "activation": "",
+          "activation": "special",
           "spends": [
             "itemUsesx1"
           ],
@@ -12394,7 +12301,7 @@
           "id": "NOactGlitzRest00",
           "type": "utility",
           "name": "Restore Lightshow",
-          "activation": "",
+          "activation": "special",
           "spends": [
             "itemUses:iconic-inspirationx1",
             "itemUsesx-1"
@@ -12430,7 +12337,7 @@
           "id": "NOactHoloHead000",
           "type": "utility",
           "name": "Hologram Inspiration",
-          "activation": "",
+          "activation": "special",
           "spends": [
             "itemUsesx1"
           ],
@@ -12569,7 +12476,7 @@
           "id": "NOactRemixDrop00",
           "type": "save",
           "name": "Drop the Beat",
-          "activation": "magic",
+          "activation": "action",
           "spends": [
             "itemUsesx1"
           ],
@@ -12579,7 +12486,7 @@
           "id": "NOactRemixRest00",
           "type": "utility",
           "name": "Restore Drop the Beat",
-          "activation": "",
+          "activation": "special",
           "spends": [
             "spellSlots:5x1",
             "itemUsesx-1"
@@ -12611,7 +12518,7 @@
           "id": "NOactUpbeatAura0",
           "type": "utility",
           "name": "Upbeat Aura",
-          "activation": "magic",
+          "activation": "action",
           "spends": [
             "itemUses:iconic-inspirationx1"
           ],
@@ -12621,7 +12528,7 @@
           "id": "NOactUpbeatTag00",
           "type": "utility",
           "name": "Tempo Tag",
-          "activation": "",
+          "activation": "special",
           "spends": [],
           "activityUses": false
         }
@@ -12646,8 +12553,37 @@
       "folder": "Icon / Subclass Features / Souljammer",
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Souljammer_637c1171a8fe3180/Rhapsody_in_Blue_2ffc7924b9774fbf.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactRhapBebop01",
+          "type": "utility",
+          "name": "Transcendent Bebop",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:iconic-inspirationx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRhapRetal01",
+          "type": "damage",
+          "name": "Bebop Retaliation",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRhapJam0001",
+          "type": "utility",
+          "name": "Soul Jamming (no Reaction)",
+          "activation": "special",
+          "spends": [
+            "itemUses:iconic-inspirationx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "bonus action",
@@ -12657,10 +12593,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12670,18 +12604,44 @@
       "subtype": "class",
       "folder": "Icon / Subclass Features / Souljammer",
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Souljammer_637c1171a8fe3180/Smooth_Jazz_8404495675a829a7.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactJazzSooth01",
+          "type": "heal",
+          "name": "Smooth Jazz",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1",
+            "itemUses:iconic-inspirationx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactJazzRest001",
+          "type": "utility",
+          "name": "Restore Smooth Jazz",
+          "activation": "special",
+          "spends": [
+            "itemUses:iconic-inspirationx1",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12692,7 +12652,18 @@
       "folder": "Icon / Subclass Features / Souljammer",
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Souljammer_637c1171a8fe3180/Soul_Jamming_496b96cb66a1dc97.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactSoulJam0001",
+          "type": "utility",
+          "name": "Soul Jamming",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:iconic-inspirationx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
@@ -12700,10 +12671,8 @@
         "expend",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -12713,18 +12682,63 @@
       "subtype": "class",
       "folder": "Icon / Subclass Features / Souljammer",
       "file": "packs/_source/class-features/Icon_8b5016b9dd47c181/Subclass_Feature_0da2d22171792243/Souljammer_637c1171a8fe3180/Syncopated_Swing_a9b4d62178a871fd.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactSwingNoCon1",
+          "type": "utility",
+          "name": "Swing: No Concentration",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSwingBane01",
+          "type": "utility",
+          "name": "Swing: Empowered Bane",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSwingBless1",
+          "type": "utility",
+          "name": "Swing: Empowered Bless",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSwingRest01",
+          "type": "utility",
+          "name": "Restore Syncopated Swing",
+          "activation": "special",
+          "spends": [
+            "spellSlots:3x1",
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",

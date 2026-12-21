@@ -31,10 +31,10 @@
         "img": "",
         "sort": 0,
         "activation": {
-          "type": "magic",
+          "type": "action",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "Magic action; up to two enemies in your Upbeat Aura"
         },
         "consumption": {
           "scaling": {
@@ -112,10 +112,10 @@
         "img": "",
         "sort": 0,
         "activation": {
-          "type": "",
+          "type": "special",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "No action required"
         },
         "consumption": {
           "scaling": {
@@ -195,18 +195,21 @@
     {
       "_id": "NOeffDropStun000",
       "name": "Drop the Beat: Stunned",
-      "img": "icons/svg/aura.svg",
+      "img": "systems/dnd5e/icons/svg/statuses/stunned.svg",
       "type": "base",
       "transfer": false,
       "disabled": false,
       "changes": [],
       "duration": {
-        "seconds": 12
+        "seconds": 12,
+        "rounds": 1
       },
       "description": "Stunned until the end of the caster’s next turn.",
       "origin": null,
       "tint": "#ffffff",
-      "statuses": [],
+      "statuses": [
+        "stunned"
+      ],
       "sort": 0,
       "flags": {},
       "_stats": {
@@ -227,9 +230,41 @@
       "type": "base",
       "transfer": false,
       "disabled": false,
-      "changes": [],
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk",
+          "mode": 1,
+          "value": "0.5",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.fly",
+          "mode": 1,
+          "value": "0.5",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.swim",
+          "mode": 1,
+          "value": "0.5",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.climb",
+          "mode": 1,
+          "value": "0.5",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.burrow",
+          "mode": 1,
+          "value": "0.5",
+          "priority": null
+        }
+      ],
       "duration": {
-        "seconds": 12
+        "seconds": 12,
+        "rounds": 1
       },
       "description": "Speed is halved until the end of the caster’s next turn, and Disadvantage on the next attack roll made during that time (apply by hand).",
       "origin": null,
