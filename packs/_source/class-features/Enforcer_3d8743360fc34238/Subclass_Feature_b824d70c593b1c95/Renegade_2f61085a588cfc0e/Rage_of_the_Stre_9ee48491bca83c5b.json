@@ -40,7 +40,17 @@
             "allowed": false
           },
           "spellSlot": false,
-          "targets": []
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "cosmic-conduit",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
         },
         "description": {
           "chatFlavor": "Bonus Action: expend one use of Cosmic Conduit to fill yourself with fury for 1 minute. When you activate it, and as a Bonus Action on later turns, make one attack with an Unarmed Strike or improvised weapon."
@@ -86,7 +96,7 @@
           "type": "bonus",
           "value": null,
           "override": false,
-          "condition": ""
+          "condition": "On turns after activation, while the fury lasts"
         },
         "consumption": {
           "scaling": {
