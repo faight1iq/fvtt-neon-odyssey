@@ -30,7 +30,85 @@
     },
     "properties": [],
     "requirements": "",
-    "activities": {},
+    "activities": {
+      "NOactNoSurrend01": {
+        "_id": "NOactNoSurrend01",
+        "type": "utility",
+        "name": "No Surrender",
+        "img": "icons/magic/life/heart-shadow-red.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you fail a saving throw"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Reroll the failed saving throw with a bonus equal to your Soldier level, and add your usual modifier for that save. You must use the new roll."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "1d20 + @classes.soldier.levels",
+          "name": "Reroll (add your modifier for that save)",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "max": "@scale.soldier.no-surrender",
       "spent": 0,

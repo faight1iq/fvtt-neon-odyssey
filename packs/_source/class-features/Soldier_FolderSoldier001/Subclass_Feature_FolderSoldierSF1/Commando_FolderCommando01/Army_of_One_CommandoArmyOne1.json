@@ -30,7 +30,75 @@
     },
     "properties": [],
     "requirements": "",
-    "activities": {},
+    "activities": {
+      "NOactIgnorePain1": {
+        "_id": "NOactIgnorePain1",
+        "type": "utility",
+        "name": "Ignore Pain",
+        "img": "icons/skills/melee/weapons-crossed-swords-purple.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you activate Frontline Rally with a Bonus Action"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Gain Resistance to one damage type of your choice until the start of your next turn."
+        },
+        "duration": {
+          "units": "round",
+          "value": "1",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "spent": 0,
       "max": "",
@@ -40,7 +108,52 @@
     "crewed": false,
     "advancement": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefUnbreakabl01",
+      "name": "Unbreakable",
+      "img": "icons/magic/control/fear-fright-white.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.ci.value",
+          "mode": 2,
+          "value": "frightened",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Army of One: Immunity to the Frightened condition. (Glorious Fervor is an activity on Weapon Protocols, since it restores a Weapon Protocols use.)</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!CommandoArmyOne1.NOefUnbreakabl01"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

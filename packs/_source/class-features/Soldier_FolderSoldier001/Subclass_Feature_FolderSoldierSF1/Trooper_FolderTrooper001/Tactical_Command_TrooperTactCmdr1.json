@@ -30,7 +30,162 @@
     },
     "properties": [],
     "requirements": "",
-    "activities": {},
+    "activities": {
+      "NOactBombard0001": {
+        "_id": "NOactBombard0001",
+        "type": "utility",
+        "name": "Bombard",
+        "img": "icons/skills/trades/academics-book-study-purple.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "tactical-leader",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Spends a Tactical Die. Two allies within 60 feet that can see or hear you. Before the start of your next turn, one adds a roll of your Tactical Die to one attack roll; when the other forces creatures to make a Dexterity save, one of those creatures subtracts a roll of your Tactical Die."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "2",
+            "type": "ally",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "1d@scale.trooper.tactical-dice.faces",
+          "name": "Tactical Die",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactSecureArea1": {
+        "_id": "NOactSecureArea1",
+        "type": "utility",
+        "name": "Secure the Area",
+        "img": "icons/skills/trades/academics-book-study-purple.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": "Bonus Action, or when you roll Initiative"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "tactical-leader",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Spends a Tactical Die. For 1 minute, one ally within 30 feet adds a roll of your Tactical Die to Search checks and gains Blindsight 10 feet; another can add a roll of your Tactical Die to Initiative rolls and Dexterity saving throws."
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "30",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "2",
+            "type": "ally",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 200000,
+        "roll": {
+          "formula": "1d@scale.trooper.tactical-dice.faces",
+          "name": "Tactical Die",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "spent": 0,
       "max": "",

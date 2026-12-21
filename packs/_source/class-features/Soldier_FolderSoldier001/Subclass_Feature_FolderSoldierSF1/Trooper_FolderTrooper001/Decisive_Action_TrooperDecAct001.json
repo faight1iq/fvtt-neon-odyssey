@@ -30,7 +30,316 @@
     },
     "properties": [],
     "requirements": "",
-    "activities": {},
+    "activities": {
+      "NOactBolsterMor1": {
+        "_id": "NOactBolsterMor1",
+        "type": "utility",
+        "name": "Bolster Morale",
+        "img": "icons/skills/melee/weapons-crossed-swords-yellow-teal.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "tactical-leader",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Spends a Tactical Die. An ally within 30 feet that can see or hear you and is Charmed, Frightened or Stunned makes a new save against the effect (DC 15 Wisdom save if there was no save), adding the Tactical Die. On a success, the condition ends."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "30",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "ally",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "1d@scale.trooper.tactical-dice.faces",
+          "name": "Add to the saving throw",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactCounterAtk1": {
+        "_id": "NOactCounterAtk1",
+        "type": "utility",
+        "name": "Counterattack",
+        "img": "icons/skills/melee/weapons-crossed-swords-yellow-teal.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "When an ally within 30 feet that can see or hear you takes damage"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "tactical-leader",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Spends a Tactical Die. Reduce the damage by the roll. The next time that creature is the target of an attack roll before the end of its next turn, it can take a Reaction to make an attack with Advantage against the attacker."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "30",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "ally",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 200000,
+        "roll": {
+          "formula": "1d@scale.trooper.tactical-dice.faces",
+          "name": "Damage reduction",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactMedevac0001": {
+        "_id": "NOactMedevac0001",
+        "type": "utility",
+        "name": "Medevac",
+        "img": "icons/skills/melee/weapons-crossed-swords-yellow-teal.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "tactical-leader",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Spends a Tactical Die. A willing ally within reach that is Bloodied, or at 0 Hit Points and not dead, adds the roll to its AC and Death Saving Throws until the start of your next turn. You can move a Medium or smaller target with you. The first time it regains Hit Points before the start of your next turn, it regains one more roll of your Tactical Die."
+        },
+        "duration": {
+          "units": "round",
+          "value": "1",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "touch",
+          "special": "within your reach",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "ally",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 300000,
+        "roll": {
+          "formula": "1d@scale.trooper.tactical-dice.faces",
+          "name": "AC and Death Saving Throw bonus",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactVaultOver01": {
+        "_id": "NOactVaultOver01",
+        "type": "utility",
+        "name": "Vault Over",
+        "img": "icons/skills/melee/weapons-crossed-swords-yellow-teal.webp",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "tactical-leader",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Spends a Tactical Die. An ally within 30 feet that can see or hear you, with a free hand, can help an ally within 5 feet of it jump, adding your Tactical Die to the jump distance and to any D20 Test the jumper makes before landing."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "30",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "ally",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 400000,
+        "roll": {
+          "formula": "1d@scale.trooper.tactical-dice.faces",
+          "name": "Jump distance and D20 Test bonus",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "spent": 0,
       "max": "",

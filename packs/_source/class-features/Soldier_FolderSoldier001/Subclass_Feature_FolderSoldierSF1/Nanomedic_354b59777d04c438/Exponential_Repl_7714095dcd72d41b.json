@@ -23,7 +23,161 @@
       "value": "class",
       "subtype": ""
     },
-    "activities": {},
+    "activities": {
+      "NOactInfectInt01": {
+        "_id": "NOactInfectInt01",
+        "type": "utility",
+        "name": "Infectious Intervention",
+        "img": "icons/magic/symbols/runes-carved-stone-green.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When a creature regains Hit Points from Lingering Nanites"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Up to two other creatures of your choice within 10 feet of it regain the same number of Hit Points. A creature can't benefit again until the start of its next turn."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "10",
+          "units": "ft",
+          "special": "of that creature",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "2",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 100000,
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "NOactRapidRepl01": {
+        "_id": "NOactRapidRepl01",
+        "type": "utility",
+        "name": "Rapid Replenishment",
+        "img": "icons/magic/symbols/runes-carved-stone-green.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you roll Initiative; Pharma Kit on your person"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": true,
+            "max": "@attributes.hd.value"
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "hitDice",
+              "target": "smallest",
+              "value": "1",
+              "scaling": {
+                "mode": "amount",
+                "formula": "1"
+              }
+            },
+            {
+              "type": "itemUses",
+              "target": "nanite-medicine",
+              "value": "-5",
+              "scaling": {
+                "mode": "amount",
+                "formula": "-5"
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "Expend any number of Hit Point Dice (choose with the scaling value). The Nanite Medicine cluster regains 5 Hit Points per die expended."
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 200000,
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:09:19.379Z",
+  "generated": "2026-12-21T05:18:36.743Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,15 +16,14 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 346,
-    "noActivities": 253,
+    "flagged": 319,
+    "noActivities": 227,
     "spendsNothing": 2,
-    "passiveCheck": 91,
+    "passiveCheck": 90,
     "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
-    "Soldier": 29,
     "Feats": 23,
     "Esper": 18,
     "Enforcer": 17,
@@ -37,7 +36,8 @@
     "Icon": 11,
     "Primalist": 8,
     "Machinist": 7,
-    "Cryptist": 6
+    "Cryptist": 6,
+    "Soldier": 2
   },
   "groups": {
     "Cryptist": [
@@ -2262,27 +2262,6 @@
     ],
     "Soldier": [
       {
-        "name": "Adrenaline Rush",
-        "id": "SoldierAdrenal01",
-        "folder": "Soldier / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": {
-          "max": "@scale.soldier.adrenaline-rush",
-          "recovery": [
-            "sr",
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, action; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Adrenaline_Rush_SoldierAdrenal01.json"
-      },
-      {
         "name": "Extra Attack",
         "id": "SoldierXAttack01",
         "folder": "Soldier / Class Features",
@@ -2298,72 +2277,6 @@
         "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Extra_Attack_SoldierXAttack01.json"
       },
       {
-        "name": "Field Reposition",
-        "id": "SoldierFieldRe01",
-        "folder": "Soldier / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Field_Reposition_SoldierFieldRe01.json"
-      },
-      {
-        "name": "No Surrender",
-        "id": "SoldierNoSurr001",
-        "folder": "Soldier / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": {
-          "max": "@scale.soldier.no-surrender",
-          "recovery": [
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "you can",
-          "saving throw"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/No_Surrender_SoldierNoSurr001.json"
-      },
-      {
-        "name": "Rapid Reload",
-        "id": "SoldierRReload01",
-        "folder": "Soldier / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Rapid_Reload_SoldierRReload01.json"
-      },
-      {
-        "name": "Tactical Discipline",
-        "id": "SoldierTactDis01",
-        "folder": "Soldier / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Tactical_Discipl_SoldierTactDis01.json"
-      },
-      {
         "name": "Two Extra Attacks",
         "id": "SoldierXAttack02",
         "folder": "Soldier / Class Features",
@@ -2377,398 +2290,6 @@
         ],
         "suggested": "utility, action",
         "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Two_Extra_Attack_SoldierXAttack02.json"
-      },
-      {
-        "name": "Warzone Supremacy",
-        "id": "SoldierWarSup001",
-        "folder": "Soldier / Class Features",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "reaction",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Warzone_Supremac_SoldierWarSup001.json"
-      },
-      {
-        "name": "Advanced Arsenal",
-        "id": "CommandoAdvArse1",
-        "folder": "Soldier / Subclass Features / Commando",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage",
-          "radius"
-        ],
-        "suggested": "damage, special; 15 ft sphere",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Commando_FolderCommando01/Advanced_Arsenal_CommandoAdvArse1.json"
-      },
-      {
-        "name": "Army of One",
-        "id": "CommandoArmyOne1",
-        "folder": "Soldier / Subclass Features / Commando",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Commando_FolderCommando01/Army_of_One_CommandoArmyOne1.json"
-      },
-      {
-        "name": "Loadout",
-        "id": "CommandoLoadout1",
-        "folder": "Soldier / Subclass Features / Commando",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Commando_FolderCommando01/Loadout_CommandoLoadout1.json"
-      },
-      {
-        "name": "Weapon Protocols",
-        "id": "CommandoWpnProt1",
-        "folder": "Soldier / Subclass Features / Commando",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": {
-          "max": "@scale.commando.weapon-protocols",
-          "recovery": [
-            "sr",
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain",
-          "radius"
-        ],
-        "suggested": "save, bonus; 5 ft sphere; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Commando_FolderCommando01/Weapon_Protocols_CommandoWpnProt1.json"
-      },
-      {
-        "name": "Battle Assault",
-        "id": "430f6e6c1711da65",
-        "folder": "Soldier / Subclass Features / Exomech",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Battle_Assault_430f6e6c1711da65.json"
-      },
-      {
-        "name": "Bonded Exosuit",
-        "id": "b2fd4af5812b7a90",
-        "folder": "Soldier / Subclass Features / Exomech",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Bonded_Exosuit_b2fd4af5812b7a90.json"
-      },
-      {
-        "name": "Experimental Systems",
-        "id": "64248f8b77a21125",
-        "folder": "Soldier / Subclass Features / Exomech",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "saving throw",
-          "damage",
-          "regain",
-          "cone"
-        ],
-        "suggested": "save, bonus; 10 ft emanation; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Experimental_Sys_64248f8b77a21125.json"
-      },
-      {
-        "name": "Mobile Frame",
-        "id": "83d826b384468f39",
-        "folder": "Soldier / Subclass Features / Exomech",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Mobile_Frame_83d826b384468f39.json"
-      },
-      {
-        "name": "Perfected Exosuit",
-        "id": "c7f0b685b70d7367",
-        "folder": "Soldier / Subclass Features / Exomech",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Perfected_Exosui_c7f0b685b70d7367.json"
-      },
-      {
-        "name": "Specialized Chassis",
-        "id": "b759e77d504548d8",
-        "folder": "Soldier / Subclass Features / Exomech",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "damage, bonus; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Specialized_Chas_b759e77d504548d8.json"
-      },
-      {
-        "name": "Battlefield Resuscitation",
-        "id": "ac7a9f9c5fd0bbaa",
-        "folder": "Soldier / Subclass Features / Nanomedic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "damage"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Battlefield_Resu_ac7a9f9c5fd0bbaa.json"
-      },
-      {
-        "name": "Doctor of War",
-        "id": "e924c370d3871361",
-        "folder": "Soldier / Subclass Features / Nanomedic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Doctor_of_War_e924c370d3871361.json"
-      },
-      {
-        "name": "Exponential Replication",
-        "id": "7714095dcd72d41b",
-        "folder": "Soldier / Subclass Features / Nanomedic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Exponential_Repl_7714095dcd72d41b.json"
-      },
-      {
-        "name": "Nanite Medicine",
-        "id": "c376c0257905b1b8",
-        "folder": "Soldier / Subclass Features / Nanomedic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend"
-        ],
-        "suggested": "utility, action",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Nanite_Medicine_c376c0257905b1b8.json"
-      },
-      {
-        "name": "Nanite Replication",
-        "id": "1dd003a22c82b20d",
-        "folder": "Soldier / Subclass Features / Nanomedic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Nanite_Replicati_1dd003a22c82b20d.json"
-      },
-      {
-        "name": "Surgical Swarm",
-        "id": "741cdb2243468c14",
-        "folder": "Soldier / Subclass Features / Nanomedic",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "expend"
-        ],
-        "suggested": "heal, special",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Surgical_Swarm_741cdb2243468c14.json"
-      },
-      {
-        "name": "Decisive Action",
-        "id": "TrooperDecAct001",
-        "folder": "Soldier / Subclass Features / Trooper",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "expend",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "save, reaction",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Trooper_FolderTrooper001/Decisive_Action_TrooperDecAct001.json"
-      },
-      {
-        "name": "Lead from the Front",
-        "id": "TrooperLeadFrnt1",
-        "folder": "Soldier / Subclass Features / Trooper",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "expend",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Trooper_FolderTrooper001/Lead_from_the_Fr_TrooperLeadFrnt1.json"
-      },
-      {
-        "name": "Squad Rapport",
-        "id": "TrooperSqdRappt1",
-        "folder": "Soldier / Subclass Features / Trooper",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can"
-        ],
-        "suggested": "utility, bonus",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Trooper_FolderTrooper001/Squad_Rapport_TrooperSqdRappt1.json"
-      },
-      {
-        "name": "Tactical Commander",
-        "id": "TrooperTactCmdr1",
-        "folder": "Soldier / Subclass Features / Trooper",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "bonus action",
-          "you can",
-          "expend",
-          "saving throw"
-        ],
-        "suggested": "save, bonus",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Trooper_FolderTrooper001/Tactical_Command_TrooperTactCmdr1.json"
-      },
-      {
-        "name": "Tactical Leader",
-        "id": "TrooperTactLead1",
-        "folder": "Soldier / Subclass Features / Trooper",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": {
-          "max": "@scale.trooper.tactical-dice.number",
-          "recovery": [
-            "sr",
-            "lr"
-          ]
-        },
-        "actionWords": [
-          "action",
-          "bonus action",
-          "reaction",
-          "you can",
-          "expend",
-          "damage",
-          "regain"
-        ],
-        "suggested": "heal, reaction; spends 1 use",
-        "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Trooper_FolderTrooper001/Tactical_Leader_TrooperTactLead1.json"
       }
     ],
     "Tracer": [
@@ -19765,16 +19286,25 @@
           "lr"
         ]
       },
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactAdrRush0001",
+          "type": "utility",
+          "name": "Adrenaline Rush",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19820,17 +19350,24 @@
       "folder": "Soldier / Class Features",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Field_Reposition_SoldierFieldRe01.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactFieldRepo01",
+          "type": "utility",
+          "name": "Field Reposition",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19900,16 +19437,25 @@
           "lr"
         ]
       },
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactNoSurrend01",
+          "type": "utility",
+          "name": "No Surrender",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19920,16 +19466,23 @@
       "folder": "Soldier / Class Features",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Rapid_Reload_SoldierRReload01.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactRapidRelo01",
+          "type": "utility",
+          "name": "Rapid Reload",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19940,16 +19493,25 @@
       "folder": "Soldier / Class Features",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Tactical_Discipl_SoldierTactDis01.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactTactDisc001",
+          "type": "utility",
+          "name": "Tactical Discipline",
+          "activation": "special",
+          "spends": [
+            "itemUses:frontline-rallyx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -19980,7 +19542,18 @@
       "folder": "Soldier / Class Features",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Class_Features_FolderSoldierCF1/Warzone_Supremac_SoldierWarSup001.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactDreadnoug01",
+          "type": "utility",
+          "name": "Dreadnought",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:frontline-rallyx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -19989,10 +19562,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20020,16 +19591,55 @@
       "folder": "Soldier / Subclass Features / Commando",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Commando_FolderCommando01/Advanced_Arsenal_CommandoAdvArse1.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactAdvArsPlas1",
+          "type": "damage",
+          "name": "Plasma Charge (Advanced)",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:weapon-protocolsx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAdvArsReso1",
+          "type": "damage",
+          "name": "Resolve Breaker (Advanced)",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:weapon-protocolsx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAdvArsRock1",
+          "type": "save",
+          "name": "Rocket Launch (Advanced)",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:weapon-protocolsx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactAdvArsSupp1",
+          "type": "damage",
+          "name": "Suppressive Fire (Advanced)",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:weapon-protocolsx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "damage",
         "radius"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, special; 15 ft sphere"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20055,8 +19665,17 @@
       "folder": "Soldier / Subclass Features / Commando",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Commando_FolderCommando01/Army_of_One_CommandoArmyOne1.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactIgnorePain1",
+          "type": "utility",
+          "name": "Ignore Pain",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
@@ -20065,10 +19684,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20113,17 +19730,32 @@
       "folder": "Soldier / Subclass Features / Commando",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Commando_FolderCommando01/Loadout_CommandoLoadout1.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactLoadSummon1",
+          "type": "utility",
+          "name": "Summon or Store Gear",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactLoadUnreg01",
+          "type": "utility",
+          "name": "Unregister Item",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20140,7 +19772,58 @@
           "lr"
         ]
       },
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactWpnPrtPlas1",
+          "type": "damage",
+          "name": "Plasma Charge",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactWpnPrtReso1",
+          "type": "utility",
+          "name": "Resolve Breaker",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactWpnPrtRock1",
+          "type": "save",
+          "name": "Rocket Launch",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactWpnPrtSupp1",
+          "type": "damage",
+          "name": "Suppressive Fire",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactGloriousF01",
+          "type": "utility",
+          "name": "Glorious Fervor (Army of One)",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx-1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -20151,10 +19834,8 @@
         "regain",
         "radius"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus; 5 ft sphere; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20164,8 +19845,24 @@
       "subtype": "class",
       "folder": "Soldier / Subclass Features / Exomech",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Battle_Assault_430f6e6c1711da65.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactBattleAss01",
+          "type": "utility",
+          "name": "Battle Assault",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -20174,10 +19871,8 @@
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20188,16 +19883,31 @@
       "folder": "Soldier / Subclass Features / Exomech",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Bonded_Exosuit_b2fd4af5812b7a90.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactExoPilot001",
+          "type": "utility",
+          "name": "Enter or Exit Exosuit",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactExoUnarm001",
+          "type": "attack",
+          "name": "Hulking Unarmed Strike",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20207,8 +19917,44 @@
       "subtype": "class",
       "folder": "Soldier / Subclass Features / Exomech",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Experimental_Sys_64248f8b77a21125.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "max(@abilities.str.mod, @abilities.dex.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactExpBastion1",
+          "type": "utility",
+          "name": "Bastion: Defensive Screen",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactExpComet001",
+          "type": "utility",
+          "name": "Comet: Charge",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactExpMortar01",
+          "type": "save",
+          "name": "Mortar: Micro Rockets",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -20219,10 +19965,8 @@
         "regain",
         "cone"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus; 10 ft emanation; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20247,8 +19991,33 @@
       "subtype": "class",
       "folder": "Soldier / Subclass Features / Exomech",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Mobile_Frame_83d826b384468f39.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr",
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactCompressF01",
+          "type": "utility",
+          "name": "Compression Form",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactThrusterJ01",
+          "type": "utility",
+          "name": "Thruster Jets",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -20256,10 +20025,8 @@
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20269,18 +20036,41 @@
       "subtype": "class",
       "folder": "Soldier / Subclass Features / Exomech",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Perfected_Exosui_c7f0b685b70d7367.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "sr",
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactPerfComet01",
+          "type": "utility",
+          "name": "Comet: Dash",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPerfMortar1",
+          "type": "utility",
+          "name": "Mortar: Critical Hit",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20290,9 +20080,49 @@
       "subtype": "class",
       "folder": "Soldier / Subclass Features / Exomech",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Exomech_2bae1c2c8163a59e/Specialized_Chas_b759e77d504548d8.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "max(@abilities.str.mod, @abilities.dex.mod)",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactEvasionCi01",
+          "type": "utility",
+          "name": "Bastion: Evasion Circuits",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactThreatAttr1",
+          "type": "utility",
+          "name": "Bastion: Threat Attractor",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMomentumA01",
+          "type": "damage",
+          "name": "Comet: Momentum Amplifier",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactPlasmaBat01",
+          "type": "damage",
+          "name": "Mortar: Plasma Battery",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 2,
       "actionWords": [
         "action",
         "bonus action",
@@ -20300,10 +20130,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "damage, bonus; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20313,18 +20141,43 @@
       "subtype": "class",
       "folder": "Soldier / Subclass Features / Nanomedic",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Battlefield_Resu_ac7a9f9c5fd0bbaa.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRevivify001",
+          "type": "cast",
+          "name": "Revivify",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRevivify060",
+          "type": "cast",
+          "name": "Revivify at 60 feet (Adrenaline Rush)",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1",
+            "itemUses:adrenaline-rushx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20335,17 +20188,24 @@
       "folder": "Soldier / Subclass Features / Nanomedic",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Doctor_of_War_e924c370d3871361.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactFieldDres01",
+          "type": "utility",
+          "name": "Field Dressing",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20356,17 +20216,35 @@
       "folder": "Soldier / Subclass Features / Nanomedic",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Exponential_Repl_7714095dcd72d41b.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactInfectInt01",
+          "type": "utility",
+          "name": "Infectious Intervention",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactRapidRepl01",
+          "type": "utility",
+          "name": "Rapid Replenishment",
+          "activation": "special",
+          "spends": [
+            "hitDice:smallestx1",
+            "itemUses:nanite-medicinex-5"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20376,18 +20254,42 @@
       "subtype": "class",
       "folder": "Soldier / Subclass Features / Nanomedic",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Nanite_Medicine_c376c0257905b1b8.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "5 * @classes.soldier.levels",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactNaniteHeal1",
+          "type": "heal",
+          "name": "Restore Hit Points",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactNanitePois1",
+          "type": "utility",
+          "name": "Remove Poisoned",
+          "activation": "action",
+          "spends": [
+            "itemUsesx5"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20398,16 +20300,35 @@
       "folder": "Soldier / Subclass Features / Nanomedic",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Nanite_Replicati_1dd003a22c82b20d.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactTraumaTri01",
+          "type": "utility",
+          "name": "Trauma Triage",
+          "activation": "special",
+          "spends": [
+            "itemUses:nanite-medicinex5"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSustainSw01",
+          "type": "utility",
+          "name": "Sustaining Swarm",
+          "activation": "special",
+          "spends": [
+            "itemUses:nanite-medicinex-5"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20418,16 +20339,43 @@
       "folder": "Soldier / Subclass Features / Nanomedic",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Nanomedic_354b59777d04c438/Surgical_Swarm_741cdb2243468c14.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactCureAll0001",
+          "type": "utility",
+          "name": "Cure-All",
+          "activation": "special",
+          "spends": [
+            "itemUses:nanite-medicinex5"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactNanoStim001",
+          "type": "heal",
+          "name": "Nano-Stim (Temporary Hit Points)",
+          "activation": "action",
+          "spends": [
+            "itemUses:nanite-medicinex1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactLingerNan01",
+          "type": "utility",
+          "name": "Lingering Nanites",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "expend"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20438,7 +20386,48 @@
       "folder": "Soldier / Subclass Features / Trooper",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Trooper_FolderTrooper001/Decisive_Action_TrooperDecAct001.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactBolsterMor1",
+          "type": "utility",
+          "name": "Bolster Morale",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:tactical-leaderx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCounterAtk1",
+          "type": "utility",
+          "name": "Counterattack",
+          "activation": "reaction",
+          "spends": [
+            "itemUses:tactical-leaderx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactMedevac0001",
+          "type": "utility",
+          "name": "Medevac",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:tactical-leaderx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactVaultOver01",
+          "type": "utility",
+          "name": "Vault Over",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:tactical-leaderx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -20449,10 +20438,8 @@
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20463,7 +20450,39 @@
       "folder": "Soldier / Subclass Features / Trooper",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Trooper_FolderTrooper001/Lead_from_the_Fr_TrooperLeadFrnt1.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactLeadRegain1",
+          "type": "utility",
+          "name": "Regain a Tactical Die",
+          "activation": "special",
+          "spends": [
+            "hitDice:smallestx1",
+            "itemUses:tactical-leaderx-1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCreateDiv01",
+          "type": "utility",
+          "name": "Create Diversion",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:tactical-leaderx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactCutThemOf01",
+          "type": "utility",
+          "name": "Cut Them Off",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:tactical-leaderx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -20474,10 +20493,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20488,17 +20505,24 @@
       "folder": "Soldier / Subclass Features / Trooper",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Trooper_FolderTrooper001/Squad_Rapport_TrooperSqdRappt1.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactFacilitat01",
+          "type": "utility",
+          "name": "Facilitator: Help",
+          "activation": "bonus",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
         "bonus action",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20509,7 +20533,28 @@
       "folder": "Soldier / Subclass Features / Trooper",
       "file": "packs/_source/class-features/Soldier_FolderSoldier001/Subclass_Feature_FolderSoldierSF1/Trooper_FolderTrooper001/Tactical_Command_TrooperTactCmdr1.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactBombard0001",
+          "type": "utility",
+          "name": "Bombard",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:tactical-leaderx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSecureArea1",
+          "type": "utility",
+          "name": "Secure the Area",
+          "activation": "bonus",
+          "spends": [
+            "itemUses:tactical-leaderx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -20518,10 +20563,8 @@
         "expend",
         "saving throw"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "save, bonus"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
@@ -20538,7 +20581,48 @@
           "lr"
         ]
       },
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactTacAdvance1",
+          "type": "utility",
+          "name": "Advance",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactTacFocusF01",
+          "type": "utility",
+          "name": "Focus Fire",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactTacHoldPos1",
+          "type": "heal",
+          "name": "Hold Position",
+          "activation": "bonus",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactTacPushThr1",
+          "type": "utility",
+          "name": "Push Through",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -20549,10 +20633,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "class-features",
