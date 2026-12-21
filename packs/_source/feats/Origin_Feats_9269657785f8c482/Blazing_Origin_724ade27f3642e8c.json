@@ -30,7 +30,73 @@
     },
     "properties": [],
     "requirements": "Scorching Homeworld",
-    "activities": {},
+    "activities": {
+      "NOactHeatAdapt01": {
+        "_id": "NOactHeatAdapt01",
+        "type": "utility",
+        "name": "Heat Adapted",
+        "img": "icons/magic/fire/barrier-wall-flame-ring-yellow.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you would start burning"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Constitution saving throw, DC 15. On a success, you don't start burning."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "roll": {
+          "formula": "1d20 + @abilities.con.save.value",
+          "name": "Constitution saving throw (DC 15)",
+          "prompt": true,
+          "visible": true
+        }
+      }
+    },
     "uses": {
       "max": "",
       "spent": 0,
@@ -40,7 +106,52 @@
     "advancement": [],
     "crewed": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefBlazeFire001",
+      "name": "Resistance: Fire",
+      "img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.traits.dr.value",
+          "mode": 2,
+          "value": "fire",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Fire Resistance from Blazing Origin.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!724ade27f3642e8c.NOefBlazeFire001"
+    }
+  ],
   "flags": {},
   "ownership": {
     "default": 0

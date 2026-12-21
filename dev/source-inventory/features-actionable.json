@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:18:15.662Z",
+  "generated": "2026-12-21T06:24:03.859Z",
   "tool": "tools/features-actionable.mjs",
   "actionWords": [
     "action",
@@ -16,20 +16,20 @@
   ],
   "totals": {
     "items": 922,
-    "flagged": 205,
-    "noActivities": 140,
+    "flagged": 185,
+    "noActivities": 130,
     "spendsNothing": 0,
-    "passiveCheck": 65,
+    "passiveCheck": 55,
     "badActivityId": 0
   },
   "flaggedByGroup": {
     "Species traits and origins": 143,
-    "Feats": 23,
     "Primalist": 8,
     "Machinist": 7,
     "Cryptist": 6,
     "Juggernaut": 4,
     "Tracer": 4,
+    "Feats": 3,
     "Enforcer": 2,
     "Esper": 2,
     "Soldier": 2,
@@ -649,20 +649,6 @@
     ],
     "Feats": [
       {
-        "name": "Dueling",
-        "id": "NOfstDueling0000",
-        "folder": "Fighting Style Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Dueling_NOfstDueling0000.json"
-      },
-      {
         "name": "Great Weapon Fighting",
         "id": "phbfstGreatWeapo",
         "folder": "Fighting Style Feats",
@@ -676,52 +662,6 @@
         ],
         "suggested": "Read the text: passive (Active Effect) or an activity",
         "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Great_Weapon_Fig_phbfstGreatWeapo.json"
-      },
-      {
-        "name": "Interception",
-        "id": "NOfstIntercept00",
-        "folder": "Fighting Style Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can",
-          "damage"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Interception_NOfstIntercept00.json"
-      },
-      {
-        "name": "Protection",
-        "id": "NOfstProtection0",
-        "folder": "Fighting Style Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "reaction",
-          "you can"
-        ],
-        "suggested": "utility, reaction",
-        "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Protection_NOfstProtection0.json"
-      },
-      {
-        "name": "Thrown Weapon Fighting",
-        "id": "NOfstThrownWpn00",
-        "folder": "Fighting Style Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Thrown_Weapon_Fi_NOfstThrownWpn00.json"
       },
       {
         "name": "Two-Weapon Fighting",
@@ -739,237 +679,6 @@
         "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Two_Weapon_Fight_phbfstTwoWeaponF.json"
       },
       {
-        "name": "Unarmed Fighting",
-        "id": "NOfstUnarmed0000",
-        "folder": "Fighting Style Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Unarmed_Fighting_NOfstUnarmed0000.json"
-      },
-      {
-        "name": "Airy Origin",
-        "id": "cb10de3ea76c9b1b",
-        "folder": "Origin Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Airy_Origin_cb10de3ea76c9b1b.json"
-      },
-      {
-        "name": "Awakened Mind Origin",
-        "id": "5dcd464a2d3e3879",
-        "folder": "Origin Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance psychic",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Awakened_Mind_Or_5dcd464a2d3e3879.json"
-      },
-      {
-        "name": "Blazing Origin",
-        "id": "724ade27f3642e8c",
-        "folder": "Origin Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "damage"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Blazing_Origin_724ade27f3642e8c.json"
-      },
-      {
-        "name": "Brilliant Origin",
-        "id": "afa49990bef31c34",
-        "folder": "Origin Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "reaction",
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, reaction; spends 1 use",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Brilliant_Origin_afa49990bef31c34.json"
-      },
-      {
-        "name": "Corrosive Origin",
-        "id": "7f69bed4bdd98396",
-        "folder": "Origin Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Corrosive_Origin_7f69bed4bdd98396.json"
-      },
-      {
-        "name": "Cosmic Origin",
-        "id": "6ee479a288cf6d67",
-        "folder": "Origin Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Cosmic_Origin_6ee479a288cf6d67.json"
-      },
-      {
-        "name": "Discordant Origin",
-        "id": "b5cd5a911257410a",
-        "folder": "Origin Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage",
-          "regain"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Discordant_Origi_b5cd5a911257410a.json"
-      },
-      {
-        "name": "Flourishing Origin",
-        "id": "d43bdbb93e6e42dc",
-        "folder": "Origin Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "expend",
-          "regain"
-        ],
-        "suggested": "heal, special; spends 1 use",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Flourishing_Orig_d43bdbb93e6e42dc.json"
-      },
-      {
-        "name": "Frozen Origin",
-        "id": "2c9ff8ac5bf592cf",
-        "folder": "Origin Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance cold",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Frozen_Origin_2c9ff8ac5bf592cf.json"
-      },
-      {
-        "name": "Space Origin",
-        "id": "3fd2042e46798be5",
-        "folder": "Origin Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "saving throw",
-          "regain"
-        ],
-        "suggested": "utility, special; spends 1 use",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Space_Origin_3fd2042e46798be5.json"
-      },
-      {
-        "name": "Technologic Origin",
-        "id": "5a2bd79ffa8d697e",
-        "folder": "Origin Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance lightning",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Technologic_Orig_5a2bd79ffa8d697e.json"
-      },
-      {
-        "name": "Tenebrous Origin",
-        "id": "8b4345fa4e105e26",
-        "folder": "Origin Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Active Effect: resistance necrotic",
-        "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Tenebrous_Origin_8b4345fa4e105e26.json"
-      },
-      {
-        "name": "Boon of Irresistible Offense",
-        "id": "phbBoonofIrresis",
-        "folder": "SRD / Epic Boon Feats",
-        "flags": [
-          "passive-check"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "damage"
-        ],
-        "suggested": "Read the text: passive (Active Effect) or an activity",
-        "file": "packs/_source/feats/SRD_TrBQUWWDEisKMoAa/Epic_Boon_Feats_MCHWvAYDI7EyKgJ2/Boon_of_Irresist_phbBoonofIrresis.json"
-      },
-      {
-        "name": "Grappler",
-        "id": "phbftGrappler000",
-        "folder": "SRD / General Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "action",
-          "you can",
-          "once per",
-          "damage"
-        ],
-        "suggested": "utility, action",
-        "file": "packs/_source/feats/SRD_TrBQUWWDEisKMoAa/General_Feats_hlpexyZyK6GNkCpb/Grappler_phbftGrappler000.json"
-      },
-      {
         "name": "Magic Initiate",
         "id": "phbftMagicInitia",
         "folder": "SRD / Origin Feats",
@@ -983,22 +692,6 @@
         ],
         "suggested": "utility, special",
         "file": "packs/_source/feats/SRD_TrBQUWWDEisKMoAa/Origin_Feats_oiuEK0ApBXj704L9/Magic_Initiate_phbftMagicInitia.json"
-      },
-      {
-        "name": "Savage Attacker",
-        "id": "phbftSavageAttac",
-        "folder": "SRD / Origin Feats",
-        "flags": [
-          "no-activities"
-        ],
-        "uses": null,
-        "actionWords": [
-          "you can",
-          "once per",
-          "damage"
-        ],
-        "suggested": "utility, special",
-        "file": "packs/_source/feats/SRD_TrBQUWWDEisKMoAa/Origin_Feats_oiuEK0ApBXj704L9/Savage_Attacker_phbftSavageAttac.json"
       }
     ],
     "Species traits and origins": [
@@ -22162,14 +21855,12 @@
       "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Dueling_NOfstDueling0000.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22200,17 +21891,24 @@
       "folder": "Fighting Style Feats",
       "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Interception_NOfstIntercept00.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactIntercept01",
+          "type": "utility",
+          "name": "Interception",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22221,16 +21919,23 @@
       "folder": "Fighting Style Feats",
       "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Protection_NOfstProtection0.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactProtectio01",
+          "type": "utility",
+          "name": "Protection",
+          "activation": "reaction",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "reaction",
         "you can"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22257,15 +21962,13 @@
       "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Thrown_Weapon_Fi_NOfstThrownWpn00.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22296,16 +21999,39 @@
       "folder": "Fighting Style Feats",
       "file": "packs/_source/feats/Fighting_Style_F_O942K0m1gZMIIoMB/Unarmed_Fighting_NOfstUnarmed0000.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactUnarmedWpn1",
+          "type": "attack",
+          "name": "Unarmed Strike (1d6)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUnarmedBar1",
+          "type": "attack",
+          "name": "Unarmed Strike (1d8)",
+          "activation": "action",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactUnarmedGrp1",
+          "type": "damage",
+          "name": "Grapple Damage",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22332,15 +22058,13 @@
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Airy_Origin_cb10de3ea76c9b1b.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 3,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22369,14 +22093,12 @@
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Awakened_Mind_Or_5dcd464a2d3e3879.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance psychic"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22387,17 +22109,24 @@
       "folder": "Origin Feats",
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Blazing_Origin_724ade27f3642e8c.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactHeatAdapt01",
+          "type": "utility",
+          "name": "Heat Adapted",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "you can",
         "saving throw",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22407,9 +22136,35 @@
       "subtype": "feat",
       "folder": "Origin Feats",
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Brilliant_Origin_afa49990bef31c34.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRadiantDef1",
+          "type": "utility",
+          "name": "Radiant Deflection",
+          "activation": "reaction",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        },
+        {
+          "id": "NOactSoothingLi1",
+          "type": "utility",
+          "name": "Soothing Light",
+          "activation": "action",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "reaction",
@@ -22417,10 +22172,8 @@
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, reaction; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22432,14 +22185,12 @@
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Corrosive_Origin_7f69bed4bdd98396.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 3,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22449,17 +22200,31 @@
       "subtype": "feat",
       "folder": "Origin Feats",
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Cosmic_Origin_6ee479a288cf6d67.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactForetellin1",
+          "type": "cast",
+          "name": "Foretelling (Augury)",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22469,18 +22234,32 @@
       "subtype": "feat",
       "folder": "Origin Feats",
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Discordant_Origi_b5cd5a911257410a.json",
-      "uses": null,
-      "activities": [],
-      "effects": 0,
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactCacophony01",
+          "type": "cast",
+          "name": "Cacophony's Curse (Bane)",
+          "activation": "action",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
+      "effects": 4,
       "actionWords": [
         "you can",
         "damage",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22490,8 +22269,24 @@
       "subtype": "feat",
       "folder": "Origin Feats",
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Flourishing_Orig_d43bdbb93e6e42dc.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "1",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactRegrowth001",
+          "type": "utility",
+          "name": "Regrowth",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "action",
@@ -22499,10 +22294,8 @@
         "expend",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "heal, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22514,14 +22307,12 @@
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Frozen_Origin_2c9ff8ac5bf592cf.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 2,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance cold"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22531,18 +22322,32 @@
       "subtype": "feat",
       "folder": "Origin Feats",
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Space_Origin_3fd2042e46798be5.json",
-      "uses": null,
-      "activities": [],
+      "uses": {
+        "max": "@prof",
+        "recovery": [
+          "lr"
+        ]
+      },
+      "activities": [
+        {
+          "id": "NOactAethericRe1",
+          "type": "utility",
+          "name": "Aetheric Resilience",
+          "activation": "special",
+          "spends": [
+            "itemUsesx1"
+          ],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "saving throw",
         "regain"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special; spends 1 use"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22554,14 +22359,12 @@
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Technologic_Orig_5a2bd79ffa8d697e.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance lightning"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22573,15 +22376,13 @@
       "file": "packs/_source/feats/Origin_Feats_9269657785f8c482/Tenebrous_Origin_8b4345fa4e105e26.json",
       "uses": null,
       "activities": [],
-      "effects": 0,
+      "effects": 1,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Active Effect: resistance necrotic"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22670,16 +22471,31 @@
       "folder": "SRD / Epic Boon Feats",
       "file": "packs/_source/feats/SRD_TrBQUWWDEisKMoAa/Epic_Boon_Feats_MCHWvAYDI7EyKgJ2/Boon_of_Irresist_phbBoonofIrresis.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactOverwhStr01",
+          "type": "damage",
+          "name": "Overwhelming Strike (Strength)",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        },
+        {
+          "id": "NOactOverwhDex01",
+          "type": "damage",
+          "name": "Overwhelming Strike (Dexterity)",
+          "activation": "special",
+          "spends": [],
+          "activityUses": false
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "damage"
       ],
-      "flags": [
-        "passive-check"
-      ],
-      "suggested": "Read the text: passive (Active Effect) or an activity"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22776,18 +22592,27 @@
       "folder": "SRD / General Feats",
       "file": "packs/_source/feats/SRD_TrBQUWWDEisKMoAa/General_Feats_hlpexyZyK6GNkCpb/Grappler_phbftGrappler000.json",
       "uses": null,
-      "activities": [],
-      "effects": 0,
+      "activities": [
+        {
+          "id": "NOactPunchGrab01",
+          "type": "save",
+          "name": "Punch and Grab",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
+      "effects": 1,
       "actionWords": [
         "action",
         "you can",
         "once per",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, action"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",
@@ -22835,17 +22660,26 @@
       "folder": "SRD / Origin Feats",
       "file": "packs/_source/feats/SRD_TrBQUWWDEisKMoAa/Origin_Feats_oiuEK0ApBXj704L9/Savage_Attacker_phbftSavageAttac.json",
       "uses": null,
-      "activities": [],
+      "activities": [
+        {
+          "id": "NOactSavageAtk01",
+          "type": "utility",
+          "name": "Savage Attacker",
+          "activation": "special",
+          "spends": [
+            "activityUsesx1"
+          ],
+          "activityUses": true
+        }
+      ],
       "effects": 0,
       "actionWords": [
         "you can",
         "once per",
         "damage"
       ],
-      "flags": [
-        "no-activities"
-      ],
-      "suggested": "utility, special"
+      "flags": [],
+      "suggested": ""
     },
     {
       "pack": "feats",

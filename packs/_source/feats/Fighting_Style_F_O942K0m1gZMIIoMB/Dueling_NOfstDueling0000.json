@@ -42,7 +42,52 @@
     "advancement": {},
     "crewed": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefDueling00001",
+      "name": "Dueling (+2 melee damage)",
+      "img": "icons/weapons/swords/sword-hilt-steel-green.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.bonuses.mwak.damage",
+          "mode": 2,
+          "value": "+2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>+2 to damage rolls with Melee weapon attacks. The bonus applies only while you hold a Melee weapon in one hand and no other weapon: turn this effect off while you fight two-handed or with two weapons.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NOfstDueling0000.NOefDueling00001"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {

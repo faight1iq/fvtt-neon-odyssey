@@ -28,7 +28,102 @@
     },
     "properties": [],
     "requirements": "Strength or Dexterity 13+",
-    "activities": {},
+    "activities": {
+      "NOactPunchGrab01": {
+        "_id": "NOactPunchGrab01",
+        "type": "save",
+        "name": "Punch and Grab",
+        "img": "icons/skills/melee/unarmed-punch-fist.webp",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": false,
+          "condition": "When you hit a creature with an Unarmed Strike as part of the Attack action on your turn (in addition to the damage); once per turn"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "The target makes a Strength or Dexterity saving throw (its choice) or has the Grappled condition. GM: apply Grappled from this card on a failure."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "5",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "turn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "effects": [
+          {
+            "_id": "NOefGrapplerGrp1",
+            "onSave": false
+          }
+        ],
+        "sort": 0,
+        "save": {
+          "ability": [
+            "str",
+            "dex"
+          ],
+          "dc": {
+            "calculation": "str",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        }
+      }
+    },
     "enchant": {},
     "identifier": "grappler",
     "advancement": [
@@ -65,7 +160,47 @@
   "_id": "phbftGrappler000",
   "type": "feat",
   "img": "icons/skills/melee/unarmed-punch-fist.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefGrapplerGrp1",
+      "name": "Grappled",
+      "img": "systems/dnd5e/icons/svg/statuses/grappled.svg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "disabled": false,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>Grappled by Punch and Grab. See &Reference[grappled].</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "grappled"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!phbftGrappler000.NOefGrapplerGrp1"
+    }
+  ],
   "folder": "hlpexyZyK6GNkCpb",
   "flags": {},
   "_stats": {

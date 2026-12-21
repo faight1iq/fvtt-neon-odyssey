@@ -36,7 +36,74 @@
     },
     "properties": [],
     "requirements": "",
-    "activities": {},
+    "activities": {
+      "NOactIntercept01": {
+        "_id": "NOactIntercept01",
+        "type": "utility",
+        "name": "Interception",
+        "img": "icons/equipment/shield/buckler-boss-iron-wood-brown.webp",
+        "activation": {
+          "type": "reaction",
+          "value": null,
+          "override": false,
+          "condition": "A creature you can see hits another creature within 5 feet of you with an attack; you are wielding a Shield or a Simple or Martial weapon"
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Reduce the damage the attack deals to the target by the rolled amount (minimum 0)."
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "5",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          },
+          "affects": {
+            "count": "1",
+            "type": "ally",
+            "choice": false,
+            "special": ""
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "effects": [],
+        "sort": 0,
+        "roll": {
+          "formula": "1d10 + @prof",
+          "name": "Damage reduced",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
     "enchant": {},
     "identifier": "interception",
     "advancement": {},

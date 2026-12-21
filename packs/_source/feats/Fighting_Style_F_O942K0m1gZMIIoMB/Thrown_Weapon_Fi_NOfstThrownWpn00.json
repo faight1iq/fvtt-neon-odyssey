@@ -42,7 +42,52 @@
     "advancement": {},
     "crewed": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "NOefThrownWpn001",
+      "name": "Thrown Weapon Fighting (+2 thrown damage)",
+      "img": "icons/skills/melee/spear-tips-double-purple.webp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.bonuses.rwak.damage",
+          "mode": 2,
+          "value": "+2",
+          "priority": null
+        }
+      ],
+      "disabled": true,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "<p>+2 to damage rolls with ranged attacks. The bonus applies only to ranged attacks with a Thrown weapon, so it is off by default: turn it on while you throw, and off before you fire a gun or other ranged weapon.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NOfstThrownWpn00.NOefThrownWpn001"
+    }
+  ],
   "flags": {
     "dnd5e": {
       "riders": {
