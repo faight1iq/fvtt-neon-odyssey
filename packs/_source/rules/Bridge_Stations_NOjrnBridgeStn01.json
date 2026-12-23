@@ -1,0 +1,449 @@
+{
+  "name": "Bridge Stations",
+  "_id": "NOjrnBridgeStn01",
+  "folder": null,
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "fvtt-neon-odyssey": {
+      "stationJournal": "a5a25518c604"
+    }
+  },
+  "pages": [
+    {
+      "_id": "NOpgStnCommand01",
+      "name": "Commander",
+      "type": "text",
+      "sort": 100000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>Every station can also use the @UUID[.NOpgStnAnyStat01]{Any Station} actions, such as Gain Tempo and Correct.</p>\n<p><em>Coordinates the crew.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Rally</strong></td><td style=\"text-align:center\">1</td><td>Give one other crew member a Command die (by your PB: 1 d2, 2 d4, 3 d6, 4 d8, 5 d10, 6 d12). They bank it until used, holding one at a time, and add it to an attack roll, ability check or saving throw, declared before the result is known.</td></tr><tr><td><strong>Orders</strong></td><td style=\"text-align:center\">2</td><td>One other station takes one more action this turn: one that has already acted acts again, one that hasn't can act twice. It still pays that action's cost.</td></tr><tr><td><strong>Damage Control</strong></td><td style=\"text-align:center\">2</td><td>The next Correct this round has advantage, and a success removes 2 extra Strain.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Arcana</td><td><strong>Read the Omens</strong></td><td><em>The stars have opinions.</em> Gain 1 Tempo, then roll a d20 and record the number. Until the end of the encounter, you can replace one crew member's d20 roll with it. The ship holds one Omen die at a time.</td></tr><tr><td>Deception</td><td><strong>Bluff the Channel</strong></td><td><em>\"Reinforcements are thirty seconds out.\"</em> Gain 1 Tempo, and the enemy ship loses 1 Tempo.</td></tr><tr><td>History</td><td><strong>We've Seen This Before</strong></td><td><em>That hull shape fought at Kessar Gate.</em> Gain 1 Tempo; choose an enemy ship. You learn its AC and one of its weapons, and until your next turn its attacks against your ship take a penalty equal to your PB.</td></tr><tr><td>Insight</td><td><strong>Know Your Crew</strong></td><td><em>You know who needs a push.</em> Gain 1 Tempo; choose a crew member. They add your Wisdom modifier to their next Station Check this round.</td></tr><tr><td>Intimidation</td><td><strong>Iron Voice</strong></td><td><em>Nobody panics on your bridge.</em> Gain 1 Tempo; crew members add 1 to Station Checks until your next turn.</td></tr><tr><td>Investigation</td><td><strong>Status Report</strong></td><td><em>You ask the right questions in the right order.</em> Gain 1 Tempo; choose an enemy ship. You learn its current HP, Strain and Mishaps.</td></tr><tr><td>Perception</td><td><strong>Eyes on the Field</strong></td><td><em>You see the opening for someone else.</em> Gain 1 Tempo; one crew member's next station action this round costs 1 less Tempo (minimum 0).</td></tr><tr><td>Performance</td><td><strong>Rousing Speech</strong></td><td>Gain 1 Tempo; each crew member gains temporary Hit Points equal to your Charisma modifier (minimum 1).</td></tr><tr><td>Persuasion</td><td><strong>Inspire</strong></td><td>Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB and adds 1d4 to their next Station Check.</td></tr><tr><td>Religion</td><td><strong>Blessing of the Voyage</strong></td><td><em>A few words before the storm.</em> Gain 1 Tempo; until your next turn, up to three crew members can each add 1d4 to one Station Check or saving throw.</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "commander"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnCommand01"
+    },
+    {
+      "_id": "NOpgStnPilot0001",
+      "name": "Pilot",
+      "type": "text",
+      "sort": 200000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>The Pilot station combines the Helmsman and the Gunner. One character crews it and can use the actions of both.</p>\n<p>Every station can also use the @UUID[.NOpgStnAnyStat01]{Any Station} actions, such as Gain Tempo and Correct.</p>\n<h2>Helmsman</h2>\n<p><em>Movement.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Maneuver</strong></td><td style=\"text-align:center\">Start · 0</td><td>Automatic at the start of the ship’s turn, before anyone acts: Speed refills and the ship moves one hex forward. Spend the rest on moves and turns during the turn. No Helmsman, no Maneuver.</td></tr><tr><td><strong>Attack Position</strong></td><td style=\"text-align:center\">2</td><td>Choose one of your ship’s facings: your gunners firing weapons on that facing have advantage until the beginning of your next turn.</td></tr><tr><td><strong>Roll with the Punch</strong></td><td style=\"text-align:center\">2 (reaction)</td><td>Station check when the ship is hit, DC 8 + the damage dealt: on a success, the ship takes half the damage (rounded up).</td></tr><tr><td><strong>Crazy Ivan</strong></td><td style=\"text-align:center\">3</td><td><strong>Maneuverable</strong> ships only. Station check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap.</td></tr><tr><td><strong>Flee</strong></td><td style=\"text-align:center\">4</td><td>Each enemy may make one opportunity attack against the ship, at disadvantage. The ship escapes at the end of that turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Barrel Roll</strong></td><td><em>You fly the way you tumble.</em> Gain 1 Tempo, and the ship gains +2 AC until the start of its next turn.</td></tr><tr><td>Animal Handling</td><td><strong>Ride It</strong></td><td><em>The ship bucks like something alive, and you ride it like one.</em> Gain 1 Tempo; the ship gains +1 AC until its next turn, and it can change facing once this turn without spending movement.</td></tr><tr><td>Athletics</td><td><strong>Bully on the Pitch</strong></td><td><em>You have an innate understanding of how to use size and speed to gain advantage in a scrap.</em> Gain 1 Tempo, and the ship's Speed increases by 1 this turn.</td></tr><tr><td>Computer Interface</td><td><strong>Flight Plan</strong></td><td><em>You program the evasion in advance.</em> Gain 1 Tempo; the first attack that hits the ship before your next turn deals half damage.</td></tr><tr><td>Deception</td><td><strong>Feint</strong></td><td><em>Go left, mean right.</em> Gain 1 Tempo; the enemy ship's next action against your ship costs it 1 additional Tempo.</td></tr><tr><td>History</td><td><strong>Textbook Maneuver</strong></td><td><em>Page 40, the Varn Pivot.</em> Gain 1 Tempo, and the ship can take Attack Position without spending Tempo this turn.</td></tr><tr><td>Insight</td><td><strong>Predict the Pilot</strong></td><td><em>You see their move before they make it.</em> Gain 1 Tempo; before your next turn, your ship can move 1 space at any time, even during another ship's turn.</td></tr><tr><td>Intimidation</td><td><strong>Game of Chicken</strong></td><td><em>Straight at them.</em> Gain 1 Tempo; on its next turn, the enemy ship must end its movement farther from your ship than it started, or lose 2 Tempo.</td></tr><tr><td>Perception</td><td><strong>Spot the Gap</strong></td><td><em>There's room. Barely.</em> Gain 2 Tempo.</td></tr><tr><td>Sleight of Hand</td><td><strong>Feather Touch</strong></td><td><em>The smallest input, exactly when it matters.</em> Gain 1 Tempo, and the ship can change its facing once this turn without spending movement.</td></tr><tr><td>Stealth</td><td><strong>Running Dark</strong></td><td><em>Lights off, engines quiet, coast.</em> Gain 1 Tempo; until the ship's next turn, attacks against it take a penalty equal to your PB.</td></tr><tr><td>Survival</td><td><strong>Hunter's Instinct</strong></td><td><em>You've chased things before.</em> Gain 1 Tempo; choose an enemy ship. Each time it moves before your next turn, your ship can move 1 space toward it or away from it, without spending Tempo.</td></tr></tbody></table>\n<h2>Gunner</h2>\n<p><em>Fire control.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions. Weapon attacks use the same bonus; damage adds the ship’s PB.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Fire</strong></td><td style=\"text-align:center\">1</td><td>Attack with one weapon crewed at this station.</td></tr><tr><td><strong>Suppressing Fire</strong></td><td style=\"text-align:center\">1</td><td>One enemy's next attack has disadvantage.</td></tr><tr><td><strong>Aimed Shot</strong></td><td style=\"text-align:center\">2</td><td>Fire with advantage.</td></tr><tr><td><strong>Empowered Shot</strong></td><td style=\"text-align:center\">4</td><td>Fire with advantage. On a hit, add one extra damage die.</td></tr><tr><td><strong>Let 'em Have It!</strong></td><td style=\"text-align:center\">2 (bonus)</td><td>Fire one weapon slaved to this station that hasn’t fired this round.</td></tr><tr><td><strong>Shoot it Down</strong></td><td style=\"text-align:center\">— (reaction)</td><td>When an enemy torpedo moves to Short range or closer of your ship (whatever its target, so escorts can defend other ships), inside the facing of a weapon crewed at this station, attack it with that weapon. Torpedoes are AC 16 with 5 HP: a hit for 5 or more destroys it before it reaches Point Blank. Once per round. A pilot uses this with the weapons the pilot fires.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Sea Legs</strong></td><td><em>The deck pitches, your aim doesn't.</em> Gain 1 Tempo, and your next hit this turn adds your Dexterity modifier to its damage.</td></tr><tr><td>Athletics</td><td><strong>Golden Arm</strong></td><td><em>You have spent much of your life playing sports. You understand trajectories and ranges better than most.</em> Gain 1 Tempo, and you can make one weapon attack without spending Tempo.</td></tr><tr><td>Computer Interface</td><td><strong>Hard Lock</strong></td><td>Gain 1 Tempo; choose a target. The first hit on it from your ship before your next turn also knocks out one of its systems (weapons, engines or sensors, your choice) until the end of its next turn.</td></tr><tr><td>Deception</td><td><strong>Fake Lock</strong></td><td><em>Paint them, then don't fire.</em> Gain 1 Tempo; the target ship can't take Reactions (such as Countermeasures or Shoot it Down) until its next turn.</td></tr><tr><td>History</td><td><strong>Known Weak Point</strong></td><td><em>Every ship of that class has the same seam.</em> Gain 1 Tempo; your next hit this turn is a critical hit on a roll of 19 or 20.</td></tr><tr><td>Insight</td><td><strong>Lead the Target</strong></td><td><em>You shoot where they're going to be.</em> Gain 1 Tempo, and add your PB to your next attack roll this turn.</td></tr><tr><td>Intimidation</td><td><strong>Warning Shot</strong></td><td><em>Across the bow.</em> Gain 1 Tempo, and the enemy ship loses 1 Tempo. A ship that is outmatched may flee or surrender (GM's call).</td></tr><tr><td>Perception</td><td><strong>Eagle Eye</strong></td><td>Gain 1 Tempo; your next hit this turn deals extra damage equal to your Wisdom modifier.</td></tr><tr><td>Religion</td><td><strong>It Is the Way</strong></td><td><em>You don't need to see it. You fire on faith.</em> Gain 1 Tempo; your next attack this turn adds your Wisdom modifier to the attack roll and to the damage.</td></tr><tr><td>Sleight of Hand</td><td><strong>Quick Hands</strong></td><td><em>Reloads are for people who stop shooting.</em> Gain 1 Tempo; your next weapon attack this turn costs 1 less Tempo (minimum 0).</td></tr><tr><td>Survival</td><td><strong>Patient Shot</strong></td><td><em>Breathe out, then squeeze.</em> Gain 1 Tempo; your next hit this turn deals one extra die of the weapon's damage.</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "pilot"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnPilot0001"
+    },
+    {
+      "_id": "NOpgStnCopilot01",
+      "name": "Copilot",
+      "type": "text",
+      "sort": 300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>The Copilot station combines the Helmsman and the Navigator. One character crews it and can use the actions of both.</p>\n<p>Every station can also use the @UUID[.NOpgStnAnyStat01]{Any Station} actions, such as Gain Tempo and Correct.</p>\n<h2>Helmsman</h2>\n<p><em>Movement.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Maneuver</strong></td><td style=\"text-align:center\">Start · 0</td><td>Automatic at the start of the ship’s turn, before anyone acts: Speed refills and the ship moves one hex forward. Spend the rest on moves and turns during the turn. No Helmsman, no Maneuver.</td></tr><tr><td><strong>Attack Position</strong></td><td style=\"text-align:center\">2</td><td>Choose one of your ship’s facings: your gunners firing weapons on that facing have advantage until the beginning of your next turn.</td></tr><tr><td><strong>Roll with the Punch</strong></td><td style=\"text-align:center\">2 (reaction)</td><td>Station check when the ship is hit, DC 8 + the damage dealt: on a success, the ship takes half the damage (rounded up).</td></tr><tr><td><strong>Crazy Ivan</strong></td><td style=\"text-align:center\">3</td><td><strong>Maneuverable</strong> ships only. Station check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap.</td></tr><tr><td><strong>Flee</strong></td><td style=\"text-align:center\">4</td><td>Each enemy may make one opportunity attack against the ship, at disadvantage. The ship escapes at the end of that turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Barrel Roll</strong></td><td><em>You fly the way you tumble.</em> Gain 1 Tempo, and the ship gains +2 AC until the start of its next turn.</td></tr><tr><td>Animal Handling</td><td><strong>Ride It</strong></td><td><em>The ship bucks like something alive, and you ride it like one.</em> Gain 1 Tempo; the ship gains +1 AC until its next turn, and it can change facing once this turn without spending movement.</td></tr><tr><td>Athletics</td><td><strong>Bully on the Pitch</strong></td><td><em>You have an innate understanding of how to use size and speed to gain advantage in a scrap.</em> Gain 1 Tempo, and the ship's Speed increases by 1 this turn.</td></tr><tr><td>Computer Interface</td><td><strong>Flight Plan</strong></td><td><em>You program the evasion in advance.</em> Gain 1 Tempo; the first attack that hits the ship before your next turn deals half damage.</td></tr><tr><td>Deception</td><td><strong>Feint</strong></td><td><em>Go left, mean right.</em> Gain 1 Tempo; the enemy ship's next action against your ship costs it 1 additional Tempo.</td></tr><tr><td>History</td><td><strong>Textbook Maneuver</strong></td><td><em>Page 40, the Varn Pivot.</em> Gain 1 Tempo, and the ship can take Attack Position without spending Tempo this turn.</td></tr><tr><td>Insight</td><td><strong>Predict the Pilot</strong></td><td><em>You see their move before they make it.</em> Gain 1 Tempo; before your next turn, your ship can move 1 space at any time, even during another ship's turn.</td></tr><tr><td>Intimidation</td><td><strong>Game of Chicken</strong></td><td><em>Straight at them.</em> Gain 1 Tempo; on its next turn, the enemy ship must end its movement farther from your ship than it started, or lose 2 Tempo.</td></tr><tr><td>Perception</td><td><strong>Spot the Gap</strong></td><td><em>There's room. Barely.</em> Gain 2 Tempo.</td></tr><tr><td>Sleight of Hand</td><td><strong>Feather Touch</strong></td><td><em>The smallest input, exactly when it matters.</em> Gain 1 Tempo, and the ship can change its facing once this turn without spending movement.</td></tr><tr><td>Stealth</td><td><strong>Running Dark</strong></td><td><em>Lights off, engines quiet, coast.</em> Gain 1 Tempo; until the ship's next turn, attacks against it take a penalty equal to your PB.</td></tr><tr><td>Survival</td><td><strong>Hunter's Instinct</strong></td><td><em>You've chased things before.</em> Gain 1 Tempo; choose an enemy ship. Each time it moves before your next turn, your ship can move 1 space toward it or away from it, without spending Tempo.</td></tr></tbody></table>\n<h2>Navigator</h2>\n<p><em>Information, positioning, and electronic warfare.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Scan</strong></td><td style=\"text-align:center\">1</td><td>Learn one enemy's AC, Strain, Active Mishaps, or weapon ranges.</td></tr><tr><td><strong>Target Lock</strong></td><td style=\"text-align:center\">2</td><td>Gunners firing into one arc (bow, stern, port, or starboard) have advantage this round.</td></tr><tr><td><strong>Evasive Plot</strong></td><td style=\"text-align:center\">2</td><td>Attacks from one arc have disadvantage until your next turn.</td></tr><tr><td><strong>Electronic Warfare</strong></td><td style=\"text-align:center\">3</td><td>Target an enemy ship within Extreme range (5 hexes or closer). Station check against DC 10 + the target's current Tempo. On a success, choose one: the target loses 3 Tempo; the target gains 3 Strain; or one of its stations has disadvantage until the end of its next turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Countermeasures</strong> (Reaction, 1 Tempo). When a missile attack or a torpedo targets the ship: the missile attack has Disadvantage, or the ship has Advantage on its Dexterity saving throw against the torpedo.</p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Threading the Needle</strong></td><td><em>You find the line nobody else sees.</em> Gain 1 Tempo; the ship gains +1 AC and its Speed increases by 1 until its next turn.</td></tr><tr><td>Arcana</td><td><strong>Ley-Line Sailing</strong></td><td><em>You plot along currents most charts don't show.</em> Gain 1 Tempo; the next damage the ship takes this round is reduced by your Intelligence modifier + PB.</td></tr><tr><td>Deception</td><td><strong>False Echo</strong></td><td><em>A second ship on their screens, just like yours.</em> Gain 1 Tempo; the next attack against the ship this round has a 50% chance to target the decoy instead and miss.</td></tr><tr><td>History</td><td><strong>Old Star Charts</strong></td><td><em>You remember a route nobody uses anymore.</em> Gain 1 Tempo, and the ship has half cover (+2 AC) until its next turn.</td></tr><tr><td>Insight</td><td><strong>Bluff Detector</strong></td><td><em>You filter their noise out of your sensors.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Intimidation</td><td><strong>Show of Force</strong></td><td><em>You paint them with every sensor you have.</em> Gain 1 Tempo; the enemy ship can't gain Tempo on its next turn.</td></tr><tr><td>Investigation</td><td><strong>Triangulate</strong></td><td><em>Three readings and a hunch.</em> Gain 1 Tempo; choose an enemy ship. Your ship's next hit against it this round deals extra damage equal to your Intelligence modifier.</td></tr><tr><td>Nature</td><td><strong>Read the Void</strong></td><td><em>Solar wind, gravity wells and nebulae are weather, and you ride the weather instead of fighting it.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Perception</td><td><strong>Sensor Sweep</strong></td><td><em>Nothing hides from a patient scan.</em> Gain 1 Tempo; your ship's next attack this round adds your Wisdom modifier to the attack roll.</td></tr><tr><td>Persuasion</td><td><strong>Traffic Control</strong></td><td><em>You talk the local traffic into clearing you a lane.</em> Gain 2 Tempo.</td></tr><tr><td>Stealth</td><td><strong>Ghost Signature</strong></td><td><em>On their screens you are a rock, then nothing.</em> Gain 1 Tempo; choose one enemy ship. Your ship is hidden from it until your ship attacks, or until that ship succeeds on a Perception check against your check total.</td></tr><tr><td>Technology Toolkit</td><td><strong>Signal Boost</strong></td><td>Gain 1 Tempo; your ship's next hit this round deals extra damage equal to your Intelligence modifier.</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "copilot"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnCopilot01"
+    },
+    {
+      "_id": "NOpgStnHelmsman1",
+      "name": "Helmsman",
+      "type": "text",
+      "sort": 400000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>Every station can also use the @UUID[.NOpgStnAnyStat01]{Any Station} actions, such as Gain Tempo and Correct.</p>\n<p><em>Movement.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Maneuver</strong></td><td style=\"text-align:center\">Start · 0</td><td>Automatic at the start of the ship’s turn, before anyone acts: Speed refills and the ship moves one hex forward. Spend the rest on moves and turns during the turn. No Helmsman, no Maneuver.</td></tr><tr><td><strong>Attack Position</strong></td><td style=\"text-align:center\">2</td><td>Choose one of your ship’s facings: your gunners firing weapons on that facing have advantage until the beginning of your next turn.</td></tr><tr><td><strong>Roll with the Punch</strong></td><td style=\"text-align:center\">2 (reaction)</td><td>Station check when the ship is hit, DC 8 + the damage dealt: on a success, the ship takes half the damage (rounded up).</td></tr><tr><td><strong>Crazy Ivan</strong></td><td style=\"text-align:center\">3</td><td><strong>Maneuverable</strong> ships only. Station check to turn 180°. Take Strain equal to the Speed you are short. On a failure, the ship gains a Loss-of-Control Mishap.</td></tr><tr><td><strong>Flee</strong></td><td style=\"text-align:center\">4</td><td>Each enemy may make one opportunity attack against the ship, at disadvantage. The ship escapes at the end of that turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Barrel Roll</strong></td><td><em>You fly the way you tumble.</em> Gain 1 Tempo, and the ship gains +2 AC until the start of its next turn.</td></tr><tr><td>Animal Handling</td><td><strong>Ride It</strong></td><td><em>The ship bucks like something alive, and you ride it like one.</em> Gain 1 Tempo; the ship gains +1 AC until its next turn, and it can change facing once this turn without spending movement.</td></tr><tr><td>Athletics</td><td><strong>Bully on the Pitch</strong></td><td><em>You have an innate understanding of how to use size and speed to gain advantage in a scrap.</em> Gain 1 Tempo, and the ship's Speed increases by 1 this turn.</td></tr><tr><td>Computer Interface</td><td><strong>Flight Plan</strong></td><td><em>You program the evasion in advance.</em> Gain 1 Tempo; the first attack that hits the ship before your next turn deals half damage.</td></tr><tr><td>Deception</td><td><strong>Feint</strong></td><td><em>Go left, mean right.</em> Gain 1 Tempo; the enemy ship's next action against your ship costs it 1 additional Tempo.</td></tr><tr><td>History</td><td><strong>Textbook Maneuver</strong></td><td><em>Page 40, the Varn Pivot.</em> Gain 1 Tempo, and the ship can take Attack Position without spending Tempo this turn.</td></tr><tr><td>Insight</td><td><strong>Predict the Pilot</strong></td><td><em>You see their move before they make it.</em> Gain 1 Tempo; before your next turn, your ship can move 1 space at any time, even during another ship's turn.</td></tr><tr><td>Intimidation</td><td><strong>Game of Chicken</strong></td><td><em>Straight at them.</em> Gain 1 Tempo; on its next turn, the enemy ship must end its movement farther from your ship than it started, or lose 2 Tempo.</td></tr><tr><td>Perception</td><td><strong>Spot the Gap</strong></td><td><em>There's room. Barely.</em> Gain 2 Tempo.</td></tr><tr><td>Sleight of Hand</td><td><strong>Feather Touch</strong></td><td><em>The smallest input, exactly when it matters.</em> Gain 1 Tempo, and the ship can change its facing once this turn without spending movement.</td></tr><tr><td>Stealth</td><td><strong>Running Dark</strong></td><td><em>Lights off, engines quiet, coast.</em> Gain 1 Tempo; until the ship's next turn, attacks against it take a penalty equal to your PB.</td></tr><tr><td>Survival</td><td><strong>Hunter's Instinct</strong></td><td><em>You've chased things before.</em> Gain 1 Tempo; choose an enemy ship. Each time it moves before your next turn, your ship can move 1 space toward it or away from it, without spending Tempo.</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "helmsman"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnHelmsman1"
+    },
+    {
+      "_id": "NOpgStnNavigat01",
+      "name": "Navigator",
+      "type": "text",
+      "sort": 500000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>Every station can also use the @UUID[.NOpgStnAnyStat01]{Any Station} actions, such as Gain Tempo and Correct.</p>\n<p><em>Information, positioning, and electronic warfare.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Scan</strong></td><td style=\"text-align:center\">1</td><td>Learn one enemy's AC, Strain, Active Mishaps, or weapon ranges.</td></tr><tr><td><strong>Target Lock</strong></td><td style=\"text-align:center\">2</td><td>Gunners firing into one arc (bow, stern, port, or starboard) have advantage this round.</td></tr><tr><td><strong>Evasive Plot</strong></td><td style=\"text-align:center\">2</td><td>Attacks from one arc have disadvantage until your next turn.</td></tr><tr><td><strong>Electronic Warfare</strong></td><td style=\"text-align:center\">3</td><td>Target an enemy ship within Extreme range (5 hexes or closer). Station check against DC 10 + the target's current Tempo. On a success, choose one: the target loses 3 Tempo; the target gains 3 Strain; or one of its stations has disadvantage until the end of its next turn.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Countermeasures</strong> (Reaction, 1 Tempo). When a missile attack or a torpedo targets the ship: the missile attack has Disadvantage, or the ship has Advantage on its Dexterity saving throw against the torpedo.</p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Threading the Needle</strong></td><td><em>You find the line nobody else sees.</em> Gain 1 Tempo; the ship gains +1 AC and its Speed increases by 1 until its next turn.</td></tr><tr><td>Arcana</td><td><strong>Ley-Line Sailing</strong></td><td><em>You plot along currents most charts don't show.</em> Gain 1 Tempo; the next damage the ship takes this round is reduced by your Intelligence modifier + PB.</td></tr><tr><td>Deception</td><td><strong>False Echo</strong></td><td><em>A second ship on their screens, just like yours.</em> Gain 1 Tempo; the next attack against the ship this round has a 50% chance to target the decoy instead and miss.</td></tr><tr><td>History</td><td><strong>Old Star Charts</strong></td><td><em>You remember a route nobody uses anymore.</em> Gain 1 Tempo, and the ship has half cover (+2 AC) until its next turn.</td></tr><tr><td>Insight</td><td><strong>Bluff Detector</strong></td><td><em>You filter their noise out of your sensors.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Intimidation</td><td><strong>Show of Force</strong></td><td><em>You paint them with every sensor you have.</em> Gain 1 Tempo; the enemy ship can't gain Tempo on its next turn.</td></tr><tr><td>Investigation</td><td><strong>Triangulate</strong></td><td><em>Three readings and a hunch.</em> Gain 1 Tempo; choose an enemy ship. Your ship's next hit against it this round deals extra damage equal to your Intelligence modifier.</td></tr><tr><td>Nature</td><td><strong>Read the Void</strong></td><td><em>Solar wind, gravity wells and nebulae are weather, and you ride the weather instead of fighting it.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Perception</td><td><strong>Sensor Sweep</strong></td><td><em>Nothing hides from a patient scan.</em> Gain 1 Tempo; your ship's next attack this round adds your Wisdom modifier to the attack roll.</td></tr><tr><td>Persuasion</td><td><strong>Traffic Control</strong></td><td><em>You talk the local traffic into clearing you a lane.</em> Gain 2 Tempo.</td></tr><tr><td>Stealth</td><td><strong>Ghost Signature</strong></td><td><em>On their screens you are a rock, then nothing.</em> Gain 1 Tempo; choose one enemy ship. Your ship is hidden from it until your ship attacks, or until that ship succeeds on a Perception check against your check total.</td></tr><tr><td>Technology Toolkit</td><td><strong>Signal Boost</strong></td><td>Gain 1 Tempo; your ship's next hit this round deals extra damage equal to your Intelligence modifier.</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "navigator"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnNavigat01"
+    },
+    {
+      "_id": "NOpgStnEngineer1",
+      "name": "Engineer",
+      "type": "text",
+      "sort": 600000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>Every station can also use the @UUID[.NOpgStnAnyStat01]{Any Station} actions, such as Gain Tempo and Correct.</p>\n<p><em>Power and repair.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Vent</strong></td><td style=\"text-align:center\">1</td><td>Remove 2 Strain.</td></tr><tr><td><strong>Reroute Power</strong></td><td style=\"text-align:center\">2 + 1 Strain</td><td>Push power to one system until the start of your next turn: one weapon system adds an extra damage die, or fires one range band farther without disadvantage; Propulsion gains 2 Speed; Navigation adds 2 to the effect of the Navigator's next action; Command &amp; Control makes the Commander's next action cost 1 less Tempo (minimum 0).</td></tr><tr><td><strong>Divert Power to Shields</strong></td><td style=\"text-align:center\">2 + 2 Strain (reaction)</td><td>When the ship is hit by an attack, before damage is rolled, the ship gains +5 AC until the start of your next turn, including against the triggering attack. Requires a Shield component, and the Shields system cannot be offline.</td></tr><tr><td><strong>Emergency Repair</strong></td><td style=\"text-align:center\">3</td><td>Station check to Correct one Mishap without leaving the station.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Arcana</td><td><strong>Arcane Bypass</strong></td><td><em>You talk to the parts of the drive that aren't strictly physics.</em> Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 1).</td></tr><tr><td>Athletics</td><td><strong>Percussive Maintenance</strong></td><td><em>Sometimes you just need to show it who's boss.</em> Gain 1 Tempo and reduce Strain by your Strength modifier (minimum 1).</td></tr><tr><td>Computer Interface</td><td><strong>Diagnostic Routine</strong></td><td>Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 1).</td></tr><tr><td>History</td><td><strong>Vintage Parts</strong></td><td><em>They stopped making these. You didn't stop keeping them.</em> Gain 1 Tempo and reduce Strain by 2.</td></tr><tr><td>Insight</td><td><strong>Listen to Her</strong></td><td><em>You can feel what the ship needs.</em> Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).</td></tr><tr><td>Investigation</td><td><strong>Root Cause</strong></td><td><em>Fix the problem, not the symptom.</em> Gain 1 Tempo and reduce Strain by your Intelligence modifier + 1.</td></tr><tr><td>Perception</td><td><strong>Spot the Spark</strong></td><td><em>You catch it before it catches.</em> Gain 1 Tempo, reduce Strain by 1, and the next Strain the ship would gain this round is reduced by 1.</td></tr><tr><td>Persuasion</td><td><strong>Sweet Talk the Reactor</strong></td><td><em>\"Come on, baby. Just a little more.\"</em> Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1).</td></tr><tr><td>Sleight of Hand</td><td><strong>Hot Swap</strong></td><td><em>You reroute power with the panel still live.</em> Gain 1 Tempo, reduce Strain by 1, and the next weapon hit from this ship this round deals extra damage equal to your PB.</td></tr><tr><td>Technology Toolkit</td><td><strong>Overclock</strong></td><td>Gain 1 Tempo; the next weapon hit from this ship this round deals extra damage equal to your PB, and the ship gains 1 Strain.</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "engineer"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnEngineer1"
+    },
+    {
+      "_id": "NOpgStnGunner001",
+      "name": "Gunner",
+      "type": "text",
+      "sort": 700000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>Every station can also use the @UUID[.NOpgStnAnyStat01]{Any Station} actions, such as Gain Tempo and Correct.</p>\n<p><em>Fire control.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions. Weapon attacks use the same bonus; damage adds the ship’s PB.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Fire</strong></td><td style=\"text-align:center\">1</td><td>Attack with one weapon crewed at this station.</td></tr><tr><td><strong>Suppressing Fire</strong></td><td style=\"text-align:center\">1</td><td>One enemy's next attack has disadvantage.</td></tr><tr><td><strong>Aimed Shot</strong></td><td style=\"text-align:center\">2</td><td>Fire with advantage.</td></tr><tr><td><strong>Empowered Shot</strong></td><td style=\"text-align:center\">4</td><td>Fire with advantage. On a hit, add one extra damage die.</td></tr><tr><td><strong>Let 'em Have It!</strong></td><td style=\"text-align:center\">2 (bonus)</td><td>Fire one weapon slaved to this station that hasn’t fired this round.</td></tr><tr><td><strong>Shoot it Down</strong></td><td style=\"text-align:center\">— (reaction)</td><td>When an enemy torpedo moves to Short range or closer of your ship (whatever its target, so escorts can defend other ships), inside the facing of a weapon crewed at this station, attack it with that weapon. Torpedoes are AC 16 with 5 HP: a hit for 5 or more destroys it before it reaches Point Blank. Once per round. A pilot uses this with the weapons the pilot fires.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Sea Legs</strong></td><td><em>The deck pitches, your aim doesn't.</em> Gain 1 Tempo, and your next hit this turn adds your Dexterity modifier to its damage.</td></tr><tr><td>Athletics</td><td><strong>Golden Arm</strong></td><td><em>You have spent much of your life playing sports. You understand trajectories and ranges better than most.</em> Gain 1 Tempo, and you can make one weapon attack without spending Tempo.</td></tr><tr><td>Computer Interface</td><td><strong>Hard Lock</strong></td><td>Gain 1 Tempo; choose a target. The first hit on it from your ship before your next turn also knocks out one of its systems (weapons, engines or sensors, your choice) until the end of its next turn.</td></tr><tr><td>Deception</td><td><strong>Fake Lock</strong></td><td><em>Paint them, then don't fire.</em> Gain 1 Tempo; the target ship can't take Reactions (such as Countermeasures or Shoot it Down) until its next turn.</td></tr><tr><td>History</td><td><strong>Known Weak Point</strong></td><td><em>Every ship of that class has the same seam.</em> Gain 1 Tempo; your next hit this turn is a critical hit on a roll of 19 or 20.</td></tr><tr><td>Insight</td><td><strong>Lead the Target</strong></td><td><em>You shoot where they're going to be.</em> Gain 1 Tempo, and add your PB to your next attack roll this turn.</td></tr><tr><td>Intimidation</td><td><strong>Warning Shot</strong></td><td><em>Across the bow.</em> Gain 1 Tempo, and the enemy ship loses 1 Tempo. A ship that is outmatched may flee or surrender (GM's call).</td></tr><tr><td>Perception</td><td><strong>Eagle Eye</strong></td><td>Gain 1 Tempo; your next hit this turn deals extra damage equal to your Wisdom modifier.</td></tr><tr><td>Religion</td><td><strong>It Is the Way</strong></td><td><em>You don't need to see it. You fire on faith.</em> Gain 1 Tempo; your next attack this turn adds your Wisdom modifier to the attack roll and to the damage.</td></tr><tr><td>Sleight of Hand</td><td><strong>Quick Hands</strong></td><td><em>Reloads are for people who stop shooting.</em> Gain 1 Tempo; your next weapon attack this turn costs 1 less Tempo (minimum 0).</td></tr><tr><td>Survival</td><td><strong>Patient Shot</strong></td><td><em>Breathe out, then squeeze.</em> Gain 1 Tempo; your next hit this turn deals one extra die of the weapon's damage.</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "gunner"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnGunner001"
+    },
+    {
+      "_id": "NOpgStnMedic0001",
+      "name": "Medic",
+      "type": "text",
+      "sort": 800000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>Every station can also use the @UUID[.NOpgStnAnyStat01]{Any Station} actions, such as Gain Tempo and Correct.</p>\n<p><em>Casualty care.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Triage</strong></td><td style=\"text-align:center\">1</td><td>Correct one Crew Injury Mishap anywhere on the ship without leaving your station, with Advantage. On a success, remove it and its Strain as usual.</td></tr><tr><td><strong>Stim Shot</strong></td><td style=\"text-align:center\">1 (bonus)</td><td>One crew member ignores the penalties of an Impaired system for 1 minute (10 rounds), including a station disabled by a Crew Injury. They take 1 Strain when it wears off.</td></tr><tr><td><strong>Casualty Control</strong></td><td style=\"text-align:center\">1 (reaction)</td><td>When a hit would place a Crew Injury Mishap, reduce it one tier. A Minor one becomes no Mishap.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Computer Interface</td><td><strong>Biomonitor</strong></td><td>Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Intelligence modifier.</td></tr><tr><td>History</td><td><strong>Field Records</strong></td><td><em>You've treated this injury before, in a worse place.</em> Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Intelligence modifier.</td></tr><tr><td>Insight</td><td><strong>Bedside Manner</strong></td><td><em>Steady voice, steady hands.</em> Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Wisdom modifier.</td></tr><tr><td>Investigation</td><td><strong>Diagnosis</strong></td><td><em>It isn't what it looks like.</em> Gain 1 Tempo; one crew member gains temporary Hit Points equal to your Intelligence modifier + PB.</td></tr><tr><td>Medicine</td><td><strong>Put Pressure on It, I'll Be Right There!</strong></td><td><em>You shout the instructions over the comm and run.</em> Gain 1 Tempo; one injured crew member anywhere aboard regains 1 Hit Point, and you can move to that crew member's location as a free action.</td></tr><tr><td>Nature</td><td><strong>Home Remedy</strong></td><td><em>Something from the hydroponics bay.</em> Gain 1 Tempo, and one crew member regains Hit Points equal to your Wisdom modifier + PB.</td></tr><tr><td>Perception</td><td><strong>Spot the Bleeder</strong></td><td>Gain 1 Tempo; one crew member gains temporary Hit Points equal to your PB + Wisdom modifier.</td></tr><tr><td>Persuasion</td><td><strong>Calm Down</strong></td><td><em>Breathe. Again.</em> Gain 1 Tempo; one crew member adds your Charisma modifier to their next Station Check this round.</td></tr><tr><td>Religion</td><td><strong>Not Yet, You Don't!</strong></td><td>Gain 1 Tempo; choose a crew member. The next time they would drop to 0 Hit Points before your next turn, they drop to 1 instead.</td></tr><tr><td>Technology Toolkit</td><td><strong>Auto-Doc</strong></td><td><em>You hook a crew member to the auto-doc.</em> Gain 1 Tempo; at the start of each of the ship's turns for the next minute, they regain Hit Points equal to your PB.</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "medic"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnMedic0001"
+    },
+    {
+      "_id": "NOpgStnCook00001",
+      "name": "Cook",
+      "type": "text",
+      "sort": 900000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>Every station can also use the @UUID[.NOpgStnAnyStat01]{Any Station} actions, such as Gain Tempo and Correct.</p>\n<p><em>Galley and damage control.</em> <strong>Station check:</strong> your Proficiency Bonus + the station bonus + the ship’s PB. Anyone can crew this station; your skills add Proficiency Actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Hot Meal</strong></td><td style=\"text-align:center\">— (before)</td><td>Before an encounter: a station check, DC 12. On a success the ship starts its next encounter with +2 Tempo, +4 on a 20 or more.</td></tr><tr><td><strong>Fire Team</strong></td><td style=\"text-align:center\">1</td><td>Correct one Fire, Explosion or Habitat Mishap without leaving your station, with Advantage.</td></tr><tr><td><strong>Cussing Fit</strong></td><td style=\"text-align:center\">1 (bonus)</td><td>One crew member who failed a Gain Tempo this round rerolls it, keeping the new result.</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><h3>Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station. Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Athletics</td><td><strong>If You Can't Stand the Heat</strong></td><td><em>Kitchens are hot, sweaty places of suffering, and you thrive there.</em> Gain 1 Tempo, and you are fire resistant until the end of your next turn.</td></tr><tr><td>History</td><td><strong>Grandmother's Recipe</strong></td><td><em>Some meals are older than the ship.</em> Gain 2 Tempo.</td></tr><tr><td>Insight</td><td><strong>Mom's Cooking</strong></td><td><em>You know who's having a bad day.</em> Gain 1 Tempo; the crew member with the lowest HP gets Comfort Food.</td></tr><tr><td>Medicine</td><td><strong>Chicken Soup</strong></td><td><em>It actually works.</em> Gain 1 Tempo; one crew member gets Comfort Food and regains 1d6 Hit Points.</td></tr><tr><td>Nature</td><td><strong>Fresh Ingredients</strong></td><td><em>Real food, not paste.</em> Gain 1 Tempo; one crew member gets a provision of your choice, doubled: Coffee adds 2d4, Comfort Food gives twice the temporary Hit Points, and Sugar Rush also gains 1 more Tempo.</td></tr><tr><td>Perception</td><td><strong>Nose for Trouble</strong></td><td><em>You smell it before the sensors do.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Performance</td><td><strong>Dinner Theater</strong></td><td><em>Morale is a menu item.</em> Gain 1 Tempo; two crew members each add 1d4 to their next Station Check this round.</td></tr><tr><td>Persuasion</td><td><strong>Second Helpings</strong></td><td>Gain 1 Tempo; one crew member gets a provision of your choice now, and another of your choice at the start of the next round (it replaces the first).</td></tr><tr><td>Sleight of Hand</td><td><strong>Plate Spinning</strong></td><td><em>Somehow everyone gets fed mid-firefight.</em> Gain 1 Tempo; two crew members each get a provision of your choice (they can differ).</td></tr><tr><td>Survival</td><td><strong>Go Go Juice</strong></td><td><em>You hand it out on the way past.</em> Gain 1 Tempo; up to PB crew members each get Coffee. No move needed.</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "cook"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnCook00001"
+    },
+    {
+      "_id": "NOpgStnAnyStat01",
+      "name": "Any Station",
+      "type": "text",
+      "sort": 1000000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "text": {
+        "format": 1,
+        "content": "<p>Every station can use these actions, and the Deck Crew uses them alone.</p>\n<p>Any crewed station can take these actions. On its turn, every station either Gains Tempo or takes one of its actions.</p><table><thead><tr><th>Action</th><th>Tempo</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Gain Tempo</strong></td><td style=\"text-align:center\">+Prof.</td><td>Choose any skill you can justify and describe how it readies the ship. DC = current Tempo (minimum 8). On a success, add 2 Tempo. On a failure, add 1 Strain. A critical adds 1 Tempo; a fumble adds 1 Strain.</td></tr><tr><td><strong>Correct</strong></td><td style=\"text-align:center\">—</td><td>Leave your station: you can’t Correct after acting there this turn, and you take no Action, Bonus Action or Reaction there until your ship’s next turn. Make the check the Mishap names. When the Mishap reaches 0 HP, remove its token and Strain by the Mishap's tier (Minor 2, Standard 5, Major 10, Critical 15, Catastrophic 25).</td></tr></tbody></table>\n<p><em>Granted automatically while your token stands on this station on the bridge scene, and removed when you leave. Using an action spends Tempo from the bridge display; if the ship is out of Tempo, it costs 2 Strain per Tempo instead.</em></p><p><strong>Shore Up</strong> (Action, 1 Tempo; deck crew only). Brace bulkheads and patch breaches: remove 1 Strain.</p><p><strong>Fire Suppression</strong> (Action, 2 Tempo; deck crew only). Without leaving your station, knock one Fire on the ship down a level (Catastrophic, Critical, Major, Fire, Minor, out): the Fire you have targeted, else the worst one. Fire spreads, so put it out first.</p><h3>Deck Hand Proficiency Actions</h3><p>A player character proficient in one of these skills or tools can use its action while crewing this station as a Deck Hand (Any Station alone). Bonus Action, no Tempo: an ability check with that skill against the ship's current Tempo (minimum 8). On a success the ship gains the listed Tempo and the effect happens; on a failure only the Bonus Action is spent.</p><table><thead><tr><th>Skill</th><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td>Acrobatics</td><td><strong>Rigging Run</strong></td><td><em>You swing, vault and slide from one emergency to the next.</em> Gain 1 Tempo and reduce Strain by your Dexterity modifier (minimum 1).</td></tr><tr><td>Animal Handling</td><td><strong>Easy, Girl</strong></td><td><em>You talk the ship down like a spooked horse.</em> Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).</td></tr><tr><td>Athletics</td><td><strong>Stay Put!</strong></td><td><em>You use your body to manhandle something that is threatening to break loose.</em> Gain 2 Tempo and reduce Strain by 1.</td></tr><tr><td>History</td><td><strong>Old Ship's Bones</strong></td><td><em>You know where this class of ship always breaks, and you get there first.</em> Gain 1 Tempo and reduce Strain by 2.</td></tr><tr><td>Insight</td><td><strong>Gut Feeling</strong></td><td><em>You fix it before it breaks.</em> Gain 1 Tempo and reduce Strain by 1.</td></tr><tr><td>Investigation</td><td><strong>Find the Leak</strong></td><td><em>Follow the hiss to the source.</em> Gain 1 Tempo and reduce Strain by your Intelligence modifier (minimum 2).</td></tr><tr><td>Perception</td><td><strong>Loose Bolt</strong></td><td><em>You spot the weak plate before it goes.</em> Gain 1 Tempo; the next time the ship takes damage this round, reduce that damage by twice your PB.</td></tr><tr><td>Performance</td><td><strong>Work Song</strong></td><td><em>Everybody pulls on three.</em> Gain 1 Tempo and reduce Strain by your Charisma modifier (minimum 1).</td></tr><tr><td>Survival</td><td><strong>Make Do</strong></td><td><em>Duct tape and a prayer.</em> Gain 1 Tempo and reduce Strain by your Wisdom modifier (minimum 1).</td></tr></tbody></table>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "fvtt-neon-odyssey": {
+          "station": "any"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1798070400000,
+        "modifiedTime": 1798070400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NOjrnBridgeStn01.NOpgStnAnyStat01"
+    }
+  ],
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1798070400000,
+    "modifiedTime": 1798070400000,
+    "lastModifiedBy": null
+  },
+  "_key": "!journal!NOjrnBridgeStn01"
+}

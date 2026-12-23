@@ -467,6 +467,8 @@ async function _build(scene, { full }) {
 
   await tile.setFlag(MODULE_ID, "hud", rec);
   if ( tile.getFlag(MODULE_ID, "hudPending") ) await tile.unsetFlag(MODULE_ID, "hudPending");
+  // A journal note above each crew card, opening what that station can do (scripts/station-notes.mjs).
+  await game.modules.get(MODULE_ID).stationNotes?.syncStationNotes?.(scene);
   const crew = game.modules.get(MODULE_ID).crew;
   await crew?.reconcileScene?.(scene);
   // A (re)build refills Speed, except during an encounter: there only Maneuver refills it (John, 2026-10-25).
@@ -491,6 +493,7 @@ async function _teardown(scene, { full }) {
   }
   if ( full ) await tile.unsetFlag(MODULE_ID, "hud");
   else await tile.setFlag(MODULE_ID, "hud", { ...rec, parts: { tokens: [], tiles: [], drawings: [] } });
+  await game.modules.get(MODULE_ID).stationNotes?.syncStationNotes?.(scene);   // remove the notes of cards that are gone
 }
 
 /* -------------------------------------------- */
