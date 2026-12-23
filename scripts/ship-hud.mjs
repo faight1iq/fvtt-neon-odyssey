@@ -33,6 +33,9 @@ const LAYOUT = {
 };
 /** Crew card (Station-* template): 450 x 500 with its 100 x 100 token at the top-right. */
 const CREW = { w: 450, h: 500, gapX: 50, gapY: 100 };
+/** Compact title row of a crew card, in card pixels: icon, then title, then the help note (x 292 to 350), then the
+ *  token (x 350 to 450). The template's icon is 50 x 50 at (25, 40) and its title box 275 wide at x 75, font 32. */
+const TITLE = { icon: { from: 50, x: 18, y: 43, size: 44 }, text: { x: 64, w: 228, font: 28 } };
 /** Component card (HUD-Component template): 300 x 300. */
 const CARD = { w: 300, h: 300 };
 
@@ -403,7 +406,17 @@ async function _build(scene, { full }) {
     if ( !tmpl ) { missingTemplate(ROLE_ACTOR(seat.role)); continue; }
     const s = crewSlots[i];
     // The Station-* token sits at the card's top-right corner. Gunner cards are named by facing.
-    keep(rec.parts, await stamp(scene, tmpl, s.x + (CREW.w - 100) * ck, s.y, ck, { edit: (type, d, e) => {
+    const made = await stamp(scene, tmpl, s.x + (CREW.w - 100) * ck, s.y, ck, { edit: (type, d, e) => {
+      // Compact title row (John, 2026-12-23): [icon][title][?][token]. The icon and title shrink a little so the
+      // station's help note fits just left of the token (scripts/station-notes.mjs places it).
+      if ( (type === "Tile") && (e.width === TITLE.icon.from) ) {
+        Object.assign(d, { x: s.x + TITLE.icon.x * ck, y: s.y + TITLE.icon.y * ck, width: TITLE.icon.size * ck, height: TITLE.icon.size * ck });
+      }
+      if ( type === "Drawing" ) {
+        d.x = s.x + TITLE.text.x * ck;
+        d.shape.width = TITLE.text.w * ck;
+        d.fontSize = fitWidth([d.text], d.fontFamily ?? "Bruno Ace", Math.round(TITLE.text.font * ck), d.shape.width);
+      }
       if ( type === "Drawing" && seat.role === "deck" && seat.count ) {
         d.text = `Deck Crew (${seat.count})`;
         d.fontSize = fitWidth([d.text], d.fontFamily ?? "Bruno Ace", d.fontSize, d.shape.width);
@@ -412,7 +425,9 @@ async function _build(scene, { full }) {
       if ( type !== "Drawing" || !seat.facing ) return;
       d.text = gunnerTitle(seat.facing === "bridge" ? "command" : seat.facing);
       d.fontSize = fitWidth([d.text], d.fontFamily ?? "Bruno Ace", d.fontSize, d.shape.width);
-    } }));
+    } });
+    keep(rec.parts, made);
+    await made.token?.setFlag(MODULE_ID, "compactTitle", true);
   }
 
   // Component Area: one block per system the ship has, with a plain list of what is in it.

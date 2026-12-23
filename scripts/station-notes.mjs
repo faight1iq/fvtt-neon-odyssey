@@ -1,6 +1,6 @@
 // Neon Odyssey: a journal note above each crew card on a bridge HUD (John, 2026-12-23).
 //
-// Each crew card (a Station-* token the HUD stamps) gets a book note centered above it. Clicking it opens that
+// Each crew card (a Station-* token the HUD stamps) gets a "?" note in its title row, just left of the token. Clicking it opens that
 // station's page of the "Bridge Stations" journal, which lists what the station can do (built from the Crew Role
 // items by tools/station-journal.mjs). The journal is imported from the module's rules pack into the world, readable
 // by every player, and refreshed when the module's copy changes.
@@ -14,6 +14,7 @@ const PACK_ID = `${MODULE_ID}.rules`;
 const ENTRY_ID = "NOjrnBridgeStn01";
 /** Card layout from ship-hud.mjs: a 450 x 500 card with its 100 x 100 Station-* token at the top-right corner. */
 const CARD_W = 450, TOKEN_W = 100;
+const ICON = `modules/${MODULE_ID}/assets/icons/station-help.svg`;
 
 const isGM = () => game.users.activeGM?.isSelf;
 
@@ -48,15 +49,17 @@ export async function ensureStationJournal() {
   return entry;
 }
 
-/** Where a crew card's note goes: centered on the card, in the gap above it. */
+/** Where a crew card's note goes. A card built with the compact title row has room just left of its token
+ *  (card x 292 to 350, title row centered at y 65); an older card gets the note centered in the gap above it. */
 function notePlace(scene, tok) {
   const k = (tok.width * scene.grid.size) / TOKEN_W;
-  return {
-    x: Math.round(tok.x - (CARD_W - TOKEN_W) * k + (CARD_W / 2) * k),
-    y: Math.round(tok.y - 45 * k),
-    iconSize: Math.max(32, Math.round(70 * k)),
-    fontSize: Math.max(16, Math.round(28 * k))
-  };
+  const left = tok.x - (CARD_W - TOKEN_W) * k;
+  if ( tok.getFlag(MODULE_ID, "compactTitle") ) {
+    return { x: Math.round(left + 321 * k), y: Math.round(tok.y + 65 * k), iconSize: Math.max(32, Math.round(46 * k)),
+      fontSize: Math.max(16, Math.round(24 * k)) };
+  }
+  return { x: Math.round(left + (CARD_W / 2) * k), y: Math.round(tok.y - 45 * k), iconSize: Math.max(32, Math.round(70 * k)),
+    fontSize: Math.max(16, Math.round(28 * k)) };
 }
 
 /** Add, move or remove the station notes on one bridge scene so there is one above each crew card. */
@@ -77,14 +80,15 @@ export async function syncStationNotes(scene) {
     const place = notePlace(scene, tok);
     const note = notes.find(n => n.getFlag(MODULE_ID, "stationNote") === tok.id);
     if ( note ) {
-      if ( (note.x !== place.x) || (note.y !== place.y) || (note.pageId !== page.id) || (note.entryId !== entry.id) ) {
-        update.push({ _id: note.id, ...place, entryId: entry.id, pageId: page.id });
+      if ( (note.x !== place.x) || (note.y !== place.y) || (note.iconSize !== place.iconSize) || (note.pageId !== page.id)
+        || (note.entryId !== entry.id) || (note.texture.src !== ICON) ) {
+        update.push({ _id: note.id, ...place, entryId: entry.id, pageId: page.id, texture: { src: ICON, tint: "#ffffff" } });
       }
       continue;
     }
     create.push({
       ...place, entryId: entry.id, pageId: page.id, global: true,
-      texture: { src: "icons/svg/book.svg", tint: "#ffd166" },
+      texture: { src: ICON, tint: "#ffffff" },
       text: `${page.name}: what you can do`, textAnchor: CONST.TEXT_ANCHOR_POINTS.TOP, textColor: "#ffffff",
       flags: { [MODULE_ID]: { stationNote: tok.id, hudBuilt: true } }
     });
