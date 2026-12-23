@@ -113,14 +113,18 @@ Hooks.on("canvasReady", canvas => {
   if ( !game.settings.get("core", setting) ) game.settings.set("core", setting, true);
 });
 
-// A single click opens a station note (map notes normally need a double-click, which players don't expect). The GM on
-// the Notes layer keeps the normal click, to select and move notes.
+// A single click opens a station note. Map notes normally need a double-click, and a player's single click is refused
+// (it needs control of the note). The GM on the Notes layer keeps the normal click, to select and move notes.
 Hooks.once("init", () => {
   const Note = foundry.canvas.placeables.Note;
-  const original = Note.prototype._onClickLeft;
-  Note.prototype._onClickLeft = function(event) {
-    if ( this.document.getFlag(MODULE_ID, "stationNote") && !(game.user.isGM && this.layer.active) ) return this._onClickLeft2(event);
-    return original.call(this, event);
+  const isStation = note => note.document.getFlag(MODULE_ID, "stationNote") && !(game.user.isGM && note.layer.active);
+  const create = Note.prototype._createInteractionManager;
+  Note.prototype._createInteractionManager = function() {
+    const mgr = create.call(this);
+    const can = mgr.permissions.clickLeft, click = mgr.callbacks.clickLeft;
+    mgr.permissions.clickLeft = function(user, event) { return isStation(this) || can.call(this, user, event); };
+    mgr.callbacks.clickLeft = function(event) { return isStation(this) ? this._onClickLeft2(event) : click.call(this, event); };
+    return mgr;
   };
 });
 
