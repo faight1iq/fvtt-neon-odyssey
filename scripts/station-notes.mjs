@@ -113,6 +113,17 @@ Hooks.on("canvasReady", canvas => {
   if ( !game.settings.get("core", setting) ) game.settings.set("core", setting, true);
 });
 
+// A single click opens a station note (map notes normally need a double-click, which players don't expect). The GM on
+// the Notes layer keeps the normal click, to select and move notes.
+Hooks.once("init", () => {
+  const Note = foundry.canvas.placeables.Note;
+  const original = Note.prototype._onClickLeft;
+  Note.prototype._onClickLeft = function(event) {
+    if ( this.document.getFlag(MODULE_ID, "stationNote") && !(game.user.isGM && this.layer.active) ) return this._onClickLeft2(event);
+    return original.call(this, event);
+  };
+});
+
 // A crew card that moves takes its note with it.
 Hooks.on("updateToken", (tok, changes) => {
   if ( !isGM() || !(("x" in changes) || ("y" in changes) || ("width" in changes)) ) return;
